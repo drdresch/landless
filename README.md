@@ -1,1 +1,27 @@
-# landless
+# Landless
+
+The Landless property shortlist. Mobile-friendly, static website deployed by Netlify.
+
+## Data publishing
+
+- `index.html`: Website interface and offline fallback catalog.
+- `listings.json`: **Source of truth for published listings.** Update this file to publish new findings.
+- `netlify.toml`: Netlify publish directory and listing cache policy.
+
+The interface requests `listings.json` whenever visitors load the page. New listings in the JSON appear after Netlify rebuilds from the linked GitHub repository. A failed data request falls back to the built-in initial list rather than showing an empty page.
+
+Each record needs a unique stable `id`, valid direct source URL, price at or below $250,000, positive acreage, and `categories` and `features` arrays. Keep the same ID when changing price/status to preserve favorites and notes. `added` is the first date it was put in this catalog; `updated` is the last date the price and listing were verified. Use actual verified dates. Never fabricate current listing status or water rights.
+
+Favorites and private notes are stored only in the visitor's browser, not in GitHub or Netlify.
+
+## Connect to existing Netlify site
+
+**Do not create another Netlify project.** Connect the existing `landless` site to this private repository through Netlify's GitHub continuous deployment integration. Choose the `main` branch, no build command, and publish directory `.`. Connecting or manually deploying may replace the current published site, so preserve the existing deploy and verify previews first.
+
+## Daily discovery automation
+
+The existing ChatGPT daily research task does not automatically publish to GitHub by itself. For zero-touch publishing, add an authorized scheduled action that updates `listings.json` via the GitHub connector or a permitted write API. Verify the new data and resulting Netlify deploy before calling a listing live.
+
+## Cost
+
+The static site requires no database or subscription. Usage remains subject to GitHub and Netlify plan limits.
