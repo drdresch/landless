@@ -1124,5 +1124,122 @@
     "url": "https://www.landsearch.com/properties/alletha-hwy-550-silverton-co-81433/5408596",
     "score": 6.8,
     "source": "LandSearch / Silverton Realty"
+  },
+  {
+    "id": "5060-steiner-flat-douglas-city",
+    "name": "Trinity River gated swimming parcel",
+    "location": "5060 Steiner Flat Rd, Douglas City, Trinity County",
+    "state": "CA",
+    "price": 149000,
+    "acres": 10,
+    "water": "Direct Trinity River frontage with advertised fishing and swimming holes.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Flat homesite; no dwelling advertised.",
+    "utilities": "Septic tank and water tank reported; off-grid; water supply and permits unconfirmed.",
+    "why": "10 acres of private river frontage, swimming holes, gated access and reported riparian rights.",
+    "risks": "Confirm recorded access, water rights, septic approval, flood risk, fire risk and legal camping/building.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "septic"
+    ],
+    "url": "https://www.landandfarm.com/property/trinity-river-lot-16450009/",
+    "score": 9.1,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "Land And Farm / California Outdoor Properties",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "59654-river-canyon-imnaha",
+    "name": "Imnaha River cabin and 200 feet of frontage",
+    "location": "59654 River Canyon Rd, Imnaha, Wallowa County",
+    "state": "OR",
+    "price": 199000,
+    "acres": 1.28,
+    "water": "About 200 feet of Imnaha River frontage.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "840 sq ft rustic 1-bed 1-bath cabin with metal roof and fenced yard.",
+    "utilities": "Newer well and septic reported; heating via wood and oil; verify permits and conditions.",
+    "why": "Existing riverfront cabin with water and septic for under $200K.",
+    "risks": "Floodplain, wildfire, winter access, cabin repairs and water system testing need checking.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well",
+      "septic"
+    ],
+    "url": "https://www.bhhs.com/homes-for-sale/or/59654-river-canyon-rd-imnaha-97842/pid-415635298",
+    "score": 8.8,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "Berkshire Hathaway / RMLS",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "tbd-buckman-chama-nm",
+    "name": "Chama mountain building pad with shared well",
+    "location": "TBD Buckman, Chama, Rio Arriba County",
+    "state": "NM",
+    "price": 139000,
+    "acres": 6.46,
+    "water": "Lakes and rivers nearby; no waterfront.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "Vacant wooded parcel with prepared building pad.",
+    "utilities": "Shared well and power to lot advertised; septic not confirmed.",
+    "why": "High-elevation wooded getaway with some infrastructure already established.",
+    "risks": "Verify well-sharing agreement, legal access, buildability, winter conditions and septic feasibility.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "well",
+      "power-near"
+    ],
+    "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+    "score": 7.8,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "United Country / Northern New Mexico Real Estate",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "00-e-bartlett-florence-az",
+    "name": "Gated off-grid desert retreat",
+    "location": "00 E Bartlett Rd, Florence, Pinal County",
+    "state": "AZ",
+    "price": 130000,
+    "acres": 15.21,
+    "water": "No waterfront; Gila River is a regional attraction, not parcel frontage.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "Undeveloped desert acreage, no buildings advertised.",
+    "utilities": "Off-grid; no verified well, septic or power.",
+    "why": "15 acres of gated desert land with space for camping or future homestead subject to permits.",
+    "risks": "Verify deeded access, legal camping, water feasibility, heat exposure and development costs.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "oddity"
+    ],
+    "url": "https://www.unitedcountry.com/properties/az/1521-acre-off-grid-retreat-in-pinal-county-arizona/1148163/",
+    "score": 6.8,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "United Country / AZ Ranch Land & Homes",
+    "added": "2026-11-21"
   }
 ]
