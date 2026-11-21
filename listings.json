@@ -1,0 +1,743 @@
+[
+  {
+    "id": "scotten",
+    "name": "Scotten Trail compound",
+    "location": "Hyampom, Trinity County",
+    "state": "CA",
+    "price": 125000,
+    "acres": 40.09,
+    "water": "Two year-round creeks: Kerlin and Billy-Joe. Trinity River views, not river frontage.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Two 2-story structures, including bunkhouse; developed flats and irrigation lines.",
+    "utilities": "Well, septic, power and dwelling permits unconfirmed.",
+    "why": "Two creeks, two structures and 40 wooded acres for $125K.",
+    "risks": "Listing calls land undeveloped; verify legal parcel count, building rights, water rights and difficult Forest Service road access.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity",
+      "multi-parcel"
+    ],
+    "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+    "score": 9.5,
+    "image": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0fb0a3014b1435f19e8d1258d66b2a37-full.jpg",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "england",
+    "name": "Little Klickitat River parcel",
+    "location": "Goldendale, Klickitat County",
+    "state": "WA",
+    "price": 129000,
+    "acres": 20,
+    "water": "Year-round Little Klickitat River; well with pump and large holding tank.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Undeveloped land; shed listed.",
+    "utilities": "County-permitted septic advertised; electric service at lot line; well and pump.",
+    "why": "Rare combination of riverfront, well, installed septic, and a relatively low price.",
+    "risks": "No home. Confirm septic suitability, river access, well output and residential build approval.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "septic",
+      "power-near"
+    ],
+    "url": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+    "score": 9.2,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "hastings",
+    "name": "Hastings Tie Road off-grid site",
+    "location": "Mad River, Trinity County",
+    "state": "CA",
+    "price": 129000,
+    "acres": 39.58,
+    "water": "Well and approximately 30,000 gallons of tank storage; no creek frontage confirmed.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Approx. 400 sq. ft. cabin, unfinished basement, workshop, developed cultivation flats.",
+    "utilities": "Well, septic, solar and propane advertised.",
+    "why": "Nearly 40 acres and extensive water infrastructure at a low price.",
+    "risks": "Off-grid; advertised cultivation permit may bring obligations. Check environmental notices and permit status.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "well",
+      "septic",
+      "tank",
+      "cultivation",
+      "oddity",
+      "buildings"
+    ],
+    "url": "https://www.zillow.com/homedetails/3021-Hastings-Tie-Rd-Mad-River-CA-95526/334062527_zpid/",
+    "score": 9,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "reading",
+    "name": "Reading Creek retreat",
+    "location": "Douglas City, Trinity County",
+    "state": "CA",
+    "price": 199000,
+    "acres": 30.85,
+    "water": "Year-round Reading Creek, swimming hole, spring and approx. 15,000 gallons storage.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Cabin, sauna, greenhouse, additional outbuildings.",
+    "utilities": "Solar power, inverter, generator; septic permit not verified.",
+    "why": "A secluded creekside retreat with unusually fun existing improvements.",
+    "risks": "Steep sections and off-grid power; check floodplain, permits, legal water use and road access.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "spring",
+      "tank",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/CA/Douglas-City/8980-Reading-Creek-Rd-96024/home/124431305",
+    "score": 9.3,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "sanicula",
+    "name": "Mad River water-storage compound",
+    "location": "Mad River, Humboldt County",
+    "state": "CA",
+    "price": 190000,
+    "acres": 17.83,
+    "water": "Around 300 feet of Mad River frontage and approximately 60,000 gallons of storage.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Approx. 1,050 sq. ft. house, separate bathroom building, 3 sheds and engineered flats.",
+    "utilities": "Permitted septic advertised; generator-based power, pump and tanks.",
+    "why": "Riverfront house and extraordinary tank capacity under $200K.",
+    "risks": "Separate bathroom, dirt-road access, off-grid power and unverified river water rights.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "septic",
+      "tank",
+      "cultivation",
+      "oddity",
+      "buildings"
+    ],
+    "url": "https://www.redfin.com/CA/Mad-River/1181-Sanicula-Rd-95526/home/124398969",
+    "score": 9.1,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "ridge",
+    "name": "57 acres with deeded spring",
+    "location": "Mad River, Humboldt County",
+    "state": "CA",
+    "price": 169000,
+    "acres": 57,
+    "water": "Deeded rights to year-round spring claimed; approximately 17,500 gallons hard-tank storage.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Rustic cabin, metal container, generator shed, garden flats and bathroom.",
+    "utilities": "Permitted septic advertised; generator-based power.",
+    "why": "Large acreage, documented spring claim and substantial storage.",
+    "risks": "Need recorded spring-rights documentation and cabin occupancy status; steep off-grid terrain.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "spring",
+      "septic",
+      "tank",
+      "cultivation",
+      "oddity",
+      "buildings"
+    ],
+    "url": "https://castlerealtyhumboldt.com/homes-for-sale/57-Acres-Ridge-Road-Mad-River-CA-95526-438710520",
+    "score": 8.8,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "waldo",
+    "name": "Waldo Road off-grid homestead",
+    "location": "O’Brien, Josephine County",
+    "state": "OR",
+    "price": 235000,
+    "acres": 20,
+    "water": "Private well advertised at about 14 gpm, spring and holding tank (capacity not stated).",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Cabin, greenhouse, barn, orchard, sauna, outdoor bathing area.",
+    "utilities": "Solar and generator; no standard septic confirmed (outhouse described).",
+    "why": "Wooded 20-acre compound with greenhouse, orchard and sauna.",
+    "risks": "Confirm wastewater legality, cabin occupancy and water testing. Near top of budget.",
+    "categories": [
+      "homestead",
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "well",
+      "spring",
+      "oddity",
+      "buildings"
+    ],
+    "url": "https://www.redfin.com/OR/O-Brien/1259-Waldo-Rd-97534/home/174496848",
+    "score": 8.5,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "zenia",
+    "name": "Burned homesite and 50K water bladder",
+    "location": "Zenia, Trinity County",
+    "state": "CA",
+    "price": 149000,
+    "acres": 20,
+    "water": "Spring and 50,000-gallon bladder storage system advertised.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Former house destroyed by fire; shipping containers, sheds, old orchard, RV trailer.",
+    "utilities": "Permitted PG&E service and septic advertised; prior residential development.",
+    "why": "A former homesite with water and electrical infrastructure, despite the fire.",
+    "risks": "Rebuilding rights, fire debris cleanup, usable septic and utility reconnection must be confirmed.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "burned",
+      "spring",
+      "tank",
+      "septic",
+      "power-near",
+      "oddity",
+      "buildings"
+    ],
+    "url": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949",
+    "score": 8.4,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "wool",
+    "name": "Wool Mountain workshop compound",
+    "location": "Zenia, Trinity County",
+    "state": "CA",
+    "price": 149900,
+    "acres": 28.08,
+    "water": "Well advertised; storage capacity not stated.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Approx. 30 × 60 ft metal building with six mini-splits and another 24 × 100 ft structure.",
+    "utilities": "Well; building power details and septic unverified.",
+    "why": "Large cooled buildings on rural acreage for under $150K.",
+    "risks": "No confirmed legal dwelling or septic; check structural permits, power, contamination and former use.",
+    "categories": [
+      "homestead",
+      "income",
+      "retirement"
+    ],
+    "features": [
+      "well",
+      "oddity",
+      "buildings",
+      "cultivation"
+    ],
+    "url": "https://www.redfin.com/CA/Zenia/495-Wool-Mountain-Rd-95595/home/124440699",
+    "score": 8.2,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "upper",
+    "name": "Upper Road fixer compound",
+    "location": "Willits, Mendocino County",
+    "state": "CA",
+    "price": 199000,
+    "acres": 40.01,
+    "water": "Seasonal creeks; no confirmed well or tank capacity.",
+    "waterfront": false,
+    "waterType": "seasonal",
+    "buildings": "Approx. 500 sq. ft. structure and multiple outbuildings.",
+    "utilities": "Solar mentioned; septic and water supply not confirmed.",
+    "why": "40 wooded acres with several old structures.",
+    "risks": "Major repairs, uncertain legal status of improvements and seasonal water only.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "seasonal",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/CA/Willits/38401-Upper-Rd-95490/home/195941862",
+    "score": 7.4,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "laytonville",
+    "name": "111-acre creek and spring retreat",
+    "location": "Laytonville, Mendocino County",
+    "state": "CA",
+    "price": 199000,
+    "acres": 111.14,
+    "water": "Creek on lower land and strong spring, per listing.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Rustic cabin, fenced gardens and irrigation plumbing.",
+    "utilities": "Well, septic and power not established.",
+    "why": "Unusually large acreage with water and an existing cabin.",
+    "risks": "Listed as vacant land despite cabin. Verify dwelling legality, creek access and easements.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "spring",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/CA/Laytonville/3490-Laytonville-Dos-Rios-RD-95454/home/192257220",
+    "score": 8.9,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "redway",
+    "name": "Road B cabin and spring",
+    "location": "Redway, Humboldt County",
+    "state": "CA",
+    "price": 165000,
+    "acres": 37.87,
+    "water": "Listing mentions spring and well; output and rights not independently verified.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Small cabin and additional outbuilding on wooded hillside.",
+    "utilities": "Off-grid solar/generator, private wastewater listed; permit status unverified.",
+    "why": "Almost 38 acres with cabin and off-grid systems.",
+    "risks": "Shared/dirt road access and off-grid systems; check legal occupancy and exact boundary.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "well",
+      "spring",
+      "buildings"
+    ],
+    "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+    "score": 8,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "hayforkcabin",
+    "name": "Highway 3 cabin with two wells",
+    "location": "Hayfork, Trinity County",
+    "state": "CA",
+    "price": 165000,
+    "acres": 20,
+    "water": "Two wells and creek views. Creek ownership/frontage not established.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Approx. 900 sq. ft. cabin with basement and fruit trees.",
+    "utilities": "Two wells; septic and electric service status unclear.",
+    "why": "A cabin and two wells on 20 acres at modest price.",
+    "risks": "Fixer-upper; water yield, legal creek access, utilities and septic need proof.",
+    "categories": [
+      "homestead"
+    ],
+    "features": [
+      "well",
+      "buildings"
+    ],
+    "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
+    "score": 7.7,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "dayscreek",
+    "name": "South Umpqua riverfront acreage",
+    "location": "Days Creek, Douglas County",
+    "state": "OR",
+    "price": 189000,
+    "acres": 34.02,
+    "water": "Advertised South Umpqua River frontage.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No dwelling or campground facilities documented.",
+    "utilities": "Well, septic and electrical service not confirmed.",
+    "why": "More than 34 acres of riverfront land.",
+    "risks": "Flood exposure, access rules, water rights and buildability unknown. Showing by appointment.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+    "score": 8,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "timber",
+    "name": "North Fork Gales Creek timberland",
+    "location": "Timber, Washington County",
+    "state": "OR",
+    "price": 179000,
+    "acres": 40,
+    "water": "North Fork Gales Creek flows through or along the parcel, per listing.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "No buildings advertised; forested land and logging roads.",
+    "utilities": "No installed utilities advertised.",
+    "why": "Creekfront woods within reach of Portland.",
+    "risks": "Exclusive Farm Use/forest restrictions may limit buildings; seller retaining mineral rights.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+    "score": 7.5,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "oroville",
+    "name": "Former Big Bend mobile home park",
+    "location": "Oroville, Butte County",
+    "state": "CA",
+    "price": 239950,
+    "acres": 21.81,
+    "water": "No on-site waterfront confirmed. Three wells advertised.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Former 35-pad mobile-home park, five structures destroyed by 2018 fire; internal roads remain.",
+    "utilities": "Several septic tanks and three wells advertised; utility condition unknown.",
+    "why": "Potentially valuable pre-existing infrastructure at a distressed former park.",
+    "risks": "Fire debris, cleanup, zoning conflicts and reapproval of residential spaces may be costly.",
+    "categories": [
+      "retirement",
+      "income"
+    ],
+    "features": [
+      "burned",
+      "well",
+      "septic",
+      "oddity",
+      "park"
+    ],
+    "url": "https://www.redfin.com/CA/Oroville/4320-Big-Bend-Rd-95965/home/112534400",
+    "score": 8,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "berrycreek",
+    "name": "Creekfront land with old gold mines",
+    "location": "Berry Creek, Butte County",
+    "state": "CA",
+    "price": 199000,
+    "acres": 47.64,
+    "water": "Several hundred feet of creek frontage and a well advertised.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Bridge providing access across creek; old mines, no dwelling confirmed.",
+    "utilities": "Well appears on parcel; power at road, septic unconfirmed.",
+    "why": "Creek frontage, well, bridge and historic mines on 47 acres.",
+    "risks": "Mine shafts are major hazards; verify bridge rights, well, flood risk and build permit potential.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "oddity",
+      "power-near"
+    ],
+    "url": "https://www.redfin.com/CA/Berry-Creek/8700-Oroville-Quincy-Hwy-95916/home/171560708",
+    "score": 8.1,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "alpine",
+    "name": "Two-creek mountain parcel",
+    "location": "Shingletown, Shasta County",
+    "state": "CA",
+    "price": 169000,
+    "acres": 63.93,
+    "water": "Two creeks advertised; swim potential not verified.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "No dwelling confirmed.",
+    "utilities": "Electricity reportedly on the land; no well/septic confirmed.",
+    "why": "Almost 64 acres and two creeks with electrical access.",
+    "risks": "Creek flow, permits, roads and residential build rights need checking.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "power-near"
+    ],
+    "url": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+    "score": 8.1,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "saltcreek",
+    "name": "Salt Creek budget land",
+    "location": "Hayfork, Trinity County",
+    "state": "CA",
+    "price": 65000,
+    "acres": 20,
+    "water": "Salt Creek crosses the land.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "No buildings advertised.",
+    "utilities": "Utilities not established.",
+    "why": "20 acres with water for $65K.",
+    "risks": "Highway divides the parcel; large section across creek lacks visible access.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+    "score": 7.5,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "hitching",
+    "name": "Hitching Post RV & Camping",
+    "location": "Long Creek, Grant County",
+    "state": "OR",
+    "price": 195000,
+    "acres": 1.1,
+    "water": "No waterfront confirmed.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing RV park: 18 sites, bath/laundry building, older mobile home.",
+    "utilities": "Most sites have water, sewer and 30-amp power per listing.",
+    "why": "An established park with many hookups for under $200K.",
+    "risks": "Only 1.1 acres, highway setting, no river, business financials and permits need review.",
+    "categories": [
+      "retirement",
+      "income"
+    ],
+    "features": [
+      "park",
+      "septic",
+      "power-near",
+      "buildings"
+    ],
+    "url": "https://www.zillow.com/homedetails/265-Highway-395-N-Long-Creek-OR-97856/2075513190_zpid/",
+    "score": 7.8,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "clearlake",
+    "name": "Old hunting-camp cabin",
+    "location": "Clearlake Oaks, Lake County",
+    "state": "CA",
+    "price": 200000,
+    "acres": 70.14,
+    "water": "Seasonal creek only.",
+    "waterfront": false,
+    "waterType": "seasonal",
+    "buildings": "Small off-grid cabin with loft, storage shed and trails.",
+    "utilities": "Solar advertised; well and septic unconfirmed.",
+    "why": "70 acres and an old camp with privacy.",
+    "risks": "Seasonal water only, very remote, cabin legal status unknown.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "seasonal",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+    "score": 7.1,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "ellicottville",
+    "name": "Yurt retreat on Mansfield Creek",
+    "location": "Ellicottville, Cattaraugus County",
+    "state": "NY",
+    "price": 194900,
+    "acres": 13.23,
+    "water": "Mansfield Creek runs through the land.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Three yurts, cabin with loft, treehouse and walkways.",
+    "utilities": "Capped unused well; no installed septic; power at road.",
+    "why": "Existing glamping structures with creek and wooded acreage.",
+    "risks": "Outside preferred West; major wastewater and winterization work likely.",
+    "categories": [
+      "getaway",
+      "income",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "park",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
+    "score": 8,
+    "image": "https://cdn.landsearch.com/listings/4KQhv/small/ellicottville-ny-152242973.jpg",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "norwich",
+    "name": "Chenango River family campground",
+    "location": "Norwich, Chenango County",
+    "state": "NY",
+    "price": 250000,
+    "acres": 5.06,
+    "water": "Direct frontage on Chenango River.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "16 electric camper hookups, pavilion and a camper included.",
+    "utilities": "Private well and 11 small wastewater holding tanks advertised.",
+    "why": "Real riverfront camping infrastructure within the price ceiling.",
+    "risks": "Outside West, only 5 acres; holding tanks are not central septic; confirm flooding and permits.",
+    "categories": [
+      "getaway",
+      "income",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "park",
+      "well",
+      "buildings"
+    ],
+    "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+    "score": 7.6,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  },
+  {
+    "id": "christmas",
+    "name": "Desert off-grid cabin compound",
+    "location": "Christmas Valley, Lake County",
+    "state": "OR",
+    "price": 144900,
+    "acres": 20,
+    "water": "Cistern water system; no natural waterfront.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Cabin, greenhouse, workshop, coop and outbuildings.",
+    "utilities": "Solar, wind turbine, generator and septic advertised.",
+    "why": "Inexpensive off-grid infrastructure and a collection of structures.",
+    "risks": "Cabin legal-use status unclear; water source and potable supply need verification.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "septic",
+      "oddity",
+      "buildings"
+    ],
+    "url": "https://www.redfin.com/OR/Christmas-Valley/N-Oil-Dry-RD-97641/home/202659672",
+    "score": 7.4,
+    "image": "",
+    "updated": "2026-11-20",
+    "source": "Public listing",
+    "added": "2026-11-20"
+  }
+]
