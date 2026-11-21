@@ -739,5 +739,151 @@
     "updated": "2026-11-20",
     "source": "Public listing",
     "added": "2026-11-20"
+  },
+  {
+    "id": "clatskanie-rutters-shepard-5694421",
+    "name": "Rutters Shepard creek and timber acreage",
+    "location": "Clatskanie, Columbia County",
+    "state": "OR",
+    "price": 140000,
+    "acres": 19.93,
+    "water": "Creek runs through the property; year-round flow and safe swimming access unconfirmed.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Undeveloped wooded land with marketable timber advertised; possible homesite not established.",
+    "utilities": "Well, septic, electricity, driveway and building permits unconfirmed.",
+    "why": "Nearly 20 wooded acres with an on-parcel creek and RR-5 zoning, newly listed November 19.",
+    "risks": "High water table in parts; confirm legal homesite, wetland/flood constraints, timber rights and creek access before assuming buildability.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+    "score": 8.4,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "LandSearch / RMLS",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "reardan-horseshoe-lake-5572834",
+    "name": "Horseshoe Lake access and well acreage",
+    "location": "Reardan, Spokane County",
+    "state": "WA",
+    "price": 125000,
+    "acres": 10,
+    "water": "Seasonal pond on parcel. Recorded shared-lot access to 63-acre Horseshoe Lake for swimming and non-motorized boating; parcel itself is NOT lakefront.",
+    "waterfront": false,
+    "waterType": "seasonal",
+    "buildings": "Undeveloped meadow and treed acreage with possible building locations; no existing dwelling.",
+    "utilities": "Well drilled in 2022, reported 10+ GPM. Underground power at property line. Septic application begun; engineered septic needed.",
+    "why": "A genuine swimming-lake access right plus 10 acres and an existing well for $125K.",
+    "risks": "Not lake-adjacent; verify recorded lake access, well production, septic design and winter access on county summer road.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "well",
+      "power-near",
+      "seasonal"
+    ],
+    "url": "https://www.landsearch.com/properties/249015-w-kitt-rd-reardan-wa-99029/5572834",
+    "score": 8.5,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "LandSearch / Spokane MLS",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "port-angeles-bagley-creek-4773526",
+    "name": "Bagley Creek wooded homesite",
+    "location": "Port Angeles, Clallam County",
+    "state": "WA",
+    "price": 125000,
+    "acres": 5,
+    "water": "Advertised Bagley Creek frontage on parcel; flow and swimmability unconfirmed.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Vacant evergreen woodland; no structures advertised. Site-built or quality manufactured home proposed, subject to rules.",
+    "utilities": "PUD power transformer on property; well and septic still needed.",
+    "why": "Wooded creekfront land near Port Angeles with electrical infrastructure already on site.",
+    "risks": "Only 5 acres; well and septic costs unknown. CCRs and residential siting restrictions require review.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "power-near"
+    ],
+    "url": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526",
+    "score": 7.8,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "LandSearch / Olympic MLS",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "chiloquin-eagle-meadows-5470326",
+    "name": "Eagle Meadows container camping cabin",
+    "location": "Chiloquin, Klamath County",
+    "state": "OR",
+    "price": 120000,
+    "acres": 20,
+    "water": "Sand-point well advertised; Williamson River visible in distance, NOT on-parcel river frontage.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Customized 20-foot shipping container used as camping cabin, outhouse, gravel camping area and firepit.",
+    "utilities": "Sand-point well claimed; off-grid. No approved septic, residential dwelling permit or grid power confirmed.",
+    "why": "A 20-acre camping setup with a container cabin, meadow, well and an $80K advertised price reduction.",
+    "risks": "EFU-G zoning, container legal use, well reliability, fire restrictions and forest-road access require verification.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "well",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326",
+    "score": 8.1,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "LandSearch / Oregon MLS",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "otis-new-bridge-creek-5301520",
+    "name": "Slick Rock creekfront former campsite",
+    "location": "Otis, Lincoln County",
+    "state": "OR",
+    "price": 99000,
+    "acres": 0.33,
+    "water": "Creekfront lot; stream depth, swimming suitability and flood hazards unconfirmed.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Former recreational site with old camper assigned no value; no legal dwelling confirmed.",
+    "utilities": "Old septic records on file, current functionality unverified. Water and power advertised at street, not installed.",
+    "why": "Tiny but unusual established creekside camping spot near Lincoln City, with old septic records and road access.",
+    "risks": "Just one-third acre, far below normal acreage preference; verify floodplain, setback, septic permit, camping rights and bridge/access maintenance.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/35-n-new-bridge-ct-otis-or-97368/5301520",
+    "score": 7.2,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "LandSearch / Lincoln County MLS",
+    "added": "2026-11-21"
   }
 ]
