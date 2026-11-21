@@ -948,5 +948,181 @@
     "updated": "2026-11-21",
     "source": "ByOwner / NWMLS",
     "added": "2026-11-21"
+  },
+  {
+    "image": "",
+    "updated": "2026-11-21",
+    "added": "2026-11-21",
+    "id": "4851-best-chance-usk-wa",
+    "name": "Forest-edge fixer cabin with well",
+    "location": "4851 Best Chance Rd, Usk, Pend Oreille County",
+    "state": "WA",
+    "price": 179000,
+    "acres": 5.75,
+    "water": "Year-round creek across from driveway, frontage not established.",
+    "waterfront": false,
+    "waterType": "creek nearby",
+    "buildings": "Two-bedroom loft-style fixer cabin and workshop.",
+    "utilities": "Reported high-producing well, active power at pole, two septic tanks; interior plumbing and electrical unfinished.",
+    "why": "Cabin and major utilities on wooded land near national forest.",
+    "risks": "Owner occupied; verify septic approval, cabin permits, creek rights and repair costs.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "septic"
+    ],
+    "url": "https://www.landsearch.com/properties/4851-best-chance-rd-usk-wa-99180/5544674",
+    "score": 8.1,
+    "source": "LandSearch / Keller Williams"
+  },
+  {
+    "image": "",
+    "updated": "2026-11-21",
+    "added": "2026-11-21",
+    "id": "grant-rd-show-low-az",
+    "name": "19-acre cabin and private well",
+    "location": "Grant Rd, Show Low, Navajo County",
+    "state": "AZ",
+    "price": 175000,
+    "acres": 19.7,
+    "water": "Private well; no surface water frontage advertised.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "288 sq ft cabin with sleeping space and bathroom; storage shed.",
+    "utilities": "Private well reported; verify septic, power and legal occupancy.",
+    "why": "Almost 20 acres with existing cabin and well at moderate price.",
+    "risks": "Verify water yield, sanitation, permits, access and wildfire exposure.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "well"
+    ],
+    "url": "https://www.landsearch.com/properties/grant-rd-show-low-az-85901/4968928",
+    "score": 8,
+    "source": "LandSearch"
+  },
+  {
+    "image": "",
+    "updated": "2026-11-21",
+    "added": "2026-11-21",
+    "id": "1786-county-line-creek-mad-river-ca",
+    "name": "Burned homesite with permitted well",
+    "location": "1786 County Line Creek Rd, Mad River, Trinity County",
+    "state": "CA",
+    "price": 100000,
+    "acres": 9.9,
+    "water": "Mad River several hundred yards away, not riverfront.",
+    "waterfront": false,
+    "waterType": "river nearby",
+    "buildings": "Former dry cabin reportedly burned; garden terraces and flats remain.",
+    "utilities": "Permitted 185-foot well drilled 2013, seller-reported 8 gpm; power and septic unconfirmed.",
+    "why": "Affordable former homesite with established well, sunny flats and nearby recreation.",
+    "risks": "Rough 4WD access, wildfire exposure, debris cleanup and building rights need verification.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "burned",
+      "well"
+    ],
+    "url": "https://www.landsearch.com/properties/1786-county-line-creek-rd-mad-river-ca-95552/5683397",
+    "score": 8.3,
+    "source": "LandSearch"
+  },
+  {
+    "image": "",
+    "updated": "2026-11-21",
+    "added": "2026-11-21",
+    "id": "1-private-dr-1752-chama-nm",
+    "name": "Brazos River wooded cabin site",
+    "location": "1 Private Dr 1752, Chama, Rio Arriba County",
+    "state": "NM",
+    "price": 160000,
+    "acres": 2,
+    "water": "Listing describes land along Brazos River with path to water; confirm surveyed frontage.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Cleared building site, no dwelling advertised.",
+    "utilities": "New well reportedly tested around 12 gpm; power nearby, septic unconfirmed.",
+    "why": "Potential riverfront getaway with well and prepared cabin site.",
+    "risks": "Confirm legal river frontage, floodplain, water rights, septic feasibility and access.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well"
+    ],
+    "url": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+    "score": 8.5,
+    "source": "LandSearch / Northern New Mexico Real Estate"
+  },
+  {
+    "image": "",
+    "updated": "2026-11-21",
+    "added": "2026-11-21",
+    "id": "18-bjs-kettle-falls-wa",
+    "name": "Two cabins and RV hookups",
+    "location": "18 BJS Pl, Kettle Falls, Ferry County",
+    "state": "WA",
+    "price": 185000,
+    "acres": 3.88,
+    "water": "Lake Roosevelt short drive away; not waterfront.",
+    "waterfront": false,
+    "waterType": "lake nearby",
+    "buildings": "527 sq ft main cabin, attached 320 sq ft guest cabin and 144 sq ft dry cabin.",
+    "utilities": "Reported 200-amp power, well, septic, water heaters and RV hookups.",
+    "why": "Multiple sleeping structures with utilities for a small shared getaway.",
+    "risks": "Verify separate cabin occupancy, short-term rental permission and RV use.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "septic"
+    ],
+    "url": "https://www.landsearch.com/properties/18-bjs-pl-kettle-falls-wa-99141/4893409",
+    "score": 9,
+    "source": "LandSearch / Windermere"
+  },
+  {
+    "image": "",
+    "updated": "2026-11-21",
+    "added": "2026-11-21",
+    "id": "alletha-hwy-550-silverton-co",
+    "name": "High-country cabin site above Animas Canyon",
+    "location": "Alletha Hwy 550, Silverton, San Juan County",
+    "state": "CO",
+    "price": 199000,
+    "acres": 5.15,
+    "water": "Views of Animas River, no river frontage advertised.",
+    "waterfront": false,
+    "waterType": "river nearby",
+    "buildings": "Undeveloped flat cabin site.",
+    "utilities": "Well, septic and power not established.",
+    "why": "Unusual alpine cabin parcel with deeded highway access and railroad views.",
+    "risks": "Driveway not constructed; difficult year-round access at nearly 10,000 feet, utilities and permits uncertain.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/alletha-hwy-550-silverton-co-81433/5408596",
+    "score": 6.8,
+    "source": "LandSearch / Silverton Realty"
   }
 ]
