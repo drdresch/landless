@@ -885,5 +885,68 @@
     "updated": "2026-11-21",
     "source": "LandSearch / Lincoln County MLS",
     "added": "2026-11-21"
+  },
+  {
+    "id": "159-bloom-rd-wolf-creek-or",
+    "name": "Former roadside motel and creek cabin",
+    "location": "159 Bloom Rd, Wolf Creek, Josephine County",
+    "state": "OR",
+    "price": 237500,
+    "acres": 2.58,
+    "water": "Approximately 159 feet of Coyote Creek frontage; swimming suitability unknown.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Move-in-ready studio cabin; two gutted former motel buildings with four rooms each; two outbuildings; RV pad with full hookups.",
+    "utilities": "Reported domestic well, septic, 400-amp electricity and propane; verify working condition and permits.",
+    "why": "Rare former roadside motel with eight rooms to renovate, a cabin, creek frontage and rural commercial zoning.",
+    "risks": "Motel structures gutted; confirm legal lodging reuse, flood exposure, creek access, septic capacity and environmental condition.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "income"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity",
+      "well",
+      "septic"
+    ],
+    "url": "https://martinoutdoorproperties.com/property/rare-roadside-property-in-wolf-creek/",
+    "score": 9.1,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "Martin Outdoor Property Group",
+    "added": "2026-11-21"
+  },
+  {
+    "id": "51-fifth-st-moclips-wa",
+    "name": "Two-lot coastal fishing camp",
+    "location": "51 Fifth Street, Moclips, Grays Harbor County",
+    "state": "WA",
+    "price": 170000,
+    "acres": 0.09,
+    "water": "Several blocks from Pacific Ocean and short walk to Moclips River; not waterfront.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "436 sq ft main cabin plus approximately 200 sq ft bunk space with separate bathroom; shed and RV hookup.",
+    "utilities": "Community water and connected sewer reported; verify hookup and permitted use of second building.",
+    "why": "Two adjoining lots with two sleeping structures near fishing and clamming; potential recreational compound.",
+    "risks": "Tiny lot, coastal hazards, verify legal status of bunkhouse, parcel boundaries and permitted rentals or RV use.",
+    "categories": [
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "multi-parcel"
+    ],
+    "url": "https://www.byowner.com/homes/moclips/51-fifth-street-wa-98562-nwm2591250",
+    "score": 7.6,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "ByOwner / NWMLS",
+    "added": "2026-11-21"
   }
 ]
