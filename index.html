@@ -39,7 +39,7 @@
  <aside class="sidebar" id="sidebar">
   <button class="smallbtn mobilefilter" id="filterToggle" aria-expanded="false" aria-controls="filterPanel">Filters ▾</button>
   <div class="sidepanel" id="filterPanel"><p class="sheading">Refine results</p>
-   <div class="filtergroup"><label for="stateFilter" class="flabel">Location</label><select class="select" id="stateFilter"><option value="west">The West (CA, OR, WA)</option><option value="all">All locations</option><option value="CA">California</option><option value="OR">Oregon</option><option value="WA">Washington</option><option value="other">Outside the West</option></select></div>
+   <div class="filtergroup"><label for="stateFilter" class="flabel">Location</label><select class="select" id="stateFilter"><option value="west">Western states (11)</option><option value="all">All locations</option><option value="CA">California</option><option value="OR">Oregon</option><option value="WA">Washington</option><option value="AZ">Arizona</option><option value="NM">New Mexico</option><option value="NV">Nevada</option><option value="ID">Idaho</option><option value="CO">Colorado</option><option value="UT">Utah</option><option value="MT">Montana</option><option value="WY">Wyoming</option><option value="other">Outside the West</option></select></div>
    <div class="filtergroup"><label for="priceFilter" class="flabel">Maximum price</label><div class="pricefield"><span>$</span><input id="priceFilter" class="textinp" type="number" min="0" max="250000" step="5000" value="250000" inputmode="numeric"></div></div>
    <div class="filtergroup"><label for="acresFilter" class="flabel">Minimum acreage</label><select class="select" id="acresFilter"><option value="0">Any size</option><option value="5">5+ acres</option><option value="10">10+ acres</option><option value="20">20+ acres</option><option value="40">40+ acres</option><option value="80">80+ acres</option></select></div>
    <div class="filtergroup"><div class="flabel">Must have</div><label class="checkline"><input id="waterfrontFilter" type="checkbox"><span>Actual waterfront / creek</span></label><label class="checkline"><input id="buildingsFilter" type="checkbox"><span>Existing buildings or ruins</span></label><label class="checkline"><input id="utilitiesFilter" type="checkbox"><span>Well or septic mentioned</span></label><label class="checkline"><input id="savedFilter" type="checkbox"><span>Saved properties only</span></label></div>
@@ -75,7 +75,7 @@ const number=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(
 const html=v=>String(v??'').replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
 const safeURL=u=>{try{let url=new URL(String(u));return ['https:','http:'].includes(url.protocol)?url.href:'#'}catch{return '#'}};
 const all=()=>[...SEED,...state.extras.filter(p=>p && p.id && !SEED.some(s=>s.id===p.id))];
-const west=p=>['CA','OR','WA'].includes(p.state);
+const west=p=>['CA','OR','WA','AZ','NM','NV','ID','CO','UT','MT','WY'].includes(p.state);
 // Older launch records are the initial catalog, not daily additions.
 const launchDate='2026-11-20';
 const isNew=p=>{const t=Date.parse(String(p.added||'')+'T12:00:00Z');return !!t&&p.added>launchDate&&t<=Date.now()+86400000&&Date.now()-t<7*86400000;};
