@@ -1272,5 +1272,178 @@
     "updated": "2026-11-21",
     "source": "Redfin / Southwest MLS #1099270",
     "added": "2026-11-21"
+  },
+  {
+    "id": "bernhardt-siuslaw-mapleton-or",
+    "name": "Siuslaw River recreational retreat",
+    "location": "0 Bernhardt Creek Rd, Mapleton, Lane County",
+    "state": "OR",
+    "price": 120000,
+    "acres": 5.5,
+    "water": "Actual frontage on the Siuslaw River; walkway to river advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Shed, outhouse, gravel pad and river access walkway.",
+    "utilities": "No utilities advertised.",
+    "why": "Rare low-cost direct river access with existing basic recreation improvements.",
+    "risks": "F1 forest zoning; advertised as recreational-only. Flood zone. Do not assume residential, RV occupancy or camping rights.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.redfin.com/OR/Mapleton/Bernhardt-Creek-Rd-97453/home/62219465",
+    "score": 9.1,
+    "image": "",
+    "updated": "2026-11-22",
+    "source": "Redfin / RMLS #325195403",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "quartz-creek-merlin-or",
+    "name": "Quartz Creek wooded retreat land",
+    "location": "Quartz Creek Rd, Merlin, Josephine County",
+    "state": "OR",
+    "price": 79999,
+    "acres": 5,
+    "water": "Listing describes property as on Quartz Creek; confirm legal creek boundary and flow.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Raw wooded land; no structures advertised.",
+    "utilities": "No established well, septic or power confirmed.",
+    "why": "Inexpensive wooded creek property with nearby public land.",
+    "risks": "Resource-land zoning may restrict homes, rentals and campsites. Verify water, road access, and buildability.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.redfin.com/OR/Merlin/Quartz-Creek-Rd-97532/home/52602555",
+    "score": 8.2,
+    "image": "",
+    "updated": "2026-11-22",
+    "source": "Redfin / RMLS #24459740",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "718-seventh-crescent-valley-nv",
+    "name": "Four-hookup RV park",
+    "location": "718 Seventh St, Crescent Valley, Eureka County",
+    "state": "NV",
+    "price": 110000,
+    "acres": 2.1,
+    "water": "Municipal water, no natural waterfront.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Four RV pads with individual metered power pedestals; two sheds advertised but excluded from sale.",
+    "utilities": "Municipal water; 200-amp power service split into four 50/30/20-amp RV pedestals; shared septic system.",
+    "why": "Existing four-space RV infrastructure at a notably low asking price.",
+    "risks": "Verify pad permits, occupancy and revenue; sheds not included; inspect septic, metering and expansion rights.",
+    "categories": [
+      "income",
+      "retirement"
+    ],
+    "features": [
+      "park",
+      "septic",
+      "buildings"
+    ],
+    "url": "https://www.realtor.com/realestateandhomes-detail/718-Seventh-St_Crescent-Valley_NV_89821_M98853-24461",
+    "score": 8.7,
+    "image": "",
+    "updated": "2026-11-22",
+    "source": "Realtor.com / Elko County MLS #3628168",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "s-pike-washtucna-wa",
+    "name": "Eleven-lot mobile-home compound",
+    "location": "0 S Pike St, Washtucna, Adams County",
+    "state": "WA",
+    "price": 250000,
+    "acres": 2.13,
+    "water": "No waterfront.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Eleven lots sold together, several unconnected mobile homes included.",
+    "utilities": "Listing reports public water and sewer connections, but mobile homes not connected; verify service to each lot.",
+    "why": "Eleven individual lots could suit a small group compound or RV/mobile-home project, subject to approval.",
+    "risks": "At maximum budget; existing mobile homes lack foundations and utility connections; confirm title to all lots, zoning, permits and actual infrastructure.",
+    "categories": [
+      "retirement",
+      "income"
+    ],
+    "features": [
+      "multi-parcel",
+      "buildings",
+      "park",
+      "oddity"
+    ],
+    "url": "https://beyondwa.com/property/0-s-pike-street-washtucna-wa-99371-2482568/",
+    "score": 8.4,
+    "image": "",
+    "updated": "2026-11-22",
+    "source": "Beyond Real Estate / NWMLS #2482568",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "50146-darlene-la-pine-or",
+    "name": "Ten-acre public-land basecamp",
+    "location": "50146 Darlene Way, La Pine, Deschutes County",
+    "state": "OR",
+    "price": 99900,
+    "acres": 10,
+    "water": "No watercourse advertised; public recreational land adjoining.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Undeveloped; established driveway and level wooded land.",
+    "utilities": "Power available, perc test on file; septic installation and water supply not established.",
+    "why": "Ten acres with public-land access, driveway and a prior perc test under $100K.",
+    "risks": "F2/WA zoning; verify dwelling rights, well feasibility, septic approval, access and wildfire exposure.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "power-near"
+    ],
+    "url": "https://www.landsearch.com/properties/50146-darlene-way-la-pine-or-97739/5343703",
+    "score": 7.8,
+    "image": "",
+    "updated": "2026-11-22",
+    "source": "LandSearch / Oregon Data Share MLS #220223499",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "old-wentzel-slough-elma-wa",
+    "name": "Proposed RV park site",
+    "location": "0 Old Wentzel Slough Rd, Elma, Grays Harbor County",
+    "state": "WA",
+    "price": 165000,
+    "acres": 8.52,
+    "water": "No verified waterfront; slough name does not establish parcel frontage.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Vacant land, clearing underway; advertised site plans for possible RV park, not an operating park.",
+    "utilities": "Electricity available; well needed; sewer unavailable per brokerage listing.",
+    "why": "Potential RV park development on 8.5 acres with highway visibility.",
+    "risks": "RV park is proposed, not permitted or built; verify land-use approvals, access, well and septic feasibility and flood risk.",
+    "categories": [
+      "income",
+      "retirement"
+    ],
+    "features": [
+      "park"
+    ],
+    "url": "https://www.landwatch.com/grays-harbor-county-washington-undeveloped-land-for-sale/pid/426596300",
+    "score": 7.2,
+    "image": "",
+    "updated": "2026-11-22",
+    "source": "LandWatch / NWMLS #2516039",
+    "added": "2026-11-22"
   }
 ]
