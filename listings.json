@@ -1241,5 +1241,36 @@
     "updated": "2026-11-21",
     "source": "United Country / AZ Ranch Land & Homes",
     "added": "2026-11-21"
+  },
+  {
+    "id": "town-of-gabriella-datil-nm",
+    "name": "Town of Gabriella Western movie ranch",
+    "location": "39 High Plns Dr, Datil, Catron County",
+    "state": "NM",
+    "price": 125000,
+    "acres": 28.09,
+    "water": "Community/co-op water listed; no surface-water frontage.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "Western movie-set town, outbuildings, workshop and horse facilities; condition and occupancy of structures unknown.",
+    "utilities": "Community/co-op water reported; electricity and telephone at lot line; sewer unavailable; septic unconfirmed.",
+    "why": "Rare 28-acre Western movie-town property with several structures and fenced horse facilities under $150K. Not an incorporated town.",
+    "risks": "Not a legally incorporated town; verify what buildings are included, legal occupancy, zoning, building permits, HOA restrictions ($65/year reported), septic feasibility, water connection and road access.",
+    "categories": [
+      "towns",
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "oddity",
+      "buildings",
+      "multi-parcel"
+    ],
+    "url": "https://jemezhomesland.com/property-search/listings/detail/39-high-plns-drive-datil-nm-87821-1099270/",
+    "score": 9,
+    "image": "",
+    "updated": "2026-11-21",
+    "source": "Southwest MLS / Realty One of New Mexico",
+    "added": "2026-11-21"
   }
 ]
