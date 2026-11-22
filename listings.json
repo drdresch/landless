@@ -1770,5 +1770,152 @@
     "updated": "2026-11-22",
     "source": "LandWatch / John L Scott",
     "added": "2026-11-22"
+  },
+  {
+    "id": "pr-guardarraya-patillas-4911891",
+    "name": "Guardarraya cottage, spring and garden land",
+    "location": "Guardarraya, Patillas, Puerto Rico",
+    "state": "PR",
+    "price": 139000,
+    "acres": 0.97,
+    "water": "A natural spring on property is advertised; beach approximately five minutes away by car, not beachfront.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Existing concrete 1-bedroom, 1-bath cottage with kitchen; cosmetic fixer.",
+    "utilities": "Solar panels and batteries are LEASED, not owned. Municipal water, septic and grid connection unverified.",
+    "why": "Almost an acre, an existing cottage and a reported spring, close to the warm southern coast.",
+    "risks": "CASH ONLY; as-is repairs. Solar/battery lease transfer needs approval. Verify water rights and potable quality, dwelling permits and title, zoning, flood and hurricane insurance. Beach is nearby, not on parcel.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4911891&Sec=1",
+    "score": 9,
+    "image": "https://imgcache.clasificadosonline.com/PP/FS/2026/11/19/1119202681037PM0zqdyvab.jpg",
+    "updated": "2026-11-22",
+    "source": "Clasificados Online / Gabriel González Real Estate",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "pr-yauco-almacigo-alto-4892101",
+    "name": "Five-cuerda finca with remodeled house",
+    "location": "Almácigo Alto, Yauco, Puerto Rico",
+    "state": "PR",
+    "price": 149000,
+    "acres": 4.98,
+    "water": "No stream or frontage claimed; coastal beaches require travel.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing advertised remodeled 3-bedroom, 2-bath house (903 sq ft).",
+    "utilities": "Electricity, water supply and septic not independently detailed.",
+    "why": "Approximately 4.98 acres (5.13 Puerto Rican cuerdas) with an existing house below $150K.",
+    "risks": "Advertiser calls house ready to live in; legal occupancy and condition not independently checked. Verify exact boundary and land area, deed/title, utilities, access, steep terrain, landslide and hurricane risks; not waterfront.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+    "score": 8.9,
+    "image": "https://imgcache.clasificadosonline.com/PP/FS/2026/5/13/513202693004AMg0hppmg4.jpg",
+    "updated": "2026-11-22",
+    "source": "Clasificados Online / KW Grand Homes Ponce",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "pr-cabo-rojo-llanos-costa-4890544",
+    "name": "Blue wooden beach-area cottage",
+    "location": "Llanos Costa, Cabo Rojo, Puerto Rico",
+    "state": "PR",
+    "price": 166000,
+    "acres": 0.12,
+    "water": "Advertised minutes from Boquerón and Combate beaches; NO direct waterfront or deeded water access stated.",
+    "waterfront": false,
+    "waterType": "ocean-nearby",
+    "buildings": "Existing wooden 3-bedroom, 1-bath home with porch on corner lot.",
+    "utilities": "Power, potable water, sewer/septic and permits not confirmed.",
+    "why": "Small coastal-area getaway near two popular beaches, with two advertised road accesses.",
+    "risks": "Wood-frame construction: inspect for hurricane resistance, termites and rot. Verify 491 m² lot dimensions, title, flood and wind insurance, access and lawful residential occupancy; beaches are nearby, not frontage.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4890544&Sec=1",
+    "score": 8.2,
+    "image": "https://imgcache.clasificadosonline.com/PP/FS/2026/11/10/1110202612227PMye3pnvh4.jpg",
+    "updated": "2026-11-22",
+    "source": "Clasificados Online / KW Grand Homes Ponce",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "pr-arroyo-la-minima-4903263",
+    "name": "Arroyo home with former commercial space",
+    "location": "La Mínima, Arroyo, Puerto Rico",
+    "state": "PR",
+    "price": 185000,
+    "acres": 0.13,
+    "water": "Near Playa del Faro, Surfing Park and Malecón; no waterfront claim.",
+    "waterfront": false,
+    "waterType": "ocean-nearby",
+    "buildings": "3-bedroom, 1-bath existing home and approx. 700 sq ft commercial unit with half bath.",
+    "utilities": "Water, power and wastewater systems not specified in current ad.",
+    "why": "Unusual residential plus small shop arrangement near the seaside promenade.",
+    "risks": "Verify commercial zoning, business permits, building legality, title, flood and hurricane exposure. Listing says 526 m² lot and 2,332 sq ft building; swimming and beach walking distance not confirmed.",
+    "categories": [
+      "getaway",
+      "income",
+      "retirement"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4903263&Sec=1",
+    "score": 8,
+    "image": "https://imgcache.clasificadosonline.com/PP/FS/2026/9/1/91202680603PMz4yqawtc.jpeg",
+    "updated": "2026-11-22",
+    "source": "Clasificados Online / Universal Properties RE",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "pr-hatillo-santa-rosa-4895443",
+    "name": "Hatillo home plus guest apartment",
+    "location": "Santa Rosa, Hatillo, Puerto Rico",
+    "state": "PR",
+    "price": 165000,
+    "acres": 0.25,
+    "water": "No documented waterfront; not advertised as a beach property.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Main home advertised as 3 bedrooms, 2 baths, plus separate 1-bedroom, 1-bath apartment.",
+    "utilities": "Power, water, separate meters and septic not confirmed.",
+    "why": "Existing home plus second unit on a quarter acre for possible shared living.",
+    "risks": "Advertised lot 1,011.45 m². Verify second unit legal occupancy, title, structural condition, utility hookups and hurricane/flood exposure. No direct water access established.",
+    "categories": [
+      "retirement",
+      "income",
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4895443&Sec=1",
+    "score": 7.5,
+    "image": "https://imgcache.clasificadosonline.com/PP/FS/2026/9/21/921202682252PMufv13fm1.jpg",
+    "updated": "2026-11-22",
+    "source": "Clasificados Online / Universal Properties RE",
+    "added": "2026-11-22"
   }
 ]
