@@ -1567,37 +1567,6 @@
     "source": "LandSearch"
   },
   {
-    "id": "woodland-school-kamiah-id",
-    "name": "Historic schoolhouse with a gym",
-    "location": "2070 Woodland Rd, Kamiah, Idaho County",
-    "state": "ID",
-    "price": 170000,
-    "acres": 1,
-    "water": "Well advertised; no waterfront confirmed.",
-    "waterfront": false,
-    "waterType": "well",
-    "buildings": "Former schoolhouse with gym, classrooms, attached living quarters and outbuildings.",
-    "utilities": "New well advertised; confirm wastewater, power and condition.",
-    "why": "A 1920 schoolhouse with its own gym, original classrooms and living space.",
-    "risks": "Confirm permitted uses, occupancy, building condition and upkeep costs.",
-    "categories": [
-      "getaway",
-      "homestead",
-      "income"
-    ],
-    "features": [
-      "buildings",
-      "well",
-      "oddity"
-    ],
-    "url": "https://www.redfin.com/ID/Kamiah/2070-Woodland-Rd-83536/home/146873089",
-    "score": 9.6,
-    "image": "https://ssl.cdn-redfin.com/photo/228/bigphoto/277/98981277_2.jpg",
-    "source": "Redfin / Intermountain MLS",
-    "updated": "2026-11-22",
-    "added": "2026-11-22"
-  },
-  {
     "id": "dairy-former-market-or",
     "name": "Former gas station and market",
     "location": "22300 Highway 140 E, Dairy, Klamath County",
@@ -1685,37 +1654,6 @@
     "score": 9.1,
     "image": "https://ssl.cdn-redfin.com/photo/199/bigphoto/665/220219665_0.jpg",
     "source": "Redfin / Oregon Data Share",
-    "updated": "2026-11-22",
-    "added": "2026-11-22"
-  },
-  {
-    "id": "freeman-school-kendrick-id",
-    "name": "Old schoolhouse with well and septic",
-    "location": "49 Freeman Creek Rd, Kendrick, Clearwater County",
-    "state": "ID",
-    "price": 199000,
-    "acres": 2,
-    "water": "Well advertised; no creek frontage confirmed.",
-    "waterfront": false,
-    "waterType": "well",
-    "buildings": "Former schoolhouse once used as a residence; storage building.",
-    "utilities": "Well, septic and electricity listed; condition needs verification.",
-    "why": "A historic schoolhouse on two acres with existing utilities.",
-    "risks": "Schoolhouse is in poor condition and needs substantial work. Check structural condition, occupancy, utilities and permits.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "buildings",
-      "well",
-      "septic",
-      "oddity"
-    ],
-    "url": "https://www.landsearch.com/properties/49-freeman-creek-rd-kendrick-id-83537/5639540",
-    "score": 8.9,
-    "image": "https://cdn.landsearch.com/listings/4XqZM/large/kendrick-id-183176585.jpg",
-    "source": "LandSearch / Intermountain MLS",
     "updated": "2026-11-22",
     "added": "2026-11-22"
   },
@@ -1830,5 +1768,60 @@
     "state": "MX",
     "updated": "2026-11-22",
     "added": "2026-11-22"
+  },
+  {
+    "id": "es-almenara-beach-8623680",
+    "name": "Almenara beachside building plot",
+    "location": "Almenara, Castellón, Spain",
+    "price": 219360,
+    "originalPrice": 200000,
+    "acres": 0.1082,
+    "water": "About 50 meters from the sea according to the listing; direct owned waterfront is unconfirmed.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Vacant 438 m² building plot; no home advertised.",
+    "utilities": "Utility availability and connection costs not confirmed.",
+    "why": "Beachside plot near the Mediterranean with sea views, advertised approximately 50 meters from the water.",
+    "risks": "€200,000 asking price; USD estimate uses 1 EUR = $1.0968 on Nov 22, 2026 and can change. Verify price, current availability, ownership, beach access, coastal restrictions, building rights and utilities. This is not verified direct waterfront.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [],
+    "url": "https://www.thinkspain.com/property-for-sale/8623680",
+    "score": 8.5,
+    "image": "https://cdn.thinkwebcontent.com/property/37405/8623680/20241106164533/w1600h1200/s1600x1200/x-242066913.jpg",
+    "state": "ES",
+    "originalCurrency": "EUR",
+    "updated": "2026-11-22",
+    "added": "2026-11-22",
+    "source": "thinkSPAIN"
+  },
+  {
+    "id": "es-terreros-beach-5239099",
+    "name": "San Juan de los Terreros beachfront-area plot",
+    "location": "San Juan de los Terreros, Almería, Spain",
+    "price": 208392,
+    "originalPrice": 190000,
+    "acres": 0.0509,
+    "water": "Advertised as front line of the beach; exact boundary and direct owned frontage unverified.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Vacant 206 m² urban building plot.",
+    "utilities": "Utilities and connection costs unverified.",
+    "why": "A small urban plot advertised on the front line of the Mediterranean beach.",
+    "risks": "€190,000 asking price; USD estimate uses 1 EUR = $1.0968 on Nov 22, 2026 and can change. Verify listing status, exact boundary, legal title, coastal protections, zoning and building permissions.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [],
+    "url": "https://www.thinkspain.com/property-for-sale/5239099",
+    "score": 8.4,
+    "image": "https://cdn.thinkwebcontent.com/property/21064/5239099/20200425133210/w800h600/s1600x1200/x-143327103.jpg",
+    "state": "ES",
+    "originalCurrency": "EUR",
+    "updated": "2026-11-22",
+    "added": "2026-11-22",
+    "source": "thinkSPAIN"
   }
 ]
