@@ -9,6 +9,9 @@
 <meta property="og:title" content="Landless">
 <meta name="description" content="Affordable land, waterfront properties, homesteads, former campgrounds, and other unusual places.">
 <title>Landless | Unusual properties</title>
+<script>
+(()=>{let saved=null;try{saved=localStorage.getItem('landless-theme')}catch(e){}const prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=saved==='dark'||saved==='light'?saved:(prefersDark?'dark':'light')})();
+</script>
 <style>
 :root{--bg:#f5f5ef;--paper:#fffefb;--ink:#172c27;--ink2:#405750;--muted:#75817b;--line:#dbe2dc;--accent:#2b6f5b;--accent2:#d5e7dc;--water:#dbece9;--gold:#a5723f;--sand:#f3eadc;--red:#9c5747;--shadow:0 11px 29px rgba(21,54,43,.057);--radius:16px}
 [hidden]{display:none!important}*{box-sizing:border-box}html{font-size:16px;scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;font-size:15px;line-height:1.43;-webkit-font-smoothing:antialiased}button,input,select,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{cursor:pointer}a{color:var(--accent)}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #71b29a;outline-offset:3px}button:disabled{opacity:.45;cursor:not-allowed}.skip{position:absolute;top:-90px;left:12px;background:white;padding:9px;z-index:1000}.skip:focus{top:12px}
@@ -32,7 +35,6 @@
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
 /* Landless mobile layout: compact iOS-style surfaces with no clipped controls */
-.addmobile{display:none}
 @media(max-width:840px){
   :root{--bg:#f5f5f7;--paper:#fff;--line:#e4e6e5;--shadow:0 2px 10px rgba(22,42,35,.045);--radius:16px}
   html,body{max-width:100%;overflow-x:clip}
@@ -44,9 +46,6 @@
   .brandsub{display:none}
   .mark{width:40px;height:40px;border-radius:12px;flex:none}
   .topactions{flex-shrink:0}
-  #addBtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:10px 15px;border-radius:12px;font-size:14px;white-space:nowrap}
-  .adddesktop{display:none}
-  .addmobile{display:inline}
   .layout{padding:14px 16px 70px}
   .sidebar{margin-bottom:12px}
   .sidebar>.mobilefilter{min-height:44px;padding:10px 15px;font-size:14px;border-radius:12px;background:#fff}
@@ -96,15 +95,91 @@
   .sortwrap select{font-size:12px}
   .newfilter{font-size:11px}
   .viewbtn{min-width:53px}
-  #addBtn{padding:9px 12px}
 }
+
+/* Appearance switch, follows iOS/macOS automatically until manually changed. */
+.theme-toggle{display:grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border-radius:13px;border:1px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.theme-toggle:hover{border-color:var(--accent)}
+.theme-toggle .theme-sun{display:none}
+:root[data-theme="dark"] .theme-toggle .theme-sun{display:block}
+:root[data-theme="dark"] .theme-toggle .theme-moon{display:none}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#101615;--paper:#1d2622;--ink:#edf5ef;--ink2:#c2d0c7;
+  --muted:#a0b1a6;--line:#394a40;--accent:#9bd9b8;--accent2:#2c4839;
+  --water:#28473f;--gold:#e2bc8e;--sand:#44372d;--red:#df998c;
+  --shadow:0 6px 20px rgba(0,0,0,.22)
+}
+:root[data-theme="dark"] body{background:var(--bg);color:var(--ink)}
+:root[data-theme="dark"] .topbar{background:#19221e;border-color:var(--line)}
+:root[data-theme="dark"] .mark{background:#305a47;color:#dcf6e4}
+:root[data-theme="dark"] .theme-toggle,
+:root[data-theme="dark"] .sidepanel,
+:root[data-theme="dark"] .sidebar>.mobilefilter,
+:root[data-theme="dark"] .stat,
+:root[data-theme="dark"] .cat,
+:root[data-theme="dark"] .searchwrap,
+:root[data-theme="dark"] .sortwrap select,
+:root[data-theme="dark"] .newfilter,
+:root[data-theme="dark"] .viewbtn,
+:root[data-theme="dark"] .card,
+:root[data-theme="dark"] .smallbtn,
+:root[data-theme="dark"] .outlinebtn,
+:root[data-theme="dark"] .select,
+:root[data-theme="dark"] .textinp,
+:root[data-theme="dark"] .dialog,
+:root[data-theme="dark"] .dialogheader{background:var(--paper);color:var(--ink);border-color:var(--line)}
+:root[data-theme="dark"] .cat[data-active="true"]{background:#36795f;border-color:#36795f;color:white}
+:root[data-theme="dark"] .cat[data-active="true"] small{color:#e9fff2}
+:root[data-theme="dark"] .smallbtn:hover,
+:root[data-theme="dark"] .outlinebtn:hover,
+:root[data-theme="dark"] .viewbtn:hover{background:#2c3930;border-color:#688c78}
+:root[data-theme="dark"] .mainbtn{background:#36795f;border-color:#36795f;color:#fff}
+:root[data-theme="dark"] .mainbtn:hover{background:#428a6d;border-color:#428a6d}
+:root[data-theme="dark"] .cat:hover{border-color:#76b998}
+:root[data-theme="dark"] .cover,
+:root[data-theme="dark"] .cover.no-photo,
+:root[data-theme="dark"] .cover.has-photo img{background:#24302a;border-color:var(--line)}
+:root[data-theme="dark"] .topbadge{background:#263d32f2;color:#d6f7e2}
+:root[data-theme="dark"] .iconbtn{background:#26372eea;color:#effaf2}
+:root[data-theme="dark"] .iconbtn[data-saved="true"]{color:#ffb2a4}
+:root[data-theme="dark"] .coverlabel{background:#213b30eb;color:white}
+:root[data-theme="dark"] .chip{background:#303e35;color:#d0e3d6}
+:root[data-theme="dark"] .chip.water{background:#28473f;color:#aff0d6}
+:root[data-theme="dark"] .chip.warning{background:#4a382e;color:#f6c59c}
+:root[data-theme="dark"] .risk{background:#392f27;color:#f2cba8;border-color:#947551}
+:root[data-theme="dark"] .cardfoot{border-color:var(--line)}
+:root[data-theme="dark"] .cardfoot a{color:#a9eac8}
+:root[data-theme="dark"] .fieldbox{background:#2a372f}
+:root[data-theme="dark"] .detailrisk{background:#3b3028;border-color:#ad865a;color:#f1d2b0}
+:root[data-theme="dark"] .detailrisk p{color:#e5c2a4}
+:root[data-theme="dark"] .notearea,
+:root[data-theme="dark"] .formfield input,
+:root[data-theme="dark"] .formfield textarea,
+:root[data-theme="dark"] .formfield select{background:#25322b;color:var(--ink);border-color:var(--line)}
+:root[data-theme="dark"] .searchwrap input{background:transparent;color:var(--ink)}
+:root[data-theme="dark"] input::placeholder,
+:root[data-theme="dark"] textarea::placeholder{color:#a2b5a7;opacity:1}
+:root[data-theme="dark"] input[type="checkbox"]{accent-color:#7fcda4}
+:root[data-theme="dark"] .closebtn{background:#303e35;color:var(--ink);border-color:var(--line)}
+:root[data-theme="dark"] .comparetable th{background:#2c4436}
+:root[data-theme="dark"] .comparetable td,
+:root[data-theme="dark"] .comparetable th{border-color:var(--line)}
+:root[data-theme="dark"] .comparebar{background:#264735;color:#f2fff5}
+:root[data-theme="dark"] .comparebar button{background:#bbe7cc;color:#153122}
+:root[data-theme="dark"] .comparebar button:last-child{background:transparent;color:#e2f8e8}
+:root[data-theme="dark"] .empty{background:var(--paper);border-color:var(--line)}
+:root[data-theme="dark"] .footer{border-color:var(--line)}
+:root[data-theme="dark"] .viewbtn[aria-pressed="true"]{background:#315442;border-color:#668c74}
+:root[data-theme="dark"] .card:hover{border-color:#739985;box-shadow:0 9px 28px #0006}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#results">Skip to properties</a>
 <header class="topbar"><div class="topinside">
  <div class="brand"><span class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 17 8 8l4 6 4-10 6 13"/><path d="M2 21c4-3 7-3 11 0 4-3 7-3 9 0"/></svg></span><div><div class="brandname">Landless</div><div class="brandsub">UNUSUAL PROPERTIES · UNDER $250K</div></div></div>
- <div class="topactions"><span class="topmini">Property research</span><button class="smallbtn hidephone" id="exportBtn">Export list</button><button class="mainbtn" id="addBtn"><span aria-hidden="true">+</span><span class="adddesktop">Add property</span><span class="addmobile">Add</span></button></div>
+ <div class="topactions"><span class="topmini">Property research</span><button class="smallbtn hidephone" id="exportBtn">Export list</button><button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false" title="Change appearance"><svg class="theme-moon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.1A8.7 8.7 0 0 1 8.9 3.5a8.7 8.7 0 1 0 11.6 11.6Z"/></svg><svg class="theme-sun" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></div>
 </div></header>
 <div class="layout">
  <aside class="sidebar" id="sidebar">
@@ -130,7 +205,6 @@
 </div>
 <div id="compareBar" class="comparebar" hidden></div>
 <dialog class="dialog" id="detailDialog" aria-labelledby="detailTitle"><div class="dialogheader"><h2 id="detailTitle">Property details</h2><button type="button" class="closebtn" data-close="detailDialog" aria-label="Close">×</button></div><div class="dialogbody" id="detailBody"></div></dialog>
-<dialog class="dialog" id="addDialog" aria-labelledby="addTitle"><div class="dialogheader"><h2 id="addTitle">Add a property</h2><button type="button" class="closebtn" data-close="addDialog" aria-label="Close">×</button></div><form class="dialogbody" id="addForm"><div class="formrow"><label class="formfield">Name or address *<input required name="name" maxlength="130" placeholder="Old campground on River Road"></label><label class="formfield">Location *<input required name="location" maxlength="100" placeholder="City, county"></label></div><div class="formrow"><label class="formfield">Price in USD *<input required type="number" min="1" max="250000" name="price" placeholder="95000"></label><label class="formfield">Acres *<input required type="number" min="0.01" max="100000" step="0.01" name="acres" placeholder="20"></label></div><div class="formrow"><label class="formfield">State *<select name="state" required><option value="OR">Oregon</option><option value="WA">Washington</option><option value="CA">California</option><option value="other">Other</option></select></label><label class="formfield">Best category<select name="category"><option value="getaway">Shared getaway</option><option value="homestead">Homestead</option><option value="retirement">Group retirement</option><option value="income">Income</option><option value="towns">Towns & ghost towns</option></select></label></div><div class="formrow"><label class="formfield">Water<select name="waterType"><option value="creek">Creek</option><option value="river">River</option><option value="spring">Spring</option><option value="pond">Pond / lake</option><option value="well">Well only</option><option value="seasonal">Seasonal creek</option><option value="none">None / unknown</option></select></label><label class="formfield">Direct listing URL *<input required type="url" name="url" placeholder="https://…"></label></div><label class="checkline"><input type="checkbox" name="waterfront" checked>Property has actual waterfront / watercourse (not just a view)</label><label class="formfield">Buildings and utilities<textarea name="buildings" placeholder="Cabin, old bathhouse, well, septic…"></textarea></label><label class="formfield" style="display:block;margin-top:12px">Why it interests you<textarea name="why" placeholder="Great swimming hole, odd compound, huge tanks…"></textarea></label><label class="formfield" style="display:block;margin-top:12px">Risks / unknowns<textarea name="risks" placeholder="No residential permit, floodplain, road easement…"></textarea></label><div class="formactions"><button type="button" class="outlinebtn" data-close="addDialog">Cancel</button><button class="mainbtn" type="submit">Add to list</button></div><p class="hint">A manually added property stays in this browser unless you export it. It is not shared or published automatically.</p></form></dialog>
 <dialog class="dialog" id="compareDialog" aria-labelledby="compareTitle"><div class="dialogheader"><h2 id="compareTitle">Compare properties</h2><button type="button" class="closebtn" data-close="compareDialog" aria-label="Close">×</button></div><div class="dialogbody" id="compareBody"></div></dialog>
 <script>
 'use strict';
@@ -176,16 +250,36 @@ function drawCompareBar(){const ids=state.compare.filter(id=>!!getP(id));if(!ids
 function toggleCompare(id,checked){if(checked){if(state.compare.length>=4){showToast('Compare up to 4 properties.');draw();return}state.compare=[...new Set([...state.compare,id])]}else{state.compare=state.compare.filter(x=>x!==id)}draw()}
 function showCompare(){let a=state.compare.map(getP).filter(Boolean);if(a.length<2){showToast('Select at least 2 properties.');return}const rows=[['Price',p=>money(p.price)],['Acreage',p=>number(p.acres)+' acres'],['Price / acre',p=>money(Math.round(p.price/p.acres))],['Water',p=>html(p.water)],['Structures',p=>html(p.buildings)],['Utilities',p=>html(p.utilities)],['Cautions',p=>html(p.risks)],['Photos',p=>`<a href="${html(safeURL(p.url))}" target="_blank" rel="noopener noreferrer">Open ↗</a>`]];$('compareBody').innerHTML=`<div class="tablewrap"><table class="comparetable"><thead><tr><th></th>${a.map(p=>`<th>${html(p.name)}<br><span class="muted">${html(p.state)}</span></th>`).join('')}</tr></thead><tbody>${rows.map(([label,fn])=>`<tr><td>${label}</td>${a.map(p=>`<td>${fn(p)}</td>`).join('')}</tr>`).join('')}</tbody></table></div><p class="hint">This is a comparison of listing claims, not a verified inspection.</p>`;openDialog('compareDialog')}
 let toastTimer;function showToast(t){let x=document.getElementById('toast');if(!x){x=document.createElement('div');x.id='toast';x.setAttribute('role','status');Object.assign(x.style,{position:'fixed',bottom:'21px',right:'18px',zIndex:300,padding:'12px 16px',borderRadius:'10px',background:'#16362d',color:'white',fontSize:'13px',boxShadow:'0 10px 30px #0003',maxWidth:'90vw'});document.body.append(x)}x.textContent=t;x.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>x.hidden=true,3100)}
+
+function applyTheme(mode,remember=false){
+ const dark=mode==='dark';
+ document.documentElement.dataset.theme=dark?'dark':'light';
+ const toggle=$('themeToggle');
+ toggle.setAttribute('aria-label',dark?'Switch to light mode':'Switch to dark mode');
+ toggle.setAttribute('aria-pressed',String(dark));
+ toggle.title=dark?'Switch to light mode':'Switch to dark mode';
+ const meta=document.querySelector('meta[name="theme-color"]');
+ if(meta)meta.setAttribute('content',dark?'#101615':'#f5f5f7');
+ if(remember){try{localStorage.setItem('landless-theme',dark?'dark':'light')}catch(e){}}
+}
+applyTheme(document.documentElement.dataset.theme==='dark'?'dark':'light');
+$('themeToggle').addEventListener('click',()=>applyTheme(document.documentElement.dataset.theme==='dark'?'light':'dark',true));
+const systemAppearance=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)');
+if(systemAppearance){
+ const followAppearance=e=>{let selected=null;try{selected=localStorage.getItem('landless-theme')}catch(err){}
+ if(selected!=='dark'&&selected!=='light')applyTheme(e.matches?'dark':'light')};
+ if(systemAppearance.addEventListener)systemAppearance.addEventListener('change',followAppearance);
+ else if(systemAppearance.addListener)systemAppearance.addListener(followAppearance);
+}
 function resetFilters(){ $('stateFilter').value='west';$('priceFilter').value=250000;$('acresFilter').value='0';$('waterfrontFilter').checked=false;$('buildingsFilter').checked=false;$('utilitiesFilter').checked=false;$('savedFilter').checked=false;$('featureFilter').value='';$('hidePassed').checked=true;$('searchBox').value='';$('sortSelect').value='interesting';$('newOnly').checked=false;activeCategory='all';draw() }
 function exportData(){const data={format:'land-list-v1',exported:new Date().toISOString(),saved:state,researched:all()};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='landless-backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast('Exported list and notes.')}
 function validExtra(p){return p&&typeof p.id==='string'&&typeof p.name==='string'&&typeof p.url==='string'&&safeURL(p.url)!=='#'&&Number(p.price)>0&&Number(p.price)<=MAX&&Number(p.acres)>0}
 function importData(file){const reader=new FileReader();reader.onload=()=>{try{let data=JSON.parse(reader.result);if(data.format!=='land-list-v1'||!data.saved)throw Error('Not a Landless backup');let v=data.saved;state.notes={...state.notes,...(v.notes||{})};state.stars=[...new Set([...state.stars,...(v.stars||[])])];state.statuses={...state.statuses,...(v.statuses||{})};const incoming=(v.extras||[]).filter(validExtra);const byId=new Map([...state.extras,...incoming].map(p=>[p.id,p]));state.extras=[...byId.values()];state.compare=[];persist();draw();showToast('Imported your saved properties and notes.')}catch(e){showToast('Could not import. Select a Landless backup JSON file.')}};reader.readAsText(file)}
-function addProperty(form){const fields=Object.fromEntries(new FormData(form).entries());let p={id:'custom-'+Date.now(),name:fields.name.trim(),location:fields.location.trim(),state:fields.state,price:Number(fields.price),acres:Number(fields.acres),waterType:fields.waterType,waterfront:fields.waterfront==='on',water:fields.waterType==='none'?'Water unknown':fields.waterType+' noted; confirm details',buildings:fields.buildings.trim()||'Not specified',utilities:fields.buildings.trim()||'Not verified',why:fields.why.trim()||'Added for further review.',risks:fields.risks.trim()||'Verify utilities, access, permits and current listing status.',categories:[fields.category],features:[...(fields.waterfront==='on'?['waterfront']:[]),...(fields.buildings.trim()?['buildings']:[])],url:fields.url,score:7,updated:new Date().toISOString().slice(0,10),added:new Date().toISOString().slice(0,10),image:'',source:'Added manually'};if(!validExtra(p)){showToast('Check the price, acreage, and listing link.');return}state.extras.push(p);persist();closeDialog('addDialog');form.reset();resetFilters();showToast('Property added. It stays saved on this device.')}
 $('cards').addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.dataset.action==='compare')return;const id=el.dataset.id;if(el.dataset.action==='favorite')toggleStar(id);if(el.dataset.action==='details')showDetail(id)});
 $('cards').addEventListener('change',e=>{if(e.target.dataset.action==='compare')toggleCompare(e.target.dataset.id,e.target.checked)});
 $('categories').addEventListener('click',e=>{let c=e.target.closest('[data-category]');if(c){activeCategory=c.dataset.category;draw()}});
 ['stateFilter','priceFilter','acresFilter','waterfrontFilter','buildingsFilter','utilitiesFilter','savedFilter','featureFilter','hidePassed','newOnly','sortSelect','searchBox'].forEach(k=>$(k).addEventListener(k==='searchBox'||k==='priceFilter'?'input':'change',draw));
-$('resetFilters').addEventListener('click',resetFilters);$('filterToggle').addEventListener('click',()=>{const v=$('sidebar').classList.toggle('open');$('filterToggle').setAttribute('aria-expanded',v);$('filterToggle').textContent=v?'Filters ▴':'Filters ▾'});$('viewButton').addEventListener('click',()=>{state.view=state.view==='grid'?'list':'grid';persist();draw()});$('addBtn').addEventListener('click',()=>openDialog('addDialog'));$('addForm').addEventListener('submit',e=>{e.preventDefault();addProperty(e.target)});['exportBtn','footerExport','mobileExport'].forEach(id=>$(id).addEventListener('click',exportData));$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',e=>{if(e.target.files[0])importData(e.target.files[0]);e.target.value=''});document.addEventListener('click',e=>{if(e.target.id==='emptyReset')resetFilters();if(e.target.dataset.close)closeDialog(e.target.dataset.close);if(e.target.id==='doCompare')showCompare();if(e.target.id==='clearCompare'){state.compare=[];draw()}});draw();
+$('resetFilters').addEventListener('click',resetFilters);$('filterToggle').addEventListener('click',()=>{const v=$('sidebar').classList.toggle('open');$('filterToggle').setAttribute('aria-expanded',v);$('filterToggle').textContent=v?'Filters ▴':'Filters ▾'});$('viewButton').addEventListener('click',()=>{state.view=state.view==='grid'?'list':'grid';persist();draw()});['exportBtn','footerExport','mobileExport'].forEach(id=>$(id).addEventListener('click',exportData));$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',e=>{if(e.target.files[0])importData(e.target.files[0]);e.target.value=''});document.addEventListener('click',e=>{if(e.target.id==='emptyReset')resetFilters();if(e.target.dataset.close)closeDialog(e.target.dataset.close);if(e.target.id==='doCompare')showCompare();if(e.target.id==='clearCompare'){state.compare=[];draw()}});draw();
 // GitHub stores the shared listing catalog. Netlify serves this file after each push.
 // Favorites and personal notes continue to be stored locally on each device.
 async function refreshSharedListings(){
