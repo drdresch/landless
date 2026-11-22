@@ -52,7 +52,6 @@
   </div><div class="sidetip helptext"><strong>Listing information is not a permit check.</strong><br>Water rights, septic, power, rebuilding rights and availability need confirmation.</div>
  </aside>
  <main id="results">
-  <section class="intro"><div><div class="eyebrow">Updated regularly</div><h1>Properties</h1><p>Waterfront land, neglected cabins, old camps, and infrastructure-heavy rural properties. Find the strange bargains without losing track of the important details.</p></div><div class="introdate" id="introDate">Research based on public listings · Not a live MLS feed.</div></section>
   <div class="stats" id="stats" aria-live="polite"></div>
   <nav class="categories" aria-label="Property purpose" id="categories"></nav>
   <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search places, water, cabins, tanks…" aria-label="Search properties"></label><button class="smallbtn mobilefilter" id="mobileExport">Export</button><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><label class="newfilter"><input type="checkbox" id="newOnly"> New this week</label><button class="viewbtn" id="viewButton" aria-pressed="false" title="Toggle compact list">☷ List</button></div>
@@ -138,8 +137,6 @@ async function refreshSharedListings(){
     });
     if(!clean.length)throw new Error('No valid listings');
     SEED=clean;
-    const latest=clean.map(p=>p.updated||'').filter(Boolean).sort().at(-1);
-    if(latest)$('introDate').textContent='Last listing research: '+latest+' · Prices and availability require verification.';
     draw();
   }catch(error){
     console.warn('Using built-in listings because shared catalog could not load:',error.message);
