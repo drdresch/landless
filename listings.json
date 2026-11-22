@@ -1684,5 +1684,91 @@
     "source": "United Country / Jett Blackburn",
     "updated": "2026-11-22",
     "added": "2026-11-22"
+  },
+  {
+    "id": "mx-el-sargento-casa-bonita-26-4753",
+    "name": "Casa Bonita ocean-view home",
+    "location": "El Sargento, Baja California Sur, Mexico",
+    "state": "MX",
+    "price": 225000,
+    "acres": 0.06116,
+    "water": "Sea of Cortez views; listing says beach is minutes away. No deeded beach access or direct frontage confirmed.",
+    "waterfront": false,
+    "waterType": "ocean nearby",
+    "buildings": "Completed furnished one-bedroom house, 1.5 bathrooms, rooftop terrace and palapa.",
+    "utilities": "Municipal water and CFE electricity advertised; mini-split air conditioning.",
+    "why": "An existing home with sea views and a rooftop palapa near the beach.",
+    "risks": "Listing advertises a Scotia fideicomiso; title, trust terms and transfer costs not independently verified. Verify legal residential use, beach access and water conditions. Cash purchase advertised.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+    "score": 8.5,
+    "image": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171652687628000000-o.jpg",
+    "updated": "2026-11-22",
+    "source": "CaboForSale / BCS MLS",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "es-nijar-calle-mayor-110464608",
+    "name": "Cabo de Gata village house",
+    "location": "El Pozo de los Frailes, Níjar, Almería, Spain",
+    "state": "ES",
+    "price": 159355,
+    "originalCurrency": "EUR",
+    "originalPrice": 145000,
+    "acres": 0.01853,
+    "water": "Near Cabo de Gata beaches; exact distance, public access and swimming conditions unverified.",
+    "waterfront": false,
+    "waterType": "coast nearby",
+    "buildings": "One-bedroom, one-bath country house or apartment with terrace; 65 m² built on a stated 75 m² plot.",
+    "utilities": "Listing describes a fully equipped home; utility connections not independently verified.",
+    "why": "Small existing home in the Cabo de Gata natural park, with a terrace and beaches in the area.",
+    "risks": "Listing's lead photo is labeled AI-edited, so no preview photo is used. Verify title, residential status, beach distance and natural-park restrictions. Approximate USD at ECB €1 = $1.0990 on Nov 20, 2026; rate changes.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://www.idealista.com/en/inmueble/110464608/",
+    "score": 7.8,
+    "image": "",
+    "updated": "2026-11-22",
+    "source": "Idealista private-owner listing",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "11-boulder-creek-curlew-wa",
+    "name": "Kettle River cabin and camping",
+    "location": "11 Boulder Creek Road, Curlew, Ferry County",
+    "state": "WA",
+    "price": 190000,
+    "acres": 4.37,
+    "water": "Listing advertises over 1,000 feet of Kettle River frontage and gravel beach.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "One-room recreational cabin and RV hookups.",
+    "utilities": "Electric power and RV electrical hookups advertised; well and septic not specified.",
+    "why": "Riverfront camping land with a cabin and room for guests.",
+    "risks": "Verify occupancy permits, flood risk, swimming conditions and water temperature. Listing was last updated Oct 18; availability needs reconfirmation. LGBTQ+ community climate not assessed.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.landwatch.com/ferry-county-washington-recreational-property-for-sale/pid/428558433",
+    "score": 8.3,
+    "image": "https://assets.acrevalue.com/resizedimages/750/0/h/90/w/6581793291",
+    "updated": "2026-11-22",
+    "source": "LandWatch / John L Scott",
+    "added": "2026-11-22"
   }
 ]
