@@ -1445,5 +1445,125 @@
     "updated": "2026-11-22",
     "source": "LandWatch / NWMLS #2516039",
     "added": "2026-11-22"
+  },
+  {
+    "id": "425-bill-lane-wolf-creek-or",
+    "name": "Wolf Creek cabin, creek and pond",
+    "location": "425 Bill Ln, Wolf Creek, Josephine County",
+    "state": "OR",
+    "price": 175000,
+    "acres": 12.85,
+    "water": "Seasonal creek and pond; well listed, condition unknown.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "One-bedroom cabin and greenhouse; listing says sale includes 425 and 605 Bill Lane.",
+    "utilities": "Well and septic listed, but seller does not know their condition.",
+    "why": "Cabin and pond on almost 13 acres, with a seasonal creek and greenhouse.",
+    "risks": "Cleanup needed; verify utility condition, legal occupancy and exact parcels included. Do not disturb caretaker.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well",
+      "septic"
+    ],
+    "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+    "score": 9.1,
+    "image": "https://cdn.landsearch.com/listings/4XWtq/large/wolf-creek-josephine-co-or-184253560.jpg",
+    "updated": "2026-11-22",
+    "added": "2026-11-22",
+    "source": "LandSearch"
+  },
+  {
+    "id": "lake-creek-mountain-deadwood-or",
+    "name": "Lake Creek waterfront cleanup project",
+    "location": "Lake Creek Mountain Rd, Deadwood, Lane County",
+    "state": "OR",
+    "price": 150000,
+    "acres": 3.43,
+    "water": "Frontage on Lake Creek.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Existing structure without utility connections; vehicles and other items need removal.",
+    "utilities": "Existing structure has no utility connections; availability unverified.",
+    "why": "A river-like creekfront setting with an existing structure and room for a creative project.",
+    "risks": "Listing describes 3.31 acres in text and 3.43 in property details. Verify acreage, cleanup costs, floodplain, access and buildability.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674",
+    "score": 8.8,
+    "image": "https://cdn.landsearch.com/listings/4XVvy/large/deadwood-or-184184346.jpg",
+    "updated": "2026-11-22",
+    "added": "2026-11-22",
+    "source": "LandSearch"
+  },
+  {
+    "id": "308-county-road-198a-adin-ca",
+    "name": "Rush Creek cabin and guest shed",
+    "location": "308 County Road 198A, Adin, Modoc County",
+    "state": "CA",
+    "price": 180000,
+    "acres": 2.57,
+    "water": "Listing says property borders Rush Creek.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "One-bedroom home and separate guest shed; RV parking area.",
+    "utilities": "RV water hookup advertised; water source and septic details need confirmation.",
+    "why": "Small creekfront home with a separate guest space and RV parking.",
+    "risks": "Confirm flood risk, water source, wastewater and whether guest shed can legally be occupied.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.landsearch.com/properties/308-county-road-198a-adin-ca-96006/5662421",
+    "score": 8.9,
+    "image": "https://cdn.landsearch.com/listings/4XCWs/large/adin-ca-183195009.jpg",
+    "updated": "2026-11-22",
+    "added": "2026-11-22",
+    "source": "LandSearch"
+  },
+  {
+    "id": "montgomery-road-shingletown-ca",
+    "name": "Wooded creek acreage with RV setup",
+    "location": "Montgomery Rd, Shingletown, Shasta County",
+    "state": "CA",
+    "price": 189000,
+    "acres": 32.65,
+    "water": "Year-round creek and well advertised.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Well house; no dwelling confirmed.",
+    "utilities": "Power, water line and buried tank at RV location advertised; tank purpose and condition unverified.",
+    "why": "Nearly 33 wooded acres with a creek, well and an established RV setup.",
+    "risks": "Confirm zoning, legal RV occupancy, water rights, tank/septic approval and wildfire exposure.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "power-near"
+    ],
+    "url": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921",
+    "score": 8.9,
+    "image": "https://cdn.landsearch.com/listings/4RbSc/large/shingletown-ca-161024096.jpg",
+    "updated": "2026-11-22",
+    "added": "2026-11-22",
+    "source": "LandSearch"
   }
 ]
