@@ -9,6 +9,7 @@
 <meta property="og:title" content="Landless">
 <meta name="description" content="Affordable land, waterfront properties, homesteads, former campgrounds, and other unusual places.">
 <title>Landless | Unusual properties</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="anonymous">
 <script>
 (()=>{let saved=null;try{saved=localStorage.getItem('landless-theme')}catch(e){}const prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;document.documentElement.dataset.theme=saved==='dark'||saved==='light'?saved:(prefersDark?'dark':'light')})();
 </script>
@@ -173,6 +174,53 @@
 :root[data-theme="dark"] .viewbtn[aria-pressed="true"]{background:#315442;border-color:#668c74}
 :root[data-theme="dark"] .card:hover{border-color:#739985;box-shadow:0 9px 28px #0006}
 
+
+/* Simplified browse-first layout */
+.primarytabs{max-width:650px;margin:0 auto 0;padding:4px 15px 13px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.primarytab{min-height:43px;border:1px solid transparent;border-radius:12px;background:transparent;color:var(--ink2);font-size:14px;line-height:1.15;font-weight:750;padding:8px 6px;white-space:normal}
+.primarytab span{display:inline-block;font-size:11px;margin-left:2px;font-weight:650;opacity:.7}
+.primarytab[aria-pressed="true"]{background:var(--accent2);border-color:var(--line);color:var(--ink)}
+.primarytab:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.layout{padding-top:20px}
+.sidepanel .categories{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;overflow:visible;margin:0;padding:0}
+.sidepanel .cat{white-space:normal;min-height:42px;line-height:1.25;padding:9px 6px;min-width:0;font-size:12px}
+.simplecard{cursor:pointer}
+.simplecard:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.simplecard .why{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.45;min-height:0;margin-bottom:10px}
+.simplecard .cardtitle{margin-bottom:8px}
+.simplecard .cardbody{padding-bottom:4px}
+.simplecard .chips{margin-bottom:9px}
+.simplecard .coverlabel{display:none}
+.simplecard .cover.no-photo{height:135px}
+.map-panel{margin:14px 0 17px;min-width:0;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--paper)}
+.property-map{width:100%;height:clamp(350px,62vh,610px);z-index:0;background:#e8ece8}
+.mapstatus{padding:11px 14px;color:var(--muted);font-size:12px;line-height:1.4}
+.popupcontents{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;max-width:270px;min-width:190px;color:#1f3329}
+.popupcontents>b{display:block;font-size:15px;margin-bottom:2px}
+.popupcontents>small{display:block;color:#60736a;font-size:11px;margin-bottom:9px}
+.maplisting{display:flex;gap:8px;align-items:start;border-top:1px solid #e3e8e2;padding:9px 0}
+.mapphoto{width:58px;height:51px;object-fit:cover;border-radius:6px;flex:none}
+.maplistingtext{display:flex;flex-direction:column;min-width:0;gap:3px}
+.maplistingtext strong{font-size:12px;line-height:1.2}
+.maplistingtext span{font-size:11px;color:#405e4e}
+.maplistingtext button{align-self:start;background:transparent;border:0;color:#176b4d;font-size:12px;padding:2px 0;text-decoration:underline;font-weight:700}
+:root[data-theme="dark"] .primarytab[aria-pressed="true"]{background:#315442;border-color:#597663;color:#eefaf2}
+:root[data-theme="dark"] .map-panel{background:var(--paper);border-color:var(--line)}
+:root[data-theme="dark"] .property-map{background:#27332b}
+:root[data-theme="dark"] .leaflet-tile{filter:brightness(.86)}
+@media(max-width:840px){
+ .primarytabs{padding:4px 15px 12px;max-width:500px}
+ .layout{padding-top:13px}
+ .sidebar{margin-bottom:9px}
+ .sidepanel .categories{margin:0;padding:0}
+ .simplecard .why{font-size:13px}
+}
+@media(max-width:420px){
+ .primarytab{font-size:13px}
+ .primarytab span{font-size:10px}
+ .property-map{height:calc(100dvh - 265px);min-height:335px;max-height:525px}
+}
+
 </style>
 </head>
 <body>
@@ -180,7 +228,12 @@
 <header class="topbar"><div class="topinside">
  <div class="brand"><span class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 17 8 8l4 6 4-10 6 13"/><path d="M2 21c4-3 7-3 11 0 4-3 7-3 9 0"/></svg></span><div><div class="brandname">Landless</div><div class="brandsub">UNUSUAL PROPERTIES · UNDER $250K</div></div></div>
  <div class="topactions"><span class="topmini">Property research</span><button class="smallbtn hidephone" id="exportBtn">Export list</button><button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false" title="Change appearance"><svg class="theme-moon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.1A8.7 8.7 0 0 1 8.9 3.5a8.7 8.7 0 1 0 11.6 11.6Z"/></svg><svg class="theme-sun" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></div>
-</div></header>
+</div>
+<nav class="primarytabs" id="primaryTabs" aria-label="Browse properties">
+  <button class="primarytab" data-tab="new" aria-pressed="true">New <span id="countNew"></span></button>
+  <button class="primarytab" data-tab="all" aria-pressed="false">All Properties <span id="countAll"></span></button>
+  <button class="primarytab" data-tab="saved" aria-pressed="false">Saved <span id="countSaved"></span></button>
+</nav></header>
 <div class="layout">
  <aside class="sidebar" id="sidebar">
   <button class="smallbtn mobilefilter" id="filterToggle" aria-expanded="false" aria-controls="filterPanel">Filters ▾</button>
@@ -190,15 +243,18 @@
    <div class="filtergroup"><label for="acresFilter" class="flabel">Minimum acreage</label><select class="select" id="acresFilter"><option value="0">Any size</option><option value="5">5+ acres</option><option value="10">10+ acres</option><option value="20">20+ acres</option><option value="40">40+ acres</option><option value="80">80+ acres</option></select></div>
    <div class="filtergroup"><div class="flabel">Must have</div><label class="checkline"><input id="waterfrontFilter" type="checkbox"><span>Actual waterfront / creek</span></label><label class="checkline"><input id="buildingsFilter" type="checkbox"><span>Existing buildings or ruins</span></label><label class="checkline"><input id="utilitiesFilter" type="checkbox"><span>Well or septic mentioned</span></label><label class="checkline"><input id="savedFilter" type="checkbox"><span>Saved properties only</span></label></div>
    <div class="filtergroup"><div class="flabel">Special interest</div><select class="select" id="featureFilter"><option value="">Any</option><option value="oddity">Unusual compounds</option><option value="burned">Burned / former homesite</option><option value="cultivation">Former grow clues</option><option value="tank">Large water storage</option><option value="park">Campgrounds / RV parks</option><option value="multi-parcel">Multiple parcels</option><option value="spring">Springs</option></select></div>
+   <div class="filtergroup"><div class="flabel">Property type</div><nav class="categories" aria-label="Property type" id="categories"></nav></div>
    <label class="checkline"><input id="hidePassed" type="checkbox" checked><span>Hide properties marked Passed</span></label>
    <div class="filtersfooter"><button class="linkbutton" id="resetFilters">Clear filters</button><span class="helptext">Saved on this device</span></div>
   </div><div class="sidetip helptext"><strong>Listing information is not a permit check.</strong><br>Water rights, septic, power, rebuilding rights and availability need confirmation.</div>
  </aside>
  <main id="results">
-  <div class="stats" id="stats" aria-live="polite"></div>
-  <nav class="categories" aria-label="Property purpose" id="categories"></nav>
-  <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search places, water, cabins, tanks…" aria-label="Search properties"></label><button class="smallbtn mobilefilter" id="mobileExport">Export</button><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><label class="newfilter"><input type="checkbox" id="newOnly"> New this week</label><button class="viewbtn" id="viewButton" aria-pressed="false" title="Toggle compact list">☷ List</button></div>
-  <div class="resultsline"><span id="resultCount">Loading properties…</span><span class="warning">Tap any card for details and private notes</span></div>
+  <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search places, water, cabins, tanks…" aria-label="Search properties"></label><button class="smallbtn mobilefilter" id="mobileExport">Export</button><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><label class="newfilter"><input type="checkbox" id="newOnly"> New this week</label><button class="viewbtn" id="viewButton" aria-pressed="false" title="Show map">⌖ Map</button></div>
+  <section class="map-panel" id="mapPanel" aria-label="Map of approximate property areas" hidden>
+    <div id="propertyMap" class="property-map"></div>
+    <div class="mapstatus" id="mapStatus" role="status">Pins show approximate town locations, not property boundaries.</div>
+  </section>
+  <div class="resultsline"><span id="resultCount" aria-live="polite">Loading properties…</span><span class="warning">Tap any card for details and private notes</span></div>
   <div class="grid" id="cards" role="list"></div>
   <footer class="footer"><strong>Important:</strong> Prices and listing status can change. A creek on the map does not prove legal access, swimming safety, water rights, or residential permissions. Listing details are seller/broker claims until verified with the county and utility providers. Private favorites and notes are saved in this browser only. <button class="linkbutton" id="importBtn">Import saved list</button> · <button class="linkbutton" id="footerExport">Export</button><input type="file" id="importFile" accept="application/json,.json" hidden></footer>
  </main>
@@ -212,7 +268,8 @@ let SEED=[{"id":"scotten","name":"Scotten Trail compound","location":"Hyampom, T
 const MAX=250000, STORAGE='land-list-2026-v1';
 const DEFAULT={notes:{},stars:[],statuses:{},extras:[],view:'grid',compare:[]};
 function load(){try{const saved=JSON.parse(localStorage.getItem(STORAGE)||'{}');return {...DEFAULT,...saved, notes:saved.notes||{}, stars:saved.stars||[], statuses:saved.statuses||{}, extras:Array.isArray(saved.extras)?saved.extras:[],compare:[]}}catch{return structuredClone(DEFAULT)}}
-let state=load(), activeCategory='all';
+let state=load(), activeCategory='all', activeTab='new';
+if(state.view==='list')state.view='grid';
 const $=id=>document.getElementById(id);
 const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
 const number=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:2}).format(n);
@@ -234,11 +291,154 @@ function filters(){return {region:$('stateFilter').value,max:Math.min(MAX,Number
 function eligible(p,f){if(p.price>f.max||p.acres<f.acre)return false;if(f.region==='west'&&!west(p))return false;if(f.region==='other'&&west(p))return false;if(!['all','west','other'].includes(f.region)&&p.state!==f.region)return false;if(activeCategory!=='all'&&!(p.categories||[]).includes(activeCategory))return false;if(f.water&&!p.waterfront)return false;if(f.buildings&&!hasBuildings(p))return false;if(f.utilities&&!anyUtility(p))return false;if(f.saved&&!isSaved(p.id))return false;if(f.newOnly&&!isNew(p))return false;if(f.feature&&!(p.features||[]).includes(f.feature))return false;if(f.hidePassed&&state.statuses[p.id]==='Passed')return false;if(f.query&&!([p.name,p.location,p.state,p.water,p.buildings,p.utilities,p.why,p.risks,(p.features||[]).join(' ')].join(' ').toLowerCase().includes(f.query)))return false;return true}
 function sorted(a,kind){return a.sort((x,y)=>{switch(kind){case 'newest':return String(y.added||'').localeCompare(String(x.added||''))||y.score-x.score;case 'priceUp':return x.price-y.price;case 'priceDown':return y.price-x.price;case 'acresDown':return y.acres-x.acres;case 'perAcre':return x.price/x.acres-y.price/y.acres;case 'waterFirst':return Number(y.waterfront)-Number(x.waterfront)||y.score-x.score;default:return y.score-x.score||x.price-y.price}})}
 function renderCats(){let region=$('stateFilter').value;let westAll=all().filter(p=>region==='west'?west(p):region==='other'?!west(p):region==='all'?true:p.state===region);const categories=[['all','All properties'],['getaway','Shared getaway'],['homestead','Homestead'],['retirement','Retirement'],['income','Income'],['towns','Towns']];$('categories').innerHTML=categories.map(([key,label])=>`<button class="cat" data-category="${key}" data-active="${key===activeCategory}" aria-pressed="${key===activeCategory}">${label} <small>${key==='all'?westAll.length:westAll.filter(p=>p.categories.includes(key)).length}</small></button>`).join('')}
-function draw(){const f=filters(), a=sorted(all().filter(p=>eligible(p,f)),f.sort);renderCats();$('stats').innerHTML=`<div class="stat"><b>${a.length}</b><span>properties</span></div><div class="stat"><b>${a.filter(p=>p.waterfront).length}</b><span>waterfront</span></div><div class="stat"><b>${a.filter(p=>hasBuildings(p)).length}</b><span>with structures</span></div><div class="stat"><b>${a.filter(p=>isSaved(p.id)).length}</b><span>saved here</span></div><div class="stat"><b>${a.filter(p=>isNew(p)).length}</b><span>new this week</span></div>`;$('resultCount').innerHTML=`Showing <strong>${a.length}</strong> of ${all().length} researched properties`;
- $('cards').classList.toggle('listmode',state.view==='list');$('viewButton').textContent=state.view==='list'?'▦ Grid':'☷ List';$('viewButton').setAttribute('aria-pressed',String(state.view==='list'));
- $('cards').innerHTML=a.length?a.map(renderCard).join(''):`<div class="empty"><h3>No properties match.</h3><p>Try lowering the acreage requirement or clearing the filters.</p><button class="outlinebtn" id="emptyReset">Clear filters</button></div>`;
- drawCompareBar();}
-function renderCard(p){const pic=p.image&&safeURL(p.image)!=='#'?`<img src="${html(safeURL(p.image))}" alt="Property listing photo" loading="lazy" onerror="this.parentElement.classList.replace('has-photo','no-photo');this.remove()">`:'';const cc=chips(p).map(([label,cls])=>`<span class="chip ${cls}">${html(label)}</span>`).join('');return `<article class="card" role="listitem" data-id="${html(p.id)}"><div class="cover ${pic?'has-photo':'no-photo'}">${pic}<div class="no-photo-message"><strong>No photo preview</strong><span>Photos are on the original listing.</span></div><span class="topbadge">${p.waterfront?'Water on property':p.waterType==='spring'?'Spring noted':p.waterType==='well'?'Well noted':'Check water'}</span><div class="coveractions"><button class="iconbtn" data-action="favorite" data-id="${html(p.id)}" data-saved="${isSaved(p.id)}" title="${isSaved(p.id)?'Unsave':'Save'} property" aria-label="${isSaved(p.id)?'Unsave':'Save'} ${html(p.name)}">${isSaved(p.id)?'♥':'♡'}</button></div><span class="coverlabel"><a style="color:inherit;text-decoration:none" href="${html(safeURL(p.url))}" target="_blank" rel="noopener noreferrer">Open property photos ↗</a></span></div><div class="cardbody"><div class="cardlocation">${html(p.location)} · ${html(p.state)}</div><h2 class="cardtitle"><button data-action="details" data-id="${html(p.id)}">${html(p.name)}</button></h2><div class="figures"><div class="figure">${money(p.price)}</div><div class="acre">${number(p.acres)} acres</div></div><div class="chips">${cc}</div><p class="why">${html(p.why)}</p><p class="risk"><strong>Check: </strong>${html(p.risks)}</p></div><div class="cardfoot"><a href="${html(safeURL(p.url))}" target="_blank" rel="noopener noreferrer">Listing + photos ↗</a><div class="footright"><label class="comparemark"><input type="checkbox" data-action="compare" data-id="${html(p.id)}" ${state.compare.includes(p.id)?'checked':''} aria-label="Compare ${html(p.name)}"> Compare</label><button data-action="details" data-id="${html(p.id)}">Details →</button></div></div></article>`}
+
+function draw(){
+ const f=filters(),allItems=all();
+ const items=sorted(allItems.filter(p=>eligible(p,f)).filter(p=>activeTab==='new'?isNew(p):activeTab==='saved'?isSaved(p.id):true),activeTab==='new'&&f.sort==='interesting'?'newest':f.sort);
+ $('countNew').textContent=allItems.filter(isNew).length;
+ $('countAll').textContent=allItems.length;
+ $('countSaved').textContent=allItems.filter(p=>isSaved(p.id)).length;
+ document.querySelectorAll('[data-tab]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.tab===activeTab)));
+ renderCats();
+ const noun=activeTab==='saved'?'saved':activeTab==='new'?'new':'';
+ $('resultCount').textContent=items.length+' '+(noun?noun+' ':'')+(items.length===1?'property':'properties');
+ const isMap=state.view==='map';
+ $('viewButton').textContent=isMap?'▦ Cards':'⌖ Map';
+ $('viewButton').setAttribute('aria-pressed',String(isMap));
+ $('viewButton').title=isMap?'Show property cards':'Show map';
+ $('mapPanel').hidden=!isMap;
+ $('cards').hidden=isMap;
+ $('cards').classList.remove('listmode');
+ let emptyTitle=activeTab==='saved'?'No saved properties yet.':activeTab==='new'?'No new properties this week.':'No properties match.';
+ let emptyMessage=activeTab==='saved'?'Tap the heart on a property to save it here.':activeTab==='new'?'See all properties while we look for new discoveries.':'Try clearing your filters.';
+ $('cards').innerHTML=items.length?items.map(renderCard).join(''):'<div class="empty"><h3>'+emptyTitle+'</h3><p>'+emptyMessage+'</p><button class="outlinebtn" id="showAll">See all properties</button> <button class="linkbutton" id="emptyReset">Clear filters</button></div>';
+ if(isMap)renderPropertyMap(items);else mapRenderToken++;
+ drawCompareBar();
+}
+
+function renderCard(p){
+ const img=p.image&&safeURL(p.image)!=='#'?'<img src="'+html(safeURL(p.image))+'" alt="Photo of '+html(p.name)+'" loading="lazy" onerror="this.parentElement.classList.replace(\'has-photo\',\'no-photo\');this.remove()">':'';
+ const tags=chips(p).filter(([label])=>label!=='New this week').slice(0,2).map(([label,cls])=>'<span class="chip '+cls+'">'+html(label)+'</span>').join('');
+ const sourceLink=html(safeURL(p.url));
+ return '<article class="card simplecard" role="listitem" tabindex="0" aria-label="Details for '+html(p.name)+'" data-id="'+html(p.id)+'">'+
+ '<div class="cover '+(img?'has-photo':'no-photo')+'">'+img+
+ '<div class="no-photo-message"><strong>No photo preview</strong><span>Photos are on the original listing.</span></div>'+
+ (isNew(p)?'<span class="topbadge">New</span>':'')+
+ '<div class="coveractions"><button class="iconbtn" data-action="favorite" data-id="'+html(p.id)+'" data-saved="'+isSaved(p.id)+'" title="'+(isSaved(p.id)?'Unsave':'Save')+' property" aria-label="'+(isSaved(p.id)?'Unsave':'Save')+' '+html(p.name)+'">'+(isSaved(p.id)?'♥':'♡')+'</button></div></div>'+
+ '<div class="cardbody"><div class="cardlocation">'+html(p.location)+' · '+html(p.state)+'</div>'+
+ '<h2 class="cardtitle">'+html(p.name)+'</h2>'+
+ '<div class="figures"><div class="figure">'+money(p.price)+'</div><div class="acre">'+number(p.acres)+' acres</div></div>'+
+ (tags?'<div class="chips">'+tags+'</div>':'')+
+ (p.why?'<p class="why">'+html(p.why)+'</p>':'')+
+ '</div><div class="cardfoot"><a href="'+sourceLink+'" target="_blank" rel="noopener noreferrer">Original listing ↗</a>'+
+ '<div class="footright"><label class="comparemark"><input type="checkbox" data-action="compare" data-id="'+html(p.id)+'" '+(state.compare.includes(p.id)?'checked':'')+' aria-label="Compare '+html(p.name)+'"> Compare</label><button data-action="details" data-id="'+html(p.id)+'">Details ›</button></div></div></article>';
+}
+
+// Map uses approximate town centers (not parcel coordinates) for orientation.
+let propertyMap=null,markerLayer=null,leafletLoader=null,mapRenderToken=0;
+const stateNames={CA:'California',OR:'Oregon',WA:'Washington',NY:'New York',AZ:'Arizona',NM:'New Mexico',CO:'Colorado',NV:'Nevada',ID:'Idaho',UT:'Utah',MT:'Montana',WY:'Wyoming'};
+const mapGeocodes=(()=>{try{return JSON.parse(localStorage.getItem('landless-geocodes-v1')||'{}')}catch{return {}}})();
+const missingGeocodes=new Set();
+function cityName(p){
+ const pieces=String(p.location||'').split(',').map(v=>v.trim());
+ let city=pieces[0]||'';
+ if(pieces.length>1&&(/^\d|^TBD\b/i.test(city)||/\b(Rd|Road|St|Street|Dr|Drive|Hwy|Highway|Ct|Court|Place|Pl|Lane|Ln|Trail|Trl)\b/i.test(city)))city=pieces[1];
+ return city.replace(/[’]/g,"'").trim();
+}
+function placeKey(p){return cityName(p).toLowerCase()+'|'+p.state;}
+function cacheGeocodes(){try{localStorage.setItem('landless-geocodes-v1',JSON.stringify(mapGeocodes))}catch(e){}}
+async function locatePlace(p){
+ const key=placeKey(p);
+ if(Object.prototype.hasOwnProperty.call(mapGeocodes,key))return mapGeocodes[key];
+ if(missingGeocodes.has(key))return null;
+ if(Number.isFinite(p.lat)&&Number.isFinite(p.lng))return [p.lat,p.lng];
+ try{
+  const u='https://geocoding-api.open-meteo.com/v1/search?name='+encodeURIComponent(cityName(p))+'&count=10&countryCode=US&language=en';
+  const response=await fetch(u);
+  if(!response.ok)throw Error('Geocoding unavailable');
+  const result=await response.json();
+  const matches=(result.results||[]).filter(v=>v.country_code==='US'&&
+    String(v.admin1||'').toLowerCase()===String(stateNames[p.state]||'').toLowerCase());
+  const match=matches[0];
+  if(!match||!Number.isFinite(match.latitude)||!Number.isFinite(match.longitude)){
+   missingGeocodes.add(key);return null;
+  }
+  mapGeocodes[key]=[match.latitude,match.longitude];
+  cacheGeocodes();
+  return mapGeocodes[key];
+ }catch(e){missingGeocodes.add(key);return null;}
+}
+async function loadLeaflet(){
+ if(window.L)return;
+ if(leafletLoader)return leafletLoader;
+ leafletLoader=new Promise((resolve,reject)=>{
+  const tag=document.createElement('script');
+  tag.src='https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js';
+  tag.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';
+  tag.crossOrigin='anonymous';
+  tag.onload=()=>window.L?resolve():reject(Error('Map code unavailable'));
+  tag.onerror=()=>reject(Error('Map code failed to load'));
+  document.head.append(tag);
+ }).catch(e=>{leafletLoader=null;throw e});
+ return leafletLoader;
+}
+function popupContent(group,city){
+ const rows=group.slice(0,12).map(p=>{
+  const photo=p.image&&safeURL(p.image)!=='#'?'<img class="mapphoto" alt="" loading="lazy" src="'+html(safeURL(p.image))+'">':'';
+  return '<div class="maplisting">'+photo+'<div class="maplistingtext"><strong>'+html(p.name)+'</strong><span>'+money(p.price)+' · '+number(p.acres)+' acres</span><button type="button" data-map-details="'+html(p.id)+'">Details ›</button></div></div>';
+ }).join('');
+ return '<div class="popupcontents"><b>'+html(city)+'</b><small>Approximate town location</small>'+rows+'</div>';
+}
+function plotLocated(located,token,total,unknown){
+ if(token!==mapRenderToken||!markerLayer)return;
+ markerLayer.clearLayers();
+ const grouped=new Map();
+ located.forEach(({p,coords})=>{
+  if(!coords)return;
+  const key=placeKey(p),old=grouped.get(key);
+  if(old)old.properties.push(p);
+  else grouped.set(key,{coords,city:cityName(p),properties:[p]});
+ });
+ const positions=[];
+ grouped.forEach(g=>{
+  const marker=L.circleMarker(g.coords,{radius:Math.min(18,9+g.properties.length*2),color:'#f8faf7',weight:2,fillColor:'#39775d',fillOpacity:.95});
+  marker.bindPopup(popupContent(g.properties,g.city),{maxWidth:285,maxHeight:330,autoPanPadding:[20,20]});
+  marker.addTo(markerLayer);
+  positions.push(g.coords);
+ });
+ if(positions.length>1)propertyMap.fitBounds(positions,{padding:[30,30],maxZoom:8});
+ else if(positions.length===1)propertyMap.setView(positions[0],8);
+ const count=located.filter(v=>v.coords).length;
+ $('mapStatus').textContent=count+' of '+total+' properties mapped near their towns'+(unknown?' · '+unknown+' not located':'')+'. Pins are approximate, not property boundaries.';
+}
+async function renderPropertyMap(items){
+ const token=++mapRenderToken;
+ $('mapStatus').textContent='Finding approximate map locations…';
+ if(!items.length){if(markerLayer)markerLayer.clearLayers();$('mapStatus').textContent='No properties in this view. Try All Properties or clear filters.';return}
+ try{await loadLeaflet()}catch(e){if(token===mapRenderToken)$('mapStatus').textContent='Map could not load. Switch back to Cards to browse properties.';return}
+ if(token!==mapRenderToken)return;
+ if(!propertyMap){
+  propertyMap=L.map('propertyMap',{scrollWheelZoom:false,zoomControl:true}).setView([41,-116],5);
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:17,attribution:'&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a>'}).addTo(propertyMap);
+  markerLayer=L.layerGroup().addTo(propertyMap);
+ }
+ setTimeout(()=>propertyMap&&propertyMap.invalidateSize(),30);
+ const groups=new Map();
+ items.forEach(p=>{const key=placeKey(p);if(!groups.has(key))groups.set(key,[]);groups.get(key).push(p)});
+ const places=[...groups.values()];
+ const located=[];
+ const batchSize=4;
+ for(let i=0;i<places.length;i+=batchSize){
+  const subset=places.slice(i,i+batchSize);
+  const values=await Promise.all(subset.map(async group=>({group,coords:await locatePlace(group[0])})));
+  if(token!==mapRenderToken)return;
+  for(const v of values){for(const p of v.group)located.push({p,coords:v.coords})}
+  const unknown=located.filter(v=>!v.coords).length;
+  plotLocated(located,token,items.length,unknown);
+  if(i+batchSize<places.length)await new Promise(done=>setTimeout(done,180));
+ }
+}
+
 function getP(id){return all().find(p=>p.id===id)}
 function openDialog(id){let d=$(id);if(d?.showModal)d.showModal();else d.setAttribute('open','')}
 function closeDialog(id){let d=$(id);if(d?.close)d.close();else d?.removeAttribute('open')}
@@ -275,11 +475,28 @@ function resetFilters(){ $('stateFilter').value='west';$('priceFilter').value=25
 function exportData(){const data={format:'land-list-v1',exported:new Date().toISOString(),saved:state,researched:all()};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='landless-backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast('Exported list and notes.')}
 function validExtra(p){return p&&typeof p.id==='string'&&typeof p.name==='string'&&typeof p.url==='string'&&safeURL(p.url)!=='#'&&Number(p.price)>0&&Number(p.price)<=MAX&&Number(p.acres)>0}
 function importData(file){const reader=new FileReader();reader.onload=()=>{try{let data=JSON.parse(reader.result);if(data.format!=='land-list-v1'||!data.saved)throw Error('Not a Landless backup');let v=data.saved;state.notes={...state.notes,...(v.notes||{})};state.stars=[...new Set([...state.stars,...(v.stars||[])])];state.statuses={...state.statuses,...(v.statuses||{})};const incoming=(v.extras||[]).filter(validExtra);const byId=new Map([...state.extras,...incoming].map(p=>[p.id,p]));state.extras=[...byId.values()];state.compare=[];persist();draw();showToast('Imported your saved properties and notes.')}catch(e){showToast('Could not import. Select a Landless backup JSON file.')}};reader.readAsText(file)}
-$('cards').addEventListener('click',e=>{const el=e.target.closest('[data-action]');if(!el||el.dataset.action==='compare')return;const id=el.dataset.id;if(el.dataset.action==='favorite')toggleStar(id);if(el.dataset.action==='details')showDetail(id)});
+$('cards').addEventListener('click',e=>{
+ const el=e.target.closest('[data-action]');
+ if(el){if(el.dataset.action==='favorite')toggleStar(el.dataset.id);if(el.dataset.action==='details')showDetail(el.dataset.id);return}
+ if(!e.target.closest('a,button,input,label')){const card=e.target.closest('.card');if(card)showDetail(card.dataset.id)}
+});
+$('cards').addEventListener('keydown',e=>{
+ if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();showDetail(e.target.dataset.id)}
+});
+$('primaryTabs').addEventListener('click',e=>{
+ const tab=e.target.closest('[data-tab]');if(!tab)return;
+ activeTab=tab.dataset.tab;
+ if(activeTab==='new')$('sortSelect').value='newest';
+ draw();
+});
+$('mapPanel').addEventListener('click',e=>{
+ const button=e.target.closest('[data-map-details]');
+ if(button)showDetail(button.dataset.mapDetails);
+});
 $('cards').addEventListener('change',e=>{if(e.target.dataset.action==='compare')toggleCompare(e.target.dataset.id,e.target.checked)});
 $('categories').addEventListener('click',e=>{let c=e.target.closest('[data-category]');if(c){activeCategory=c.dataset.category;draw()}});
 ['stateFilter','priceFilter','acresFilter','waterfrontFilter','buildingsFilter','utilitiesFilter','savedFilter','featureFilter','hidePassed','newOnly','sortSelect','searchBox'].forEach(k=>$(k).addEventListener(k==='searchBox'||k==='priceFilter'?'input':'change',draw));
-$('resetFilters').addEventListener('click',resetFilters);$('filterToggle').addEventListener('click',()=>{const v=$('sidebar').classList.toggle('open');$('filterToggle').setAttribute('aria-expanded',v);$('filterToggle').textContent=v?'Filters ▴':'Filters ▾'});$('viewButton').addEventListener('click',()=>{state.view=state.view==='grid'?'list':'grid';persist();draw()});['exportBtn','footerExport','mobileExport'].forEach(id=>$(id).addEventListener('click',exportData));$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',e=>{if(e.target.files[0])importData(e.target.files[0]);e.target.value=''});document.addEventListener('click',e=>{if(e.target.id==='emptyReset')resetFilters();if(e.target.dataset.close)closeDialog(e.target.dataset.close);if(e.target.id==='doCompare')showCompare();if(e.target.id==='clearCompare'){state.compare=[];draw()}});draw();
+$('resetFilters').addEventListener('click',resetFilters);$('filterToggle').addEventListener('click',()=>{const v=$('sidebar').classList.toggle('open');$('filterToggle').setAttribute('aria-expanded',v);$('filterToggle').textContent=v?'Filters ▴':'Filters ▾'});$('viewButton').addEventListener('click',()=>{state.view=state.view==='map'?'grid':'map';persist();draw()});['exportBtn','footerExport','mobileExport'].forEach(id=>$(id).addEventListener('click',exportData));$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',e=>{if(e.target.files[0])importData(e.target.files[0]);e.target.value=''});document.addEventListener('click',e=>{if(e.target.id==='emptyReset')resetFilters();if(e.target.id==='showAll'){activeTab='all';resetFilters();}if(e.target.dataset.close)closeDialog(e.target.dataset.close);if(e.target.id==='doCompare')showCompare();if(e.target.id==='clearCompare'){state.compare=[];draw()}});draw();
 // GitHub stores the shared listing catalog. Netlify serves this file after each push.
 // Favorites and personal notes continue to be stored locally on each device.
 async function refreshSharedListings(){
