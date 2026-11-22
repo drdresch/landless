@@ -169,7 +169,7 @@
 
 
 /* Simplified browse-first layout */
-.primarytabs{max-width:650px;margin:0 auto 0;padding:4px 15px 13px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:5px}
+.primarytabs{max-width:650px;margin:0 auto 0;padding:4px 15px 13px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
 .primarytab{min-height:43px;border:1px solid transparent;border-radius:12px;background:transparent;color:var(--ink2);font-size:14px;line-height:1.15;font-weight:750;padding:8px 6px;white-space:normal}
 .primarytab span{display:inline-block;font-size:11px;margin-left:2px;font-weight:650;opacity:.7}
 .primarytab[aria-pressed="true"]{background:var(--accent2);border-color:var(--line);color:var(--ink)}
@@ -243,8 +243,9 @@
  <div class="topactions"><span class="topmini">Property research</span><button type="button" class="theme-toggle" id="themeToggle" aria-label="Switch to dark mode" aria-pressed="false" title="Change appearance"><svg class="theme-moon" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 15.1A8.7 8.7 0 0 1 8.9 3.5a8.7 8.7 0 1 0 11.6 11.6Z"/></svg><svg class="theme-sun" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button></div>
 </div>
 <nav class="primarytabs" id="primaryTabs" aria-label="Browse properties">
-  <button class="primarytab" data-tab="new" aria-pressed="true">New <span id="countNew"></span></button>
-  <button class="primarytab" data-tab="all" aria-pressed="false">All Properties <span id="countAll"></span></button>
+  <button class="primarytab" data-tab="today" aria-pressed="true">Today <span id="countToday"></span></button>
+  <button class="primarytab" data-tab="new" aria-pressed="false">This Week <span id="countNew"></span></button>
+  <button class="primarytab" data-tab="all" aria-pressed="false">All <span id="countAll"></span></button>
   <button class="primarytab" data-tab="saved" aria-pressed="false">Saved <span id="countSaved"></span></button>
 </nav></header>
 <div class="layout">
@@ -278,7 +279,7 @@ let SEED=[{"id":"scotten","name":"Scotten Trail compound","location":"Hyampom, T
 const MAX=250000, STORAGE='land-list-2026-v1';
 const DEFAULT={notes:{},stars:[],statuses:{},extras:[],view:'grid'};
 function load(){try{const saved=JSON.parse(localStorage.getItem(STORAGE)||'{}');return {...DEFAULT,...saved, notes:saved.notes||{}, stars:saved.stars||[], statuses:saved.statuses||{}, extras:Array.isArray(saved.extras)?saved.extras:[]}}catch{return structuredClone(DEFAULT)}}
-let state=load(), activeCategory='all', activeTab='new';
+let state=load(), activeCategory='all', activeTab='today';
 if(state.view==='list')state.view='grid';
 const $=id=>document.getElementById(id);
 const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
@@ -289,6 +290,7 @@ const all=()=>[...SEED,...state.extras.filter(p=>p && p.id && !SEED.some(s=>s.id
 const west=p=>['CA','OR','WA','AZ','NM','NV','ID','CO','UT','MT','WY'].includes(p.state);
 // Older launch records are the initial catalog, not daily additions.
 const launchDate='2026-11-20';
+const isToday=p=>{const d=new Date();const localDate=[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");return p.added===localDate;};
 const isNew=p=>{const t=Date.parse(String(p.added||'')+'T12:00:00Z');return !!t&&p.added>launchDate&&t<=Date.now()+86400000&&Date.now()-t<7*86400000;};
 function persist(){try{localStorage.setItem(STORAGE,JSON.stringify(state))}catch{showToast('Storage unavailable. Export your list to keep your notes.')}}
 function categoryName(x){return ({getaway:'Shared getaway',homestead:'Homestead',retirement:'Group retirement',income:'Income property',towns:'Towns & ghost towns'})[x]||x}
@@ -304,13 +306,14 @@ function renderCats(){let region=$('stateFilter').value;let westAll=all().filter
 
 function draw(){
  const f=filters(),allItems=all();
- const items=sorted(allItems.filter(p=>eligible(p,f)).filter(p=>activeTab==='new'?isNew(p):activeTab==='saved'?isSaved(p.id):true),activeTab==='new'&&f.sort==='interesting'?'newest':f.sort);
+ const items=sorted(allItems.filter(p=>eligible(p,f)).filter(p=>activeTab==='today'?isToday(p):activeTab==='new'?isNew(p):activeTab==='saved'?isSaved(p.id):true),(activeTab==='new'||activeTab==='today')&&f.sort==='interesting'?'newest':f.sort);
+ $('countToday').textContent=allItems.filter(isToday).length;
  $('countNew').textContent=allItems.filter(isNew).length;
  $('countAll').textContent=allItems.length;
  $('countSaved').textContent=allItems.filter(p=>isSaved(p.id)).length;
  document.querySelectorAll('[data-tab]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.tab===activeTab)));
  renderCats();
- const noun=activeTab==='saved'?'saved':activeTab==='new'?'new':'';
+ const noun=activeTab==='saved'?'saved':activeTab==='today'?'added today':activeTab==='new'?'new this week':'';
  $('resultCount').textContent=items.length+' '+(noun?noun+' ':'')+(items.length===1?'property':'properties');
  const isMap=state.view==='map';
  $('viewButton').textContent=isMap?'▦ Cards':'⌖ Map';
@@ -319,8 +322,8 @@ function draw(){
  $('mapPanel').hidden=!isMap;
  $('cards').hidden=isMap;
  $('cards').classList.remove('listmode');
- let emptyTitle=activeTab==='saved'?'No saved properties yet.':activeTab==='new'?'No new properties this week.':'No properties match.';
- let emptyMessage=activeTab==='saved'?'Tap the heart on a property to save it here.':activeTab==='new'?'See all properties while we look for new discoveries.':'Try clearing your filters.';
+ let emptyTitle=activeTab==='saved'?'No saved properties yet.':activeTab==='today'?'No properties added today.':activeTab==='new'?'No new properties this week.':'No properties match.';
+ let emptyMessage=activeTab==='saved'?'Tap the heart on a property to save it here.':(activeTab==='today'||activeTab==='new')?'See all properties while we look for new discoveries.':'Try clearing your filters.';
  $('cards').innerHTML=items.length?items.map(renderCard).join(''):'<div class="empty"><h3>'+emptyTitle+'</h3><p>'+emptyMessage+'</p><button class="outlinebtn" id="showAll">See all properties</button> <button class="linkbutton" id="emptyReset">Clear filters</button></div>';
  if(isMap)renderPropertyMap(items);else mapRenderToken++;
 
@@ -493,7 +496,7 @@ $('cards').addEventListener('keydown',e=>{
 $('primaryTabs').addEventListener('click',e=>{
  const tab=e.target.closest('[data-tab]');if(!tab)return;
  activeTab=tab.dataset.tab;
- if(activeTab==='new')$('sortSelect').value='newest';
+ if(activeTab==='new'||activeTab==='today')$('sortSelect').value='newest';
  draw();
 });
 $('mapPanel').addEventListener('click',e=>{
