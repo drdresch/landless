@@ -7,7 +7,7 @@
 <meta name="application-name" content="Landless">
 <meta name="apple-mobile-web-app-title" content="Landless">
 <meta property="og:title" content="Landless">
-<meta name="description" content="A personal shortlist of unusual affordable land, waterfront homesteads and former campgrounds.">
+<meta name="description" content="Affordable land, waterfront properties, homesteads, former campgrounds, and other unusual places.">
 <title>Landless | Unusual properties</title>
 <style>
 :root{--bg:#f5f5ef;--paper:#fffefb;--ink:#172c27;--ink2:#405750;--muted:#75817b;--line:#dbe2dc;--accent:#2b6f5b;--accent2:#d5e7dc;--water:#dbece9;--gold:#a5723f;--sand:#f3eadc;--red:#9c5747;--shadow:0 11px 29px rgba(21,54,43,.057);--radius:16px}
@@ -36,7 +36,7 @@
 <a class="skip" href="#results">Skip to properties</a>
 <header class="topbar"><div class="topinside">
  <div class="brand"><span class="mark" aria-hidden="true"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 17 8 8l4 6 4-10 6 13"/><path d="M2 21c4-3 7-3 11 0 4-3 7-3 9 0"/></svg></span><div><div class="brandname">Landless</div><div class="brandsub">UNUSUAL PROPERTIES · UNDER $250K</div></div></div>
- <div class="topactions"><span class="topmini">Personal research shortlist</span><button class="smallbtn hidephone" id="exportBtn">Export list</button><button class="mainbtn" id="addBtn">+ Add property</button></div>
+ <div class="topactions"><span class="topmini">Property research</span><button class="smallbtn hidephone" id="exportBtn">Export list</button><button class="mainbtn" id="addBtn">+ Add property</button></div>
 </div></header>
 <div class="layout">
  <aside class="sidebar" id="sidebar">
@@ -52,7 +52,7 @@
   </div><div class="sidetip helptext"><strong>Listing information is not a permit check.</strong><br>Water rights, septic, power, rebuilding rights and availability need confirmation.</div>
  </aside>
  <main id="results">
-  <section class="intro"><div><div class="eyebrow">Research shortlist · updated regularly</div><h1>Property shortlist.</h1><p>Waterfront land, neglected cabins, old camps, and infrastructure-heavy rural properties. Find the strange bargains without losing track of the important details.</p></div><div class="introdate" id="introDate">Research based on public listings · Not a live MLS feed.</div></section>
+  <section class="intro"><div><div class="eyebrow">Updated regularly</div><h1>Properties</h1><p>Waterfront land, neglected cabins, old camps, and infrastructure-heavy rural properties. Find the strange bargains without losing track of the important details.</p></div><div class="introdate" id="introDate">Research based on public listings · Not a live MLS feed.</div></section>
   <div class="stats" id="stats" aria-live="polite"></div>
   <nav class="categories" aria-label="Property purpose" id="categories"></nav>
   <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search places, water, cabins, tanks…" aria-label="Search properties"></label><button class="smallbtn mobilefilter" id="mobileExport">Export</button><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><label class="newfilter"><input type="checkbox" id="newOnly"> New this week</label><button class="viewbtn" id="viewButton" aria-pressed="false" title="Toggle compact list">☷ List</button></div>
