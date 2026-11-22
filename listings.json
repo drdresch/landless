@@ -1565,5 +1565,186 @@
     "updated": "2026-11-22",
     "added": "2026-11-22",
     "source": "LandSearch"
+  },
+  {
+    "id": "woodland-school-kamiah-id",
+    "name": "Historic schoolhouse with a gym",
+    "location": "2070 Woodland Rd, Kamiah, Idaho County",
+    "state": "ID",
+    "price": 170000,
+    "acres": 1,
+    "water": "Well advertised; no waterfront confirmed.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Former schoolhouse with gym, classrooms, attached living quarters and outbuildings.",
+    "utilities": "New well advertised; confirm wastewater, power and condition.",
+    "why": "A 1920 schoolhouse with its own gym, original classrooms and living space.",
+    "risks": "Confirm permitted uses, occupancy, building condition and upkeep costs.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/ID/Kamiah/2070-Woodland-Rd-83536/home/146873089",
+    "score": 9.6,
+    "image": "https://ssl.cdn-redfin.com/photo/228/bigphoto/277/98981277_2.jpg",
+    "source": "Redfin / Intermountain MLS",
+    "updated": "2026-11-22",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "dairy-former-market-or",
+    "name": "Former gas station and market",
+    "location": "22300 Highway 140 E, Dairy, Klamath County",
+    "state": "OR",
+    "price": 150000,
+    "acres": 0.48,
+    "water": "No waterfront advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Former mini-market and gas station with attached two-bedroom living quarters.",
+    "utilities": "Septic listed; confirm utility condition and service.",
+    "why": "Roadside commercial property with a former store and attached living space.",
+    "risks": "Prices conflict: some sources show $150,000 and another shows $175,000. Verify price and availability, fuel tank history, environmental contamination, permits and residential use.",
+    "categories": [
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "septic",
+      "oddity"
+    ],
+    "url": "https://lifeinbend.com/properties/listing/OregonDatashare/220224650/Dairy/22300-Highway-140-E",
+    "score": 9.2,
+    "image": "https://cdn02.deltamediagroup.com/listing_photos/active/18796/187950238/1.jpg?hash=d4c3054b42e380ebc44cc856ad5c3884",
+    "source": "Life in Bend / Oregon Data Share",
+    "updated": "2026-11-22",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "shaniko-f-st-cabins-or",
+    "name": "Shaniko bunkhouses · availability uncertain",
+    "location": "48740 F St, Shaniko, Wasco County",
+    "state": "OR",
+    "price": 124999,
+    "acres": 0.57,
+    "water": "City water across road per owner; not connected.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Three unfinished, dry off-grid bunkhouse cabins on five lots in a historic ghost town.",
+    "utilities": "Water and power hookups described as available nearby; connections and wastewater unverified.",
+    "why": "Three little bunkhouses on five lots in Shaniko's historic district.",
+    "risks": "Availability conflicts: Zillow advertises for sale; Trulia records an October 24 removal. Confirm status, legal occupancy, utilities, permits and the five lots. The town itself is not for sale.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "towns"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "multi-parcel"
+    ],
+    "url": "https://www.zillow.com/homedetails/48740-F-St-Shaniko-OR-97057/461226486_zpid/",
+    "score": 9.5,
+    "image": "https://photos.zillowstatic.com/fp/39b02ce72936f7ba98fecb1d5aba006f-cc_ft_960.jpg",
+    "source": "Zillow / owner listing",
+    "updated": "2026-11-22",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "shaniko-b-st-block-or",
+    "name": "Shaniko city block and unfinished home",
+    "location": "48712 B St, Shaniko, Wasco County",
+    "state": "OR",
+    "price": 150000,
+    "acres": 1.38,
+    "water": "No waterfront confirmed.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Tiny home and partially finished larger home on an advertised city block.",
+    "utilities": "Designed for off-grid use; water, septic and electricity require confirmation.",
+    "why": "A whole city block in historic Shaniko with two structures.",
+    "risks": "Confirm current asking price, build permits, occupancy, septic and exact lot boundaries. This is a city block, not ownership of the town.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "towns"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/OR/Shaniko/48712-B-St-97057/home/55363339",
+    "score": 9.1,
+    "image": "https://ssl.cdn-redfin.com/photo/199/bigphoto/665/220219665_0.jpg",
+    "source": "Redfin / Oregon Data Share",
+    "updated": "2026-11-22",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "freeman-school-kendrick-id",
+    "name": "Old schoolhouse with well and septic",
+    "location": "49 Freeman Creek Rd, Kendrick, Clearwater County",
+    "state": "ID",
+    "price": 199000,
+    "acres": 2,
+    "water": "Well advertised; no creek frontage confirmed.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Former schoolhouse once used as a residence; storage building.",
+    "utilities": "Well, septic and electricity listed; condition needs verification.",
+    "why": "A historic schoolhouse on two acres with existing utilities.",
+    "risks": "Schoolhouse is in poor condition and needs substantial work. Check structural condition, occupancy, utilities and permits.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "septic",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/49-freeman-creek-rd-kendrick-id-83537/5639540",
+    "score": 8.9,
+    "image": "https://cdn.landsearch.com/listings/4XqZM/large/kendrick-id-183176585.jpg",
+    "source": "LandSearch / Intermountain MLS",
+    "updated": "2026-11-22",
+    "added": "2026-11-22"
+  },
+  {
+    "id": "city-center-motel-burns-or",
+    "name": "Former 23-room motel · pending",
+    "location": "73 W Monroe St, Burns, Harney County",
+    "state": "OR",
+    "price": 160000,
+    "acres": 0.42,
+    "water": "Municipal water listed; no waterfront.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Former 23-room motel with office and attached two-bedroom living quarters.",
+    "utilities": "Municipal water and sewer listed; verify service condition.",
+    "why": "A former roadside motel with 23 rooms and living quarters in Burns.",
+    "risks": "PENDING or contingent, not an active available listing. Significant repair or demolition may be needed; listing notes some full-time renters. Confirm status, tenancy, zoning, permits and environmental issues.",
+    "categories": [
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+    "score": 8.5,
+    "image": "https://photos.zillowstatic.com/fp/077d74e7b1950e443a46328a42b67ec9-cc_ft_960.jpg",
+    "source": "United Country / Jett Blackburn",
+    "updated": "2026-11-22",
+    "added": "2026-11-22"
   }
 ]
