@@ -72,7 +72,14 @@ export default async (request) => {
  if(!/^[\p{L}\p{N}\s.,'&+\-/()!?áéíóúñü]+$/u.test(q))return json({error:"Use plain search words"},400);
  const where=regions[selected] ? " "+regions[selected] : "";
  const base=q+where+" property for sale -rental -airbnb";
- const queries=[base+" site:landsearch.com",base+" site:landwatch.com",base+" site:realtor.com",base+" site:idealista.com OR site:clasificadosonline.com",base];
+ let queries=[base+" site:landsearch.com",base+" site:landwatch.com",base+" site:realtor.com",base+" site:idealista.com OR site:clasificadosonline.com",base];
+ if(selected==="west")queries=[
+   q+" property for sale (Oregon OR Washington) site:landsearch.com",
+   q+" property for sale (California OR Arizona OR New Mexico) site:landsearch.com",
+   q+" property for sale (Nevada OR Colorado) site:landwatch.com",
+   q+" property for sale (Oregon OR Washington OR California) site:realtor.com",
+   q+" hot spring land property for sale western United States"
+ ];
  if(selected==="PR")queries[3]=q+" Puerto Rico casa terreno venta site:clasificadosonline.com";
  if(selected==="MX")queries[3]=q+" mexico propiedad venta site:inmuebles24.com";
  if(selected==="ES")queries[3]=q+" españa finca casa venta site:idealista.com";
