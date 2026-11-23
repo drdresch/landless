@@ -262,7 +262,7 @@
   </div>
  </aside>
  <main id="results">
-  <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search places, water, cabins, tanks…" aria-label="Search properties"></label><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><button class="viewbtn" id="viewButton" aria-pressed="false" title="Show map">⌖ Map</button></div>
+  <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search all properties…" aria-label="Search all properties"></label><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><button class="viewbtn" id="viewButton" aria-pressed="false" title="Show map">⌖ Map</button></div>
   <section class="map-panel" id="mapPanel" aria-label="Map of approximate property areas" hidden>
     <div id="propertyMap" class="property-map"></div>
     <div class="mapstatus" id="mapStatus" role="status">Pins show approximate town locations, not property boundaries.</div>
@@ -308,7 +308,10 @@ function sorted(a,kind){return a.sort((x,y)=>{switch(kind){case 'newest':return 
 function renderCats(){let region=$('stateFilter').value;let westAll=all().filter(p=>activeTab==='hidden'?isHidden(p.id):!isHidden(p.id)).filter(p=>region==='west'?west(p):region==='other'?(!west(p)&&p.state!=='MX'&&p.state!=='ES'&&p.state!=='PR'):region==='all'?true:p.state===region);const categories=[['all','All properties'],['getaway','Shared getaway'],['homestead','Homestead'],['retirement','Retirement'],['income','Income'],['towns','Towns']];$('categories').innerHTML=categories.map(([key,label])=>`<button class="cat" data-category="${key}" data-active="${key===activeCategory}" aria-pressed="${key===activeCategory}">${label} <small>${key==='all'?westAll.length:westAll.filter(p=>p.categories.includes(key)).length}</small></button>`).join('')}
 
 function draw(){
- const f=filters(),everyItem=all(),allItems=everyItem.filter(p=>activeTab==='hidden'?isHidden(p.id):!isHidden(p.id));
+ const f=filters();
+ // A text search always searches the full catalog, not only Today, This Week or Saved.
+ if(f.query)activeTab='all';
+ const everyItem=all(),allItems=everyItem.filter(p=>activeTab==='hidden'?isHidden(p.id):!isHidden(p.id));
  const items=sorted(allItems.filter(p=>eligible(p,f)).filter(p=>activeTab==='today'?isToday(p):activeTab==='new'?isNew(p):activeTab==='saved'?isSaved(p.id):true),(activeTab==='new'||activeTab==='today')&&f.sort==='interesting'?'newest':f.sort);
  $('countHidden').textContent='('+everyItem.filter(p=>isHidden(p.id)).length+')';
  $('countToday').textContent=everyItem.filter(p=>!isHidden(p.id)&&isToday(p)).length;
