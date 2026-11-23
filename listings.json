@@ -2285,5 +2285,34 @@
     "updated": "2026-11-23",
     "source": "Coldwell Banker / eXp Realty / MetroList 226128729",
     "added": "2026-11-23"
+  },
+  {
+    "id": "horse-creek-highway-96-klamath-102-acres-20250721",
+    "name": "Klamath River 102-acre island retreat",
+    "location": "102 Acres Highway 96, Horse Creek, Siskiyou County, California",
+    "state": "CA",
+    "price": 75000,
+    "acres": 102.4,
+    "water": "Klamath River crosses the property. Advertised extensive river frontage and a small island; access to much of the river frontage by boat.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Vacant undeveloped land, no existing home or permitted structures advertised.",
+    "utilities": "Well and septic installation needed; electrical connection and other utilities not established.",
+    "why": "Over 100 acres with actual Klamath River frontage and a small island for $75K, an unusual low-price recreational property.",
+    "risks": "Most acreage is steep, timbered mountainside, so usable level ground and river access may be limited. Highway 96 cuts through the land. Verify legal road and river access, exact parcel boundaries and whether the island is included, RRB20 zoning/building rights, wildfire exposure, steep-slope hazards, flood risk, septic feasibility, a potable water supply and river safety. Cold/seasonal water and swimming conditions unverified; no structures or utilities claimed.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "oddity"
+    ],
+    "url": "https://www.realtor.com/realestateandhomes-detail/102-Acres-Highway-96_Horse-Creek_CA_96050_M99608-81022",
+    "score": 9.6,
+    "image": "https://cdn.landsearch.com/listings/4KKvJ/large/horse-creek-ca-157798275.jpg",
+    "updated": "2026-11-23",
+    "source": "Realtor.com / The River Connection Realty / Siskiyou MLS 20250721",
+    "added": "2026-11-23"
   }
 ]
