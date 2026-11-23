@@ -1917,5 +1917,64 @@
     "updated": "2026-11-22",
     "source": "Clasificados Online / Universal Properties RE",
     "added": "2026-11-22"
+  },
+  {
+    "id": "ne-5th-washougal-wa-5149543",
+    "name": "Gated Washougal river-access parcel",
+    "location": "NE 5th St, Washougal, Clark County",
+    "state": "WA",
+    "price": 199900,
+    "acres": 5.01,
+    "water": "Riverfront classified in MLS; HOA common-area access to river advertised for swimming and kayaking. Verify actual parcel frontage and deeded access.",
+    "waterfront": false,
+    "waterType": "river",
+    "buildings": "Vacant wooded lot; no structures advertised.",
+    "utilities": "Utilities and septic not confirmed; HOA-maintained gate and roads advertised.",
+    "why": "Five acres with shared river recreation access within reach of Portland.",
+    "risks": "MLS labels riverfront but description emphasizes shared HOA common-area access; direct frontage unverified. R-5 zoning, $140/year HOA, road easements, septic, flooding and building approvals require checking.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/ne-5th-st-washougal-wa-98671/5149543",
+    "score": 7.8,
+    "image": "",
+    "updated": "2026-11-23",
+    "source": "LandSearch / RMLS / Keller Williams Realty",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "50-fiddleneck-craig-co-5533954",
+    "name": "Seasonal off-grid aspen cabin",
+    "location": "50 Fiddleneck Dr, Craig, Moffat County",
+    "state": "CO",
+    "price": 149000,
+    "acres": 4.98,
+    "water": "No on-site water; water tank on trailer for hauling from a developed National Forest spring; rights and potability unverified.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "Furnished 336-sq-ft cabin built 2017, loft, covered porch and mudroom.",
+    "utilities": "Propane stove and refrigerator, holding tank; no installed potable-water system verified.",
+    "why": "An actual small cabin in aspen woods at $149K, with a simple seasonal retreat setup.",
+    "risks": "Four-wheel drive essential, road access seasonal around six months, no on-site water, legal occupancy and holding tank approvals unverified; very cold winters.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "tank",
+      "seasonal"
+    ],
+    "url": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954",
+    "score": 7.2,
+    "image": "",
+    "updated": "2026-11-23",
+    "source": "LandSearch / REcolorado",
+    "added": "2026-11-23"
   }
 ]
