@@ -305,7 +305,7 @@
     <p class="helptext">These are search leads, not vetted listings. Prices, availability, ownership and photos need verification before adding them to Landless.</p>
     <div class="fresh-status" id="freshStatus" role="status" aria-live="polite"></div>
     <div class="fresh-results" id="freshResults" aria-live="polite"></div>
-    <div class="fresh-actions"><a id="freshWebLink" href="https://www.google.com/search?q=hot+springs+property+for+sale" target="_blank" rel="noopener noreferrer">See full web search ↗</a><span class="helptext">No paid search subscription required.</span></div>
+    <div class="fresh-actions"><a id="freshWebLink" href="https://www.google.com/search?q=geothermal+well+property+for+sale+-Arkansas" target="_blank" rel="noopener noreferrer">See full web search ↗</a><a href="https://hotspringsforsale.com/" target="_blank" rel="noopener noreferrer">Dedicated hot springs listings ↗</a><span class="helptext">No paid search subscription required.</span></div>
   </section>
   <section class="map-panel" id="mapPanel" aria-label="Map of approximate property areas" hidden>
     <div id="propertyMap" class="property-map"></div>
@@ -561,7 +561,11 @@ function freshWebURL(){
   const term=$('freshTerm').value.trim()||'unusual land for sale';
   const region=$('freshRegion').value;
   const place=({all:'',west:'western USA',PR:'Puerto Rico',MX:'Mexico',ES:'Spain',OR:'Oregon',WA:'Washington',CA:'California'})[region]||'';
-  return 'https://www.google.com/search?q='+encodeURIComponent(term+' '+place+' property for sale under $250000');
+  const thermal=/\\b(?:hot\\s*springs?|geothermal|thermal\\s+water|agua\\s+termal)\\b/i.test(term);
+  const search=thermal
+    ?'"geothermal well" OR "private hot spring" OR "natural hot spring" property for sale '+place+' -Arkansas -Idaho -rental'
+    :term+' '+place+' property for sale under $250000';
+  return 'https://www.google.com/search?q='+encodeURIComponent(search);
 }
 function freshOpen(){
   $('freshPanel').hidden=false;
@@ -589,11 +593,13 @@ async function freshSearch(){
     const res=await fetch('/.netlify/functions/fresh-search?'+query,{signal:controller.signal,cache:'no-store'});
     if(!res.ok)throw Error('Search service is unavailable ('+res.status+')');
     const data=await res.json();
-    if(data.status==='unavailable')throw Error('The free web search provider is unavailable right now.');
+    if(data.status==='unavailable')throw Error('The free property search feed is unavailable right now.');
     const list=Array.isArray(data.items)?data.items:[];
     $('freshStatus').textContent=list.length
-     ?list.length+' search leads found. '+data.searched+' of '+data.totalSources+' web queries returned results. Open the source to check details.'
-     :'No matching leads from the free search feed. Try a different phrase or the full web search.';
+     ?list.length+' '+(data.hotSpringsSearch?'potential geothermal property leads':'property search leads')+' found. '+data.searched+' of '+data.totalSources+' web queries returned results. Open the source to check price and whether the hot water is on the actual property.'
+     :data.hotSpringsSearch
+      ?'No properties advertising geothermal water matched this search. We excluded '+(data.excludedUnrelated||0)+' unrelated leads, including town-name matches. Try a different area or the specialty site below.'
+      :'No matching leads from the free search feed. Try a different phrase or the full web search.';
     $('freshResults').innerHTML=list.map(item=>{
       const u=safeURL(item.url),image=safeURL(item.image);
       if(u==='#')return '';
