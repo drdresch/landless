@@ -1784,7 +1784,7 @@
     "buildings": "Existing concrete 1-bedroom, 1-bath cottage with kitchen; cosmetic fixer.",
     "utilities": "Solar panels and batteries are LEASED, not owned. Municipal water, septic and grid connection unverified.",
     "why": "Almost an acre, an existing cottage and a reported spring, close to the warm southern coast.",
-    "risks": "CASH ONLY; as-is repairs. Solar/battery lease transfer needs approval. Verify water rights and potable quality, dwelling permits and title, zoning, flood and hurricane insurance. Beach is nearby, not on parcel.",
+    "risks": "CASH ONLY; as-is repairs. Solar/battery lease transfer needs approval. Verify water rights and potable quality, dwelling permits and title, zoning, flood and hurricane insurance. Beach is nearby, not on parcel. Conflicting advertised price on current broker pages: headline $149,000, longer description and broker index $139,000; confirm true asking price before relying on the $139,000 shown.",
     "categories": [
       "getaway",
       "homestead",
@@ -1797,7 +1797,7 @@
     "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4911891&Sec=1",
     "score": 9,
     "image": "https://imgcache.clasificadosonline.com/PP/FS/2026/11/19/1119202681037PM0zqdyvab.jpg",
-    "updated": "2026-11-22",
+    "updated": "2026-11-23",
     "source": "Clasificados Online / Gabriel González Real Estate",
     "added": "2026-11-22"
   },
@@ -1975,6 +1975,99 @@
     "image": "https://cdn.landsearch.com/listings/4Wtb4/large/craig-co-178936908.jpg",
     "updated": "2026-11-23",
     "source": "LandSearch / REcolorado",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "old-montgomery-creek-rd-ca-5654666",
+    "name": "Montgomery Creek swimming hole and trailers",
+    "location": "Old Montgomery Creek Road, Montgomery Creek, Shasta County",
+    "state": "CA",
+    "price": 165000,
+    "acres": 14.4,
+    "water": "Listing advertises about 420 ft of Montgomery Creek running through the property with a swimming hole; swimming suitability and seasonal water temperatures unverified.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Three trailers (two reportedly titled), shipping container and former tennis court; no verified permitted permanent home.",
+    "utilities": "Two water tanks of about 50 and 275 gallons; legal water rights, reliable drinking water, electrical service and septic not established.",
+    "why": "Unusual 14.4-acre creek compound with a swimming hole and three trailers already there.",
+    "risks": "Three prior houses were reportedly destroyed in the 1992 Fountain Fire. Verify wildfire/flood insurance, rebuilding/occupancy rights, legal ownership of trailers, water rights, water safety, zoning (Timberland District) and road access. Trailers are not confirmed legal dwellings.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity",
+      "tank",
+      "burned"
+    ],
+    "url": "https://www.landsearch.com/properties/old-montgomery-creek-rd-montgomery-creek-ca-96065/5654666",
+    "score": 9.1,
+    "image": "https://cdn.landsearch.com/listings/4XyyT/large/montgomery-creek-ca-182910178.jpg",
+    "updated": "2026-11-23",
+    "source": "LandSearch / Shasta MLS / Mountain Valley Real Estate",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "34329-shaver-springs-auberry-ca-5584944",
+    "name": "Shaver Springs swimming-hole homesite",
+    "location": "34329 Shaver Springs Road, Auberry, Fresno County",
+    "state": "CA",
+    "price": 149000,
+    "acres": 5,
+    "water": "Creek and swimming hole advertised on the property; listing prose calls creek year-round, while structured details say seasonal.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "No confirmed dwelling; vacant former homesite with driveway and possible building locations.",
+    "utilities": "Listing advertises electricity to parcel, a well and existing septic. Verify functioning/permits and Creek Fire damage.",
+    "why": "Five acres, a swimming hole and existing well, septic and electrical access near Shaver Lake.",
+    "risks": "Area burned in the Creek Fire. Verify water flow seasonality, safe swimming, property boundary, well/septic condition, water rights, fire insurance, rebuilding permits and utilities. Listing calls stream both year-round and seasonal.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "septic",
+      "power-near",
+      "burned"
+    ],
+    "url": "https://www.landsearch.com/properties/34329-shaver-springs-rd-auberry-ca-93602/5584944",
+    "score": 9.2,
+    "image": "https://cdn.landsearch.com/listings/4WWjm/large/auberry-ca-180603687.jpg",
+    "updated": "2026-11-23",
+    "source": "LandSearch / Fresno MLS / Realty Concepts",
+    "added": "2026-11-23"
+  },
+  {
+    "id": "cameron-rd-tehachapi-ca-5521344",
+    "name": "Ten acres and a creek by the windmills",
+    "location": "Cameron Road, Tehachapi, Kern County",
+    "state": "CA",
+    "price": 25000,
+    "acres": 10,
+    "water": "Advertised creek crosses the acreage; water flow, legal access and swimming potential unverified.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "No confirmed buildings; camping and possible future homesite are advertised.",
+    "utilities": "No verified well, septic, grid power, or utilities; dirt-road access advertised.",
+    "why": "Unusually cheap ten-acre creek land in a quirky windmill landscape, potentially a simple camping getaway.",
+    "risks": "No confirmed residence/build rights, legal access, utilities, creek-flow verification or safe swimming. Nearby wind turbines may create noise and easements. Verify parcel boundaries, flood/fire risks and local camping rules.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/cameron-rd-tehachapi-ca-93561/5521344",
+    "score": 7.8,
+    "image": "https://cdn.landsearch.com/listings/4WmHm/large/tehachapi-ca-178522790.jpg",
+    "updated": "2026-11-23",
+    "source": "LandSearch / Golden Empire MLS / Watson Realty",
     "added": "2026-11-23"
   }
 ]
