@@ -234,6 +234,36 @@
 :root[data-theme="dark"] .cardfoot a{color:#afd2f5}
 :root[data-theme="dark"] input[type="checkbox"]{accent-color:#8bbbe9}
 :root[data-theme="dark"] .card:hover{border-color:#7c9cbd}
+
+/* Fresh one-off searches, separate from the curated daily catalog. */
+.fresh-open{background:var(--ink);color:#fff;border-color:var(--ink);white-space:nowrap}
+.fresh-open:hover{background:var(--accent);color:#fff}
+.fresh-panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:21px;margin:0 0 22px;box-shadow:var(--shadow)}
+.fresh-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
+.fresh-head h2{font-family:Georgia,serif;font-size:25px;font-weight:600;letter-spacing:-.035em;margin:0 0 5px}
+.fresh-head p{font-size:13px;color:var(--ink2);margin:0 0 16px}
+.fresh-form{display:flex;gap:10px;align-items:flex-end;flex-wrap:wrap}
+.fresh-term{flex:2 1 225px}.fresh-region{flex:1 1 140px}
+.fresh-form label{display:block;font-size:12px;font-weight:750;margin-bottom:6px}
+.fresh-form input,.fresh-form select{width:100%;height:43px;border:1px solid var(--line);border-radius:10px;padding:0 12px;background:var(--paper);color:var(--ink)}
+.fresh-form .mainbtn{height:43px}
+.fresh-examples{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0}
+.fresh-example{border:1px solid var(--line);border-radius:30px;padding:6px 10px;background:var(--bg);color:var(--ink2);font-size:12px;font-weight:650}
+.fresh-status{font-size:13px;color:var(--ink2);margin-top:10px}
+.fresh-results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:14px}
+.fresh-result{display:flex;flex-direction:column;min-width:0;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.fresh-result img{height:145px;width:100%;object-fit:cover;border-bottom:1px solid var(--line)}
+.fresh-result-copy{padding:13px}
+.fresh-result-copy b{font-size:14px;line-height:1.3;display:block;margin-bottom:5px}
+.fresh-result-copy a{text-decoration:none;color:var(--ink)}
+.fresh-result-copy a:hover{text-decoration:underline}
+.fresh-result-copy small{font-size:11px;color:var(--muted)}
+.fresh-result-copy p{font-size:12px;color:var(--ink2);margin:8px 0 0;line-height:1.4}
+.fresh-actions{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:13px;font-size:12px}
+.fresh-actions a{font-weight:700}
+:root[data-theme="dark"] .fresh-result{background:#253340}
+@media(max-width:700px){.fresh-panel{padding:16px}.fresh-results{grid-template-columns:1fr}.fresh-form .mainbtn{width:100%}.fresh-head h2{font-size:24px}}
+
 </style>
 </head>
 <body>
@@ -262,7 +292,21 @@
   </div>
  </aside>
  <main id="results">
-  <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search places, water, cabins, tanks…" aria-label="Search properties"></label><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><button class="viewbtn" id="viewButton" aria-pressed="false" title="Show map">⌖ Map</button></div>
+  <div class="toolbar"><label class="searchwrap"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="m16 16 5 5"/></svg><input type="search" id="searchBox" placeholder="Search places, water, cabins, tanks…" aria-label="Search properties"></label><div class="sortwrap"><span>Sort</span><select id="sortSelect" aria-label="Sort results"><option value="interesting">Most interesting</option><option value="newest">Newest added</option><option value="priceUp">Price: low to high</option><option value="priceDown">Price: high to low</option><option value="acresDown">Most acreage</option><option value="perAcre">Cheapest per acre</option><option value="waterFirst">Waterfront first</option></select></div><button type="button" class="smallbtn fresh-open" id="freshOpen" aria-expanded="false" aria-controls="freshPanel">✳ Fresh search</button><button class="viewbtn" id="viewButton" aria-pressed="false" title="Show map">⌖ Map</button></div>
+
+  <section class="fresh-panel" id="freshPanel" aria-labelledby="freshTitle" hidden>
+    <div class="fresh-head"><div><h2 id="freshTitle">Find something different</h2><p>Search property websites for new leads. This does not change your daily finds.</p></div><button type="button" class="closebtn" id="freshClose" aria-label="Close fresh search">×</button></div>
+    <form id="freshForm" class="fresh-form">
+      <div class="fresh-term"><label for="freshTerm">What are you looking for?</label><input id="freshTerm" type="search" placeholder="Hot springs for sale" maxlength="90" required autocomplete="off"></div>
+      <div class="fresh-region"><label for="freshRegion">Where?</label><select id="freshRegion"><option value="all">Everywhere</option><option value="west">Western U.S.</option><option value="PR">Puerto Rico</option><option value="MX">Mexico</option><option value="ES">Spain</option><option value="OR">Oregon</option><option value="WA">Washington</option><option value="CA">California</option></select></div>
+      <button id="freshGo" class="mainbtn" type="submit">Search now</button>
+    </form>
+    <div class="fresh-examples" aria-label="Example searches"><button type="button" class="fresh-example" data-fresh-example="hot springs for sale">Hot springs</button><button type="button" class="fresh-example" data-fresh-example="old fishing resort">Fishing resorts</button><button type="button" class="fresh-example" data-fresh-example="abandoned motel">Old motels</button><button type="button" class="fresh-example" data-fresh-example="riverfront cabin">River cabins</button></div>
+    <p class="helptext">These are search leads, not vetted listings. Prices, availability, ownership and photos need verification before adding them to Landless.</p>
+    <div class="fresh-status" id="freshStatus" role="status" aria-live="polite"></div>
+    <div class="fresh-results" id="freshResults" aria-live="polite"></div>
+    <div class="fresh-actions"><a id="freshWebLink" href="https://www.google.com/search?q=hot+springs+property+for+sale" target="_blank" rel="noopener noreferrer">See full web search ↗</a><span class="helptext">No paid search subscription required.</span></div>
+  </section>
   <section class="map-panel" id="mapPanel" aria-label="Map of approximate property areas" hidden>
     <div id="propertyMap" class="property-map"></div>
     <div class="mapstatus" id="mapStatus" role="status">Pins show approximate town locations, not property boundaries.</div>
@@ -510,6 +554,70 @@ $('mapPanel').addEventListener('click',e=>{
 $('categories').addEventListener('click',e=>{let c=e.target.closest('[data-category]');if(c){activeCategory=c.dataset.category;draw()}});
 ['stateFilter','priceFilter','acresFilter','waterfrontFilter','buildingsFilter','utilitiesFilter','savedFilter','featureFilter','sortSelect','searchBox'].forEach(k=>$(k).addEventListener(k==='searchBox'||k==='priceFilter'?'input':'change',draw));
 $('resetFilters').addEventListener('click',resetFilters);$('filterToggle').addEventListener('click',()=>{const v=$('sidebar').classList.toggle('open');$('filterToggle').setAttribute('aria-expanded',v);$('filterToggle').textContent=v?'Filters ▴':'Filters ▾'});$('viewButton').addEventListener('click',()=>{state.view=state.view==='map'?'grid':'map';persist();draw()});$('footerExport').addEventListener('click',exportData);$('importBtn').addEventListener('click',()=>$('importFile').click());$('importFile').addEventListener('change',e=>{if(e.target.files[0])importData(e.target.files[0]);e.target.value=''});document.addEventListener('click',e=>{if(e.target.id==='emptyReset')resetFilters();if(e.target.id==='showAll'){activeTab='all';resetFilters();}if(e.target.dataset.close)closeDialog(e.target.dataset.close);});draw();
+
+/* One-off web research. No changes to curated JSON or the 8 AM job. */
+let freshController=null;
+function freshWebURL(){
+  const term=$('freshTerm').value.trim()||'unusual land for sale';
+  const region=$('freshRegion').value;
+  const place=({all:'',west:'western USA',PR:'Puerto Rico',MX:'Mexico',ES:'Spain',OR:'Oregon',WA:'Washington',CA:'California'})[region]||'';
+  return 'https://www.google.com/search?q='+encodeURIComponent(term+' '+place+' property for sale under $250000');
+}
+function freshOpen(){
+  $('freshPanel').hidden=false;
+  $('freshOpen').setAttribute('aria-expanded','true');
+  $('freshPanel').scrollIntoView({behavior:'smooth',block:'nearest'});
+  $('freshTerm').focus();
+}
+function freshClose(){
+  if(freshController)freshController.abort();
+  $('freshPanel').hidden=true;
+  $('freshOpen').setAttribute('aria-expanded','false');
+}
+async function freshSearch(){
+  const term=$('freshTerm').value.trim();
+  if(term.length<3){$('freshStatus').textContent='Enter at least 3 characters.';return;}
+  $('freshWebLink').href=freshWebURL();
+  $('freshResults').replaceChildren();
+  $('freshStatus').textContent='Searching property sites for “'+term+'”…';
+  $('freshGo').disabled=true;
+  if(freshController)freshController.abort();
+  const controller=new AbortController();freshController=controller;
+  const timeout=setTimeout(()=>controller.abort(),25000);
+  try{
+    const query=new URLSearchParams({q:term,region:$('freshRegion').value});
+    const res=await fetch('/.netlify/functions/fresh-search?'+query,{signal:controller.signal,cache:'no-store'});
+    if(!res.ok)throw Error('Search service is unavailable ('+res.status+')');
+    const data=await res.json();
+    if(data.status==='unavailable')throw Error('The free web search provider is unavailable right now.');
+    const list=Array.isArray(data.items)?data.items:[];
+    $('freshStatus').textContent=list.length
+     ?list.length+' search leads found. '+data.searched+' of '+data.totalSources+' web queries returned results. Open the source to check details.'
+     :'No matching leads from the free search feed. Try a different phrase or the full web search.';
+    $('freshResults').innerHTML=list.map(item=>{
+      const u=safeURL(item.url),image=safeURL(item.image);
+      if(u==='#')return '';
+      const picture=image!=='#'?'<img src="'+html(image)+'" loading="lazy" alt="Listing preview" referrerpolicy="no-referrer" onerror="this.remove()">':'';
+      return '<article class="fresh-result">'+picture+'<div class="fresh-result-copy"><b><a href="'+html(u)+'" target="_blank" rel="noopener noreferrer">'+html(item.title||item.site||'Property lead')+'</a></b><small>'+html(item.site||'Property website')+'</small><p>'+html(item.summary||'Check the original property listing for details and pictures.')+'</p></div></article>';
+    }).join('');
+  }catch(error){
+    if(controller.signal.aborted && $('freshPanel').hidden)return;
+    $('freshStatus').textContent=error.name==='AbortError'?'Search timed out. Use the full web search below.':error.message+' Use the full web search below.';
+  }finally{
+    clearTimeout(timeout);
+    if(freshController===controller){freshController=null;$('freshGo').disabled=false;}
+  }
+}
+$('freshOpen').addEventListener('click',()=>{$('freshPanel').hidden?freshOpen():freshClose()});
+$('freshClose').addEventListener('click',freshClose);
+$('freshForm').addEventListener('submit',e=>{e.preventDefault();freshSearch()});
+document.querySelectorAll('[data-fresh-example]').forEach(b=>b.addEventListener('click',()=>{
+ $('freshTerm').value=b.dataset.freshExample;
+ freshSearch();
+}));
+$('freshTerm').addEventListener('input',()=>{$('freshWebLink').href=freshWebURL()});
+$('freshRegion').addEventListener('change',()=>{$('freshWebLink').href=freshWebURL()});
+
 // GitHub stores the shared listing catalog. Netlify serves this file after each push.
 // Favorites and personal notes continue to be stored locally on each device.
 async function refreshSharedListings(){
