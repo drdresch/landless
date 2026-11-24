@@ -2398,5 +2398,170 @@
     "score": 8,
     "image": "https://cdn.landsearch.com/listings/4V8fT/large/logsden-or-173687037.jpg",
     "source": "LandSearch / Harcourts Coast Realty / LCMLS 26-1861"
+  },
+  {
+    "id": "mad-river-mad9-5683385",
+    "name": "Mad River beach acreage below Ruth Lake",
+    "location": "6250 Mad9 Rd, Mad River, CA",
+    "state": "CA",
+    "price": 100000,
+    "acres": 45.1,
+    "water": "Mad River runs through parcel; approximately five acres of beach advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "40-foot storage container advertised; no residence confirmed.",
+    "utilities": "Spring, tanks, tractor and tools advertised.",
+    "why": "Large sunny inland river retreat.",
+    "risks": "Verify shared river crossing, spring yield and rights, dam releases, flood and wildfire risks; swimming safety and local community suitability unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "spring",
+      "tank"
+    ],
+    "url": "https://www.landsearch.com/properties/6250-mad9-rd-mad-river-ca-95552/5683385",
+    "score": 9,
+    "image": "https://cdn.landsearch.com/listings/4XQ3c/large/mad-river-ca-183873572.jpg",
+    "updated": "2026-11-24",
+    "source": "LandSearch",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "orondo-columbia-4981132",
+    "name": "Columbia River boat-access acreage",
+    "location": "Parcel 27231010003, Orondo, WA",
+    "state": "WA",
+    "price": 99900,
+    "acres": 20,
+    "water": "400+ feet of Columbia River frontage advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "utilities": "Off-grid; well needed.",
+    "why": "Remote river parcel with owner financing advertised.",
+    "risks": "Boat access only; verify landing rights, currents, water levels and permits. Listing photo bears 2009 MLS date; current condition unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/orondo-wa-98843/4981132",
+    "score": 7,
+    "image": "https://cdn.landsearch.com/listings/4QtdW/large/orondo-wa-158661766.jpg",
+    "updated": "2026-11-24",
+    "source": "LandSearch",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "klickitat-canyon-5090270",
+    "name": "Klickitat River canyon retreat",
+    "location": "Hwy 142, Klickitat, WA",
+    "state": "WA",
+    "price": 89000,
+    "acres": 9.4,
+    "water": "Klickitat River runs through property.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "utilities": "No installed utilities confirmed.",
+    "why": "Former family recreation retreat; reduced price.",
+    "risks": "No legal access currently established; verify easements, flood exposure and allowable recreation.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/klickitat-wa-98628/5090270",
+    "score": 7,
+    "image": "https://cdn.landsearch.com/listings/4RsBD/large/klickitat-wa-162036118.jpg",
+    "updated": "2026-11-24",
+    "source": "LandSearch",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "bend-island-loop-5427374",
+    "name": "Deschutes canal recreation lot",
+    "location": "17040 Island Loop Way, Bend, OR",
+    "state": "OR",
+    "price": 89500,
+    "acres": 0.44,
+    "water": "Direct canal frontage; connection to Deschutes advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "utilities": "Utilities unconfirmed; HOA boat launch.",
+    "why": "Small wooded RV or tent getaway advertised.",
+    "risks": "Verify FP zoning, camping restrictions, HOA access, canal levels and swimming safety.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374",
+    "score": 7.5,
+    "image": "https://cdn.landsearch.com/listings/4VvVD/large/bend-or-181734256.jpg",
+    "updated": "2026-11-24",
+    "source": "LandSearch",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "sekiu-ozette-5045920",
+    "name": "Lake Ozette waterfront woodland",
+    "location": "1 Swamp Rd, Sekiu, WA",
+    "state": "WA",
+    "price": 145000,
+    "acres": 5,
+    "water": "Lake Ozette shoreline advertised.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "No buildings advertised.",
+    "utilities": "Utilities unconfirmed.",
+    "why": "Forested lakefront bordering protected government land.",
+    "risks": "Verify shoreline boundaries, wetlands, access, building permissions and water quality.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/1-swamp-rd-sekiu-wa-98381/5045920",
+    "score": 7.5,
+    "image": "https://cdn.landsearch.com/listings/4R4mG/large/sekiu-wa-170227088.jpg",
+    "updated": "2026-11-24",
+    "source": "LandSearch",
+    "added": "2026-11-24"
+  },
+  {
+    "id": "lincoln-city-siletz-4464090",
+    "name": "Siletz River frontage on two lots",
+    "location": "TL200 & 900 Siletz Hwy, Lincoln City, OR",
+    "state": "OR",
+    "price": 79000,
+    "acres": 2.43,
+    "water": "Approximately 2,200 feet of river frontage advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "utilities": "Utilities unconfirmed.",
+    "why": "Two inexpensive riverfront tax lots.",
+    "risks": "Agricultural Conservation zoning; not residentially buildable. Narrow roadside strip; verify camping, access, flood and tidal conditions.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "multi-parcel"
+    ],
+    "url": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090",
+    "score": 6.5,
+    "image": "https://cdn.landsearch.com/listings/4JNQd/large/lincoln-city-or-157430721.jpg",
+    "updated": "2026-11-24",
+    "source": "LandSearch",
+    "added": "2026-11-24"
   }
 ]
