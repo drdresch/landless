@@ -2563,5 +2563,34 @@
     "updated": "2026-11-24",
     "source": "LandSearch",
     "added": "2026-11-24"
+  },
+  {
+    "id": "chiloquin-school-gym-5081970",
+    "name": "Former Chiloquin school gymnasium",
+    "location": "225 E Schonchin St, Chiloquin, OR",
+    "state": "OR",
+    "price": 245000,
+    "acres": 2.88,
+    "water": "Public water; no waterfront advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Approximately 14,500 sq ft gym with stage, concessions, locker rooms and basement.",
+    "utilities": "Public water and sewer, propane heat.",
+    "why": "Unusual community venue or adaptive reuse opportunity.",
+    "risks": "Verify permitted uses, residential conversion, building condition and operating costs.",
+    "categories": [
+      "income",
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/225-e-schonchin-st-chiloquin-or-97624/5081970",
+    "score": 8,
+    "image": "https://cdn.landsearch.com/listings/4RnZJ/large/chiloquin-or-161715901.jpg",
+    "updated": "2026-11-24",
+    "added": "2026-11-24",
+    "source": "LandSearch / Crater Lake Realty / ODS 220216250"
   }
 ]
