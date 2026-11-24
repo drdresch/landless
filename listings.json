@@ -2314,5 +2314,89 @@
     "updated": "2026-11-23",
     "source": "Realtor.com / The River Connection Realty / Siskiyou MLS 20250721",
     "added": "2026-11-23"
+  },
+  {
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well"
+    ],
+    "updated": "2026-11-24",
+    "added": "2026-11-24",
+    "id": "yreka-klamath-5112587",
+    "name": "Klamath River acreage with wells",
+    "location": "7 Miles Out Klamath River Rd, Yreka, Siskiyou County",
+    "state": "CA",
+    "price": 99500,
+    "acres": 5.47,
+    "water": "Klamath River crosses property; gravel bar advertised.",
+    "utilities": "Existing wells advertised; septic needed; power unknown.",
+    "why": "Reduced-price riverfront parcel adjoining national forest on two sides.",
+    "risks": "Verify access, well yield, flood exposure, permits, local community suitability and swimming conditions.",
+    "url": "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587",
+    "score": 8.8,
+    "image": "https://cdn.landsearch.com/listings/4RFhz/large/yreka-ca-182140956.jpg",
+    "source": "LandSearch / The River Connection Realty / SAR 20260264"
+  },
+  {
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "updated": "2026-11-24",
+    "added": "2026-11-24",
+    "id": "veneta-long-tom-5560084",
+    "name": "Long Tom River woodland",
+    "location": "Highway 126, Veneta, Lane County",
+    "state": "OR",
+    "price": 100000,
+    "acres": 16.27,
+    "water": "Direct Long Tom River frontage advertised.",
+    "utilities": "No installed utilities confirmed.",
+    "why": "Wooded riverfront acreage near Eugene.",
+    "risks": "F2 zoning; verify access, road noise, flood risk, adjacent facilities, permitted camping and river water quality.",
+    "url": "https://www.landsearch.com/properties/veneta-or-97487/5560084",
+    "score": 7.5,
+    "image": "https://cdn.landsearch.com/listings/4WHwr/large/veneta-or-179807600.jpg",
+    "source": "LandSearch / United Real Estate Properties / RMLS 611918294"
+  },
+  {
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "oddity"
+    ],
+    "updated": "2026-11-24",
+    "added": "2026-11-24",
+    "id": "logsden-siletz-island-5386682",
+    "name": "Siletz River island retreat",
+    "location": "TL 203 Siletz River, Logsden, Lincoln County",
+    "state": "OR",
+    "price": 65000,
+    "acres": 2.34,
+    "water": "250+ feet of Siletz River frontage and island advertised.",
+    "utilities": "No utilities confirmed.",
+    "why": "Unusual low-cost island and riverbank recreational property.",
+    "risks": "No recorded road easement advertised; timberland access only by verbal permission or water. Verify legal access, boundaries, TC zoning, flood risk and swimming safety.",
+    "url": "https://www.landsearch.com/properties/tl-203-siletz-riv-logsden-or-97357/5386682",
+    "score": 8,
+    "image": "https://cdn.landsearch.com/listings/4V8fT/large/logsden-or-173687037.jpg",
+    "source": "LandSearch / Harcourts Coast Realty / LCMLS 26-1861"
   }
 ]
