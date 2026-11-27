@@ -479,7 +479,7 @@
     "buildings": "Former 35-pad mobile-home park, five structures destroyed by 2018 fire; internal roads remain.",
     "utilities": "Several septic tanks and three wells advertised; utility condition unknown.",
     "why": "Potentially valuable pre-existing infrastructure at a distressed former park.",
-    "risks": "Fire debris, cleanup, zoning conflicts and reapproval of residential spaces may be costly.",
+    "risks": "Fire-damaged property; confirm debris clearance, well water quality, septic integrity, electrical reconnection, wildfire insurance and residential/reopening approvals. Listing narrative says Community Commercial (CC); Zillow MLS facts say HC, so obtain parcel-specific county zoning confirmation. No habitable structures or waterfront confirmed.",
     "categories": [
       "retirement",
       "income"
@@ -494,8 +494,8 @@
     "url": "https://www.redfin.com/CA/Oroville/4320-Big-Bend-Rd-95965/home/112534400",
     "score": 8,
     "image": "https://ssl.cdn-redfin.com/photo/45/bigphoto_hybrid/468/PA26058468_0.webp",
-    "updated": "2026-11-20",
-    "source": "Public listing",
+    "updated": "2026-11-27",
+    "source": "CRMLS PA26058468 / Redfin and Zillow; listing rechecked 2026-11-27",
     "added": "2026-11-20"
   },
   {
@@ -2592,5 +2592,37 @@
     "updated": "2026-11-24",
     "added": "2026-11-24",
     "source": "LandSearch / Crater Lake Realty / ODS 220216250"
+  },
+  {
+    "id": "34-wayland-paradise-ca",
+    "name": "Former Pine View Heights mobile home park",
+    "location": "34 Wayland Road, Paradise, Butte County",
+    "state": "CA",
+    "price": 150000,
+    "acres": 2.38,
+    "water": "Public water access reportedly maintained and paid; no natural waterfront advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Former mobile home park, now vacant fire-damaged land; gravel internal roads and level pads remain. No habitable home advertised.",
+    "utilities": "Three septic tanks remain but have not been inspected since fire. Public water access advertised; electrical pole remains with wires disconnected. Gas availability reported by MetroList.",
+    "why": "Former park at the $150K target; seller reports a paid operating permit covering 15 spaces, with engineering plans in progress.",
+    "risks": "Verify permit status directly with California HCD, actual zoning (MLS sources disagree), deed restrictions, site plans, septic condition, power reconnection, debris clearance, wildfire insurance and occupancy/reopening approval. Not ready for occupancy.",
+    "categories": [
+      "getaway",
+      "retirement",
+      "income"
+    ],
+    "features": [
+      "park",
+      "burned",
+      "septic",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606",
+    "score": 8.5,
+    "image": "https://ssl.cdn-redfin.com/photo/45/bigphoto/978/OR26235978_4_0.jpg",
+    "updated": "2026-11-27",
+    "added": "2026-11-27",
+    "source": "CRMLS OR26235978 / MetroList 226134169 / eXp Realty; https://www.mlslistings.com/Property/CROR26235978/34-wayland-rd-paradise-ca-95969?view=md"
   }
 ]
