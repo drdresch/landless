@@ -2716,5 +2716,93 @@
     "updated": "2026-11-28",
     "added": "2026-11-28",
     "source": "Coldwell Banker Grass Roots Realty / eXp Realty / MetroList 225116475"
+  },
+  {
+    "id": "horse-creek-highway-96-lots-71-30-20260232",
+    "name": "Klamath River two-bank fishing retreat",
+    "location": "Horse Creek, Siskiyou County, California",
+    "state": "CA",
+    "price": 150000,
+    "acres": 23.23,
+    "water": "Klamath River frontage on two banks according to the broker; opposite parcel is boat-access only.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Vacant acreage; no existing cabin or campground facilities documented.",
+    "utilities": "Well and septic needed; power unverified.",
+    "why": "Two riverfront parcels for fishing and primitive camping; listed since March 2026, not a new-to-market listing.",
+    "risks": "Broker's narrative acreage figures do not reconcile with the MLS total of 23.23 acres; verify surveyed area, APNs 007-480-030 and 007-490-170, legal access, slope, high flood risk, water rights, camping and building permission. No swimming safety or water temperature verification.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "multi-parcel",
+      "oddity"
+    ],
+    "url": "https://sunshinerealty530.com/properties/lot-71-30-highway-96-horse-creek-ca-96050-20260232",
+    "score": 8.5,
+    "image": "https://property-images.realgeeks.com/casiskiyou/7ea6585fd0938e7d20a5c13976ba4b53.jpg",
+    "updated": "2026-11-29",
+    "source": "Sunshine Realty / Siskiyou MLS 20260232",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "mx-san-juanico-santa-rosalia-26-472",
+    "name": "San Juanico furnished beach-area house",
+    "location": "San Juanico, Comondú, Baja California Sur, Mexico",
+    "state": "MX",
+    "price": 176000,
+    "acres": 0.309,
+    "water": "Ocean approximately two blocks away per broker; no direct frontage or deeded beach access established.",
+    "waterfront": false,
+    "waterType": "ocean nearby",
+    "buildings": "Completed furnished two-bedroom, one-bath concrete home; walled lot with outdoor palapa.",
+    "utilities": "Broker advertises municipal water, CFE electricity, septic and satellite internet.",
+    "why": "Existing coastal home on a roughly 1,250 m² lot with room to enjoy the outdoors.",
+    "risks": "Advertised price in USD. Broker states escritura; verify independent title, restricted-zone fideicomiso requirements for foreign buyers, residential permits, septic, water reliability, coastal storm risk and actual beach access. Swimming conditions unknown.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings",
+      "septic"
+    ],
+    "url": "https://caboforsale.mx/properties/santa-rosalia-san-juanico-comondu/",
+    "score": 8.4,
+    "image": "https://caboforsale.mx/wp-content/uploads/2026/09/20260127203442228177000000-o.jpg",
+    "updated": "2026-11-29",
+    "source": "CaboForSale / BCS MLS 26-472",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "pr-maunabo-matuyas-pr50b28a",
+    "name": "Maunabo hillside home near river and beaches",
+    "location": "Matuyas Bajo, Maunabo, Puerto Rico",
+    "state": "PR",
+    "price": 150000,
+    "acres": 4.47,
+    "water": "River and beaches nearby according to seller; frontage, access route and distances unverified.",
+    "waterfront": false,
+    "waterType": "coast nearby",
+    "buildings": "Existing three-bedroom, two-bath 1,346 sq ft home; seller reports recent roof maintenance and kitchen updates.",
+    "utilities": "Water, electricity and wastewater systems not documented in listing.",
+    "why": "About 4.47 acres with an existing home near Puerto Rico's southeastern coast; older active listing.",
+    "risks": "Cash only. Broker reports 4.6 cuerdas / 18,081 m²; some MLS portal lot fields appear inconsistent, confirm deeded area and title. Verify legal occupancy, roof integrity, utilities, storm/flood exposure, insurance and access. Advertised tax $1,096 for 2026, confirm independently.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://tropicalcoastproperties.com/properties/listings/details/pr3e0000-pr3e0000-your-private-paradise-in-maunabo-%E2%80%93-near-river-beach",
+    "score": 8.5,
+    "image": "https://tropicalcoastproperties.com/images/osproperty/properties/737/thumb/737_01.jpg",
+    "updated": "2026-11-29",
+    "source": "Tropical Coast Properties / Amplia MLS PR50B28A",
+    "added": "2026-11-29"
   }
 ]
