@@ -2624,5 +2624,97 @@
     "updated": "2026-11-27",
     "added": "2026-11-27",
     "source": "CRMLS OR26235978 / MetroList 226134169 / eXp Realty; https://www.mlslistings.com/Property/CROR26235978/34-wayland-rd-paradise-ca-95969?view=md"
+  },
+  {
+    "id": "amboy-tum-tum-log-cabin-club-770333815",
+    "name": "Historic Tum Tum Log Cabin Club",
+    "location": "000 NE Yale Bridge Road, Amboy / Chelatchie Prairie, Clark County",
+    "state": "WA",
+    "price": 210000,
+    "acres": 1,
+    "water": "Near Lewis River Recreation Area; no deeded waterfront advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Circa-1935 log club/lodge, advertised at over 5,000 sq ft; restoration project.",
+    "utilities": "Power available at road; water, sewer/septic and connections unconfirmed.",
+    "why": "A genuinely unusual historic lodge near Mount St. Helens, still marketed by the listing broker.",
+    "risks": "Marketed as mixed-use land; verify structural integrity, historic restrictions, parcel zoning, permitted uses, conversion to residential lodging, well/septic feasibility and insurance. No lawful occupancy confirmed.",
+    "categories": [
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "power-near"
+    ],
+    "url": "https://www.countrybroker.com/property-search/detail/53/770333815/000-ne-yale-bridge-rd-amboy-wa-98601/",
+    "score": 9.2,
+    "image": "https://cdn.listingphotos.sierrastatic.com/pics3x/v1760476451/53/53_770333815_01.jpg",
+    "updated": "2026-11-28",
+    "added": "2026-11-28",
+    "source": "Jared Ritz Country Broker / United Country, RMLS 770333815"
+  },
+  {
+    "id": "davenport-quill-boat-in-cabin-2593390",
+    "name": "Spokane River boat-in cabin",
+    "location": "44458 Quill Drive N, Davenport, Lincoln County",
+    "state": "WA",
+    "price": 150000,
+    "acres": 4.9,
+    "water": "Advertised on the Spokane River / Lake Roosevelt; boat access from Porcupine Bay. Verify deeded shoreline boundary and access rights.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Small rustic cabin and outhouse advertised; not represented as a permitted dwelling.",
+    "utilities": "MLS: no available electric service or sewer; well needed.",
+    "why": "Secluded river retreat with a cabin, attractive shoreline and boat access at the preferred price.",
+    "risks": "Verify legal access, shoreline ownership and federal reservoir management restrictions, outhouse legality, cabin permits, flood/reservoir water-level variation, wildfire and swimming safety. No road access or warm water confirmed.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://seattlehouses.com/listings/44458-quill-drive-davenport-wa-99122",
+    "score": 9.1,
+    "image": "https://ap.rdcpix.com/20fdfe9a926296204bbfa1ef8cb71ba5l-m2261655967rd-w960_h720.webp",
+    "updated": "2026-11-28",
+    "added": "2026-11-28",
+    "source": "Real Property Associates / Best Choice Realty, NWMLS 2593390"
+  },
+  {
+    "id": "nevada-city-boquest-creek-cabin-225116475",
+    "name": "Spring-fed creek and fixer cabin",
+    "location": "14742 Boquest Drive, Nevada City, Nevada County",
+    "state": "CA",
+    "price": 129000,
+    "acres": 15.47,
+    "water": "Listing advertises year-round spring-fed creek and capped domestic well.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Older starter cabin, private driveway, parking pad and garden area.",
+    "utilities": "Off-grid; private capped well advertised; no sewer; septic and power unconfirmed.",
+    "why": "15+ acres with a creek, existing rustic structure and a well at $129K; advertised as reduced.",
+    "risks": "FR-40/TPZ zoning; listed as agricultural vacant land. Verify lawful dwelling use, well output, septic feasibility, legal easement, forest management restrictions and wildfire exposure. Previous asking price not verified.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "buildings",
+      "spring",
+      "oddity"
+    ],
+    "url": "https://grassrootsrealtyproperties.com/listing-detail/1170404170/14742-Boquest-DR-Nevada-City-CA",
+    "score": 8.7,
+    "image": "https://ssl.cdn-redfin.com/photo/77/bigphoto/475/225116475_2.jpg",
+    "updated": "2026-11-28",
+    "added": "2026-11-28",
+    "source": "Coldwell Banker Grass Roots Realty / eXp Realty / MetroList 225116475"
   }
 ]
