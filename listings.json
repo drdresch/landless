@@ -1126,35 +1126,6 @@
     "source": "LandSearch / Silverton Realty"
   },
   {
-    "id": "5060-steiner-flat-douglas-city",
-    "name": "Trinity River gated swimming parcel",
-    "location": "5060 Steiner Flat Rd, Douglas City, Trinity County",
-    "state": "CA",
-    "price": 149000,
-    "acres": 10,
-    "water": "Direct Trinity River frontage with advertised fishing and swimming holes.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "Flat homesite; no dwelling advertised.",
-    "utilities": "Septic tank and water tank reported; off-grid; water supply and permits unconfirmed.",
-    "why": "10 acres of private river frontage, swimming holes, gated access and reported riparian rights.",
-    "risks": "Confirm recorded access, water rights, septic approval, flood risk, fire risk and legal camping/building.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "septic"
-    ],
-    "url": "https://www.landandfarm.com/property/trinity-river-lot-16450009/",
-    "score": 9.1,
-    "image": "https://www.californiaoutdoorproperties.com/wp-content/uploads/2022/04/IMG_2227-1280x960.jpg",
-    "updated": "2026-11-21",
-    "source": "Land And Farm / California Outdoor Properties",
-    "added": "2026-11-21"
-  },
-  {
     "id": "59654-river-canyon-imnaha",
     "name": "Imnaha River cabin and 200 feet of frontage",
     "location": "59654 River Canyon Rd, Imnaha, Wallowa County",
@@ -2803,6 +2774,98 @@
     "image": "https://tropicalcoastproperties.com/images/osproperty/properties/737/thumb/737_01.jpg",
     "updated": "2026-11-29",
     "source": "Tropical Coast Properties / Amplia MLS PR50B28A",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "fr-mostuejouls-12037-18",
+    "name": "Village house with a cave cellar",
+    "location": "Mostuéjouls, Aveyron, France",
+    "state": "FR",
+    "price": 98613,
+    "originalCurrency": "EUR",
+    "originalPrice": 90000,
+    "acres": 0.2607,
+    "water": "No water frontage listed.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Two-bedroom 67.2 m² house and a separate 32 m² cave cellar.",
+    "utilities": "Oil heating and single glazing. Water and sewer connections unverified.",
+    "why": "A village fixer with a rock-cut cellar and agricultural plot.",
+    "risks": "Renovation needed. The listing identifies the cellar and land as being in the same commune. Check parcel locations, access and permitted use. USD estimate uses the Nov 27, 2026 ECB rate of $1.0957 per euro and may change.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.immobilier-noteo.com/annonces-immobilieres/annonces/vente-maison-t4-67m2-mostuejouls-12720-105977.htm",
+    "score": 8.2,
+    "image": "https://immobilier-noteo.com/medias/org-3768/shared/ann-noty-64cfdade-e898-45f1-a347-21cefbb9fdf6_b7b11764-d012-45fa-8526-7c3b92def0c6.jpeg",
+    "updated": "2026-11-29",
+    "source": "Notéo Immobilier",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "fr-les-eyzies-a40888bd24",
+    "name": "Watermill with two bridges",
+    "location": "Les Eyzies, Dordogne, France",
+    "state": "FR",
+    "price": 158876,
+    "originalCurrency": "EUR",
+    "originalPrice": 145000,
+    "acres": 0.61727,
+    "water": "A mill channel passes underneath and around the house.",
+    "waterfront": true,
+    "waterType": "mill channel",
+    "buildings": "Three-bedroom stone mill house, covered terrace, shed and carport.",
+    "utilities": "Broker lists mains water, power, electric and wood heat, and a sealed wastewater tank.",
+    "why": "Two bridges cross the mill channel on a 0.62-acre plot.",
+    "risks": "In a flood zone. Broker describes secondary-home use. Check year-round occupancy, insurance, channel rights and flood history. Swimming conditions unknown. USD estimate uses the Nov 27, 2026 ECB rate of $1.0957 per euro and may change.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+    "score": 8.6,
+    "image": "https://image.hestia.immo/PKci8XYAgEA6tD6mKwoq1xBBDuNuDhThRJgVbMn7tao/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNS0xMS9ET0MyU0FTM0RHMjguanBn.jpg",
+    "updated": "2026-11-29",
+    "source": "Leggett Immobilier",
+    "added": "2026-11-29"
+  },
+  {
+    "id": "fr-saint-vaury-633157",
+    "name": "Moulin de Peurousseau",
+    "location": "Saint-Vaury, Creuse, France",
+    "state": "FR",
+    "price": 164245,
+    "originalCurrency": "EUR",
+    "originalPrice": 149900,
+    "acres": 1.15225,
+    "water": "A stream borders the mill grounds.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Four-bedroom stone mill with wheel, machinery room and garage.",
+    "utilities": "Electric heating. Water supply and drainage unverified.",
+    "why": "Historic mill machinery survives alongside an existing four-bedroom home.",
+    "risks": "The wheel needs woodwork. Water rights are advertised. Verify the deed, flood exposure and operating rights. Broker estimates high heating costs. USD estimate uses the Nov 27, 2026 ECB rate of $1.0957 per euro and may change.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.optimhome.com/fr/immobilier/vente/maison/saint-vaury/magnifique-moulin-de-peurousseau-142m2-4-chambres-sur-terrain-de-4663m2-174-000-eur/633157",
+    "score": 9,
+    "image": "https://durtepqo099rl.cloudfront.net/P4358/pqDLDpT0Kf/MAGNIFIQUE_Moulin_de_Peurousseau_142m2_4_chambres_sur_terrain_de_4663m2_174_000_0_origsmall.webp",
+    "updated": "2026-11-29",
+    "source": "Optimhome / Stéphanie Nadot",
     "added": "2026-11-29"
   }
 ]
