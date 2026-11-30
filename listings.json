@@ -2928,5 +2928,188 @@
     "source": "Activa Norte U100 via Habitaclia; parcel area from Valdecella U100",
     "updated": "2026-11-30",
     "added": "2026-11-30"
+  },
+  {
+    "id": "fr-ecueille-111009",
+    "name": "Écueillé schoolhouse",
+    "location": "Écueillé, Indre, France",
+    "state": "FR",
+    "price": 107851,
+    "originalPrice": 99000,
+    "originalCurrency": "EUR",
+    "acres": 0.15222,
+    "water": "No water access advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Four bedrooms in former classrooms, courtyard, covered play area, cellar, two garages and outbuildings.",
+    "utilities": "Oil heating, electric hot water and mains sewer are advertised.",
+    "why": "A school already converted into a house with room to gather indoors and out.",
+    "risks": "The broker estimates €2,000–€3,000 annual energy costs. Confirm building condition and any group-use permissions. USD estimate uses ECB rate $1.0894 per euro on Nov 30, 2026 and can change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+    "score": 8.8,
+    "image": "https://transaxia.fr/admin/biens/image_name_910n?name=import%2F24560%2F1000010802.jpg",
+    "source": "Transaxia Écueillé, ref. 111009",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "fr-charenton-du-cher-vm12531",
+    "name": "Four-bedroom railway station",
+    "location": "Charenton-du-Cher, Cher, France",
+    "state": "FR",
+    "price": 146524,
+    "originalPrice": 134500,
+    "originalCurrency": "EUR",
+    "acres": 0.86487,
+    "water": "Canal de Berry nearby. Direct access unverified.",
+    "waterfront": false,
+    "waterType": "canal nearby",
+    "buildings": "Four-bedroom station house with kitchen, living room and an original 49 m² platform area.",
+    "utilities": "Electric heating and double glazing. Drainage unverified.",
+    "why": "Former station with its platform and about 0.86 acre near the Canal de Berry.",
+    "risks": "Platform area needs renovation. Extra adjoining land mentioned by the broker is optional and excluded from acreage. USD estimate uses ECB rate $1.0894 per euro on Nov 30, 2026 and can change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+    "score": 8.8,
+    "image": "https://img.netty.immo/productcw/promptimmo/2/VM12531/1780928881_VM12531_1_original.jpg",
+    "source": "Promptimmo, ref. VM12531",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "fr-sommery-87301069",
+    "name": "Former Café de la Gare",
+    "location": "Sommery, Seine-Maritime, France",
+    "state": "FR",
+    "price": 155784,
+    "originalPrice": 143000,
+    "originalCurrency": "EUR",
+    "acres": 0.18928,
+    "water": "No water access advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Three-bedroom house, two garages, large shed, cellar and office.",
+    "utilities": "Mains sewer. The broker lists no heating system.",
+    "why": "A former station café with workshop space and a recently renewed roof.",
+    "risks": "Renovation and heating installation needed. Confirm which outbuildings can be occupied. USD estimate uses ECB rate $1.0894 per euro on Nov 30, 2026 and can change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+    "score": 8,
+    "image": "https://media.apimo.pro/cache/b6eefe20ad75585437fcaf15298da960_b690109091_1195-original.jpg",
+    "source": "Mon Agence, ref. 87301069",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "mx-santa-clara-006720",
+    "name": "Santa Clara beachfront house with rooftop patio",
+    "location": "Santa Clara, Yucatán, Mexico",
+    "state": "MX",
+    "price": 199000,
+    "originalPrice": 199000,
+    "originalCurrency": "USD",
+    "acres": 0.09573,
+    "water": "Broker advertises the house directly on the Gulf beach. Swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "coast",
+    "buildings": "Furnished one-bedroom house with front and back patios, rooftop patio and covered parking.",
+    "utilities": "Utility supply and wastewater system unverified.",
+    "why": "Existing small house on the beach in a fishing village, with a restaurant advertised one block away.",
+    "risks": "Confirm surveyed frontage, title, bank trust terms, erosion, storm exposure and insurance. Private rights to the beach are unverified.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings",
+      "waterfront"
+    ],
+    "url": "https://mexintl.com.mx/listing/006720/",
+    "score": 8.9,
+    "image": "https://mexintl.com.mx/wp-content/uploads/2025/11/IMG-3853-1024x768.jpg",
+    "source": "Mexico International, ref. 006720",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "es-lugo-pgaad10-21lugo250",
+    "name": "Galician farmstead with granary and bread oven",
+    "location": "Lugo province, Galicia, Spain (municipality undisclosed)",
+    "state": "ES",
+    "price": 213522,
+    "originalCurrency": "EUR",
+    "originalPrice": 196000,
+    "acres": 1.73,
+    "water": "Running water and well advertised. Waterfront not documented.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Pre-1900 four-bedroom stone house, granary, barns, cellar, former livestock courtyard, greenhouse and bread oven.",
+    "utilities": "Running water and well reported. Sewer and electrical condition unverified.",
+    "why": "A group could share an existing house with fruit trees, growing space and several working buildings.",
+    "risks": "Condition varies by building. Broker lists no mortgage option. Verify parcel boundaries and condition; extra 25–30 hectares are optional. The broker does not disclose the municipality. USD estimate uses ECB rate $1.0894 per euro on Nov 30, 2026 and can change.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+    "score": 9,
+    "image": "https://lh3.googleusercontent.com/pw/AP1GczOdwrOCGZuidxROrdiR4T494qbSNSLSgZ3bgcQ1QIgLN1goMNtdBE0RsQPaR5RLZoGrS_4DOTlXQ_OJ0E4jQ5erZ9TEbA-Z2y1HIrWEL24eCDt2l6q9KIbMUt4p8GXyA_PTe0cq6PeeNhtycdqW58ttyQ=w1417-h638-s-no?authuser=0",
+    "source": "Aldeas Abandonadas, PGAAD10-21lugo250",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
+  },
+  {
+    "id": "pr-cabo-rojo-puerto-real-67264",
+    "name": "Two kitchens in Puerto Real fishing village",
+    "location": "Comunidad Elizabeth, Puerto Real, Cabo Rojo, Puerto Rico",
+    "state": "PR",
+    "price": 149000,
+    "acres": 0.09884,
+    "water": "Coastal community. Beach access and distance unverified.",
+    "waterfront": false,
+    "waterType": "coast nearby",
+    "buildings": "Two residential units with separate kitchens: two bedrooms below and three above. Balcony, terrace, and carport.",
+    "utilities": "Listing reports one electricity meter and two water meters.",
+    "why": "Two households can share one property with a separate kitchen and living space on each level.",
+    "risks": "Lower unit is advertised as tenant-occupied. Confirm lease, delivery terms, insurance, flood exposure, wood upper-floor condition and permitted occupancy.",
+    "categories": [
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+    "score": 8.1,
+    "image": "https://kwpr.nyc3.digitaloceanspaces.com/images/mls/xposure/67264-szysf7sp",
+    "source": "Pedro Omar Realty via KW Puerto Rico / Realty Server MLS 67264",
+    "added": "2026-11-30",
+    "updated": "2026-11-30"
   }
 ]
