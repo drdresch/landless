@@ -1,0 +1,713 @@
+{
+  "date": "2026-11-30",
+  "description": "Source access and discovery checks. A successfully opened result may be an index or property page. It does not establish full inventory review.",
+  "published": [
+    "mx-chuburna-006371",
+    "es-merodio-molino-arriba-u100"
+  ],
+  "sources": [
+    {
+      "region": "US rural",
+      "domain": "landwatch.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.landwatch.com/oregon-land-for-sale/southern-region/waterfront-property/price-100000-249999",
+        "https://www.landwatch.com/oregon-land-for-sale/klamath-county/prop-types-10240"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "landandfarm.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.landandfarm.com/property/just-reduced-51-acres-with-views-3-acre-meadow-and-a-well-42711213/",
+        "https://www.landandfarm.com/property/land-klamath-ca-41904358/"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "land.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.land.com/property/2.5-acres-in-siskiyou-county-california/26268490/",
+        "https://www.land.com/property/1.4-acres-in-klamath-county-oregon/29175501/"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "landsamerica.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "No matching domain result returned",
+      "results": []
+    },
+    {
+      "region": "US rural",
+      "domain": "landflip.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.landflip.com/land/423761/feet-from-the-sprague-river-klamath-or",
+        "https://www.landflip.com/land-for-sale/oregon/klamath-county/river-tag"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "unitedcountry.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.unitedcountry.com/properties/wa/log-cabin-in-ariel-wa-for-sale/1112057/",
+        "https://www.unitedcountry.com/properties/9/siskiyou%20county%2C%20yreka%20off%20grid%20cabin%20for%20sale/1039917/"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "zillow.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.zillow.com/homedetails/71-30-State-Highway-96-Klamath-River-CA-96050/460975374_zpid/",
+        "https://www.zillow.com/homedetails/16813-Highway-96-Klamath-River-CA-96050/15968314_zpid/"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "realtor.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.realtor.com/realestateandhomes-search/Klamath-River_CA/show-price-reduced",
+        "https://www.realtor.com/realestateandhomes-detail/32-Miles-Out-China-Grade-Rd_Happy-Camp_CA_96039_M99503-02254"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "redfin.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.redfin.com/CA/Klamath-River/Lot-71-30-96050/home/200825099",
+        "https://www.redfin.com/CA/Happy-Camp/3-2-China-Grade-Rd-96039/home/202077843"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "landsearch.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587",
+        "https://www.landsearch.com/properties/8-trinity-way-klamath-ca-95548/5368979"
+      ]
+    },
+    {
+      "region": "US rural",
+      "domain": "realtyofmaine.com",
+      "query": "Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://realtyofmaine.com/listing/1595342/501-lakeview-road-topsfield-me-04490/",
+        "https://realtyofmaine.com/listing/1685129/183-hooke-road-harrington-me-04643/"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "crexi.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.crexi.com/properties/1757668/california-bigfoot-rv-cabins-park",
+        "https://www.crexi.com/properties/1297986/oregon-250-e-johnson-ave"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "loopnet.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.loopnet.com/Listing/87275-Spruce-Ln-Christmas-Valley-OR/36431082/",
+        "https://www.loopnet.com/Listing/1314-W-Pierce-St-Burns-OR/37303966/"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "bizbuysell.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.bizbuysell.com/shared/listings/236/2365373/a94bd543-ad52-4898-9df4-30f01063591b.pdf",
+        "https://images.bizbuysell.com/shared/listings/165/1655470/afb3db35-4d2e-43cc-9ec9-c40cf542289f.pdf"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "bizquest.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.bizquest.com/shared/listings/236/2365373/a94bd543-ad52-4898-9df4-30f01063591b.pdf",
+        "https://www.bizquest.com/shared/listings/236/2363517/1a1d7791-3794-472a-a642-65927bc44dfb.pdf"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "rvparkstore.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.rvparkstore.com/rv-parks/6430984-wagner-creek-rv-park-for-sale-in-talent-or",
+        "https://www.rvparkstore.com/rv-parks/6731834-wind-mountain-rv-park-for-sale-in-stevenson-wa"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "mobilehomeparkstore.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.mobilehomeparkstore.com/mobile-home-parks/1719458-sprague-motel-rv-park-for-sale-in-sprague-wa",
+        "https://www.mobilehomeparkstore.com/mobile-home-parks/1284840-7-45-cap-30-space-mhp-for-sale-in-riddle-or"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "thecampgroundconnection.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://thecampgroundconnection.com/listings/5315",
+        "https://thecampgroundconnection.com/listings/5037"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "campgroundmarketplace.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "No matching domain result returned",
+      "results": []
+    },
+    {
+      "region": "US specialty",
+      "domain": "parkbrokerage.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.parkbrokerage.com/homes-for-sale/pine-cove-mh-rv-park/",
+        "https://www.parkbrokerage.com/homes-for-sale/sams-spa-mh-rv-park/"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "parkmarketplace.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.parkmarketplace.com/listings",
+        "https://www.parkmarketplace.com/listings/moab-rv-park/"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "hotspringsforsale.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://hotspringsforsale.com/add-listing/",
+        "https://hotspringsforsale.com/sold-off-market/kitson-hot-springs-oakridge-or/"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "circaoldhouses.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://newsletter.circaoldhouses.com/p/the-most-beautiful-old-houses-on-the-market-right-now-2588",
+        "https://newsletter.circaoldhouses.com/p/this-week-in-cheap-old-houses-adc2"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "oldhousedreams.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.oldhousedreams.com/style/school/",
+        "https://www.oldhousedreams.com/2026/02/20/1905-in-copalis-beach-wa/"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "historicproperties.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.historicproperties.com/Search?IsSubmitted=True&regionId=5",
+        "https://www.historicproperties.com/Listing/View/27303"
+      ]
+    },
+    {
+      "region": "US specialty",
+      "domain": "preservationdirectory.com",
+      "query": "former camp school motel hot springs closed RV park property for sale Oregon Washington northern California under 250000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.preservationdirectory.com/historic-real-estate-for-sale/sienna/",
+        "https://www.preservationdirectory.com/historic-real-estate-for-sale/flatwood-school-9/"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "realestatesales.gov",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://www.realestatesales.gov/static/docs/GRES_Subscriber_User_Guide.pdf",
+        "https://www.realestatesales.gov/about-us/"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "disposal.gsa.gov",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://disposal.gsa.gov/s/",
+        "https://disposal.gsa.gov/s/searchproperty"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "govdeals.com",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://prod-seo.govdeals.com/en/buildings/united-states-of-america",
+        "https://prod-seo.govdeals.com/en/asset/11/28975"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "publicsurplus.com",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://www.publicsurplus.com/sms/vsd%2Cwa/auction/view?auc=4113008",
+        "https://publicsurplus.com/sms/oac%2Cor/browse/search"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "bid4assets.com",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://www.bid4assets.com/storefront/PacificWAJul26",
+        "https://www.bid4assets.com/storefront/WhatcomWAMay25Surplus"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "auction.com",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://www.auction.com/residential/land_pt/or",
+        "https://www.auction.com/details/4117-n-old-stage-rd-mount-shasta-ca-2154129"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "oregon.gov",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://www.oregon.gov/das/facilities/pages/reslandclrghs.aspx",
+        "https://www.oregon.gov/odf/pages/active-listings.aspx"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "des.wa.gov",
+      "query": "real estate properties for sale",
+      "status": "Source page not confirmed",
+      "results": [
+        "https://des.wa.gov/services/real-estate/properties-sale"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "dgs.ca.gov",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://www.dgs.ca.gov/RESD/Resources/DGS-Real-Estate-Surplus-Property",
+        "https://www.dgsapps.dgs.ca.gov/RESD/SPI-Web/wscripts/spi.asp"
+      ]
+    },
+    {
+      "region": "Public",
+      "domain": "siskiyoucounty.gov",
+      "query": "surplus real property land former school camp lodge for sale auction Oregon Washington California",
+      "status": "Source page opened",
+      "results": [
+        "https://www.siskiyoucounty.gov/socialservices/faq/how-estate-property-sold",
+        "https://www.siskiyoucounty.gov/administration/page/surplus-county-items"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "idealista.com",
+      "query": "aldea molino vivienda terreno en venta precio rebajado menos de 200000 Galicia Asturias",
+      "status": "Source page opened",
+      "results": [
+        "https://www.idealista.com/venta-viviendas/asturias/con-chalets-adosados%2Cexterior/?ordenado-por=rebajas-desc",
+        "https://www.idealista.com/venta-viviendas/carballedo-lugo/"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "fotocasa.es",
+      "query": "aldea molino vivienda terreno en venta precio rebajado menos de 200000 Galicia Asturias",
+      "status": "Source page opened",
+      "results": [
+        "https://www.fotocasa.es/es/comprar/vivienda/boboras/no-amueblado/187388206/d",
+        "https://www.fotocasa.es/es/comprar/casas-rurales/ourense-provincia/carballino/l"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "pisos.com",
+      "query": "aldea molino vivienda terreno en venta precio rebajado menos de 200000 Galicia Asturias",
+      "status": "Source page opened",
+      "results": [
+        "https://www.pisos.com/venta/fincas_rusticas-cedeira/preciorebajado/hasta-150000/asc/",
+        "https://www.pisos.com/venta/terrenos-cabranes/hasta-150000/"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "habitaclia.com",
+      "query": "aldea molino vivienda terreno en venta precio rebajado menos de 200000 Galicia Asturias",
+      "status": "Source page opened",
+      "results": [
+        "https://www.habitaclia.com/comprar/vivienda/cospeito/8f07c1b9-9232-406d-937f-68f901b675c8/d",
+        "https://catala.habitaclia.com/comprar/terreny-i-solar/aldea-la-cangueta/pillarno/castrillon/121bc478-ca22-4dfb-bef8-11d2a5e9ffd3/d"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "kyero.com",
+      "query": "molino en venta Asturias",
+      "status": "Source page opened",
+      "results": [
+        "https://www.kyero.com/es/asturias-propiedad-en-venta-0l33"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "thinkspain.com",
+      "query": "aldea molino vivienda terreno en venta precio rebajado menos de 200000 Galicia Asturias",
+      "status": "Source page opened",
+      "results": [
+        "https://www.thinkspain.com/es/venta-viviendas/galicia?tags=cheap",
+        "https://www.thinkspain.com/es/venta-viviendas/guitiriz"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "spainhouses.net",
+      "query": "casa Galicia molino venta",
+      "status": "Source page not confirmed",
+      "results": [
+        "https://www.spainhouses.net/es/inmobiliaria-vivir-en-galicia/venta-viviendas-santiago-la-coruna.html"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "aldeasabandonadas.com",
+      "query": "aldea molino vivienda terreno en venta precio rebajado menos de 200000 Galicia Asturias",
+      "status": "Source page opened",
+      "results": [
+        "https://www.aldeasabandonadas.com/inversiones-negocios/negocios/propiedades-no-disponibles-para-comparacion/conjunto-aldea-con-molino-en-venta-lugo-marina-cerca-de-las-playas-7-edificaciones-con-unos-520m2-199000.html",
+        "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-asturias/conjunto-rural-aldea-con-casa-princiapl-de-piedra-en-ruinas-con-molino-de-agua-donde-se-producia-su-propia-electricidad-cabazo-etcen-venta-asturias-con-fuente-de-manantial-17-ha-de-terreno-cabazo-a-unos-43-km-de-las-playas-y-navia-70000.html"
+      ]
+    },
+    {
+      "region": "Spain",
+      "domain": "galicianrustic.com",
+      "query": "Galicia casa en venta",
+      "status": "Source page not confirmed",
+      "results": []
+    },
+    {
+      "region": "Mexico",
+      "domain": "inmuebles24.com",
+      "query": "casa venta cerca playa río cabaña menos de 200000 USD terreno escritura Mexico",
+      "status": "Source page opened",
+      "results": [
+        "https://www.inmuebles24.com/terrenos-en-venta-ordenado-por-precio-ascendente-trato-directo.html",
+        "https://www.inmuebles24.com/propiedades/clasificado/veclcain-casa-en-venta-en-teacapan-4-150657795.html"
+      ]
+    },
+    {
+      "region": "Mexico",
+      "domain": "propiedades.com",
+      "query": "casa venta cerca playa río cabaña menos de 200000 USD terreno escritura Mexico",
+      "status": "Source page opened",
+      "results": [
+        "https://propiedades.com/inmuebles/terreno-habitacional-en-venta-camino-playa-chalchihuecan-03-loma-iguana-veracruz-30774397",
+        "https://propiedades.com/lagos-y-rios-puerto-penasco/venta"
+      ]
+    },
+    {
+      "region": "Mexico",
+      "domain": "lamudi.com.mx",
+      "query": "casa venta cerca playa río cabaña menos de 200000 USD terreno escritura Mexico",
+      "status": "Source page opened",
+      "results": [
+        "https://www.lamudi.com.mx/oaxaca/villa-de-tututepec-de-melchor-ocampo/rio-grande-centro/terreno/for-sale/",
+        "https://www.lamudi.com.mx/oaxaca/villa-de-tututepec-de-melchor-ocampo/rio-grande-centro/for-sale/"
+      ]
+    },
+    {
+      "region": "Mexico",
+      "domain": "easybroker.com",
+      "query": "casa venta cerca playa río cabaña menos de 200000 USD terreno escritura Mexico",
+      "status": "Source page opened",
+      "results": [
+        "https://venderentaycompra.easybroker.com/property/casa-en-venta-cerca-de-playa",
+        "https://southbajarealtors.easybroker.com/property/terreno-cerritos-parcela-1816"
+      ]
+    },
+    {
+      "region": "Mexico",
+      "domain": "vivanuncios.com.mx",
+      "query": "casa venta cerca playa río cabaña menos de 200000 USD terreno escritura Mexico",
+      "status": "Source page opened",
+      "results": [
+        "https://www.vivanuncios.com.mx/s-venta-inmuebles/escuinapa/venta%2Bmis/v1c1097l11872q0p1",
+        "https://www.vivanuncios.com.mx/s-venta-terrenos/baja-california-sur/v1c31l1002p1?df=ownr"
+      ]
+    },
+    {
+      "region": "Mexico",
+      "domain": "point2homes.com",
+      "query": "casa venta cerca playa río cabaña menos de 200000 USD terreno escritura Mexico",
+      "status": "Source page opened",
+      "results": [
+        "https://www.point2homes.com/news/canada-real-estate/2023-top-30-best-destinations-for-canadian-homebuyers.html",
+        "https://www.point2homes.com/US/Apartments-For-Rent/NM.html"
+      ]
+    },
+    {
+      "region": "Mexico",
+      "domain": "mexintl.com.mx",
+      "query": "casa venta cerca playa río cabaña menos de 200000 USD terreno escritura Mexico",
+      "status": "Source page opened",
+      "results": [
+        "https://mexintl.com.mx/listing/006803/",
+        "https://mexintl.com.mx/property-category/residential-homes/"
+      ]
+    },
+    {
+      "region": "PR",
+      "domain": "finditpr.com",
+      "query": "Puerto Rico casa campo río playa finca en venta hasta 200000 dólares",
+      "status": "Source page opened",
+      "results": [
+        "https://www.finditpr.com/loiza/casas-baratas-en-venta",
+        "https://www.finditpr.com/puerto-rico/casas-baratas-en-venta?pagina=5"
+      ]
+    },
+    {
+      "region": "PR",
+      "domain": "puertoricorealtorsmls.com",
+      "query": "Puerto Rico casa campo río playa finca en venta hasta 200000 dólares",
+      "status": "Source page opened",
+      "results": [
+        "https://www.puertoricorealtorsmls.com/property/24864",
+        "https://www.puertoricorealtorsmls.com/property/2597?language=es"
+      ]
+    },
+    {
+      "region": "PR",
+      "domain": "clasificadosonline.com",
+      "query": "Puerto Rico casa campo río playa finca en venta hasta 200000 dólares",
+      "status": "Source page opened",
+      "results": [
+        "https://dev.clasificadosonline.com/UDRealEstateComDetail.asp?ID=4910266",
+        "https://dev.clasificadosonline.com/UDRealEstateDetail.asp?ID=4879003"
+      ]
+    },
+    {
+      "region": "PR",
+      "domain": "compraymudate.com",
+      "query": "Puerto Rico casa campo río playa finca en venta hasta 200000 dólares",
+      "status": "Source page opened",
+      "results": [
+        "https://compraymudate.com/items/view/35189",
+        "https://compraymudate.com/items/pueblo/arroyo/venta"
+      ]
+    },
+    {
+      "region": "PR",
+      "domain": "casaalertapr.com",
+      "query": "Puerto Rico casa campo río playa finca en venta hasta 200000 dólares",
+      "status": "No matching domain result returned",
+      "results": []
+    },
+    {
+      "region": "PR",
+      "domain": "remax.com",
+      "query": "Puerto Rico casa campo río playa finca en venta hasta 200000 dólares",
+      "status": "Source page opened",
+      "results": [
+        "https://www.remax.com/pr/lares/home-details/cll-8-n-lares-pr-00669/5110082115768879845/M00000146/PR9121486",
+        "https://www.remax.com/pr/vieques/home-details/vieques-pr-00765/5042547138273427527/M00000146/PR9118051"
+      ]
+    },
+    {
+      "region": "PR",
+      "domain": "tropicalcoastproperties.com",
+      "query": "Puerto Rico casa campo río playa finca en venta hasta 200000 dólares",
+      "status": "Source page opened",
+      "results": [
+        "https://tropicalcoastproperties.com/properties/listings/details/pr170600-pr170600-find-your-peace-in-aguada?catIds%5B0%5D=11&catIds%5B1%5D=8&catIds%5B2%5D=3",
+        "https://tropicalcoastproperties.com/es/propiedades/listados/detalles/country_/page-3/182?category_ids=11%2C8%2C3&limit=50&orderby=a.created&ordertype=desc"
+      ]
+    },
+    {
+      "region": "France",
+      "domain": "immobilier.notaires.fr",
+      "query": "ancien moulin gare maison éclusière à vendre moins de 200000 terrain baisse de prix habitable",
+      "status": "Source page opened",
+      "results": [
+        "https://www.immobilier.notaires.fr/fr/annonces-immobilieres/vente/maison/donges-44",
+        "https://www.immobilier.notaires.fr/fr/prix-immobilier?codeInsee=37274&typeLocalisation=COMMUNE"
+      ]
+    },
+    {
+      "region": "France",
+      "domain": "immonot.com",
+      "query": "ancien moulin gare maison éclusière à vendre moins de 200000 terrain baisse de prix habitable",
+      "status": "Source page opened",
+      "results": [
+        "https://www.immonot.com/immobilier-notaire/detail/0000012603_50061-2964/achat-maison-a-vendre-50250-la-haye-manche.html",
+        "https://www.immonot.com/immobilier-notaire/detail/0000012371__w17502376268562411/achat-maison-a-vendre-46300-gourdon-lot.html"
+      ]
+    },
+    {
+      "region": "France",
+      "domain": "seloger.com",
+      "query": "ancien moulin gare maison éclusière à vendre moins de 200000 terrain baisse de prix habitable",
+      "status": "Source page opened",
+      "results": [
+        "https://www.seloger.com/annonce/achat/nouvelle-aquitaine/creuse-23/saint-sulpice-le-dunois-23800/26ZECT6WV4FG",
+        "https://www.seloger.com/annonce/achat/centre-val-de-loire/cher-18/saint-priest-la-marche-18370/26653G3GRVWS"
+      ]
+    },
+    {
+      "region": "France",
+      "domain": "leggett-immo.com",
+      "query": "ancien moulin gare maison éclusière à vendre moins de 200000 terrain baisse de prix habitable",
+      "status": "Source page opened",
+      "results": [
+        "https://www.leggett-immo.com/allproperties/printfr_pdf/A40888BD24/2/",
+        "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A44434GC03/maison-a-vendre-a-saint-l%C3%A9ger-sur-vouzance-allier-auvergne-france"
+      ]
+    },
+    {
+      "region": "France",
+      "domain": "optimhome.com",
+      "query": "ancien moulin gare maison éclusière à vendre moins de 200000 terrain baisse de prix habitable",
+      "status": "Source page opened",
+      "results": [
+        "https://www.optimhome.com/fr/immobilier/vente/maison/saint-nicolas-du-pelem/moulin-a-vendre-6-pieces-saint-nicolas-du-pelem-22/472652",
+        "https://www.optimhome.com/fr/immobilier/vente/maison/saint-sulpice-le-dunois/ancien-moulin-superbes-volumes-149500eur-saint-sulpice-le-dunois-23/648162"
+      ]
+    },
+    {
+      "region": "France",
+      "domain": "espaces-atypiques.com",
+      "query": "ancien moulin gare maison éclusière à vendre moins de 200000 terrain baisse de prix habitable",
+      "status": "Source page opened",
+      "results": [
+        "https://www.espaces-atypiques.com/ventes/60200-compiegne-splendide-moulin-a-eau-avec-riviere-et-jardin-867/",
+        "https://www.espaces-atypiques.com/ventes/22510-moncontour-ambiance-bucolique-ancien-moulin-et-sa-maison-dhabitation-grand-terrain-3-etangs-00603eaca/"
+      ]
+    },
+    {
+      "region": "Follow-up",
+      "domain": "gsa.gov",
+      "query": "Oregon Washington school surplus real estate sale",
+      "status": "Source page opened",
+      "results": [
+        "https://www.gsa.gov/buy-through-us/government-property-for-sale-or-lease"
+      ]
+    },
+    {
+      "region": "Follow-up",
+      "domain": "casalerta.com",
+      "query": "casa río playa finca Puerto Rico venta hasta 200000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.casalerta.com/?page=13"
+      ]
+    },
+    {
+      "region": "Follow-up",
+      "domain": "landsofamerica.com",
+      "query": "riverfront Oregon acreage under 150000",
+      "status": "Homepage only",
+      "results": []
+    },
+    {
+      "region": "Follow-up",
+      "domain": "oregonsheriffs.org",
+      "query": "real property river camp sale Oregon foreclosure",
+      "status": "Source page opened",
+      "results": [
+        "https://oregonsheriffs.org/sheriff-sales/"
+      ]
+    },
+    {
+      "region": "Follow-up",
+      "domain": "campgroundbrokers.com",
+      "query": "Oregon Washington former campground for sale price reduced",
+      "status": "Source page opened",
+      "results": [
+        "https://www.campgroundbrokers.com/rv-parks-for-sale/oregon"
+      ]
+    },
+    {
+      "region": "Follow-up",
+      "domain": "remax-realrealtypr.com",
+      "query": "Puerto Rico casa finca playa terreno 150000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.remax-realrealtypr.com/puerto-rico/yabucoa/house-with-5-acres-of-land-in--00195538013"
+      ]
+    },
+    {
+      "region": "Follow-up",
+      "domain": "grupocountryhomes.com",
+      "query": "molino finca aldea vivienda precio hasta 150000",
+      "status": "Source page opened",
+      "results": [
+        "https://www.grupocountryhomes.com/comprar/5%26id%3D819%26min-value%3D80%26max-value%3D10000000%26min-surface%3D50%26max-surface%3D10000"
+      ]
+    },
+    {
+      "region": "Follow-up",
+      "domain": "thecampgroundmarketplace.com",
+      "query": "Oregon Washington California campground for sale",
+      "status": "Homepage only",
+      "results": []
+    }
+  ]
+}
