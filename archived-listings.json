@@ -1,0 +1,34 @@
+[
+  {
+    "id": "5060-steiner-flat-douglas-city",
+    "name": "Trinity River gated swimming parcel",
+    "location": "5060 Steiner Flat Rd, Douglas City, Trinity County",
+    "state": "CA",
+    "price": 149000,
+    "acres": 10,
+    "water": "Direct Trinity River frontage with advertised fishing and swimming holes.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Flat homesite; no dwelling advertised.",
+    "utilities": "Septic tank and water tank reported; off-grid; water supply and permits unconfirmed.",
+    "why": "10 acres of private river frontage, swimming holes, gated access and reported riparian rights.",
+    "risks": "Confirm recorded access, water rights, septic approval, flood risk, fire risk and legal camping/building.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "septic"
+    ],
+    "url": "https://www.landandfarm.com/property/trinity-river-lot-16450009/",
+    "score": 9.1,
+    "image": "https://www.californiaoutdoorproperties.com/wp-content/uploads/2022/04/IMG_2227-1280x960.jpg",
+    "updated": "2026-11-21",
+    "source": "Land And Farm / California Outdoor Properties",
+    "added": "2026-11-21",
+    "archived": "2026-11-29",
+    "removalReason": "Listing broker marks this exact 10-acre property sold.",
+    "statusSource": "https://www.californiaoutdoorproperties.com/listing/trinity-river-lot-10-acres"
+  }
+]
