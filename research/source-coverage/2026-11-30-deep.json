@@ -1,0 +1,964 @@
+{
+  "date": "2026-11-30",
+  "published": [
+    {
+      "id": "fr-ecueille-111009",
+      "url": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560"
+    },
+    {
+      "id": "fr-charenton-du-cher-vm12531",
+      "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/"
+    },
+    {
+      "id": "fr-sommery-87301069",
+      "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069"
+    },
+    {
+      "id": "mx-santa-clara-006720",
+      "url": "https://mexintl.com.mx/listing/006720/"
+    },
+    {
+      "id": "es-lugo-pgaad10-21lugo250",
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html"
+    },
+    {
+      "id": "pr-cabo-rojo-puerto-real-67264",
+      "url": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623"
+    }
+  ],
+  "existingRecordsChecked": 98,
+  "priorPreviewTests": {
+    "retrieved": 94,
+    "missingOrUnconfirmed": [
+      "51-fifth-st-moclips-wa",
+      "s-pike-washtucna-wa",
+      "es-nijar-calle-mayor-110464608",
+      "pr-maunabo-matuyas-pr50b28a"
+    ]
+  },
+  "scope": "Domain-specific search; opened result pages include search indexes, homepages and individual advertisements. Access does not establish exhaustive inventory coverage.",
+  "exclusions": [
+    "Scio Oregon converted church: sold in 2025",
+    "Gilchrist Oregon former church: $299,000 asking",
+    "Jacksonville Oregon former church: pending on a listing feed",
+    "Berry Creek California summer camp: advertised at $1,499,000"
+  ],
+  "sources": [
+    {
+      "domain": "landwatch.com",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://www.landwatch.com/oregon-land-for-sale/price-100000-249999/acres-under-10",
+        "https://www.landwatch.com/oregon-land-for-sale/homes/price-100000-249999",
+        "https://www.landwatch.com/grant-county-oregon-farms-and-ranches-for-sale/pid/400883204"
+      ]
+    },
+    {
+      "domain": "landandfarm.com",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://www.landandfarm.com/property/land-amboy-wa-39230208/",
+        "https://www.landandfarm.com/search/washington/eastern-region-land-for-sale/with-camping/",
+        "https://www.landandfarm.com/search/washington/eastern-region-land-for-sale/price-100000-249999/"
+      ]
+    },
+    {
+      "domain": "land.com",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://www.land.com/property/2.1-acres-in-del-norte-county-california/21841413/",
+        "https://www.land.com/property/2160-shooting-star-lane-quincy-california-95971/29344777/",
+        "https://www.land.com/property/10580-foothill-loch-lomond-california-95461/29478292/"
+      ]
+    },
+    {
+      "domain": "landsamerica.com",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "no matching domain result",
+      "pages": [],
+      "followUp": "Internal Error ()\n【turn164774591view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://landsamerica.com/\",\"lineno\":null}); \nURL https://landsamerica.com/ is not accessible via this tool."
+    },
+    {
+      "domain": "landflip.com",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "opened",
+      "pages": [
+        "https://www.landflip.com/land-fsbo/indiana/waterfront-tag",
+        "https://www.landflip.com/seller/23658/premier-land-hub",
+        "https://www.landflip.com/land-for-sale/indiana"
+      ]
+    },
+    {
+      "domain": "unitedcountry.com",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://desert-properties.unitedcountry.com/properties/or/southeastern-oregon-sunstone-retreat/1147912/",
+        "https://media.unitedcountry.com/uc-media/listings/documents/1134686/d4bc2f16-7991-4586-88c5-bf6afcc6bac3.pdf",
+        "https://media.unitedcountry.com/uc-media/listings/documents/1145882/8ecfd7da-aac1-4054-95af-bfd8115d64d7.pdf"
+      ]
+    },
+    {
+      "domain": "zillow.com",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://www.zillow.com/homedetails/0-NE-Yale-Bridge-Rd-Amboy-WA-98601/2097180353_zpid/",
+        "https://www.zillow.com/homedetails/123-Cusick-Meadow-Rd-Cusick-WA-99119/233783200_zpid/",
+        "https://www.zillow.com/homedetails/325-E-State-Route-4-Cathlamet-WA-98612/111706568_zpid/"
+      ]
+    },
+    {
+      "domain": "realtor.com",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://www.realtor.com/realestateandhomes-detail/56800-US101_Laytonville_CA_95454_M94065-78616",
+        "https://www.realtor.com/realestateandhomes-detail/2781-Pinecrest-Rd_Oroville_CA_95966_M13091-50989",
+        "https://www.realtor.com/realestateandhomes-detail/18961-Husky-Way_Mineral_CA_96063_M24798-67662"
+      ]
+    },
+    {
+      "domain": "redfin.com",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "opened",
+      "pages": [
+        "https://www.redfin.com/OR/Grants-Pass/333-Fielder-Ln-97526/home/165980200",
+        "https://www.redfin.com/OR/Gold-Beach/N-Bank-Rogue-River-Rd-97444/unit-705/home/166585269",
+        "https://www.redfin.com/OR/Shady-Cove/22266-Highway-62-97539/home/130984488"
+      ]
+    },
+    {
+      "domain": "landsearch.com",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "opened",
+      "pages": [
+        "https://www.landsearch.com/properties/408-calispel-trail-loop-newport-wa-99156/5551541",
+        "https://www.landsearch.com/properties/1-swamp-rd-sekiu-wa-98381/5045920",
+        "https://www.landsearch.com/properties/columbia-point-rd-longview-wa-98632/5704073"
+      ]
+    },
+    {
+      "domain": "realtyofmaine.com",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://debhendersonmop.agent.realtyofmaine.com/listings/my-company-s-active-listings?page=33",
+        "https://realtyofmaine.com/listing/1688017/325-calderwood-road-washington-me-04574/",
+        "https://realtyofmaine.com/listing/1599939/1020-e-east-side-road-addison-me-04606/"
+      ]
+    },
+    {
+      "domain": "crexi.com",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://www.crexi.com/properties/MI/Wayne_county/Religious-Buildings-and-Churches",
+        "https://www.crexi.com/properties/WA/Religious-Buildings-and-Churches",
+        "https://www.crexi.com/properties/Religious-Buildings-and-Churches?page=9"
+      ]
+    },
+    {
+      "domain": "loopnet.com",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://www.loopnet.com/Listing/8220-Scotts-Valley-Rd-Upper-Lake-CA/29022189/",
+        "https://www.loopnet.com/Listing/17548-State-Highway-49-Camptonville-CA/13606740/",
+        "https://www.loopnet.com/Listing/19729-Cerrito-Rd-Grass-Valley-CA/3803627/"
+      ]
+    },
+    {
+      "domain": "bizbuysell.com",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "opened",
+      "pages": [
+        "https://www.bizbuysell.com/shared/listings/227/2273119/c5634a9d-8416-45d1-8714-0776b8a06a48.pdf",
+        "https://images.bizbuysell.com/shared/listings/208/2087729/9214a062-d011-4581-8db9-65280a372a73.pdf",
+        "https://www.bizbuysell.com/oregon/sherman-county/real-estate-businesses-for-sale/"
+      ]
+    },
+    {
+      "domain": "bizquest.com",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "opened",
+      "pages": [
+        "https://www.bizquest.com/other-entertainment-and-leisure-businesses-for-sale-in-maine/",
+        "https://images.bizquest.com/business-for-sale/oceanfront-maine-cabin-resort-motel-and-rv-park/BW2541473/",
+        "https://www.bizquest.com/shared/listings/219/2197820/f39fd61b-2937-4e30-bdc1-9d65852926bb.pdf"
+      ]
+    },
+    {
+      "domain": "rvparkstore.com",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://www.rvparkstore.com/rv-parks/3806628-beautiful-central-oregon-coast-for-sale-in-waldport-or",
+        "https://www.rvparkstore.com/rv-parks/371201-base-camp-to-nature-for-sale-in-washington",
+        "https://www.rvparkstore.com/rvs/6923287-2009-flying-cloud-25fb-queen-for-sale-in-oregon-city-or"
+      ]
+    },
+    {
+      "domain": "mobilehomeparkstore.com",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://www.mobilehomeparkstore.com/mobile-home-parks-for-sale/washington/all?view=map",
+        "https://www.mobilehomeparkstore.com/mobile-home-parks/1363598-river-rue-rv-park-for-sale-in-wilbur-wa",
+        "https://www.mobilehomeparkstore.com/mobile-home-parks/7090275-kapowsin-country-park-for-sale-in-graham-wa"
+      ]
+    },
+    {
+      "domain": "thecampgroundconnection.com",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://thecampgroundconnection.com/listings/5315",
+        "https://thecampgroundconnection.com/listings/5037",
+        "https://thecampgroundconnection.com/listings/5202"
+      ]
+    },
+    {
+      "domain": "campgroundmarketplace.com",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "no matching domain result",
+      "pages": [],
+      "followUp": "Internal Error ()\n【turn329674004view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://campgroundmarketplace.com/\",\"lineno\":null}); \nURL https://campgroundmarketplace.com/ is not accessible via this tool."
+    },
+    {
+      "domain": "parkbrokerage.com",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "no matching domain result",
+      "pages": [],
+      "followUp": "Internal Error ()\n【turn674651264view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://parkbrokerage.com/\",\"lineno\":null}); \nURL https://parkbrokerage.com/ is not accessible via this tool."
+    },
+    {
+      "domain": "parkmarketplace.com",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://www.parkmarketplace.com/list-your-park",
+        "https://www.parkmarketplace.com/listings",
+        "https://www.parkmarketplace.com/about"
+      ]
+    },
+    {
+      "domain": "hotspringsforsale.com",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://hotspringsforsale.com/sold-off-market/kitson-hot-springs-oakridge-or/",
+        "https://hotspringsforsale.com/sold-off-market/160-acre-southern-idaho-self-sufficient-off-grid-hot-springs-lodge-and-facilities/",
+        "https://hotspringsforsale.com/idaho/red-river-hot-springs-resort/"
+      ]
+    },
+    {
+      "domain": "circaoldhouses.com",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://newsletter.circaoldhouses.com/p/the-most-beautiful-old-houses-on-the-market-right-now-2588",
+        "https://newsletter.circaoldhouses.com/p/the-most-beautiful-old-houses-on-the-market-this-week-af95",
+        "https://newsletter.circaoldhouses.com/p/this-week-in-cheap-old-houses-adc2"
+      ]
+    },
+    {
+      "domain": "oldhousedreams.com",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "opened",
+      "pages": [
+        "https://www.oldhousedreams.com/2025/08/20/c-1780-in-bethel-me/",
+        "https://www.oldhousedreams.com/2026/04/14/c-1900-in-randle-wa/",
+        "https://www.oldhousedreams.com/2015/10/06/1914-hotel-trail-or/"
+      ]
+    },
+    {
+      "domain": "historicproperties.com",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "opened",
+      "pages": [
+        "https://www.historicproperties.com/Search?IsSubmitted=True",
+        "https://www.historicproperties.com/Home/Contact",
+        "https://www.historicproperties.com/Listing/Intro"
+      ]
+    },
+    {
+      "domain": "preservationdirectory.com",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://www.preservationdirectory.com/historic-real-estate-for-sale/1849-greek-revival-magnolia-manor-in-bolivar-tn/",
+        "https://www.preservationdirectory.com/historic-real-estate-for-sale/j-e-anderson-house/",
+        "https://www.preservationdirectory.com/news/rudyard-kiplings-naulakha-stable-preserved-as-unique-overnight-rental/"
+      ]
+    },
+    {
+      "domain": "realestatesales.gov",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://realestatesales.gov/asset-details/?property_id=29",
+        "https://realestatesales.gov/asset-details/?property_id=1",
+        "https://realestatesales.gov/asset-details/?property_id=19"
+      ]
+    },
+    {
+      "domain": "disposal.gsa.gov",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://disposal.gsa.gov/s/searchproperty",
+        "https://disposal.gsa.gov/s/",
+        "https://disposal.gsa.gov/RecentProperty"
+      ]
+    },
+    {
+      "domain": "govdeals.com",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "opened",
+      "pages": [
+        "https://prod-seo.govdeals.com/fr/asset/25/31641",
+        "https://prod-seo.govdeals.com/vacant-land-residential",
+        "https://prod-seo.govdeals.com/fr/asset/1107/9533"
+      ]
+    },
+    {
+      "domain": "publicsurplus.com",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "opened",
+      "pages": [
+        "https://publicsurplus.com/sms/orempd%2Cut/browse/search",
+        "https://cdn.publicsurplus.com/sms/utahassets%2Cut/browse/search",
+        "https://www.publicsurplus.com/sms/sutvethome%2Cut/browse/search"
+      ]
+    },
+    {
+      "domain": "bid4assets.com",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://www.bid4assets.com/auction/description/1116396",
+        "https://www.bid4assets.com/auction/description/1208778",
+        "https://www.bid4assets.com/auction/iframedescription/449041"
+      ]
+    },
+    {
+      "domain": "auction.com",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://www.auction.com/residential/OR/washington-county",
+        "https://www.auction.com/residential/va/woodbridge_ct",
+        "https://www.auction.com/residential/va/fairfax-city-county"
+      ]
+    },
+    {
+      "domain": "oregon.gov",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://volunteer.oprd.oregon.gov/agency/detail/?agency_id=175141",
+        "https://stateparks.oregon.gov/index.cfm?do=main.loadFile&load=_siteFiles%2Fpublications%2FCove_Palisades_LOW_RES083631.pdf",
+        "https://www.oregon.gov/oprd/PCB/Documents/oregoncoasttrail-action-plan_final_2023.pdf"
+      ],
+      "followUp": "Department of Administrative Services : Real Estate Sales and Proposed Purchases : State Facilities and Land : State of Oregon (https://www.oregon.gov/das/facilities/pages/reslandforsale.aspx)\n【turn538236525view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn274368461search3\",\"lineno\":null}); Total lines: 144\nL38: ### Properties for Sale\nL39: \nL40:   * 【28†Mill Creek Corporate Center – Industrial/Business Pa"
+    },
+    {
+      "domain": "des.wa.gov",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "opened",
+      "pages": [
+        "https://apps.des.wa.gov/DESContracts/Home/ContractUpdates/15122",
+        "https://des.wa.gov/sites/default/files/2022-06/CMP-Part_2.pdf",
+        "https://des.wa.gov/sites/default/files/2022-12/CityOfSpokane_RiverfrontPark_App.pdf"
+      ]
+    },
+    {
+      "domain": "dgs.ca.gov",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "unconfirmed",
+      "pages": [
+        "https://www.dgs.ca.gov/copilot/pd-osds-program",
+        "https://www.dgs.ca.gov/RESD/Contact/Contact-RELPS",
+        "https://www.dgs.ca.gov/en/BSC/Resources"
+      ],
+      "followUp": "Internal Error ()\n【turn846100587view0】 [wordlim: 200] Source: open({\"ref_id\":\"turn775307093search0\",\"lineno\":null}); \nFailed to fetch https://www.dgs.ca.gov/RESD/Resources/DGS-Real-Estate-Surplus-Property: (403) Forbidden"
+    },
+    {
+      "domain": "siskiyoucounty.gov",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://www.siskiyoucounty.gov/sites/default/files/fileattachments/planning_commission/meeting/packets/28960/pc2022_0817_z1401_up1115_exhibitb4_appc_projectdescriptionwaterrightsdetermination.pdf",
+        "https://www.siskiyoucounty.gov/sites/default/files/fileattachments/planning_commission/meeting/packets/28960/z1401_up1115_exhibitb2_recirculated_deir_reduced_pdf.pdf",
+        "https://www.siskiyoucounty.gov/socialservices/faq/how-estate-property-sold"
+      ]
+    },
+    {
+      "domain": "idealista.com",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.idealista.com/venta-viviendas/villaviciosa/parroquias-surorientales/con-casas-de-pueblo%2Cterraza/?ordenado-por=precios-asc",
+        "https://www.idealista.com/venta-viviendas/villaviciosa-asturias/con-casas-de-pueblo%2Cprecio-hasta_180000/?ordenado-por=rebajas-desc",
+        "https://www.idealista.com/venta-viviendas/villaviciosa-asturias/con-chalets%2Cjardin/?ordenado-por=precios-asc"
+      ]
+    },
+    {
+      "domain": "fotocasa.es",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.fotocasa.es/es/comprar/vivienda/colunga/colunga/191301584/d",
+        "https://www.fotocasa.es/es/comprar/vivienda/parres/calefaccion-jardin-amueblado/190410738/d",
+        "https://www.fotocasa.es/es/comprar/viviendas/ibias/todas-las-zonas/l"
+      ]
+    },
+    {
+      "domain": "pisos.com",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.pisos.com/venta/casas-anguilero/con-2-habitaciones/hasta-180000/hab-desc/",
+        "https://www.pisos.com/venta/pisos-as_somozas/hasta-120000/hab-asc/",
+        "https://www.pisos.com/comprar/terreno-san_roman_de_candamo-46690956712_100500/"
+      ]
+    },
+    {
+      "domain": "habitaclia.com",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.habitaclia.com/comprar/casa-rustica/aldea-casares-11/zona-rural/mieres-asturias/676f41a3-0584-4f79-b934-b66217f1f265/d",
+        "https://www.habitaclia.com/comprar/casa-rustica/lalin/9b452412-4e0f-4482-9cf3-43cff67993b8/d",
+        "https://catala.habitaclia.com/comprar/casa-rustica/aldea-casares-11/zona-rural/mieres-asturias/676f41a3-0584-4f79-b934-b66217f1f265/d"
+      ]
+    },
+    {
+      "domain": "kyero.com",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.kyero.com/es/property/20417296-casa-de-campo-en-venta-grandas-de-salime?prime_boost_id=20417296",
+        "https://www.kyero.com/es/property/19938348-casa-de-campo-en-venta-monfero",
+        "https://www.kyero.com/es/property/20704891-casa-de-campo-en-venta-vilalba?prime_boost_id=20704891"
+      ]
+    },
+    {
+      "domain": "thinkspain.com",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.thinkspain.com/es/venta-viviendas/9691607",
+        "https://www.thinkspain.com/es/venta-viviendas/galicia/casas-rurales-fincas",
+        "https://www.thinkspain.com/es/venta-viviendas/allande/casas-rurales-fincas"
+      ]
+    },
+    {
+      "domain": "spainhouses.net",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://noticias.spainhouses.net/2024/07/naturaleza-y-tranquilidad-en-esta-casa-en-venta-en-asturias/",
+        "https://www.spainhouses.net/es/venta-edificios-la-barcala-la-coruna.html",
+        "https://www.spainhouses.net/es/venta-propiedades-coiros-la-coruna/segunda-mano.html"
+      ]
+    },
+    {
+      "domain": "aldeasabandonadas.com",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-valle-del-eo-galiciaasturias/magnifica-propiedad-en-venta-cerca-de-meira-con-5-edificaciones-finca-de-18-has-amueblada-ideal-complejo-de-turismo-rural-ref-s1001-225000.html",
+        "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-asturias/conjunto-rural-aldea-con-casa-princiapl-de-piedra-en-ruinas-con-molino-de-agua-donde-se-producia-su-propia-electricidad-cabazo-etcen-venta-asturias-con-fuente-de-manantial-17-ha-de-terreno-cabazo-a-unos-43-km-de-las-playas-y-navia-70000.html",
+        "https://www.aldeasabandonadas.com/inversiones-negocios/negocios/propiedades-no-disponibles-para-comparacion/3-casas-y-dos-bodegas-aldea-en-venta-cerca-de-santiago-1-casa-para-entrar-a-vivir-125000.html"
+      ]
+    },
+    {
+      "domain": "galicianrustic.com",
+      "query": "aldea en venta varias casas hórreo finca Asturias Galicia hasta 180000",
+      "status": "no matching domain result",
+      "pages": [],
+      "followUp": "Internal Error ()\n【turn413699200view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://galicianrustic.com/\",\"lineno\":null}); \nFailed to fetch https://galicianrustic.com/: (400) Redirect loop detected"
+    },
+    {
+      "domain": "inmuebles24.com",
+      "query": "casa dos cabañas cerca playa en venta USD menos de 200000 Yucatán Veracruz",
+      "status": "opened",
+      "pages": [
+        "https://www.inmuebles24.com/inmuebles-en-venta-en-dzilam-de-bravo-ordenado-por-precio-ascendente.html",
+        "https://www.inmuebles24.com/inmuebles-en-venta-en-celestun-hasta-1000000-pesos.html",
+        "https://www.inmuebles24.com/inmuebles-en-venta-en-progreso-provincia-de-yucatan-con-2-recamaras-ordenado-por-precio-ascendente.html"
+      ]
+    },
+    {
+      "domain": "propiedades.com",
+      "query": "casa dos cabañas cerca playa en venta USD menos de 200000 Yucatán Veracruz",
+      "status": "opened",
+      "pages": [
+        "https://propiedades.com/cosoleacaque/venta",
+        "https://propiedades.com/calzadas-kilometro-14--cosoleacaque/casas",
+        "https://propiedades.com/arcadia-tecolutla/remates"
+      ]
+    },
+    {
+      "domain": "lamudi.com.mx",
+      "query": "casa dos cabañas cerca playa en venta USD menos de 200000 Yucatán Veracruz",
+      "status": "opened",
+      "pages": [
+        "https://www.lamudi.com.mx/yucatan/izamal/casa/for-sale/price%3A0-2000000/",
+        "https://www.lamudi.com.mx/detalle/41032-73-4620bf3c555f-18c-1a01af5-b717-76ac",
+        "https://www.lamudi.com.mx/yucatan/yobain/casa/for-sale/"
+      ]
+    },
+    {
+      "domain": "easybroker.com",
+      "query": "casa dos cabañas cerca playa en venta USD menos de 200000 Yucatán Veracruz",
+      "status": "opened",
+      "pages": [
+        "https://assets.easybroker.com/property_files/4485757/301189/Data_Sheet_English__YPS-02-0096_.pdf",
+        "https://quality-paraiso.easybroker.com/property/terreno-en-venta-en-veracruz-antorcha-campesina",
+        "https://quality-habitat.easybroker.com/property/venta-casa-chuburna-puerto-yucatan"
+      ]
+    },
+    {
+      "domain": "vivanuncios.com.mx",
+      "query": "casa dos cabañas cerca playa en venta USD menos de 200000 Yucatán Veracruz",
+      "status": "opened",
+      "pages": [
+        "https://www.vivanuncios.com.mx/s-casas-en-venta/veracruz/cerca%2Bde%2Bla%2Bplaya/v1c1293l1029q0p1",
+        "https://www.vivanuncios.com.mx/s-venta-terrenos/pueblo-celestun_celestun_yucatan/v1c31p1",
+        "https://www.vivanuncios.com.mx/a-venta-casa/la-antigua/inversion-frente-al-mar-chalchihuecan/149315545"
+      ]
+    },
+    {
+      "domain": "point2homes.com",
+      "query": "casa dos cabañas cerca playa en venta USD menos de 200000 Yucatán Veracruz",
+      "status": "opened",
+      "pages": [
+        "https://www.point2homes.com/US/Apartment-Buildings/CA/Cypress/Casa-Grande-Apartment-Homes.html",
+        "https://www.point2homes.com/US/Apartments-For-Rent/CA/Ventura-County/Ventura/Downtown-Ventura.html",
+        "https://www.point2homes.com/news/us-real-estate-news/us-top-30-home-buying-destinations-americas.html"
+      ]
+    },
+    {
+      "domain": "mexintl.com.mx",
+      "query": "casa dos cabañas cerca playa en venta USD menos de 200000 Yucatán Veracruz",
+      "status": "opened",
+      "pages": [
+        "https://mexintl.com.mx/property-category/beach-properties/",
+        "https://mexintl.com.mx/es/propiedades/",
+        "https://mexintl.com.mx/property-category/residential-homes/"
+      ]
+    },
+    {
+      "domain": "finditpr.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://www.finditpr.com/area-sur/casas-en-venta",
+        "https://www.finditpr.com/area-sur/casas-baratas-en-venta",
+        "https://www.finditpr.com/en/area-sur/affordable-homes-for-sale"
+      ]
+    },
+    {
+      "domain": "puertoricorealtorsmls.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://www.puertoricorealtorsmls.com/property/14493?language=es",
+        "https://puertoricorealtorsmls.com/property/18718?language=es",
+        "https://puertoricorealtorsmls.com/property/26558?language=es"
+      ]
+    },
+    {
+      "domain": "clasificadosonline.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://dev.clasificadosonline.com/UDRealEstateComDetail.asp?ID=4910266",
+        "https://dev.clasificadosonline.com/UDRealEstateDetail.asp?ID=4873460",
+        "https://dev.clasificadosonline.com/UDRealEstateComDetail.asp?ID=4905578"
+      ]
+    },
+    {
+      "domain": "compraymudate.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://compraymudate.com/items/view/35745",
+        "https://compraymudate.com/items/view/35189",
+        "https://compraymudate.com/items/pueblo/santa_isabel/venta"
+      ]
+    },
+    {
+      "domain": "casaalertapr.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "no matching domain result",
+      "pages": [],
+      "followUp": "Internal Error ()\n【turn824713286view0】 [wordlim: 200] Source: open({\"ref_id\":\"https://casaalertapr.com/\",\"lineno\":null}); \nURL https://casaalertapr.com/ is not accessible via this tool."
+    },
+    {
+      "domain": "remax.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://www.remax.com/pr/lares/home-details/cll-8-n-lares-pr-00669/5110082115768879845/M00000146/PR9121486",
+        "https://www.remax.com/pr/vieques/home-details/vieques-pr-00765/5042547138273427527/M00000146/PR9118051",
+        "https://www.remax.com/pr/isabela/home-details/isabela-pr-00662/5678152820142745957/M00000146/PR9123768"
+      ]
+    },
+    {
+      "domain": "tropicalcoastproperties.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://tropicalcoastproperties.com/es/propiedades/listados/detalles/country_/page-3/182?category_ids=11%2C8%2C3&limit=50&orderby=a.created&ordertype=desc",
+        "https://tropicalcoastproperties.com/es/propiedades/listados/detalles/jramos",
+        "https://tropicalcoastproperties.com/properties/listings/details/country_/page-3/162?category_ids%5B0%5D=11&category_ids%5B1%5D=8&category_ids%5B2%5D=3&limit=20&orderby=a.created&ordertype=desc"
+      ]
+    },
+    {
+      "domain": "immobilier.notaires.fr",
+      "query": "ancienne gare maison à vendre terrain 150000",
+      "status": "opened",
+      "pages": [
+        "https://www.immobilier.notaires.fr/fr/annonces-immobilieres?crpcen=89062",
+        "https://www.immobilier.notaires.fr/fr/annonces-immobilieres?crpcen=39028",
+        "https://www.immobilier.notaires.fr/fr/annonces-immobilieres/vente/maison/le-hamel-80"
+      ]
+    },
+    {
+      "domain": "immonot.com",
+      "query": "ancienne colonie de vacances à vendre logement terrain 150000",
+      "status": "opened",
+      "pages": [
+        "https://www.immonot.com/immobilier-notaire/annonces/Ccom_15151_15170/achat-maison-a-vendre-15170-peyrusse-cantal.html",
+        "https://www.immonot.com/immobilier-notaire/detail/0000010624_15046-65/achat-maison-a-vendre-15170-peyrusse-cantal.html",
+        "https://www.immonot.com/immobilier-notaire/annonces/Ccom_15151_15170/maison-a-vendre-15170-peyrusse-cantal.html"
+      ]
+    },
+    {
+      "domain": "seloger.com",
+      "query": "ancienne école maison terrain à vendre moins de 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.seloger.com/annonce/achat/occitanie/lot-46/lherm-46150/26ZDTCRBSZYZ",
+        "https://www.seloger.com/recherche/achat/maison/piece-5/grand-est/steige-67220/ad08fr28219",
+        "https://www.seloger.com/annonces/achat/maison/vals-les-bains-07/266950087.htm"
+      ]
+    },
+    {
+      "domain": "leggett-immo.com",
+      "query": "ancienne gare maison à vendre terrain 150000",
+      "status": "opened",
+      "pages": [
+        "https://www.leggett-immo.com/maison/arrival%3Ayear/page%3A19/sort%3Amodified/direction%3Adesc",
+        "https://www.leggett-immo.com/acheter-vendre-une-maison/ville/3390/Beaune-d%27Allier/3390%3A/Beaune-d%27Allier%3A/rayon%3A50",
+        "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A47440ABR03/maison-a-vendre-a-audes-allier-france"
+      ]
+    },
+    {
+      "domain": "optimhome.com",
+      "query": "ancienne colonie de vacances à vendre logement terrain 150000",
+      "status": "opened",
+      "pages": [
+        "https://www.optimhome.com/fr/immobilier/vente/maison/la-salle/ferme-avec-fort-potentiel-d-amenagement/634073",
+        "https://www.optimhome.com/fr/immobilier/vente/maison/erize-saint-dizier/a-vendre-ancienne-fermette-pleine-de-charme-avec-de-vastes-dependances-et-terrain-clos/642513",
+        "https://gwenael-burban.optimhome.com/fr/immobilier/vente/terrain/sulniac/cottage-neuf-38-m2-2-chambres-votre-parcelle-de-200-m2-prl-sulniac-56/643477"
+      ]
+    },
+    {
+      "domain": "espaces-atypiques.com",
+      "query": "ancienne école maison terrain à vendre moins de 180000",
+      "status": "opened",
+      "pages": [
+        "https://www.espaces-atypiques.com/ventes/77300-fontainebleau-ecole-rehabilitee-en-maison-style-loft-avec-jardin-sm395/",
+        "https://www.espaces-atypiques.com/ventes/54840-bois-de-haye-ancienne-ecole-de-village-renovee-et-sa-cour-interieure-698/",
+        "https://www.espaces-atypiques.com/ventes/92700-colombes-ancienne-ecole-revisitee-en-maison-avec-terrasse-et-jardin-2694ep/"
+      ]
+    },
+    {
+      "domain": "gsa.gov",
+      "query": "Oregon former summer camp retreat cabins real estate for sale under $250000 Oregon coast or Cascades",
+      "status": "opened",
+      "pages": [
+        "https://origin-www.gsa.gov/about-gsa/newsroom/former-gsa-regional-news-archive/region-1-newsroom/press-releases/gsa-announces-public-sale-by-auction-of-a-former-us-coast-guard-family-housing-04282025",
+        "https://www.gsa.gov/about-gsa/newsroom/news-releases/gsa-completes-sale-of-former-madawaska-land-port-of-entry-03102026",
+        "https://www.gsa.gov/about-gsa/newsroom/former-gsa-regional-news-archive/region-1-newsroom/press-releases/gsa-announces-sale-of-former-us-forest-service-evans-notch-administration-site-in-bethel-maine-07202020"
+      ]
+    },
+    {
+      "domain": "casalerta.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://casalerta.com/listings/3908742",
+        "https://casalerta.com/",
+        "https://www.casalerta.com/?page=13"
+      ]
+    },
+    {
+      "domain": "landsofamerica.com",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "opened",
+      "pages": [
+        "https://api.landsofamerica.com/landsconnector/app/midwest-messenger/Details/index.cfm?inv_id=20672987",
+        "https://api.landsofamerica.com/landsconnector/app/midwest-messenger/Details/index.cfm?inv_id=23029199",
+        "https://api.landsofamerica.com/landsconnector/app/equus/Details/index.cfm?inv_id=23086541"
+      ]
+    },
+    {
+      "domain": "oregonsheriffs.org",
+      "query": "southern Oregon riverfront recreation land swimming hole price reduced Rogue Umpqua acres",
+      "status": "opened",
+      "pages": [
+        "https://oregonsheriffs.org/contact/",
+        "https://oregonsheriffs.org/product/orsar-5-year-card-deschutes-smith-rock/",
+        "https://oregonsheriffs.org/"
+      ]
+    },
+    {
+      "domain": "campgroundbrokers.com",
+      "query": "Washington lake waterfront cabin retreat for sale $150000 older listing",
+      "status": "opened",
+      "pages": [
+        "https://www.campgroundbrokers.com/campgrounds",
+        "https://www.campgroundbrokers.com/rv-parks-for-sale/oregon",
+        "https://www.campgroundbrokers.com/rv-parks-for-sale/california"
+      ]
+    },
+    {
+      "domain": "remax-realrealtypr.com",
+      "query": "finca casa dos viviendas río o playa en venta menos de 200000 Puerto Rico",
+      "status": "opened",
+      "pages": [
+        "https://www.remax-realrealtypr.com/export-pdf/002582026068",
+        "https://www.remax-realrealtypr.com/puerto-rico/juncos/versatile-terrain-002582026068",
+        "https://www.remax-realrealtypr.com/export-pdf/00195538013"
+      ]
+    },
+    {
+      "domain": "grupocountryhomes.com",
+      "query": "Washington former fishing lodge camp church or school building for sale under $250000 eastern Washington",
+      "status": "opened",
+      "pages": [
+        "https://www.grupocountryhomes.com/en/property/1592-farmhouse-with-former-village-school-and-10500-m-in-friol",
+        "https://www.grupocountryhomes.com/en/property/3262-village-house-to-restore-on-the-camino-de-santiago-in-vilalba",
+        "https://www.grupocountryhomes.com/en/property/2099-2-star-rural-hotel-on-the-camino-primitivo-in-friol"
+      ]
+    },
+    {
+      "domain": "thecampgroundmarketplace.com",
+      "query": "Northern California former motel cabin court campground closed resort for sale under $250000",
+      "status": "homepage only",
+      "pages": [],
+      "followUp": "Campgrounds, Resorts and RV Parks For Sale | Campground Marketplace (https://thecampgroundmarketplace.com/)\n【turn122817998view0】 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"https://thecampgroundmarketplace.com/\",\"lineno\":null}); Total lines: 119\nL0: 【0†iframe†www.googletagmanager.com】\nL1: \nL2: # Campgrounds, Resorts and RV Parks For Sale\nL3: \nL4: ## Trust the marketing experts to connect you with the campground"
+    }
+  ],
+  "additionalResearch": [
+    {
+      "query": "\"ancienne école\" à vendre maison classe préau terrain 98000 125000 150000 ancienne école France agence",
+      "results": [
+        "https://www.leparisien.fr/immobilier/preau-salle-de-classe-et-cour-de-recreation-cette-ancienne-ecole-du-val-doise-est-a-vendre-515-000-euros-30-08-2026-XTG3PJ24UNCZHPUQ36JC2BMQJE.php",
+        "https://www.cornusse.fr/files/Blocs/pieces_jointes/PROC%C3%88S%20VERBAL%20DU%20CONSEIL%20DU%2024%20novembre%202025.pdf",
+        "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+        "https://www.seloger.com/annonces/achat/maison/vouhe-79/273948863.htm",
+        "https://wymmo.com/ad/sale/maison/boutenac/11200/un-lieu-unique-a-reinventer---ancienne-ecole-de-village/3DEczMwEUmKaNve0VoXEHg/KiedkEkWX7Gqw5Qip8e54w",
+        "https://www.seloger.com/annonce/26QBDZ4M74B7",
+        "https://www.leggett-immo.com/acheter-vendre-une-maison/mainSearch/allproperties%3A/ajax_mainSearch_count%3A/page%3A50",
+        "https://www.etreproprio.com/immobilier-26731623-vente-ancienne-ecole-avec-appartement-hoffen"
+      ]
+    },
+    {
+      "query": "ancienne gare à vendre maison quai terrain prix 120000 ou 140000 gare maison France agence immobilière",
+      "results": [
+        "https://www.seloger.com/annonces/achat/maison/polisot-10/274737779.htm",
+        "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+        "https://www.meilleursagents.com/annonces/achat/1976582379/",
+        "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+        "https://www.seloger.com/annonce/2677C94JUTZG",
+        "https://www.seloger.com/annonce/26ASS8NZ6BAR",
+        "https://www.seloger.com/annonce/achat/normandie/seine-maritime-76/sommery-76440/2677C94JUTZG",
+        "https://www.seloger.com/annonce/achat/normandie/seine-maritime-76/sommery-76440/26EFR8GDTJ5E",
+        "https://www.bienici.com/annonce/vente/dinoze/maison/4pieces/netty-company52459osw-house-1134",
+        "https://www.seloger.com/annonces/achat/maison/alland-huy-et-sausseuil-08/269785179.htm"
+      ]
+    },
+    {
+      "query": "Oregon Washington Northern California former church camp lodge cabins schoolhouse property for sale $150000 under $250000 schoolhouse Oregon Washington price actual real estate",
+      "results": [
+        "https://www.zillow.com/homedetails/138140-Manzanita-St-Gilchrist-OR-97737/2061497253_zpid/",
+        "https://www.brantleychristianson.com/listings/119738016",
+        "https://www.coldwellbanker.com/or/roseburg/3880-elgarose-rd/lid-P00800000HJWlzGHvWIkXvG2LaoCWJGwkI0WYOeh",
+        "https://brantleychristianson.com/listings/119738016",
+        "https://freshrealestateco.com/properties/listing/PortlandOR/119738016/Roseburg/3880-ELGAROSE-RD",
+        "https://www.century21northhomes.com/property/3880-elgarose-road-roseburg-or-97471/111505941/",
+        "https://www.quollhomes.com/listing/60784900",
+        "https://www.zillow.com/homedetails/48740-F-St-Shaniko-OR-97057/461226486_zpid/",
+        "https://www.coldwellbanker.com/or/nesika-beach/33055-hillside-acres-rd/lid-P00800000HJqPTP07P3H4t3z8jXnTiSPME18Z1dq",
+        "https://www.coldwellbankerhomes.com/or/gold-beach/33055-hillside-acres-rd/pid_74572490/"
+      ]
+    },
+    {
+      "query": "aldea venta casa hórreo varias casas finca Asturias Lugo hasta 150000 conjunto rural inmobiliaria",
+      "results": [
+        "https://revistajaraysedal.es/orden-vedas-galicia-sale-venta-aldea-casas/amp/",
+        "https://www.idealista.com/venta-viviendas/villaviciosa/parroquias-surorientales/con-chalets/?ordenado-por=precios-asc",
+        "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-valle-del-eo-galiciaasturias/conjunto-rural-rural-en-venta-lugo-con-varias-casas-cuadras-horreo-garaje-pajar-etc-fincas-de-2766-ha-luz-y-agua-de-pozo-manantial-110000.html",
+        "https://www.idealista.com/venta-viviendas/lugo/area-de-lugo/con-casas-de-pueblo%2Cun-bano/?ordenado-por=precios-asc",
+        "https://www.idealista.com/venta-viviendas/lugo-provincia/con-casas-de-pueblo%2Cdos-banos/?ordenado-por=rebajas-desc",
+        "https://www.grupocountryhomes.com/comprar/5%26s_group%3D19",
+        "https://www.idealista.com/venta-viviendas/asturias/con-casas-de-pueblo%2Cmetros-cuadrados-mas-de_500/?ordenado-por=precios-asc",
+        "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-valle-del-eo-galiciaasturias.html"
+      ]
+    },
+    {
+      "query": "Mexico Yucatan beach two casitas for sale USD under 200000 terreno Mexico international Celestun",
+      "results": [
+        "https://propiedades.com/inmuebles/terreno-habitacional-en-venta-calle-12-celestun-yucatan-31937975",
+        "https://redmaq.mx/detalle/terreno-100-metros-frente-al-mar-de-celestun-playa-yucatan-314",
+        "https://www.selvacomercial.com/pdf/477",
+        "https://www.selvacomercial.com/pdf/476",
+        "https://redmaq.mx/detalle/terrenos-frente-a-la-playa-de-celestun-lotes-al-mar-yucatan-313",
+        "https://www.selvacomercial.com/pdf/482",
+        "https://www.yucatanlotsandhomes.com/property/celestun-home-yhl7097/",
+        "https://www.inmuebles24.com/propiedades/clasificado/vecltein-terreno-en-remate-en-celestun-yucatan-facilidades-de-151408371.html",
+        "https://www.inmuebles24.com/propiedades/clasificado/vecltein-remate-en-celestun-yucatan-unico-lote-a-ese-precio-151698620.html",
+        "https://www.stilo-inmobiliaria.com/properties/mexico/yucatan/celestun?sort_by=price-asc"
+      ]
+    },
+    {
+      "query": "Puerto Rico casa finca río venta cabañas menos 150000 casas con terreno río Utuado Adjuntas",
+      "results": [
+        "https://boricuahomes.com/ciudad/utuado/",
+        "https://www.finditpr.com/utuado/casas-baratas-en-venta",
+        "https://www.clasificadosisla.com/casas-venta-en-utuado/",
+        "https://www.realtor.com/realestateandhomes-search/Puerto-Rico/type-single-family-home%2Cland%2Cfarm/pnd-ctg-hide/lot-sqft-21780/price-na-150000",
+        "https://landhometours.com/pr/utuado",
+        "https://www.finditpr.com/area-centro/casas-en-venta?pagina=3",
+        "https://www.innovateonline.com/homes-for-sale/PR/Coto-Laurel/p-2",
+        "https://www.realtor.com/realestateandhomes-search/Adjuntas-County_PR/price-na-200000",
+        "https://www.smarlin.com/propiedades/utuado?pagina=2",
+        "https://www.realtor.com/realestateandhomes-search/Jard-De-Adjuntas_PR/price-na-200000"
+      ]
+    },
+    {
+      "query": "New Mexico Colorado Nevada Arizona former schoolhouse motor court general store cabins for sale under $150000 price real estate closed lodge buildings",
+      "results": [
+        "https://www.redfin.com/zipcode/88043/vintage",
+        "https://www.movoto.com/chimayo-nm/",
+        "https://www.movoto.com/nm/87701/price-0-150000/",
+        "https://www.redfin.com/county/1940/NM/Socorro-County",
+        "https://www.landsearch.com/properties/2007-sofia-rd-grenville-nm-88424/5514689",
+        "https://alb.acrevalue.com/land-for-sale-near-me/2007-sofia-road-grenville-nm-88424/c3cd7b2c-5174-4502-9a50-2eb97efa5594/"
+      ]
+    },
+    {
+      "query": "Oregon Washington northern California discontinued summer camp scout church fishing camp for sale less than $250000 deeded cabins land bankruptcy surplus lodge buildings available northern california",
+      "results": [
+        "https://www.westcoastrealestateandappraisal.com/listings/zip/96050/",
+        "https://llapp2.arissainternational.com/storage/brochure/20250401_052810_67eb796a7d986.pdf",
+        "https://www.landsearch.com/properties/mcadams-ck-rd-fort-jones-ca-96032/3599003",
+        "https://www.landandfarm.com/property/teal-creek-timber-and-recreation-tract-1675895/",
+        "https://americanhomeopportunities.com/cabins-for-sale-in-northern-california/",
+        "https://farmandranch.com/property/smith-river-lodge"
+      ]
+    },
+    {
+      "query": "site:aldeasabandonadas.com tres casas \"199.000\" invernadero Lugo 7000 pueblo 35 minutos Lugo",
+      "results": [
+        "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+        "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-lugo/oportunidad-de-conjunto-rural-con-casa-de-aldea-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-cerca-del-camino-de-santi.html",
+        "https://www.aldeasabandonadas.com/venta/venta-de-pazos-y-casas-de-luxe/venta-de-pazos-y-casas-senoriales-galicia/conjunto-rural-en-venta-lugo-con-varias-casas-de-piedra-la-principal-con-estilo-y-encanto-gran-finca-y-jardin-con-impresionante-horreo-alpendre-horno-agua-manantial-bodega-data-del-los-siglos-xvii-xviii-cerca-camino-de-santiago-199000.html",
+        "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-casas-rurales-a-marinalugo-norte.html"
+      ]
+    },
+    {
+      "query": "\"59654 River Canyon\" Imnaha Oregon for sale sold latest MLS",
+      "results": [
+        "https://www.zillow.com/homedetails/59654-River-Canyon-Rd-Imnaha-OR-97842/235954816_zpid/",
+        "https://www.bhhs.com/homes-for-sale/or/59654-river-canyon-rd-imnaha-97842/pid-415635298",
+        "https://www.realtor.com/realestateandhomes-detail/59654-River-Canyon-Rd_Imnaha_OR_97842_M20012-53858",
+        "https://www.landwatch.com/wallowa-county-oregon-recreational-property-for-sale/pid/425109141",
+        "https://www.homes.com/property/59654-river-canyon-rd-imnaha-or/vtlr8qv9c2mrz/",
+        "https://www.highrises.com/realestateandhomes-detail/59654-River-Canyon-Rd_Imnaha_OR_97842_M20012-53858",
+        "https://www.movoto.com/imnaha-or/59654-river-canyon-rd-rd-imnaha-or-97842/pid_qwfq8juilh/"
+      ]
+    },
+    {
+      "query": "Puerto Rico Puerto Real Cabo Rojo casa de pescadores a pasos del mar casa venta $150000 solar metros antigua escuela",
+      "results": [
+        "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+        "https://tropicalcoastproperties.com/properties/listings/details/prc9762a-prc9762a-investment-opportunity-in-the-village-of-cabo-rojo?catIds%5B0%5D=11&catIds%5B1%5D=8&catIds%5B2%5D=3",
+        "https://properties.listingspuertorico.com/listing/2ttgv?locale=es_PR&u=20942",
+        "https://properties.listingspuertorico.com/listing/2ttgv?locale=es_PR",
+        "https://www.realtor.com/realestateandhomes-search/Puerto-Real_PR/type-single-family-home",
+        "https://klasificados.net/listings/real-estate/4908158/",
+        "https://www.kwpuertorico.com/property/57644/comunidad-elizabeth-cabo-rojo"
+      ]
+    },
+    {
+      "query": "Washington former grange hall for sale $150000 building Washington lodge Odd Fellows price 200000 Washington Grange hall for sale",
+      "results": [
+        "https://www.wagr82.org/",
+        "https://www.redfin.com/OR/Post/28810-SE-Paulina-Hwy-97752/home/165616946",
+        "https://ioofwa.org/odd-fellows/odd-fellows-lodges/",
+        "https://www.zillow.com/homedetails/210-E-Bluff-St-Palouse-WA-99161/2058096610_zpid/",
+        "https://wa-grange.com/downloads/2024%20PROCEEDINGS%20web.pdf",
+        "https://dahp.wa.gov/sites/default/files/GrangeHalls_in_Washington.pdf",
+        "https://www.grange.org/woodlandwa178/history/",
+        "https://www.iooflodgedirectory.org/directory-index/index/washington/17652-washington-odd-fellows-home.html"
+      ]
+    },
+    {
+      "query": "Oregon historic former church for sale $125,000 Oregon church building under $200000 real estate Oregon eastern Oregon church for sale",
+      "results": [
+        "https://oldhousesunder50k.com/c-1920-oregon-former-church-converted-into-a-home/",
+        "https://www.rockwellrealestate.com/property/220226314/",
+        "https://lifeinbend.com/properties/listing/OregonDatashare/220226314/Jacksonville/280-S-4th-Street",
+        "https://www.centralorhomes.com/homedetails/or/jacksonville/ordatashare-20260729060012085559000000-ordatashare2/280-n-4th-st-jacksonville-or-97530",
+        "https://www.bendareahomesearch.com/listing-detail/1186886166/280-4th-ST-Jacksonville-OR",
+        "https://brantleychristianson.com/listings/216373204",
+        "https://www.redfin.com/OR/Gaston/55330-SW-Lovegren-Dr-97119/home/201876737",
+        "https://millerconsultinggroup.net/wp-content/uploads/2021/10/605-Market-St-Flyer-1.1.pdf"
+      ]
+    },
+    {
+      "query": "northern California former schoolhouse grange hall property for sale under $200000 Modoc Lassen Siskiyou old church for sale",
+      "results": [
+        "https://www.trulia.com/home/687-county-road-78-lucilane-rd-alturas-ca-96101-465081113",
+        "https://www.homes.com/modoc-county-ca/under-200k/",
+        "https://www.orbitrealty.net/homes-for-sale/gridley-ca/1200-sycamore-street-sn26200959",
+        "https://hiddenvalleylake.com/commercial-for-sale/1200-Sycamore-Street-Gridley-CA-95948-439575686",
+        "https://www.homes.com/property/16732-california-89-mccloud-ca/pbkfmwhrk8b60/",
+        "https://shoreline-properties.com/commercial-for-sale/1200-Sycamore-Street-Gridley-CA-95948-439575686",
+        "https://www.redfin.com/CA/Fort-Jones/11943-Main-St-96032/home/195797848",
+        "https://www.redfin.com/county/320/CA/Lassen-County/vintage"
+      ]
+    },
+    {
+      "query": "Yucatan Santa Clara beachfront house \"Tranquil\" mexico international 1 bedroom price \"Santa Clara\" site:mexintl.com.mx/listing",
+      "results": [
+        "https://mexintl.com.mx/listing/006720/",
+        "https://mexintl.com.mx/properties/beach/",
+        "https://mexintl.com.mx/yucatan/beach/",
+        "https://mexintl.com.mx/search/?agent_name=0&category=0&location=0&price=0&property_code=&search=Search&search_form=true",
+        "https://mexintl.com.mx/es/propiedades/playa/",
+        "https://mexintl.com.mx/property-category/beach-properties/",
+        "https://mexintl.com.mx/es/propiedades/",
+        "https://mexintl.com.mx/properties/?status=Price+reduced",
+        "https://mexintl.com.mx/properties/?status=Exclusive",
+        "https://mexintl.com.mx/properties/"
+      ]
+    }
+  ],
+  "statusNotes": [
+    "829 Oak Knoll: conflicting source statuses; retained pending confirmation.",
+    "Imnaha: verified via alternate matching MLS listing.",
+    "The availability of every existing record was not independently confirmed."
+  ]
+}
