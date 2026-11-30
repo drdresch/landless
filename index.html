@@ -491,6 +491,17 @@ function resetFilters(){ $('stateFilter').value='all';$('priceFilter').value=250
 function exportData(){const data={format:'land-list-v1',exported:new Date().toISOString(),saved:state,researched:all()};const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob);let a=document.createElement('a');a.href=url;a.download='landless-backup.json';document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);showToast('Backup downloaded.')}
 function validExtra(p){return p&&typeof p.id==='string'&&typeof p.name==='string'&&typeof p.url==='string'&&safeURL(p.url)!=='#'&&Number(p.price)>0&&Number(p.price)<=MAX&&Number(p.acres)>0}
 function importData(file){const reader=new FileReader();reader.onload=()=>{try{let data=JSON.parse(reader.result);if(data.format!=='land-list-v1'||!data.saved)throw Error('Not a Landless backup');let v=data.saved;state.notes={...state.notes,...(v.notes||{})};state.stars=[...new Set([...state.stars,...(v.stars||[])])];state.hidden=[...new Set([...state.hidden,...(Array.isArray(v.hidden)?v.hidden:[])])];state.statuses={...state.statuses,...(v.statuses||{})};const incoming=(v.extras||[]).filter(validExtra);const byId=new Map([...state.extras,...incoming].map(p=>[p.id,p]));state.extras=[...byId.values()];persist();draw();showToast('Favorites restored.')}catch(e){showToast('Could not import. Select a Landless backup JSON file.')}};reader.readAsText(file)}
+function setExternalLinkTarget(event) {
+  const link = event.target.closest?.('a[href]');
+  if (!link || link.hasAttribute('download')) return;
+  const url = new URL(link.href, document.baseURI);
+  if ((url.protocol === 'https:' || url.protocol === 'http:') && url.origin !== location.origin) {
+    link.target = '_blank';
+    link.relList.add('noopener', 'noreferrer');
+  }
+}
+document.addEventListener('click', setExternalLinkTarget, true);
+document.addEventListener('auxclick', setExternalLinkTarget, true);
 $('cards').addEventListener('click',e=>{
  const el=e.target.closest('[data-action]');
  if(el){if(el.dataset.action==='favorite')toggleStar(el.dataset.id);if(el.dataset.action==='hide')toggleHidden(el.dataset.id);if(el.dataset.action==='details')showDetail(el.dataset.id);return}
