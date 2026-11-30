@@ -2867,5 +2867,66 @@
     "updated": "2026-11-29",
     "source": "Optimhome / Stéphanie Nadot",
     "added": "2026-11-29"
+  },
+  {
+    "id": "mx-chuburna-006371",
+    "name": "Chuburná two-kitchen beach house",
+    "location": "Chuburná Puerto, Yucatán, Mexico",
+    "state": "MX",
+    "price": 249900,
+    "originalPrice": 249900,
+    "originalCurrency": "USD",
+    "acres": 0.06128,
+    "water": "Four blocks from the coast according to the broker. Pool on site.",
+    "waterfront": false,
+    "waterType": "coast nearby",
+    "buildings": "Three bedrooms, two kitchens, 3.5 baths, decks, office and storage room.",
+    "utilities": "Broker describes renovated plumbing and electrical systems. Water source and wastewater system unverified.",
+    "why": "Separate kitchens upstairs and downstairs give a group room to spread out near the beach.",
+    "risks": "Verify title, bank trust terms, beach access, storm exposure and year-round utility service. Advertised price is in USD.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://mexintl.com.mx/listing/006371/",
+    "score": 8.1,
+    "image": "https://mexintl.com.mx/wp-content/uploads/2025/03/3368ce03b42c4ee0cdd87ac89fad8f99.jpg",
+    "source": "Mexico International, listing 006371",
+    "updated": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "es-merodio-molino-arriba-u100",
+    "name": "Merodio mill with its original millstones",
+    "location": "Merodio, Peñamellera Baja, Asturias, Spain",
+    "state": "ES",
+    "price": 106761,
+    "originalPrice": 98000,
+    "originalCurrency": "EUR",
+    "acres": 5.3128,
+    "water": "Historic water-powered mill. Current flow, water rights and direct frontage unverified.",
+    "waterfront": false,
+    "waterType": "historic mill",
+    "buildings": "Three-story mill with former living quarters upstairs, machinery below and a roofless storage building.",
+    "utilities": "No electricity. Water supply and sanitation unverified.",
+    "why": "Original millstones, residential quarters and 21,500 m² of pasture in the Picos de Europa area.",
+    "risks": "Requires rehabilitation. Confirm lawful occupancy, structural condition, water rights and permits. USD estimate uses the November 30, 2026 ECB rate of $1.0894 per euro and can change.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.habitaclia.com/comprar/vivienda/penamellera-baja/1f973eb4-8135-4dbf-a317-89f27fe0a766/d",
+    "score": 8.4,
+    "image": "https://static.fotocasa.es/images/ads/e97c8e62-30e0-4035-b194-bbfb93df1aad?rule=original",
+    "source": "Activa Norte U100 via Habitaclia; parcel area from Valdecella U100",
+    "updated": "2026-11-30",
+    "added": "2026-11-30"
   }
 ]
