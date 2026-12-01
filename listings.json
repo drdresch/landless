@@ -3206,5 +3206,66 @@
     "updated": "2026-11-30",
     "source": "BSK Immobilier",
     "added": "2026-11-30"
+  },
+  {
+    "id": "fr-moulines-school-a48717emm50",
+    "name": "Normandy village school and stone house",
+    "location": "Moulines, Manche, Normandy, France",
+    "state": "FR",
+    "price": 163410,
+    "originalCurrency": "EUR",
+    "originalPrice": 150000,
+    "acres": 0.7398,
+    "water": "No waterfront advertised.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "110 m² stone house, two former classrooms (largest nearly 60 m²), former playground and outbuilding.",
+    "utilities": "Oil central heating and double glazing advertised; water, electricity and sanitation details to verify.",
+    "why": "Former village school with existing living quarters and classroom spaces for a potential studio or workshop. Broker marks listing as new.",
+    "risks": "€150,000 converted at ECB rate 1 EUR = 1.0894 USD on Nov 30, 2026. House advertised habitable but needs modernization; classrooms need renovation and change of use may require permission. Bedroom count inconsistent in advertisement; confirm layout and title.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+    "score": 9,
+    "image": "https://image.hestia.immo/A4HEpHgHF43dQ0R6YEkAeny71t-JeePs58-8-9AjO8s/w%3A800/h%3A600/rt%3Afit/dpr%3A1/el%3Afalse/ex%3Afalse/mb%3A0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMS9ET0NZQUZZOFAzNjYucG5n.jpg",
+    "updated": "2026-11-30",
+    "source": "Leggett Immobilier",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "wa-rainier-beaver-cabin-2563658",
+    "name": "Deschutes River solar recreation cabin",
+    "location": "14231 SE Beaver Drive, Rainier, Thurston County, Washington",
+    "state": "WA",
+    "price": 155000,
+    "acres": 0.54,
+    "water": "Advertised direct Deschutes River frontage; swimming safety and access rights unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "210 sq ft recreational cabin with kitchenette, wood stove, outhouse and outdoor gathering areas.",
+    "utilities": "Solar electricity; no indoor plumbing. Well and septic not confirmed.",
+    "why": "Quirky riverfront camping retreat with existing cabin. Older active listing, originally listed in August 2026; new to Landless, not newly listed tonight.",
+    "risks": "Recreational cabin described as permitted, not confirmed for full-time residential occupancy. Verify floodplain, access, sanitation and seasonal water conditions.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784",
+    "score": 8.5,
+    "image": "https://ssl.cdn-redfin.com/photo/1/bigphoto/658/2563658_1.jpg",
+    "updated": "2026-11-30",
+    "source": "NWMLS / eXp Realty via Redfin",
+    "added": "2026-11-30"
   }
 ]
