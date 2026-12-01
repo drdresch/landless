@@ -1,5 +1,6 @@
 [build]
-  publish = "."
+  command = "python3 scripts/build.py"
+  publish = "dist"
 
 [[headers]]
   for = "/listings.json"

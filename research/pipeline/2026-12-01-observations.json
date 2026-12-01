@@ -1,0 +1,532 @@
+[
+  {
+    "id": "alpine",
+    "originalListed": "2026-11-02",
+    "source": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+    "evidence": "Nov 2, 2026  | New listing  | $169,000  | —  | SHASTA"
+  },
+  {
+    "id": "saltcreek",
+    "originalListed": "2026-11-13",
+    "source": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+    "evidence": "Nov 13, 2026  | New listing  | $65,000  | —  | SHASTA"
+  },
+  {
+    "id": "clearlake",
+    "originalListed": "2026-10-23",
+    "source": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+    "evidence": "Oct 23, 2026  | New listing  | $200,000  | —  | BAREIS"
+  },
+  {
+    "id": "norwich",
+    "originalListed": "2026-09-26",
+    "source": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+    "evidence": "Sept 26, 2026  | New listing  | $250,000  | —  | NYSAMLS"
+  },
+  {
+    "id": "clatskanie-rutters-shepard-5694421",
+    "originalListed": "2026-11-19",
+    "source": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+    "evidence": "Nov 19, 2026  | New listing  | $140,000  | —  | RMLS"
+  },
+  {
+    "id": "reardan-horseshoe-lake-5572834",
+    "originalListed": "2026-09-20",
+    "source": "https://www.landsearch.com/properties/249015-w-kitt-rd-reardan-wa-99029/5572834",
+    "evidence": "Sept 20, 2026  | New listing  | $125,000  | —  | SAR"
+  },
+  {
+    "id": "port-angeles-bagley-creek-4773526",
+    "originalListed": "2025-09-12",
+    "source": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526",
+    "evidence": "Sept 12, 2025  | New listing  | $145,000  | —  | OMLS"
+  },
+  {
+    "id": "chiloquin-eagle-meadows-5470326",
+    "originalListed": "2026-08-07",
+    "source": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326",
+    "evidence": "Aug 7, 2026  | New listing  | $200,000  | —  | ODS"
+  },
+  {
+    "id": "otis-new-bridge-creek-5301520",
+    "originalListed": "2026-05-30",
+    "source": "https://www.landsearch.com/properties/35-n-new-bridge-ct-otis-or-97368/5301520",
+    "evidence": "May 30, 2026  | New listing  | $99,000  | —  | LCMLS"
+  },
+  {
+    "id": "4851-best-chance-usk-wa",
+    "originalListed": "2026-09-08",
+    "source": "https://www.landsearch.com/properties/4851-best-chance-rd-usk-wa-99180/5544674",
+    "evidence": "Sept 8, 2026  | New listing  | $179,000  | —  | SAR"
+  },
+  {
+    "id": "grant-rd-show-low-az",
+    "originalListed": "2026-01-05",
+    "source": "https://www.landsearch.com/properties/grant-rd-show-low-az-85901/4968928",
+    "evidence": "Jan 5, 2026  | New listing  | $225,000  | —  | WMAR"
+  },
+  {
+    "id": "1786-county-line-creek-mad-river-ca",
+    "originalListed": "2026-11-13",
+    "source": "https://www.landsearch.com/properties/1786-county-line-creek-rd-mad-river-ca-95552/5683397",
+    "evidence": "Nov 13, 2026  | New listing  | $100,000  | —  | SHASTA"
+  },
+  {
+    "id": "1-private-dr-1752-chama-nm",
+    "originalListed": "2026-09-13",
+    "source": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+    "evidence": "Sept 13, 2026  | New listing  | $160,000  | —  | Listing agent"
+  },
+  {
+    "id": "18-bjs-kettle-falls-wa",
+    "originalListed": "2025-11-10",
+    "source": "https://www.landsearch.com/properties/18-bjs-pl-kettle-falls-wa-99141/4893409",
+    "evidence": "Nov 10, 2025  | New listing  | $220,000  | —  | NEWAAR"
+  },
+  {
+    "id": "alletha-hwy-550-silverton-co",
+    "originalListed": "2026-07-13",
+    "source": "https://www.landsearch.com/properties/alletha-hwy-550-silverton-co-81433/5408596",
+    "evidence": "July 13, 2026  | New listing  | $199,000  | —  | CREN"
+  },
+  {
+    "id": "50146-darlene-la-pine-or",
+    "originalListed": "2026-06-16",
+    "source": "https://www.landsearch.com/properties/50146-darlene-way-la-pine-or-97739/5343703",
+    "evidence": "June 16, 2026  | New listing  | $225,000  | —  | ODS"
+  },
+  {
+    "id": "425-bill-lane-wolf-creek-or",
+    "originalListed": "2026-11-20",
+    "source": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+    "evidence": "Nov 20, 2026  | New listing  | $189,500  | —  | ODS"
+  },
+  {
+    "id": "lake-creek-mountain-deadwood-or",
+    "originalListed": "2026-11-19",
+    "source": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674",
+    "evidence": "Nov 19, 2026  | New listing  | $150,000  | —  | RMLS"
+  },
+  {
+    "id": "308-county-road-198a-adin-ca",
+    "originalListed": "2026-11-03",
+    "source": "https://www.landsearch.com/properties/308-county-road-198a-adin-ca-96006/5662421",
+    "evidence": "Nov 3, 2026  | New listing  | $180,000  | —  | MCLS"
+  },
+  {
+    "id": "montgomery-road-shingletown-ca",
+    "originalListed": "2026-02-20",
+    "source": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921",
+    "evidence": "Feb 20, 2026  | New listing  | $205,000  | —  | SHASTA"
+  },
+  {
+    "id": "ne-5th-washougal-wa-5149543",
+    "originalListed": "2026-04-02",
+    "source": "https://www.landsearch.com/properties/ne-5th-st-washougal-wa-98671/5149543",
+    "evidence": "Apr 2, 2026  | New listing  | $299,900  | —  | RMLS"
+  },
+  {
+    "id": "50-fiddleneck-craig-co-5533954",
+    "originalListed": "2026-09-02",
+    "source": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954",
+    "evidence": "Sept 2, 2026  | New listing  | $149,000  | —  | REcolorado"
+  },
+  {
+    "id": "34329-shaver-springs-auberry-ca-5584944",
+    "originalListed": "2026-09-25",
+    "source": "https://www.landsearch.com/properties/34329-shaver-springs-rd-auberry-ca-93602/5584944",
+    "evidence": "Sept 25, 2026  | New listing  | $149,000  | —  | FAR"
+  },
+  {
+    "id": "cameron-rd-tehachapi-ca-5521344",
+    "originalListed": "2026-08-27",
+    "source": "https://www.landsearch.com/properties/cameron-rd-tehachapi-ca-93561/5521344",
+    "evidence": "Aug 27, 2026  | New listing  | $25,000  | —  | BAOR"
+  },
+  {
+    "id": "51257-highway-26-mount-vernon-or",
+    "originalListed": "2026-02-11",
+    "source": "https://www.landsearch.com/properties/51257-highway-26-mount-vernon-or-97865/5039871",
+    "evidence": "Feb 11, 2026  | New listing  | $249,000  | —  | RMLS"
+  },
+  {
+    "id": "12201-highway-67-cripple-creek-co",
+    "originalListed": "2026-04-09",
+    "source": "https://www.landsearch.com/properties/12201-s-state-highway-67-cripple-creek-co-80813/5164293",
+    "evidence": "Apr 9, 2026  | New listing  | $189,000  | —  | PPAR"
+  },
+  {
+    "id": "yreka-klamath-5112587",
+    "originalListed": "2026-03-17",
+    "source": "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587",
+    "evidence": "Mar 17, 2026  | New listing  | $109,500  | —  | SAR"
+  },
+  {
+    "id": "veneta-long-tom-5560084",
+    "originalListed": "2026-09-15",
+    "source": "https://www.landsearch.com/properties/veneta-or-97487/5560084",
+    "evidence": "Sept 15, 2026  | New listing  | $100,000  | —  | RMLS"
+  },
+  {
+    "id": "mad-river-mad9-5683385",
+    "originalListed": "2026-11-13",
+    "source": "https://www.landsearch.com/properties/6250-mad9-rd-mad-river-ca-95552/5683385",
+    "evidence": "Nov 13, 2026  | New listing  | $100,000  | —  | SHASTA"
+  },
+  {
+    "id": "orondo-columbia-4981132",
+    "originalListed": "2026-01-10",
+    "source": "https://www.landsearch.com/properties/orondo-wa-98843/4981132",
+    "evidence": "Jan 10, 2026  | New listing  | $99,900  | —  | MyStateMLS"
+  },
+  {
+    "id": "klickitat-canyon-5090270",
+    "originalListed": "2026-03-06",
+    "source": "https://www.landsearch.com/properties/klickitat-wa-98628/5090270",
+    "evidence": "Mar 6, 2026  | New listing  | $99,000  | —  | RMLS"
+  },
+  {
+    "id": "bend-island-loop-5427374",
+    "originalListed": "2026-07-21",
+    "source": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374",
+    "evidence": "July 21, 2026  | New listing  | $99,500  | —  | RMLS"
+  },
+  {
+    "id": "sekiu-ozette-5045920",
+    "originalListed": "2026-02-13",
+    "source": "https://www.landsearch.com/properties/1-swamp-rd-sekiu-wa-98381/5045920",
+    "evidence": "Feb 13, 2026  | New listing  | $175,000  | —  | OMLS"
+  },
+  {
+    "id": "lincoln-city-siletz-4464090",
+    "originalListed": "2025-05-11",
+    "source": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090",
+    "evidence": "May 11, 2025  | New listing  | $79,000  | —  | LCMLS"
+  },
+  {
+    "id": "chiloquin-school-gym-5081970",
+    "originalListed": "2026-03-03",
+    "source": "https://www.landsearch.com/properties/225-e-schonchin-st-chiloquin-or-97624/5081970",
+    "evidence": "Mar 3, 2026  | New listing  | $295,000  | —  | ODS"
+  },
+  {
+    "id": "england",
+    "originalListed": "2026-10-18",
+    "source": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+    "evidence": "RMLS #646073973 Oct 18, 2026 Listed $129,000 RMLS #15664592 Dec 2"
+  },
+  {
+    "id": "reading",
+    "originalListed": "2026-05-23",
+    "source": "https://www.redfin.com/CA/Douglas-City/8980-Reading-Creek-Rd-96024/home/124431305",
+    "evidence": "HAR #272374 Oct 4, 2026 Relisted — Oct 1, 2026 Delisted — May 23, 2026 Listed $199,000 $ 249 /sq ft HAR #26"
+  },
+  {
+    "id": "sanicula",
+    "originalListed": "2026-06-12",
+    "source": "https://www.redfin.com/CA/Mad-River/1181-Sanicula-Rd-95526/home/124398969",
+    "evidence": "HAR #272578 Jun 12, 2026 Listed $190,000 $ 181 /sq ft Public "
+  },
+  {
+    "id": "waldo",
+    "originalListed": "2026-03-17",
+    "source": "https://www.redfin.com/OR/O-Brien/1259-Waldo-Rd-97534/home/174496848",
+    "evidence": "MLSCO #220217244 Jun 8, 2026 Price Changed $235,000 $ 180 /sq ft Apr 28, 2026 Price Changed $259,900 $ 199 /sq ft Apr 9, 2026 Price Changed $265,000 $ 203 /sq ft Mar 17, 2026 Listed $275,000 $ 211 /sq ft MLSCO #"
+  },
+  {
+    "id": "zenia",
+    "originalListed": "2026-07-18",
+    "source": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949",
+    "evidence": "HAR #272893 Jul 18, 2026 Listed $149,000 HAR #261859 May 17, "
+  },
+  {
+    "id": "wool",
+    "originalListed": "2025-04-01",
+    "source": "https://www.redfin.com/CA/Zenia/495-Wool-Mountain-Rd-95595/home/124440699",
+    "evidence": "HAR #269106 Apr 24, 2026 Relisted — Apr 24, 2026 Price Changed $149,900 $ 83 /sq ft Jun 16, 2025 Price Changed $185,000 $ 103 /sq ft Apr 1, 2025 Listed $200,000 $ 111 /sq ft Public "
+  },
+  {
+    "id": "upper",
+    "originalListed": "2026-06-16",
+    "source": "https://www.redfin.com/CA/Willits/38401-Upper-Rd-95490/home/195941862",
+    "evidence": "BAREIS #326052785 Aug 24, 2026 Price Changed $199,000 $ 398 /sq ft Jun 16, 2026 Listed $214,000 $ 428 /sq ft "
+  },
+  {
+    "id": "laytonville",
+    "originalListed": "2025-12-29",
+    "source": "https://www.redfin.com/CA/Laytonville/3490-Laytonville-Dos-Rios-RD-95454/home/192257220",
+    "evidence": "BAREIS #325104417 Nov 19, 2026 Contingent — Sep 23, 2026 Relisted — Aug 24, 2026 Relisted — Jul 25, 2026 Relisted — Jun 29, 2026 Relisted — Jun 10, 2026 Relisted — Feb 6, 2026 Contingent — Dec 29, 2025 Listed $199,000 "
+  },
+  {
+    "id": "timber",
+    "originalListed": "2026-10-21",
+    "source": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+    "evidence": "RMLS #541443453 Oct 21, 2026 Listed $179,000 "
+  },
+  {
+    "id": "oroville",
+    "originalListed": "2026-03-17",
+    "source": "https://www.redfin.com/CA/Oroville/4320-Big-Bend-Rd-95965/home/112534400",
+    "evidence": "CRMLS #PA26058468 Jul 6, 2026 Price Changed $239,950 Mar 17, 2026 Listed $249,950 CRMLS #PA24248557 Au"
+  },
+  {
+    "id": "berrycreek",
+    "originalListed": "2026-01-16",
+    "source": "https://www.redfin.com/CA/Berry-Creek/8700-Oroville-Quincy-Hwy-95916/home/171560708",
+    "evidence": "CRMLS #OR26011145 Jan 16, 2026 Listed $199,000 CRMLS #OR24175831 Fe"
+  },
+  {
+    "id": "ellicottville",
+    "originalListed": "2026-10-19",
+    "source": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
+    "evidence": "CNYIS #S1723422 Nov 30, 2026 Price Changed $184,900 Oct 19, 2026 Listed $194,900 WNYREIS #B1616796 Oc",
+    "status": "active",
+    "previousPrice": 194900,
+    "currentPrice": 184900
+  },
+  {
+    "id": "christmas",
+    "originalListed": "2026-07-06",
+    "source": "https://www.redfin.com/OR/Christmas-Valley/N-Oil-Dry-RD-97641/home/202659672",
+    "evidence": "MLSCO #220224706 Oct 7, 2026 Price Changed $144,900 Jul 6, 2026 Listed $149,000 "
+  },
+  {
+    "id": "town-of-gabriella-datil-nm",
+    "originalListed": "2026-03-04",
+    "source": "https://www.redfin.com/NM/Datil/39-High-Plains-Dr-87821/home/109147659",
+    "evidence": "Southwest MLS #1099270 Sep 19, 2026 Price Changed $125,000 Mar 4, 2026 Listed $135,000 "
+  },
+  {
+    "id": "bernhardt-siuslaw-mapleton-or",
+    "originalListed": "2026-11-19",
+    "source": "https://www.redfin.com/OR/Mapleton/Bernhardt-Creek-Rd-97453/home/62219465",
+    "evidence": "RMLS #325195403 Nov 19, 2026 Listed $120,000 RMLS #19460470 Dec 9"
+  },
+  {
+    "id": "quartz-creek-merlin-or",
+    "originalListed": "2024-10-19",
+    "source": "https://www.redfin.com/OR/Merlin/Quartz-Creek-Rd-97532/home/52602555",
+    "evidence": "RMLS #24459740 Jun 30, 2026 Price Changed $79,999 May 26, 2026 Relisted — Oct 31, 2025 Relisted — Aug 7, 2025 Price Changed $99,500 Jul 19, 2025 Price Changed $99,600 Jul 7, 2025 Price Changed $99,700 Jun 30, 2025 Price Changed $99,800 Jun 17, 2025 Price Changed $99,900 Apr 25, 2025 Relisted — Oct 19, 2024 Listed $120,000 MLSCO #102960800 Dec"
+  },
+  {
+    "id": "shaniko-b-st-block-or",
+    "originalListed": "2026-04-20",
+    "source": "https://www.redfin.com/OR/Shaniko/48712-B-St-97057/home/55363339",
+    "evidence": "MLSCO #220219665 Aug 24, 2026 Price Changed $150,000 $ 145 /sq ft May 21, 2026 Price Changed $199,000 $ 193 /sq ft Apr 29, 2026 Price Changed $270,000 $ 262 /sq ft Apr 20, 2026 Listed $300,000 $ 291 /sq ft "
+  },
+  {
+    "id": "153-hammer-way-forks-wa",
+    "originalListed": "2026-10-16",
+    "source": "https://www.redfin.com/WA/Forks/153-Hammer-Way-98331/home/69021916",
+    "evidence": "Oct 16, 2026 Listed (Active) NWMLS as Distributed"
+  },
+  {
+    "id": "34-wayland-paradise-ca",
+    "originalListed": "2026-11-03",
+    "source": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606",
+    "evidence": "CRMLS #OR26235978 Nov 3, 2026 Listed $150,000 CRMLS #SN25237368 Ja"
+  },
+  {
+    "id": "wa-kettle-falls-siochanta-2564335",
+    "originalListed": "2026-08-04",
+    "source": "https://www.redfin.com/WA/Kettle-Falls/0-58TBD-Siochanta-Dr-99141/unit-4/home/204401871",
+    "evidence": "Nov 29, 2026 Pending NWMLS as Distributed by MLS Grid #2564335 — Nov 20, 2026 Price Changed NWMLS as Distributed by MLS Grid #2564335 $145,000 Nov 2, 2026 Price Changed NWMLS as Distributed by MLS Grid #2564335 $150,000 Sep 10, 2026 Price Changed NWMLS as Distributed by MLS Grid #2564335 $190,000 Aug 4, 2026 Listed (Active) NWMLS as Distributed"
+  },
+  {
+    "id": "wa-rainier-beaver-cabin-2563658",
+    "originalListed": "2026-08-03",
+    "source": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784",
+    "evidence": "Aug 3, 2026 Listed (Active) NWMLS as Distributed"
+  },
+  {
+    "id": "hastings",
+    "originalListed": "2026-07-17",
+    "source": "https://www.zillow.com/homedetails/3021-Hastings-Tie-Rd-Mad-River-CA-95526/334062527_zpid/",
+    "evidence": "Listed for sale at $199,000, MLS 272882."
+  },
+  {
+    "id": "59654-river-canyon-imnaha",
+    "originalListed": "2026-06-18",
+    "source": "https://www.zillow.com/homedetails/59654-River-Canyon-Rd-Imnaha-OR-97842/235954816_zpid/",
+    "evidence": "Listed for sale at $209,000."
+  },
+  {
+    "id": "shaniko-f-st-cabins-or",
+    "originalListed": "2026-03-22",
+    "source": "https://www.trulia.com/home/48740-f-st-shaniko-or-97057-461226486",
+    "evidence": "Original owner advertisement at $100,000 before November relist."
+  },
+  {
+    "id": "old-wentzel-slough-elma-wa",
+    "originalListed": "2026-05-04",
+    "source": "https://www.compass.com/homedetails/0-Old-Wenzel-Slough-Rd-Elma-WA-98541/1RG6E5_pid/",
+    "evidence": "NWMLS 2516039 listed active at $165,000."
+  },
+  {
+    "id": "718-seventh-crescent-valley-nv",
+    "originalListed": "2026-07-28",
+    "source": "https://www.trulia.com/home/718-7th-st-crescent-valley-nv-89821-126699076",
+    "evidence": "ECMLS 3628168 listed at $150,000."
+  },
+  {
+    "id": "829-oak-knl-klamath-river-ca",
+    "originalListed": "2025-11-14",
+    "source": "https://www.realtor.com/realestateandhomes-detail/829-Oak-Knl_Klamath-River_CA_96050_M91222-82903",
+    "evidence": "Siskiyou County listing at $162,000."
+  },
+  {
+    "id": "nevada-city-boquest-creek-cabin-225116475",
+    "originalListed": "2025-09-11",
+    "source": "https://www.movoto.com/nevada-city-ca/14742-boquest-dr-nevada-city-ca-95959/pid_m3t1pb10adbb/",
+    "evidence": "MLS 225116475 listing history begins September 11, 2025."
+  },
+  {
+    "id": "me-calais-beaver-lake-1687313",
+    "record": {
+      "id": "me-calais-beaver-lake-1687313",
+      "mls": "MREIS 1687313",
+      "name": "Beaver Lake off-grid camp",
+      "location": "L94-2+95 Beaver Lake, Calais, Washington County, Maine",
+      "state": "ME",
+      "price": 249000,
+      "acres": 92,
+      "water": "Broker reports Beaver Lake shorefront. Length and swimming conditions unverified.",
+      "waterfront": true,
+      "waterType": "lake",
+      "buildings": "One-bedroom camp built in 2005.",
+      "utilities": "Off-grid with an outhouse. Potable water and septic unverified.",
+      "why": "A camp already stands on 92 wooded acres beside the lake.",
+      "risks": "Broker reports right-of-way access. Confirm recorded easement, year-round access and occupancy.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront",
+        "buildings"
+      ],
+      "url": "https://acres-away.com/listing/1687313/l94-295-beaver-lake-calais-me-04619/",
+      "image": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXZ0dGA/1024/1/l94-295--beaver-lake-calais-me-04619.webp?t=1795082819",
+      "source": "Due East Real Estate / Maine Listings via Acres Away Realty",
+      "score": 8.8
+    },
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "source": "https://acres-away.com/listing/1687313/l94-295-beaver-lake-calais-me-04619/",
+    "originalListed": "2026-11-09",
+    "evidence": "MLS MREIS 1687313 active; price, acreage, listing history and exact property photograph checked."
+  },
+  {
+    "id": "wa-longview-columbia-point-406285088",
+    "record": {
+      "id": "wa-longview-columbia-point-406285088",
+      "mls": "RMLS 406285088",
+      "name": "Wooded lot with a Columbia River beach easement",
+      "location": "Columbia Point Rd, Lot 8, Longview, Cowlitz County, Washington",
+      "state": "WA",
+      "price": 144900,
+      "acres": 5.02,
+      "water": "Broker reports deeded walking access to a sandy Columbia River beach. River frontage unverified.",
+      "waterfront": false,
+      "waterType": "river",
+      "buildings": "Vacant, partially cleared land.",
+      "utilities": "City water and electricity available per broker. Connections and septic unverified.",
+      "why": "Five acres below $150,000 with a documented claim of shared beach access.",
+      "risks": "Verify easement and campground use. Manufactured homes prohibited per listing. River currents and swimming conditions unverified.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [],
+      "url": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+      "image": "https://photos.rmlsweb.com/webphotos/40600000/20000/8000/406285088-1.jpg",
+      "source": "The Bordak Group / RMLS via Keith McCue Realty",
+      "score": 7.7,
+      "parcel": "WL0712008"
+    },
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "source": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+    "originalListed": "2026-11-25",
+    "evidence": "MLS RMLS 406285088 active; price, acreage, listing history and exact property photograph checked."
+  },
+  {
+    "id": "watch-1-20261201",
+    "source": "https://www.nwhotelinvestor.com/for-sale-steamboat-inn/nggallery/thumbnails",
+    "evidence": "Asking price in source offer; retained for recheck.",
+    "watch": {
+      "id": "watch-1-20261201",
+      "url": "https://www.nwhotelinvestor.com/for-sale-steamboat-inn/nggallery/thumbnails",
+      "name": "Steamboat Inn, Oregon",
+      "askingUSD": 2000000
+    }
+  },
+  {
+    "id": "watch-3-20261201",
+    "source": "https://images.bizbuysell.com/shared/listings/219/2191494/948f6b69-65c7-409a-822c-db2a3eb9c4a5.pdf#page=2",
+    "evidence": "Asking price in source offer; retained for recheck.",
+    "watch": {
+      "id": "watch-3-20261201",
+      "url": "https://images.bizbuysell.com/shared/listings/219/2191494/948f6b69-65c7-409a-822c-db2a3eb9c4a5.pdf#page=2",
+      "name": "Nehalem River Inn, Oregon",
+      "askingUSD": 2150000
+    }
+  },
+  {
+    "id": "watch-4-20261201",
+    "source": "https://firstcommercialoregon.com/wp-content/uploads/2024/08/Camp-Cascade-1.pdf#page=2",
+    "evidence": "Asking price in source offer; retained for recheck.",
+    "watch": {
+      "id": "watch-4-20261201",
+      "url": "https://firstcommercialoregon.com/wp-content/uploads/2024/08/Camp-Cascade-1.pdf#page=2",
+      "name": "Camp Cascade, Oregon",
+      "askingUSD": 1750000
+    }
+  },
+  {
+    "id": "watch-21-20261201",
+    "source": "https://cba.muljatcommercial.com/listing.php?listing_id=712809",
+    "evidence": "Asking price in source offer; retained for recheck.",
+    "watch": {
+      "id": "watch-21-20261201",
+      "url": "https://cba.muljatcommercial.com/listing.php?listing_id=712809",
+      "name": "SummerTide Resort and Marina, Washington",
+      "askingUSD": 2700000
+    }
+  },
+  {
+    "id": "watch-22-20261201",
+    "source": "https://campgroundinvestor.com/listings/silverline-resort-winthrop-wa/",
+    "evidence": "Asking price in source offer; retained for recheck.",
+    "watch": {
+      "id": "watch-22-20261201",
+      "url": "https://campgroundinvestor.com/listings/silverline-resort-winthrop-wa/",
+      "name": "Silverline Resort, Washington",
+      "askingUSD": 4750000
+    }
+  },
+  {
+    "id": "hitching",
+    "source": "https://www.trulia.com/home/265-highway-395-n-long-creek-or-97856-2075513190",
+    "originalListed": "2024-07-18",
+    "evidence": "Dated MLS listing history for matching address or MLS number."
+  },
+  {
+    "id": "dairy-former-market-or",
+    "source": "https://www.coldwellbankerhomes.com/or/dairy/22300-hwy-140-e/pid_72330300/",
+    "originalListed": "2026-07-03",
+    "evidence": "Dated MLS listing history for matching address or MLS number."
+  },
+  {
+    "id": "mx-san-juanico-santa-rosalia-26-472",
+    "source": "https://terrenosycasasloscabos.com/idx/santa-rosalia-casa-sol-Comondu-mls_26-472?OrderBy=-ModificationTimestamp&SavedSearch=20211215161157077111000000&m=20081211185657097606000000&pg=425&search_referral_url=https%3A%2F%2Fterrenosycasasloscabos.com%2F%3Fpg%3D425",
+    "originalListed": "2026-01-27",
+    "evidence": "Dated MLS listing history for matching address or MLS number."
+  },
+  {
+    "id": "mx-el-sargento-casa-bonita-26-4753",
+    "source": "https://remaxnewbeginning.com/properties/El-Sargento-CASA-BONITA-La-Paz-mls_26-4753/?OrderBy=-ModificationTimestamp&m=20081211185657097606000000&pg=1&search_referral_url=https%3A%2F%2Fremaxnewbeginning.com%2Fproperties",
+    "originalListed": "2026-11-10",
+    "evidence": "Dated MLS listing history for matching address or MLS number."
+  }
+]
