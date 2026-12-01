@@ -3111,5 +3111,68 @@
     "source": "Pedro Omar Realty via KW Puerto Rico / Realty Server MLS 67264",
     "added": "2026-11-30",
     "updated": "2026-11-30"
+  },
+  {
+    "id": "wa-kettle-falls-siochanta-2564335",
+    "name": "Kettle River dry log cabin",
+    "location": "Kettle Falls, Stevens County, Washington",
+    "state": "WA",
+    "price": 145000,
+    "acres": 4.55,
+    "water": "Advertised Kettle River frontage; float and kayak potential. Swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "New custom-built dry log cabin.",
+    "utilities": "Power runs through property; water, septic and connection to cabin unconfirmed.",
+    "why": "Riverfront cabin on 4.55 acres; listed at $200,000 Aug 4, reduced to $150,000 Nov 2 and $145,000 Nov 20, 2026 (NWMLS #2564335).",
+    "risks": "Marketed as vacant land; verify residential permits, legal access, floodplain, water/septic, and seasonal river conditions. Dry cabin is not a confirmed legal dwelling.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/WA/Kettle-Falls/0-58TBD-Siochanta-Dr-99141/unit-4/home/204401871",
+    "score": 8.9,
+    "image": "https://ssl.cdn-redfin.com/photo/1/mbphotov3/335/genMid.2564335_4_1.jpg",
+    "updated": "2026-11-30",
+    "source": "NWMLS / Lighthouse Brokerage via Redfin",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "es-a-coruna-mill-compound-11-21",
+    "name": "Galician watermill and stone-house compound",
+    "location": "A Coruña province, Galicia, Spain (exact municipality undisclosed)",
+    "state": "ES",
+    "price": 163410,
+    "originalCurrency": "EUR",
+    "originalPrice": 150000,
+    "acres": 3.9537,
+    "water": "Advertised active water flow beneath mill and mill channel; swimming access and water rights unverified.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Existing attached house, other buildings and watermill; approximately 550 m² built; roofs advertised renewed, interior requires rehabilitation.",
+    "utilities": "Electricity, water and road access advertised; connections and sanitation unverified.",
+    "why": "Multiple stone buildings and a working water channel on 1.6 hectares near the road network to Santiago de Compostela.",
+    "risks": "€150,000 converted at ECB 1 EUR = 1.0894 USD on 2026-11-30. Exchange rate changes. Existing house needs renovation; habitability, title, water rights, flood exposure and permission for additional residences unverified. Broker indicates no mortgage option.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "income"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html",
+    "score": 8.8,
+    "image": "https://lh3.googleusercontent.com/pw/AM-JKLW3Ok5kaiO2iQVECpIFAxs4uwGk7bC892loQI09W6cOfpCzvrn4Os9H2cfUtBPUTXicFESGcktNO5NOye-fzIU0aqdZfD-Ad7HU8LE6PJTi8UylkxAnYkgf8SvSM50kmlFRibGhIXv5p2LaVWFS6TKc2g=w567-h426-no?authuser=0",
+    "updated": "2026-11-30",
+    "source": "Aldeas Abandonadas",
+    "added": "2026-11-30"
   }
 ]
