@@ -93,7 +93,7 @@
       "fr-moulines-school-a48717emm50"
     ]
   },
-  "verifiedProduction": false,
+  "verifiedProduction": true,
   "coverageStatus": "partial; see per-source failures and unknown ages",
   "networkCheckSeconds": 120.71,
   "directSources": [
@@ -3241,6 +3241,42 @@
   ],
   "sourceCountMethod": "65 domains across direct pages and matched inventory checks; 39 domains in individual candidate review.",
   "individualCandidateDomains": 39,
-  "snapshot": "before production verification",
-  "documentedAt": "2026-12-01T18:00:02.895446+00:00"
+  "snapshot": "production verified",
+  "documentedAt": "2026-12-01T18:00:02.895446+00:00",
+  "elapsedSecondsBaselineToVerification": 1073.5,
+  "verifiedAt": "2026-12-01T18:03:44.442157+00:00",
+  "production": {
+    "url": "https://landless.netlify.app",
+    "commit": "d0c4bfeb5657600a66277cb8a9de9ffb08c004e5",
+    "deployId": "6b0f0b9e8e0c4bdd81e35f0c",
+    "catalogByteMatch": true,
+    "today": 2,
+    "thisWeek": 23,
+    "all": 70,
+    "newPhotoWidths": [
+      1024,
+      1920
+    ],
+    "privateWatchlistHttpStatus": 404,
+    "unitTestsPassed": 8,
+    "integrationTest": "Publish observations to a bare Git remote, replay the same decisions and compare the entire catalog."
+  },
+  "photoAudit": {
+    "startingCatalog": 108,
+    "decoded": 105,
+    "failedOrMissing": [
+      "es-nijar-calle-mayor-110464608",
+      "pr-maunabo-matuyas-pr50b28a",
+      "fr-moulines-school-a48717emm50"
+    ]
+  },
+  "directListingChecks": {
+    "page opened; requires evidence review": 70,
+    "unverified": 38
+  },
+  "nextScheduledRuns": {
+    "Landless Daily Finds": "2026-12-02T08:00:00-08:00",
+    "Landless Former Resorts": "2026-12-02T08:00:00-08:00"
+  },
+  "fees": "Existing Netlify plan had 2909.2 of 3000 included credits before publication. No add-on or purchase."
 }
