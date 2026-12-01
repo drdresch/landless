@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-30",
+  "run": "evening manual combined Daily Finds and Former Resorts",
+  "status": "incomplete search",
+  "initialCatalogCount": 104,
+  "added": [
+    "wa-kettle-falls-siochanta-2564335",
+    "es-a-coruna-mill-compound-11-21",
+    "fr-quineville-mill-343997"
+  ],
+  "removed": [],
+  "priceChangesToExisting": [],
+  "regionsSearched": [
+    "Oregon",
+    "Washington",
+    "Northern California",
+    "other western US",
+    "Mexico",
+    "Puerto Rico",
+    "Spain",
+    "France"
+  ],
+  "verifiedNewPhotoUrls": 3,
+  "sourceChecks": [
+    {
+      "source": "Redfin/NWMLS",
+      "query": "Washington riverfront cabin price reductions Kettle Falls",
+      "status": "individual listing and photo checked",
+      "url": "https://www.redfin.com/WA/Kettle-Falls/0-58TBD-Siochanta-Dr-99141/unit-4/home/204401871"
+    },
+    {
+      "source": "Aldeas Abandonadas",
+      "query": "Spain watermill with dwelling Galicia",
+      "status": "individual listing and photo checked",
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html"
+    },
+    {
+      "source": "BSK Immobilier",
+      "query": "France ancien moulin maison terrain rivière",
+      "status": "individual listing and photo checked",
+      "url": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997"
+    },
+    {
+      "source": "Washington County OR",
+      "status": "no scheduled auction",
+      "url": "https://www.washingtoncountyor.gov/facilities/real-property/surplus-property-auction"
+    },
+    {
+      "source": "Columbia County OR",
+      "status": "no available surplus properties",
+      "url": "https://www.columbiacountyor.gov/surplus-property"
+    },
+    {
+      "source": "Clatsop County OR",
+      "status": "July 2026 auction notice; current individual inventory not verified",
+      "url": "https://www.clatsopcounty.gov/406/Property-Management"
+    },
+    {
+      "source": "Public Surplus/Kitsap County WA",
+      "status": "auction parcel; no confirmed qualifying waterfront or fixed sale price",
+      "url": "https://www.publicsurplus.com/sms/kitsapcore,wa/auction/view?auc=4094725"
+    },
+    {
+      "source": "Mobile Home Park Store",
+      "status": "Washington inventory page checked; advertised prices above ceiling or undisclosed",
+      "url": "https://www.mobilehomeparkstore.com/mobile-home-parks-for-sale/washington/all?view=map"
+    }
+  ],
+  "otherIndividualPageSources": [
+    "Gateway",
+    "Trulia",
+    "Weichert",
+    "Land and Farm",
+    "Land.com",
+    "Pincali",
+    "NAT",
+    "Domus",
+    "Findit",
+    "SAFTI",
+    "Ouest-France",
+    "SeLoger"
+  ],
+  "discoveryQuerySourcesNotFullyAudited": [
+    "LandWatch",
+    "Land and Farm",
+    "Land.com",
+    "LoopNet",
+    "Crexi",
+    "RV Park Store",
+    "United Country",
+    "LandFlip",
+    "GovDeals",
+    "Immobilier.notaires.fr",
+    "SeLoger",
+    "Idealista",
+    "Kyero",
+    "EasyBroker",
+    "Inmuebles24",
+    "ClasificadosOnline",
+    "HotSpringsForSale",
+    "Old House Dreams"
+  ],
+  "excludedExamples": [
+    "Nevada City CA former church camp sold",
+    "Indian Creek Road CA pending",
+    "Chelem MX off market",
+    "Plessé France under contract",
+    "Asturias Spain reserved",
+    "Maunabo PR over ceiling"
+  ],
+  "gaps": [
+    "Full source checklist and 40 candidate target not verified complete.",
+    "Existing 104-listing status and photo audit not repeated in full; one missing image identified from starting catalog metadata.",
+    "All three new source images opened individually; site embedding and live JSON endpoint not directly verified.",
+    "No new qualifying former resort verified in specialist pass; coverage incomplete."
+  ],
+  "commits": [
+    "b31302b0f74dde2bffb9bc9cc74051bd966fcf5d",
+    "6d18dfeb0127173ee546a749f815103ca005b5df"
+  ]
+}
