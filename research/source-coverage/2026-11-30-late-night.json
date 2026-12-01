@@ -1,0 +1,66 @@
+{
+  "date": "2026-11-30",
+  "run": "late-night manual discovery",
+  "status": "INCOMPLETE SEARCH",
+  "baseline": 107,
+  "added": [
+    "fr-moulines-school-a48717emm50",
+    "wa-rainier-beaver-cabin-2563658"
+  ],
+  "catalog_commit": "9f8d61bbb9abe4a26cd4a7dc5646956e57f8bfc4",
+  "checked": [
+    {
+      "domain": "leggett-immo.com",
+      "query": "Moulines Manche ancienne école village 150000 maison cour récréation agent",
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+      "result": "new broker-marked listing, photo retrieved, published to repo"
+    },
+    {
+      "domain": "redfin.com",
+      "query": "14231 SE Beaver Drive Rainier WA 155000 cabin acreage Redfin Zillow",
+      "url": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784",
+      "result": "active older listing, photo retrieved, published to repo"
+    },
+    {
+      "domain": "yucatanlotsandhomes.com",
+      "query": "Yucatan Mexico beach house USD under 200000 November 2026 new listing beach house broker",
+      "url": "https://www.yucatanlotsandhomes.com/property/celestun-home-yhl7097/",
+      "result": "older listing, current availability and title need confirmation; held"
+    },
+    {
+      "domain": "finditpr.com",
+      "query": "Puerto Rico casa playa venta noviembre 2026 150000 finca casa",
+      "url": "https://www.finditpr.com/propiedad/Verde-Mar-Humacao-PR-00741/66563",
+      "result": "existing house, practical beach access not confirmed; held"
+    },
+    {
+      "domain": "ryan-realty.com",
+      "query": "15550 Federal Road La Pine OR 94 acres cabin 105000 broker",
+      "url": "https://ryan-realty.com/homes-for-sale/la-pine/15550-federal-220231095",
+      "result": "0.94 acres structured field, conflicting 94-acre description; held"
+    },
+    {
+      "domain": "seloger.com",
+      "query": "France ancienne gare moulin maison vente 150000 novembre 2026",
+      "url": "https://www.seloger.com/annonce/achat/normandie/orne-61/moulins-la-marche-61380/26TY9YF4WZAJ",
+      "result": "former station; photo check pending"
+    },
+    {
+      "domain": "coldwellbanker.com",
+      "query": "northern California creek cabin land newly listed November 2026 under 200000",
+      "url": "https://www.coldwellbanker.com/ca/mad-river/245-kerlin-creek-road/lid-P00800000HKPDlLq8iE3YWJ3V4gsNOnGpETX8G50",
+      "result": "403"
+    },
+    {
+      "domain": "idealista.com",
+      "query": "site:idealista.com venta molino vivienda río asturias galicia 150000 noviembre 2026",
+      "url": "https://www.idealista.com/inmueble/112601060/",
+      "result": "candidate surfaced; not fully checked"
+    }
+  ],
+  "gaps": [
+    "Full source checklist, prior coverage file comparison, status and image audits of existing 107 listings, and separate price reduction pass not completed.",
+    "Two new listing-specific photos retrieved; live embedding not tested. One existing image field empty.",
+    "No claim that either property was first advertised since earlier search. Production verification pending at log time."
+  ]
+}
