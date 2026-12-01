@@ -3174,5 +3174,37 @@
     "updated": "2026-11-30",
     "source": "Aldeas Abandonadas",
     "added": "2026-11-30"
+  },
+  {
+    "id": "fr-quineville-mill-343997",
+    "name": "Normandy former mill and miller's house",
+    "location": "Quinéville, Manche, Normandy, France",
+    "state": "FR",
+    "price": 131817,
+    "originalCurrency": "EUR",
+    "originalPrice": 121000,
+    "acres": 0.766,
+    "water": "Broker advertises land along river; water rights and swimming unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Existing 46 m² one-bedroom miller's house, former bakery, carport and two outbuildings.",
+    "utilities": "Water, electricity and sanitation connections unverified.",
+    "why": "Historic riverside compound with existing dwelling and renovation potential, near the Normandy coast; broker reference 343997.",
+    "risks": "€121,000 converted at ECB 1 EUR = 1.0894 USD on 2026-11-30. Renovation required; current habitability unverified. Broker explicitly says two outbuildings cannot be converted to residences. Expansion requires planning approval; flood risk and water rights unverified.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997?from=https%3A%2F%2Fbskimmobilier.com%2Fbien%2Fflottemanville%2Fmaison-ancienne-de-139-m%2F339443",
+    "score": 8.6,
+    "image": "https://d3co7sr323ligs.cloudfront.net/data/ads/b312cbe7-13cd-4e23-87b6-4bfc075b80ac/8fabd426-1231-4b8d-91f3-4a4e12470d8a/c/ULxBwunMYph3QYcm91qBshszbVNHCxfcYNfl0RVa-branded.jpg",
+    "updated": "2026-11-30",
+    "source": "BSK Immobilier",
+    "added": "2026-11-30"
   }
 ]
