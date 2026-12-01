@@ -33,12 +33,14 @@ GROUPS = {"Spain":"ES","France":"FR","Mexico":"MX","PR":"PR"}
 
 def plan(day, scope):
     areas = list(AREAS) if scope == "all" else ["OR","WA","CA"]
+    # Separate categories and locations: search engines interpret long keyword chains as conjunctions.
+    categories = ["former campground for sale", "former fishing resort for sale", "former motel for sale", "RV park for sale", "former summer camp for sale", "riverfront cabin for sale", "creekfront acreage cabin for sale", "former school for sale", "historic mill for sale", "former hot springs resort for sale", "surplus real estate auction", "former roadside attraction for sale", "waterfront homestead price reduced"]
     for area in areas:
-        terms = TERMS.get(area, TERMS["US"])
-        for i,term in enumerate(terms):
-            where = AREAS[area][(day.toordinal()+i) % len(AREAS[area])]
-            yield area, where + " " + term
-        yield area, AREAS[area][0] + " " + terms[0] + " historical closure former owner sale"
+        terms = TERMS.get(area, categories)
+        for where in AREAS[area]:
+            for term in terms:
+                yield area, where + " " + term
+        yield area, AREAS[area][0] + " former closed resort historical closure property sale"
     sources = read(ROOT / "research/source-coverage/2026-11-30-manual.json")["sources"]
     extra = read(PRIVATE/"sources.json",[])
     sources = [*sources,*extra]
@@ -53,8 +55,9 @@ def plan(day, scope):
             region = {"casalerta.com":"PR","remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES"}.get(domain)
         area = region or ["OR","WA","CA"][(day.toordinal()+i)%3]
         if area in areas:
-            terms = TERMS.get(area, TERMS["US"])
-            yield area, f'site:{domain} {AREAS[area][0]} {terms[i%len(terms)]}'
+            terms = TERMS.get(area, categories)
+            for where in AREAS[area]:
+                yield area, f'site:{domain} {where} {terms[i%len(terms)]}'
 
 
 def search(job):
@@ -87,7 +90,7 @@ def discover(scope):
     day = today()
     path = PRIVATE / f"{day}-{scope}-queries.json"
     state = read(path, {})
-    jobs = [j for j in plan(day,scope) if j[1] not in state or state[j[1]].get("error")]
+    jobs = [j for j in plan(day,scope) if j[1] not in state or state[j[1]].get("error") or not state[j[1]].get("results")]
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         futures = {pool.submit(search,j):j for j in jobs}
         for future in concurrent.futures.as_completed(futures):
