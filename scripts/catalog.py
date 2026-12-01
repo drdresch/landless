@@ -1,0 +1,95 @@
+"""Apply evidence-reviewed observations to a current checkout. Publish outputs in one Git commit."""
+import argparse
+import datetime as dt
+import re
+from urllib.parse import urlsplit, urlunsplit
+from pathlib import Path
+from discover import ROOT, cutoff, read, save, today
+
+
+def canonical(url):
+    parts = urlsplit(url)
+    return urlunsplit((parts.scheme, parts.netloc.lower().removeprefix("www."),
+                       parts.path.rstrip("/"), "&".join(p for p in parts.query.split("&")
+                       if not p.startswith("utm_")), ""))
+
+
+def keys(row):
+    keys = {("id",row["id"]), ("url",canonical(row["url"]))}
+    for field in ("parcel","mls"):
+        if row.get(field):
+            keys.add((field,row["state"],row[field].upper().strip()))
+    keys.add(("location-name",row["state"],re.sub(r"\W","",row["location"]+row["name"]).lower()))
+    return keys
+
+
+def apply(catalog, archive, observations, day):
+    public = {r["id"]:dict(r) for r in catalog}
+    if len(public) != len(catalog):
+        raise ValueError("duplicate catalog ID")
+    archived = list(archive)
+    occupied = set().union(*(keys(r) for r in [*catalog,*archive]))
+    result = {"added":[],"expired":[],"unavailable":[],"prices":[],"duplicates":[]}
+    for obs in observations:
+        if not obs.get("source","").startswith("https://") or not obs.get("evidence"):
+            raise ValueError("missing source evidence")
+        identifier = obs["id"]
+        if obs.get("record") and identifier not in public:
+            r = dict(obs["record"])
+            if identifier != r["id"] or obs.get("status") != "active" or not obs.get("identityChecked"):
+                raise ValueError("new property needs verified identity and status")
+            if not obs.get("photoChecked") or not r["image"].startswith("https://"):
+                raise ValueError("missing verified listing photo")
+            if not (r["acres"]>0 and 0<r["price"]<=250000 and r["state"] not in ("MT","ID")
+                    and r["url"].startswith("https://") and r.get("categories") and isinstance(r.get("features"),list)):
+                raise ValueError("invalid property")
+            if r["state"] in ("MX","ES","PR","FR") and not obs.get("residentialVerified"):
+                raise ValueError("existing dwelling required")
+            if r["state"] in ("ES","FR") and not (r.get("originalCurrency")=="EUR" and r.get("originalPrice") and obs.get("fxSource") and obs.get("fxDate")):
+                raise ValueError("missing euro conversion evidence")
+            if r["state"]=="MX" and not obs.get("advertisedUSD"):
+                raise ValueError("Mexican asking price must be advertised in USD")
+            original = dt.date.fromisoformat(obs["originalListed"])
+            if original < cutoff(day) or original > day or occupied & keys(r):
+                result["duplicates" if occupied & keys(r) else "expired"].append(identifier)
+                continue
+            public[identifier] = dict(r,added=day.isoformat(),updated=day.isoformat())
+            occupied.update(keys(r))
+            result["added"].append(identifier)
+        if identifier not in public:
+            continue
+        row = public[identifier]
+        if obs.get("originalListed"):
+            original = dt.date.fromisoformat(obs["originalListed"])
+            if original > day:
+                raise ValueError("future original date")
+            if not row.get("originalListed") or row["originalListed"] >= original.isoformat():
+                row.update(originalListed=original.isoformat(),originalDateSource=obs["source"])
+        if obs.get("status") in ("sold","withdrawn","pending-no-offers"):
+            archived.append(dict(row, archived=day.isoformat(), removalReason=obs["status"],statusSource=obs["source"]))
+            del public[identifier]
+            result["unavailable"].append(identifier)
+        elif "currentPrice" in obs and obs.get("status")=="active" and row["price"]!=obs["currentPrice"]:
+            if not 0 < obs["currentPrice"] <= 250000:
+                raise ValueError("price outside public budget; review for private watchlist")
+            if row["price"] != obs["previousPrice"]:
+                raise ValueError("concurrent price change")
+            row.setdefault("priceHistory",[]).append({"from":row["price"],"to":obs["currentPrice"],"date":day.isoformat(),"source":obs["source"]})
+            row.update(price=obs["currentPrice"],updated=day.isoformat())
+            result["prices"].append(identifier)
+    for identifier,row in list(public.items()):
+        if row.get("originalDateSource") and row.get("originalListed","9999") < cutoff(day).isoformat():
+            archived.append(dict(row, archived=day.isoformat(), removalReason="Original listing exceeds four calendar months.",statusSource=row["originalDateSource"]))
+            del public[identifier]
+            result["expired"].append(identifier)
+    return list(public.values()),archived,result
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser(description=__doc__)
+    p.add_argument("observations",type=Path)
+    args=p.parse_args()
+    catalog,archive,result=apply(read(ROOT/"listings.json"),read(ROOT/"archived-listings.json",[]),read(args.observations),today())
+    save(ROOT/"listings.json",catalog)
+    save(ROOT/"archived-listings.json",archive)
+    print(result)

@@ -292,7 +292,11 @@ const west=p=>['CA','OR','WA','AZ','NM','NV','CO'].includes(p.state);
 // Older launch records are the initial catalog, not daily additions.
 const launchDate='2026-11-20';
 const isToday=p=>{const d=new Date();const localDate=[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");return p.added===localDate;};
-const isNew=p=>{const t=Date.parse(String(p.added||'')+'T12:00:00Z');return !!t&&p.added>launchDate&&t<=Date.now()+86400000&&Date.now()-t<7*86400000;};
+const isNew=p=>{
+ const now=new Date(), first=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6);
+ const local=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
+ return p.added>launchDate && p.added>=local(first) && p.added<=local(now);
+};
 function persist(){try{localStorage.setItem(STORAGE,JSON.stringify(state))}catch{showToast('Storage unavailable. Export your list to keep your notes.')}}
 function categoryName(x){return ({getaway:'Shared getaway',homestead:'Homestead',retirement:'Group retirement',income:'Income property',towns:'Towns & ghost towns'})[x]||x}
 function isSaved(id){return state.stars.includes(id)}
@@ -531,7 +535,7 @@ async function refreshSharedListings(){
     const response=await fetch('./listings.json', {cache:'no-store'});
     if(!response.ok)throw new Error('Listing catalog unavailable');
     const records=await response.json();
-    if(!Array.isArray(records)||!records.length)throw new Error('Invalid catalog');
+    if(!Array.isArray(records))throw new Error('Invalid catalog');
     const ids=new Set();
     const clean=records.filter(p=>{
       if(!p||p.state==='ID'||p.state==='MT'||typeof p.id!=='string'||!p.id||ids.has(p.id)||typeof p.name!=='string'||
@@ -541,7 +545,7 @@ async function refreshSharedListings(){
          !Number.isFinite(p.acres)||p.acres<=0)return false;
       ids.add(p.id);return true;
     });
-    if(!clean.length)throw new Error('No valid listings');
+    if(records.length && !clean.length)throw new Error('No valid listings');
     SEED=clean;
     draw();
   }catch(error){

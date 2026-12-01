@@ -1,0 +1,3246 @@
+{
+  "date": "2026-12-01",
+  "publicChangePrepared": {
+    "before": 108,
+    "after": 70,
+    "added": [
+      "me-calais-beaver-lake-1687313",
+      "wa-longview-columbia-point-406285088"
+    ],
+    "expired": [
+      "hastings",
+      "reading",
+      "sanicula",
+      "waldo",
+      "zenia",
+      "wool",
+      "upper",
+      "laytonville",
+      "oroville",
+      "berrycreek",
+      "hitching",
+      "christmas",
+      "port-angeles-bagley-creek-4773526",
+      "otis-new-bridge-creek-5301520",
+      "grant-rd-show-low-az",
+      "18-bjs-kettle-falls-wa",
+      "alletha-hwy-550-silverton-co",
+      "59654-river-canyon-imnaha",
+      "town-of-gabriella-datil-nm",
+      "quartz-creek-merlin-or",
+      "718-seventh-crescent-valley-nv",
+      "50146-darlene-la-pine-or",
+      "old-wentzel-slough-elma-wa",
+      "montgomery-road-shingletown-ca",
+      "dairy-former-market-or",
+      "shaniko-f-st-cabins-or",
+      "shaniko-b-st-block-or",
+      "ne-5th-washougal-wa-5149543",
+      "829-oak-knl-klamath-river-ca",
+      "51257-highway-26-mount-vernon-or",
+      "12201-highway-67-cripple-creek-co",
+      "yreka-klamath-5112587",
+      "orondo-columbia-4981132",
+      "klickitat-canyon-5090270",
+      "bend-island-loop-5427374",
+      "sekiu-ozette-5045920",
+      "lincoln-city-siletz-4464090",
+      "chiloquin-school-gym-5081970",
+      "nevada-city-boquest-creek-cabin-225116475",
+      "mx-san-juanico-santa-rosalia-26-472"
+    ],
+    "unknownOriginalDate": [
+      "scotten",
+      "ridge",
+      "redway",
+      "hayforkcabin",
+      "dayscreek",
+      "159-bloom-rd-wolf-creek-or",
+      "51-fifth-st-moclips-wa",
+      "tbd-buckman-chama-nm",
+      "00-e-bartlett-florence-az",
+      "s-pike-washtucna-wa",
+      "city-center-motel-burns-or",
+      "es-nijar-calle-mayor-110464608",
+      "11-boulder-creek-curlew-wa",
+      "pr-guardarraya-patillas-4911891",
+      "pr-yauco-almacigo-alto-4892101",
+      "pr-cabo-rojo-llanos-costa-4890544",
+      "pr-arroyo-la-minima-4903263",
+      "pr-hatillo-santa-rosa-4895443",
+      "old-montgomery-creek-rd-ca-5654666",
+      "1128-dutch-creek-yreka-ca",
+      "421-beaver-creek-klamath-river-ca",
+      "5743-stream-way-somerset-ca",
+      "logsden-siletz-island-5386682",
+      "amboy-tum-tum-log-cabin-club-770333815",
+      "davenport-quill-boat-in-cabin-2593390",
+      "horse-creek-highway-96-lots-71-30-20260232",
+      "pr-maunabo-matuyas-pr50b28a",
+      "fr-mostuejouls-12037-18",
+      "fr-les-eyzies-a40888bd24",
+      "fr-saint-vaury-633157",
+      "mx-chuburna-006371",
+      "es-merodio-molino-arriba-u100",
+      "fr-ecueille-111009",
+      "fr-charenton-du-cher-vm12531",
+      "fr-sommery-87301069",
+      "mx-santa-clara-006720",
+      "es-lugo-pgaad10-21lugo250",
+      "pr-cabo-rojo-puerto-real-67264",
+      "es-a-coruna-mill-compound-11-21",
+      "fr-quineville-mill-343997",
+      "fr-moulines-school-a48717emm50"
+    ]
+  },
+  "verifiedProduction": false,
+  "coverageStatus": "partial; see per-source failures and unknown ages",
+  "networkCheckSeconds": 120.71,
+  "directSources": [
+    "aldeasab-cp60.webjoomla.es",
+    "aldeasabandonadas.com",
+    "aquimicasa.net",
+    "bid4assets.com",
+    "bizbuysell.com",
+    "bizquest.com",
+    "californiaoutdoorproperties.com",
+    "campgroundbrokers.com",
+    "campgroundinvestor.com",
+    "campshermancabin.com",
+    "casalerta.com",
+    "cba.muljatcommercial.com",
+    "cbselectre.com",
+    "commercialmls.com",
+    "compraymudate.com",
+    "craigslist.org",
+    "crexi.com",
+    "fileshubprod.blob.core.windows.net",
+    "finditpr.com",
+    "firstcommercialoregon.com",
+    "fotocasa.es",
+    "habitaclia.com",
+    "haydenoutdoors.com",
+    "highrises.com",
+    "hotspringsforsale.com",
+    "idealista.com",
+    "images.bizbuysell.com",
+    "immonot.com",
+    "inmuebles24.com",
+    "kyero.com",
+    "lakehouse.com",
+    "land.com",
+    "landbrokermls.com",
+    "landflip.com",
+    "landsearch.com",
+    "leggett-immo.com",
+    "loopnet.com",
+    "mobilehomeparkstore.com",
+    "nat-immobilier.fr",
+    "nwhotelinvestor.com",
+    "oldhousedreams.com",
+    "oregon.gov",
+    "oregonsheriffs.org",
+    "parkmarketplace.com",
+    "pincali.com",
+    "pisos.com",
+    "point2homes.com",
+    "preservationdirectory.com",
+    "propiedades.com",
+    "publicsurplus.com",
+    "puertoricorealtorsmls.com",
+    "realtor.com",
+    "remax.com",
+    "rockwellrealestate.com",
+    "rvparkstore.com",
+    "seloger.com",
+    "showcase.com",
+    "thecampgroundconnection.com",
+    "thinkspain.com",
+    "tropicalcoastproperties.com",
+    "unitedcountry.com",
+    "vivanuncios.com.mx",
+    "whitehawkproperty.com",
+    "yucatanbeachandcityproperties.com",
+    "zillow.com"
+  ],
+  "namedSourceQueries": 73,
+  "candidateCount": 56,
+  "candidates": [
+    {
+      "title": "13375 SW Forest Service Road, 18 U1, Camp Sherman, OR",
+      "url": "https://www.campshermancabin.com/",
+      "outcome": "fractional interest"
+    },
+    {
+      "title": "For Sale: Steamboat Inn - NW Hotel Investor : NW Hotel Investor",
+      "url": "https://www.nwhotelinvestor.com/for-sale-steamboat-inn/nggallery/thumbnails",
+      "outcome": "over budget"
+    },
+    {
+      "title": "NEHALEM RIVER INN  |  34910 HWY 53, NEHALEM, OREGON 97131  |  $2,150,000",
+      "url": "https://images.bizbuysell.com/shared/listings/219/2191494/948f6b69-65c7-409a-822c-db2a3eb9c4a5.pdf#page=2",
+      "outcome": "over budget"
+    },
+    {
+      "title": "## RESIDENTIAL OR COMMERCIAL REDEVELOPM",
+      "url": "https://firstcommercialoregon.com/wp-content/uploads/2024/08/Camp-Cascade-1.pdf#page=2",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Shelter Cove Resort and Marina - Recreational Land in Acme, Oregon For Sale | Land Broker MLS",
+      "url": "https://www.landbrokermls.com/property/135049/shelter-cove-resort-and-marina",
+      "outcome": "over budget"
+    },
+    {
+      "title": "2999 SPEAKER RD, Wolf Creek, 97497",
+      "url": "https://www.rockwellrealestate.com/property/24065550/",
+      "outcome": "valuation and original listing date unresolved"
+    },
+    {
+      "title": "49198 McKenzie Hwy, Vida, OR 97488 [Updated 8/28]",
+      "url": "https://www.highrises.com/realestateandhomes-detail/49198-McKenzie-Hwy_Vida_OR_97488_M91343-94596",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Shadow Lake Resort - RV park for sale in Newport, WA 4582942",
+      "url": "https://www.rvparkstore.com/rv-parks/4582942-shadow-lake-resort-for-sale-in-newport-wa",
+      "outcome": "over budget"
+    },
+    {
+      "title": "44892 State Route 21 N, Wilbur, WA 99185 | Crexi.com",
+      "url": "https://www.crexi.com/properties/2254862/washington-river-rue-rv-park",
+      "outcome": "full price and dates unresolved"
+    },
+    {
+      "title": "58 Tiffa",
+      "url": "https://www.commercialmls.com/Media/PDF/photos/pdf/fs/560031_1.pdf#page=1",
+      "outcome": "over budget"
+    },
+    {
+      "title": "33022 Winona Beach Rd Valley, WA 99181 - Specialty Property for Sale on Showcase.com",
+      "url": "https://www.showcase.com/33022-winona-beach-rd-valley-wa-99181/43239256/",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Muljat Commercial Listing - SummerTide Resort & Marina",
+      "url": "https://cba.muljatcommercial.com/listing.php?listing_id=712809",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Silverline Resort - Campground for Sale in Washington",
+      "url": "https://campgroundinvestor.com/listings/silverline-resort-winthrop-wa/",
+      "outcome": "over budget"
+    },
+    {
+      "title": "150 Trinity Way, Klamath, CA 95548 [Updated 8/3]",
+      "url": "https://www.realtor.com/realestateandhomes-detail/150-Trinity-Way_Klamath_CA_95548_M90550-63066",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Rodneys Ranch and Mobile Park - California Outdoor Properties",
+      "url": "https://www.californiaoutdoorproperties.com/listing/callahan-ranch-rodneys-mobile-park",
+      "outcome": "over budget"
+    },
+    {
+      "title": "7552 Lake Davis Road",
+      "url": "https://whitehawkproperty.com/idxgc-listing-printable/?mls_number=20240928",
+      "outcome": "over budget; partial terms do not establish full sale price"
+    },
+    {
+      "title": "28000 Roll",
+      "url": "https://fileshubprod.blob.core.windows.net/filehub/e4b3dede-8a70-4e83-86ba-08aec09dfd0e/Sacramento/Email%20Studio/Steve%20Chamberlain/Catholic%20Diocese%20Portfolio/Rollins_Lake_Road_28000_FINAL.pdf?se=2036-01-17T04%3A00%3A52Z&sig=XZ8UkbpeQg3bYeMayc9iSDNdVfJqiXYg0DVwlekTUwo%3D&sp=r&spr=https&sr=b&st=2026-01-17T04%3A00%3A52Z&sv=2023-11-03#page=2",
+      "outcome": "over budget"
+    },
+    {
+      "title": "1743 W Harbor Drive, Isleton, CA 95641  | MLS# 226134381 | Resler Realty",
+      "url": "https://www.cbselectre.com/homes/Mobile-Homes/1743-W-Harbor-Drive-Isleton/CA/95641/105226134381/index.html",
+      "outcome": "verify real estate included and terms"
+    },
+    {
+      "title": "4320 Big Bend Rd, Oroville, CA 95965 | LakeHouse.com | #7433907",
+      "url": "https://www.lakehouse.com/4320-big-bend-rd-oroville-california-95965-p7433907.html",
+      "outcome": "existing property; expired"
+    },
+    {
+      "title": "| Tiny Retreat ¦ ¦ 2.66 Acres Fremont County, CO $230,000",
+      "url": "https://www.haydenoutdoors.com/wp-content/uploads/2025/09/Tiny-Retreat-WEB.pdf#page=2",
+      "outcome": "historic brochure, current offer unresolved"
+    },
+    {
+      "title": "20 Acres of Land with Home for Sale in Ramah, New Mexico - LandSearch",
+      "url": "https://www.landsearch.com/properties/3368-ice-caves-rd-ramah-nm-87005/5347363",
+      "outcome": "age and status need corroboration"
+    },
+    {
+      "title": "ANCIEN MOULIN avec rivière",
+      "url": "https://nat-immobilier.fr/fr/propriete/vente%2Bmaison%2Bvitry-le-francois%2Bancien-moulin-avec-riviere%2B87087697",
+      "outcome": "verify original date and advertised parcel"
+    },
+    {
+      "title": "Brochure Propriété A40888BD24",
+      "url": "https://www.leggett-immo.com/allproperties/printfr_pdf/A40888BD24/2/#page=2",
+      "outcome": "already in catalog"
+    },
+    {
+      "title": "Maison à vendre T5/F5 110 m² 150000 € Moulines (50600)",
+      "url": "https://www.seloger.com/annonce/26QBDZ4M74B7",
+      "outcome": "already in catalog"
+    },
+    {
+      "title": "Conjunto rural aldea con casa princiapl de piedra a reformar, con molino de agua donde se producía su propia electricidad, cabazo, etc.En venta Asturias, con fuente de manantial, 17 ha de terreno, cabazo, a unos 43 km de las playas y Navia , 70.000€",
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-asturias/conjunto-rural-aldea-con-casa-princiapl-de-piedra-en-ruinas-con-molino-de-agua-donde-se-producia-su-propia-electricidad-cabazo-etcen-venta-asturias-con-fuente-de-manantial-17-ha-de-terreno-cabazo-a-unos-43-km-de-las-playas-y-navia-70000.html",
+      "outcome": "ruined structures; residential rights and age unresolved"
+    },
+    {
+      "title": "Espectacular y exclusivo molino más casa ruinas a rehabilitar con río y abundante caudal de agua en venta Lugo con finca de unos 9.000m2, de bello paraje, prado, y en zona tranquila, cerca de los servicios 79.800€",
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-valle-del-eo-galiciaasturias/espectacular-y-exclusivo-molino-con-rio-y-abundante-caudal-de-agua-en-venta-lugo-con-finca-de-unos-9089m2-de-bello-paraje-prado-y-en-zona-tranquila-cerca-de-los-servicios-63850.html",
+      "outcome": "ruined housing; age unresolved"
+    },
+    {
+      "title": "Cerca de las playas y del mar, en Asturias occidental venta de casona de dos plantas, con molino a orilla del río, y 2 edificaciones más, al lado de la población y supermercados, finca de 1,05 ha, 150.000€",
+      "url": "https://aldeasab-cp60.webjoomla.es/venta/venta-de-casas-rurales/venta-de-casas-rurales-asturias/cerca-de-las-playas-en-asturias-occidental-venta-de-casona-de-dos-plantas-con-molino-a-orilla-del-rio-y-2-edificaciones-mas-cerca-de-la-poblacion-y-supermercados-finca-de-105-ha-150000.html",
+      "outcome": "check current original ad and dates"
+    },
+    {
+      "title": "Ficha de inmueble: 12236",
+      "url": "https://www.aquimicasa.net/casa-en-pinturles-i12236.pdf#page=1",
+      "outcome": "current availability and original listing date unresolved"
+    },
+    {
+      "title": "Casa Risa - Walk to Restaurants Chelem - Yucatan Beach and City Properties",
+      "url": "https://yucatanbeachandcityproperties.com/casa-risa-walk-to-restaurants-chelem/",
+      "outcome": "USD and utilities found; original date unresolved"
+    },
+    {
+      "title": "Cute Beach House Chelem Yucatan MX! $140,000 USD | Pincali",
+      "url": "https://www.pincali.com/en/home/cute-beach-house-chelem-yucatan-mx-170-000-usd",
+      "outcome": "USD advertised; original date unresolved"
+    },
+    {
+      "title": "No. 5372 FR3SH NICE HOME FOR SALE CLOSE TO THE BEACH AND CENTER CHELEM - real estate - by broker - craigslist",
+      "url": "https://www.craigslist.org/view/d/no-5372-fr3sh-nice-home-for-sale-close/a8Lur9UZBanaHAL5E9xZhW",
+      "outcome": "independent identity and date unresolved"
+    },
+    {
+      "title": "Casa Serenidad - Yucatan Beach and City Properties",
+      "url": "https://yucatanbeachandcityproperties.com/casa-serenidad-2/",
+      "outcome": "original price history unresolved"
+    },
+    {
+      "title": "92 Acres of Recreational Land with Home for Sale in Calais, Maine - LandSearch",
+      "url": "https://www.landsearch.com/properties/l94-295-beaver-lk-calais-me-04619/5673492",
+      "outcome": "verified addition"
+    },
+    {
+      "title": "984 Mattamiscontis Rd, Mattamiscontis Township, ME 04457 [Updated 11/4]",
+      "url": "https://www.realtor.com/realestateandhomes-detail/984-Mattamiscontis-Rd_Mattamiscontis-Twp_ME_04457_M92228-68524",
+      "outcome": "original listing date needs review"
+    },
+    {
+      "title": "5 Pine Street Ln, Maxfield, ME 04453 [Updated 10/29]",
+      "url": "https://www.realtor.com/realestateandhomes-detail/5-Pine-Street-Ln_Maxfield_ME_04453_M98949-14232",
+      "outcome": "original date needs review"
+    },
+    {
+      "title": "5 Acres of Residential Land for Sale in Longview, Washington - LandSearch",
+      "url": "https://www.landsearch.com/properties/columbia-point-rd-longview-wa-98632/5704072",
+      "outcome": "verified addition"
+    },
+    {
+      "title": "142 Acres of Recreational Land for Sale in Rainier, Oregon - LandSearch",
+      "url": "https://www.landsearch.com/properties/orr-rd-rainier-or-97048/5684046",
+      "outcome": "over budget"
+    },
+    {
+      "title": "20 Acres of Land for Sale in Clatskanie, Oregon - LandSearch",
+      "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+      "outcome": "existing property"
+    },
+    {
+      "title": "21.1 Acres of Land for Sale in Goldendale, Washington - LandSearch",
+      "url": "https://www.landsearch.com/properties/94-three-spurs-loop-goldendale-wa-98620/5685523",
+      "outcome": "prior offer in 2025; excluded pending relist research"
+    },
+    {
+      "title": "20 Acres of Recreational Land for Sale in Goldendale, Washington - LandSearch",
+      "url": "https://www.landsearch.com/properties/england-dr-goldendale-wa-98620/5630672",
+      "outcome": "existing property"
+    },
+    {
+      "title": "26.9 Acres of Land for Sale in Clatskanie, Oregon - LandSearch",
+      "url": "https://www.landsearch.com/properties/palm-creek-rd-clatskanie-or-97016/5635758",
+      "outcome": "utility and date evidence insufficient"
+    },
+    {
+      "title": "11.9 Acres of Land with Home for Sale in Ione, Washington - LandSearch",
+      "url": "https://www.landsearch.com/properties/26601-n-leclerc-rd-ione-wa-99139/5697051",
+      "outcome": "current price and age need confirmation"
+    },
+    {
+      "title": "64.4 Acres of Land for Sale in Hillsboro, Oregon - LandSearch",
+      "url": "https://www.landsearch.com/properties/sw-finnigan-hill-rd-hillsboro-or-97123/5451763",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Playa Guayanes, Yabucoa, PR 00767 [Updated 9/7]",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Playa-Guayanes_Yabucoa_PR_00767_M97485-83043",
+      "outcome": "verify dwelling and original date"
+    },
+    {
+      "title": "386 Hebreos, Loiza, PR 00772 [Updated 9/6]",
+      "url": "https://www.realtor.com/realestateandhomes-detail/386-Hebreos_Loiza_PR_00772_M95287-10879",
+      "outcome": "original date and lot area unresolved"
+    },
+    {
+      "title": "Camino Las Picuas St 9 Rio Grande Bch Unit 9, Rio Grande, PR 00745 [Updated 10/28]",
+      "url": "https://www.realtor.com/realestateandhomes-detail/Camino-Las-Picuas-St-9-Rio-Grande-Bch-Unit-9_Rio-Grande_PR_00745_M93969-26866",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Muljat Commercial Listing - La Grande Drive-In",
+      "url": "https://cba.muljatcommercial.com/listing.php?listing_id=707048",
+      "outcome": "verify current asking price; commercial offering"
+    },
+    {
+      "title": "521 Campbell Hot Springs Road, Sierraville, CA 96126 | MLS: 20250973 | Land.com",
+      "url": "https://www.land.com/property/685-acres-in-sierra-county-california/26295817/",
+      "outcome": "over budget"
+    },
+    {
+      "title": "24617 Rocky Point Rd, Klamath Falls, OR 97601 | MLS #220180584 | Zillow",
+      "url": "https://www.zillow.com/homedetails/24617-Rocky-Point-Rd-Klamath-Falls-OR-97601/92989252_zpid/",
+      "outcome": "over budget"
+    },
+    {
+      "title": "AAA Rated Sunrise Motel and RV Park Cedarville, Modoc County",
+      "url": "https://www.unitedcountry.com/properties/9/aaa%20rated%20sunrise%20motel%20and%20rv%20park%20cedarville%2C%20modoc%20county/1078934/",
+      "outcome": "over budget"
+    },
+    {
+      "title": "10-Acre Northern California Cultivation Farm 15,000 SqFt Canopy Water in Hayfork, California - BizBuySell",
+      "url": "https://www.bizbuysell.com/business-asset/10-acre-northern-california-cultivation-farm-15-000-sqft-canopy-water/2516876/?returnurl=d3d3LmJpemJ1eXNlbGwuY29tL2Jyb2tlcmRpcmVjdG9yeS9Qcm9maWxlL1ZpZXdCcm9rZXJQcm9maWxlLmFzcHg%2FQnJva2VyUHJvZmlsZUlEPTMwNDQx&returnurllabel=50",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Garden Valley Geothermal Resort – Hot Springs for Sale",
+      "url": "https://hotspringsforsale.com/idaho/garden-valley-geothermal-greenhouses-hot-springs-resort/",
+      "outcome": "Idaho excluded"
+    },
+    {
+      "title": "Venta casa en Calle 12, Celestún #49, Colonia Celestun, C.P. 97367",
+      "url": "https://propiedades.com/inmuebles/casa-en-venta-calle-12-celestun-49-celestun-yucatan-31994174",
+      "outcome": "over budget"
+    },
+    {
+      "title": "PR-4466 MAR BELA CASA DE PLAYA #C214 Isabela, Puerto Rico - Puerto Rico Realtors® MLS",
+      "url": "https://www.puertoricorealtorsmls.com/property/25660",
+      "outcome": "over budget"
+    },
+    {
+      "title": "Para venta en Barrio Cuesta Vieja, Aguadilla",
+      "url": "https://compraymudate.com/items/view/35053/barrio-cuesta-vieja",
+      "outcome": "original date and lot area unresolved"
+    },
+    {
+      "title": "Apto/Walk-up en venta en Vega Alta — 3 habitaciones, 2 baños. $475,000 | Casa Alerta",
+      "url": "https://www.casalerta.com/listings/3350349",
+      "outcome": "unavailable and over budget"
+    }
+  ],
+  "sourceChecks": [
+    {
+      "domain": "landsamerica.com",
+      "region": "US rural",
+      "q": "site:landsamerica.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [],
+      "inspected": []
+    },
+    {
+      "domain": "landwatch.com",
+      "region": "US rural",
+      "q": "site:landwatch.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "No Address Low Gap Lane, Long Creek, OR 97869 | LandWatch",
+          "url": "https://www.landwatch.com/grant-county-oregon-recreational-property-for-sale/pid/426108094",
+          "ref": "turn233130901search0"
+        },
+        {
+          "region": "US rural",
+          "title": "1,705 acres in Chiloquin, OR, 97638 | LandWatch",
+          "url": "https://www.landwatch.com/klamath-county-oregon-recreational-property-for-sale/pid/332813791",
+          "ref": "turn233130901search1"
+        },
+        {
+          "region": "US rural",
+          "title": "59654 River Canyon Road, Imnaha, OR 97842 | MLS: 203537648 | LandWatch",
+          "url": "https://www.landwatch.com/wallowa-county-oregon-recreational-property-for-sale/pid/425109141",
+          "ref": "turn233130901search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.landwatch.com/grant-county-oregon-recreational-property-for-sale/pid/426108094",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.landwatch.com/klamath-county-oregon-recreational-property-for-sale/pid/332813791",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.landwatch.com/wallowa-county-oregon-recreational-property-for-sale/pid/425109141",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "land.com",
+      "region": "US rural",
+      "q": "site:land.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "521 Campbell Hot Springs Road, Sierraville, CA 96126 | MLS: 20250973 | Land.com",
+          "url": "https://www.land.com/property/685-acres-in-sierra-county-california/26295817/",
+          "ref": "turn717096979search0"
+        },
+        {
+          "region": "US rural",
+          "title": "41080 Highway 101, Laytonville, CA 95454 | MLS: 326094788 | Land.com",
+          "url": "https://www.land.com/property/41080-highway-101-laytonville-california-95454/29519946/",
+          "ref": "turn717096979search1"
+        },
+        {
+          "region": "US rural",
+          "title": "3838 Primrose Drive, Willits, CA 95490 | Land.com",
+          "url": "https://www.land.com/property/3838-primrose-drive-willits-california-95490/26954638/",
+          "ref": "turn717096979search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.land.com/property/685-acres-in-sierra-county-california/26295817/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.land.com/property/41080-highway-101-laytonville-california-95454/29519946/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.land.com/property/3838-primrose-drive-willits-california-95490/26954638/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "realtor.com",
+      "region": "US rural",
+      "q": "site:realtor.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "20943 Scout Camp Ln Lot 19, Mount Vernon, WA 98274 | Realtor.com®",
+          "url": "https://www.realtor.com/realestateandhomes-detail/20943-Scout-Camp-Ln-19_Mount-Vernon_WA_98274_M99658-45991",
+          "ref": "turn542745732search0"
+        },
+        {
+          "region": "US rural",
+          "title": "162 Bylin Rd, Stevenson, WA 98648 [Updated 10/26]",
+          "url": "https://www.realtor.com/realestateandhomes-detail/162-Bylin-Rd_Stevenson_WA_98648_M93237-59753",
+          "ref": "turn542745732search1"
+        },
+        {
+          "region": "US rural",
+          "title": "37935 NE Vernon Rd, Washougal, WA 98671 [Updated 9/14]",
+          "url": "https://www.realtor.com/realestateandhomes-detail/37935-NE-Vernon-Rd_Washougal_WA_98671_M13639-52131",
+          "ref": "turn542745732search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.realtor.com/realestateandhomes-detail/20943-Scout-Camp-Ln-19_Mount-Vernon_WA_98274_M99658-45991",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.realtor.com/realestateandhomes-detail/162-Bylin-Rd_Stevenson_WA_98648_M93237-59753",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.realtor.com/realestateandhomes-detail/37935-NE-Vernon-Rd_Washougal_WA_98671_M13639-52131",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "zillow.com",
+      "region": "US rural",
+      "q": "site:zillow.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "24617 Rocky Point Rd, Klamath Falls, OR 97601 | MLS #220180584 | Zillow",
+          "url": "https://www.zillow.com/homedetails/24617-Rocky-Point-Rd-Klamath-Falls-OR-97601/92989252_zpid/",
+          "ref": "turn194513021search0"
+        },
+        {
+          "region": "US rural",
+          "title": "48197 Highway 58, Oakridge, OR 97463 | Zillow",
+          "url": "https://www.zillow.com/homedetails/48197-Highway-58-Oakridge-OR-97463/444301120_zpid/",
+          "ref": "turn194513021search1"
+        },
+        {
+          "region": "US rural",
+          "title": "0 E Plaza Trl, Welches, OR 97067 | Zillow",
+          "url": "https://www.zillow.com/homedetails/0-E-Plaza-Trl-Welches-OR-97067/2067093340_zpid/",
+          "ref": "turn194513021search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.zillow.com/homedetails/24617-Rocky-Point-Rd-Klamath-Falls-OR-97601/92989252_zpid/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.zillow.com/homedetails/48197-Highway-58-Oakridge-OR-97463/444301120_zpid/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.zillow.com/homedetails/0-E-Plaza-Trl-Welches-OR-97067/2067093340_zpid/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "landflip.com",
+      "region": "US rural",
+      "q": "site:landflip.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "Coastal Land for Sale, Page 5 | LANDFLIP",
+          "url": "https://www.landflip.com/land-for-sale/coastal-tag/p5",
+          "ref": "turn857224323search0"
+        },
+        {
+          "region": "US rural",
+          "title": "Former Girl Scout Camp for Sale, Land Auction in Tennessee, #407967",
+          "url": "https://www.landflip.com/land/407967",
+          "ref": "turn857224323search1"
+        },
+        {
+          "region": "US rural",
+          "title": "Klamath County, Oregon Land for Sale | LANDFLIP",
+          "url": "https://www.landflip.com/land-for-sale/oregon/klamath-county",
+          "ref": "turn857224323search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.landflip.com/land-for-sale/coastal-tag/p5",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.landflip.com/land/407967",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.landflip.com/land-for-sale/oregon/klamath-county",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "unitedcountry.com",
+      "region": "US rural",
+      "q": "site:unitedcountry.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "AAA Rated Sunrise Motel and RV Park Cedarville, Modoc County",
+          "url": "https://www.unitedcountry.com/properties/9/aaa%20rated%20sunrise%20motel%20and%20rv%20park%20cedarville%2C%20modoc%20county/1078934/",
+          "ref": "turn446653005search0"
+        },
+        {
+          "region": "US rural",
+          "title": "Eastern Oregon Steens Mountain Wilderness Resort",
+          "url": "https://farms.unitedcountry.com/properties/or/eastern-oregon-steens-mountain-wilderness-resort/1152068/",
+          "ref": "turn446653005search1"
+        },
+        {
+          "region": "US rural",
+          "title": "Eastern Oregon Steens Mountain Wilderness Resort",
+          "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-steens-mountain-wilderness-resort/1145882/",
+          "ref": "turn446653005search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.unitedcountry.com/properties/9/aaa%20rated%20sunrise%20motel%20and%20rv%20park%20cedarville%2C%20modoc%20county/1078934/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://farms.unitedcountry.com/properties/or/eastern-oregon-steens-mountain-wilderness-resort/1152068/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-steens-mountain-wilderness-resort/1145882/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "landandfarm.com",
+      "region": "US rural",
+      "q": "site:landandfarm.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "State Route 530, Lowell, Ohio 45744",
+          "url": "https://www.landandfarm.com/api/documents/6106951419/0SR530BuyerMLS.pdf#page=1",
+          "ref": "turn584666640search12"
+        },
+        {
+          "region": "US rural",
+          "title": "44750 Camp Morrison Scio",
+          "url": "https://www.landandfarm.com/api/documents/5241807098/PropertyInfo44750CampMorrisonScio.pdf#page=8",
+          "ref": "turn584666640search13"
+        },
+        {
+          "region": "US rural",
+          "title": "LAND FOR SALE",
+          "url": "https://www.landandfarm.com/api/documents/5466202693/4433PatThomas-ElDoradoProperty325.pdf#page=2",
+          "ref": "turn584666640search14"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.landandfarm.com/api/documents/6106951419/0SR530BuyerMLS.pdf#page=1",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.landandfarm.com/api/documents/5241807098/PropertyInfo44750CampMorrisonScio.pdf#page=8",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.landandfarm.com/api/documents/5466202693/4433PatThomas-ElDoradoProperty325.pdf#page=2",
+          "status": "unverified",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "domain": "redfin.com",
+      "region": "US rural",
+      "q": "site:redfin.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "24617 Rocky Point Rd, Klamath Falls, OR 97601 | MLS# 220180584 | Redfin",
+          "url": "https://www.redfin.com/OR/Klamath-Falls/24617-Rocky-Point-Rd-97601/home/190529649",
+          "ref": "turn181116093search0"
+        },
+        {
+          "region": "US rural",
+          "title": "2999 Speaker Rd, Wolf Creek, OR 97497 | MLS# 24065550 | Redfin",
+          "url": "https://www.redfin.com/OR/Wolf-Creek/2999-Speaker-Rd-97497/home/137258420",
+          "ref": "turn181116093search1"
+        },
+        {
+          "region": "US rural",
+          "title": "1025 Wilson River Loop, Tillamook, OR 97141 | MLS# 583912789 | Redfin",
+          "url": "https://www.redfin.com/OR/Tillamook/1025-Wilson-River-Loop-97141/home/135270520",
+          "ref": "turn181116093search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.redfin.com/OR/Klamath-Falls/24617-Rocky-Point-Rd-97601/home/190529649",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.redfin.com/OR/Wolf-Creek/2999-Speaker-Rd-97497/home/137258420",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.redfin.com/OR/Tillamook/1025-Wilson-River-Loop-97141/home/135270520",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "realtyofmaine.com",
+      "region": "US rural",
+      "q": "site:realtyofmaine.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "33 Harmon Road, Bridgton, ME 04009 | 1682142 | Realty of Maine",
+          "url": "https://realtyofmaine.com/listing/1682142/33-harmon-road-bridgton-me-04009/",
+          "ref": "turn917738323search0"
+        },
+        {
+          "region": "US rural",
+          "title": "23 College Drive, Wells, ME 04090 | 1572021 | Realty of Maine",
+          "url": "https://realtyofmaine.com/listing/1572021/23-college-drive-wells-me-04090/",
+          "ref": "turn917738323search1"
+        },
+        {
+          "region": "US rural",
+          "title": "My Company's Active Listings - Page 39 - Deb Henderson",
+          "url": "https://debhendersonmop.agent.realtyofmaine.com/listings/my-company-s-active-listings?page=39",
+          "ref": "turn917738323search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://realtyofmaine.com/listing/1682142/33-harmon-road-bridgton-me-04009/",
+          "status": "unverified",
+          "error": "HTTP Error 410: Gone"
+        },
+        {
+          "url": "https://realtyofmaine.com/listing/1572021/23-college-drive-wells-me-04090/",
+          "status": "unverified",
+          "error": "HTTP Error 410: Gone"
+        },
+        {
+          "url": "https://debhendersonmop.agent.realtyofmaine.com/listings/my-company-s-active-listings?page=39",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "bizbuysell.com",
+      "region": "US specialty",
+      "q": "site:bizbuysell.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "10-Acre Northern California Cultivation Farm 15,000 SqFt Canopy Water in Hayfork, California - BizBuySell",
+          "url": "https://www.bizbuysell.com/business-asset/10-acre-northern-california-cultivation-farm-15-000-sqft-canopy-water/2516876/?returnurl=d3d3LmJpemJ1eXNlbGwuY29tL2Jyb2tlcmRpcmVjdG9yeS9Qcm9maWxlL1ZpZXdCcm9rZXJQcm9maWxlLmFzcHg%2FQnJva2VyUHJvZmlsZUlEPTMwNDQx&returnurllabel=50",
+          "ref": "turn881709637search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Feather River Hot Springs in Twain, California - BizBuySell",
+          "url": "https://www.bizbuysell.com/business-opportunity/feather-river-hot-springs/2561581/",
+          "ref": "turn881709637search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "Other Entertainment and Recreation Businesses For Sale - Gannett",
+          "url": "https://www.bizbuysell.com/cobranding/listings/CoBrandSearchContent.aspx?J=R&bfs_cpg=2&cid=thenewsstar&i=EN&q=YmZzX3NvcnQ9NjA6MTAmQ0lEPXRoZW5ld3NzdGFyJko9MTcmbHNyX3JsYnBuPTE3&tab=eb",
+          "ref": "turn881709637search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.bizbuysell.com/business-asset/10-acre-northern-california-cultivation-farm-15-000-sqft-canopy-water/2516876/?returnurl=d3d3LmJpemJ1eXNlbGwuY29tL2Jyb2tlcmRpcmVjdG9yeS9Qcm9maWxlL1ZpZXdCcm9rZXJQcm9maWxlLmFzcHg%2FQnJva2VyUHJvZmlsZUlEPTMwNDQx&returnurllabel=50",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.bizbuysell.com/business-opportunity/feather-river-hot-springs/2561581/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.bizbuysell.com/cobranding/listings/CoBrandSearchContent.aspx?J=R&bfs_cpg=2&cid=thenewsstar&i=EN&q=YmZzX3NvcnQ9NjA6MTAmQ0lEPXRoZW5ld3NzdGFyJko9MTcmbHNyX3JsYnBuPTE3&tab=eb",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "bizquest.com",
+      "region": "US specialty",
+      "q": "site:bizquest.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "48175 E 1st St, Oakridge, OR 97463 | Crexi.com",
+          "url": "https://www.bizquest.com/shared/listings/233/2337634/4daa75be-2712-403b-a59c-0ba426472f33.pdf#page=2",
+          "ref": "turn293970126search12"
+        },
+        {
+          "region": "US specialty",
+          "title": "Fishing Businesses For Sale | Buy Fishing Businesses at BizQuest",
+          "url": "https://www.bizquest.com/fishing-businesses-for-sale/page-4/",
+          "ref": "turn293970126search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "# Country Hills Resort",
+          "url": "https://www.bizquest.com/shared/listings/236/2365373/a94bd543-ad52-4898-9df4-30f01063591b.pdf#page=1",
+          "ref": "turn293970126search13"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.bizquest.com/shared/listings/233/2337634/4daa75be-2712-403b-a59c-0ba426472f33.pdf#page=2",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.bizquest.com/fishing-businesses-for-sale/page-4/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.bizquest.com/shared/listings/236/2365373/a94bd543-ad52-4898-9df4-30f01063591b.pdf#page=1",
+          "status": "PDF needs review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "loopnet.com",
+      "region": "US specialty",
+      "q": "site:loopnet.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "5675 NW Scout Ave, Arcadia, FL 34266 | LoopNet",
+          "url": "https://www.loopnet.com/Listing/5675-NW-Scout-Ave-Arcadia-FL/18724509/",
+          "ref": "turn217159106search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "4754 Scout Camp Rd, Traverse City, MI 49696 | LoopNet",
+          "url": "https://www.loopnet.com/Listing/4754-Scout-Camp-Rd-Traverse-City-MI/30338146/",
+          "ref": "turn217159106search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "Campgrounds For Sale | LoopNet",
+          "url": "https://www.loopnet.com/search/listings/campgrounds/usa/for-sale/",
+          "ref": "turn217159106search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.loopnet.com/Listing/5675-NW-Scout-Ave-Arcadia-FL/18724509/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.loopnet.com/Listing/4754-Scout-Camp-Rd-Traverse-City-MI/30338146/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.loopnet.com/search/listings/campgrounds/usa/for-sale/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "crexi.com",
+      "region": "US specialty",
+      "q": "site:crexi.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "24828 OR-38, Elkton, OR 97436 | Crexi.com",
+          "url": "https://www.crexi.com/properties/2320450/oregon-sawyer-rapids-rv-park--24828-state-hwy-38-elkton-oregon",
+          "ref": "turn766151634search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "725 Row River Road, Cottage Grove, OR 97424 | Crexi.com",
+          "url": "https://www.crexi.com/properties/2590832/oregon-hotel-rv-park-with-excess-land",
+          "ref": "turn766151634search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "581 John Long Rd, Oakland, OR 97462 For Sale | Crexi.com",
+          "url": "https://www.crexi.com/properties/2345157/oregon-the-ranch-motel",
+          "ref": "turn766151634search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.crexi.com/properties/2320450/oregon-sawyer-rapids-rv-park--24828-state-hwy-38-elkton-oregon",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://www.crexi.com/properties/2590832/oregon-hotel-rv-park-with-excess-land",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://www.crexi.com/properties/2345157/oregon-the-ranch-motel",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        }
+      ]
+    },
+    {
+      "domain": "rvparkstore.com",
+      "region": "US specialty",
+      "q": "site:rvparkstore.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "2024 SCOUT SCOUT - RV for sale in Westminster, MD 7022640",
+          "url": "https://www.rvparkstore.com/rvs/7022640-2024-scout-scout-for-sale-in-westminster-md",
+          "ref": "turn445076537search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "2 RV Parks for Sale in Washington, VT.",
+          "url": "https://www.rvparkstore.com/rv-parks-for-sale/vermont/washington",
+          "ref": "turn445076537search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "177 RV Parks for Sale. Page 3",
+          "url": "https://www.rvparkstore.com/rv-parks-for-sale/all/page/3?order=create_asc",
+          "ref": "turn445076537search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.rvparkstore.com/rvs/7022640-2024-scout-scout-for-sale-in-westminster-md",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.rvparkstore.com/rv-parks-for-sale/vermont/washington",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.rvparkstore.com/rv-parks-for-sale/all/page/3?order=create_asc",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "landsearch.com",
+      "region": "US rural",
+      "q": "site:landsearch.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US rural",
+          "title": "2.5 Acres of Land with Home for Sale in Ellamore, West Virginia - LandSearch",
+          "url": "https://www.landsearch.com/properties/2272-boy-scout-camp-rd-ellamore-wv-26267/5639980",
+          "ref": "turn294651409search0"
+        },
+        {
+          "region": "US rural",
+          "title": "11 Acres of Commercial Land for Sale in Brewster, Washington - LandSearch",
+          "url": "https://www.landsearch.com/properties/115-valley-rd-brewster-wa-98812/5090982",
+          "ref": "turn294651409search1"
+        },
+        {
+          "region": "US rural",
+          "title": "Washington Homesteads for Sale - 267 Properties - LandSearch",
+          "url": "https://www.landsearch.com/homestead/washington",
+          "ref": "turn294651409search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.landsearch.com/properties/2272-boy-scout-camp-rd-ellamore-wv-26267/5639980",
+          "status": "unverified",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.landsearch.com/properties/115-valley-rd-brewster-wa-98812/5090982",
+          "status": "unverified",
+          "error": "HTTP Error 403: Forbidden"
+        },
+        {
+          "url": "https://www.landsearch.com/homestead/washington",
+          "status": "unverified",
+          "error": "HTTP Error 403: Forbidden"
+        }
+      ]
+    },
+    {
+      "domain": "circaoldhouses.com",
+      "region": "US specialty",
+      "q": "site:circaoldhouses.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "This Week in Cheap Old Houses",
+          "url": "https://newsletter.circaoldhouses.com/p/this-week-in-cheap-old-houses-aa32",
+          "ref": "turn882792957search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "This Week in Cheap Old Houses",
+          "url": "https://newsletter.circaoldhouses.com/p/this-week-in-cheap-old-houses-adc2",
+          "ref": "turn882792957search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "Presenting “Gwynwood Farm”",
+          "url": "https://circaoldhouses.com/wp-content/uploads/2025/04/POB-Gwynwood-601-W-Prospect-04.14.25-Compressed.pdf#page=1",
+          "ref": "turn882792957search12"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://newsletter.circaoldhouses.com/p/this-week-in-cheap-old-houses-aa32",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://newsletter.circaoldhouses.com/p/this-week-in-cheap-old-houses-adc2",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://circaoldhouses.com/wp-content/uploads/2025/04/POB-Gwynwood-601-W-Prospect-04.14.25-Compressed.pdf#page=1",
+          "status": "PDF needs review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "campgroundmarketplace.com",
+      "region": "US specialty",
+      "q": "site:campgroundmarketplace.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [],
+      "inspected": []
+    },
+    {
+      "domain": "parkmarketplace.com",
+      "region": "US specialty",
+      "q": "site:parkmarketplace.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "List Your Park | Park Marketplace",
+          "url": "https://www.parkmarketplace.com/list-your-park",
+          "ref": "turn596779152search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Current Listings — RV Parks & Campgrounds for Sale | Park Marketplace",
+          "url": "https://www.parkmarketplace.com/listings",
+          "ref": "turn596779152search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "Resources for Park Owners | Park Marketplace",
+          "url": "https://www.parkmarketplace.com/resources",
+          "ref": "turn596779152search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.parkmarketplace.com/list-your-park",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.parkmarketplace.com/listings",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.parkmarketplace.com/resources",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "parkbrokerage.com",
+      "region": "US specialty",
+      "q": "site:parkbrokerage.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "Contact Park Brokerage Inc | Buy, List & Sell MHCs & RV Parks",
+          "url": "https://www.parkbrokerage.com/contact/",
+          "ref": "turn947072057search0"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.parkbrokerage.com/contact/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "mobilehomeparkstore.com",
+      "region": "US specialty",
+      "q": "site:mobilehomeparkstore.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "131 Mobile Home Parks for Sale in Oregon - Expired.",
+          "url": "https://www.mobilehomeparkstore.com/mobile-home-parks-for-sale/oregon/expired",
+          "ref": "turn932415320search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Anglers Hideaway Cabins - mobile home park for sale in Mead, OK 1167782",
+          "url": "https://www.mobilehomeparkstore.com/mobile-home-parks/1167782-anglers-hideaway-cabins-for-sale-in-mead-ok",
+          "ref": "turn932415320search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "416 Mobile Home Parks for Sale in California - Expired. Page 2",
+          "url": "https://www.mobilehomeparkstore.com/mobile-home-parks-for-sale/california/expired/page/2?page_size=50",
+          "ref": "turn932415320search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.mobilehomeparkstore.com/mobile-home-parks-for-sale/oregon/expired",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.mobilehomeparkstore.com/mobile-home-parks/1167782-anglers-hideaway-cabins-for-sale-in-mead-ok",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.mobilehomeparkstore.com/mobile-home-parks-for-sale/california/expired/page/2?page_size=50",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "oldhousedreams.com",
+      "region": "US specialty",
+      "q": "site:oldhousedreams.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "c. 1900 in Randle, WA - Old House Dreams",
+          "url": "https://www.oldhousedreams.com/2026/04/14/c-1900-in-randle-wa/",
+          "ref": "turn434725937search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Old houses for sale in Washington. - Old House Dreams",
+          "url": "https://www.oldhousedreams.com/state/washington/",
+          "ref": "turn434725937search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "1764 in Windham, ME - Old House Dreams",
+          "url": "https://www.oldhousedreams.com/2026/01/22/1764-in-windham-me/",
+          "ref": "turn434725937search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.oldhousedreams.com/2026/04/14/c-1900-in-randle-wa/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.oldhousedreams.com/state/washington/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.oldhousedreams.com/2026/01/22/1764-in-windham-me/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "thecampgroundconnection.com",
+      "region": "US specialty",
+      "q": "site:thecampgroundconnection.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "The Campground Marketplace - Contact Us | The Campground Connection",
+          "url": "https://thecampgroundconnection.com/contact",
+          "ref": "turn167792850search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Subscribe to The Campground Marketplace | The Campground Connection",
+          "url": "https://thecampgroundconnection.com/parks/subscribe",
+          "ref": "turn167792850search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "Riverfront Campground with Two Lakes 1009736 | The Campground Connection",
+          "url": "https://thecampgroundconnection.com/listings/5327",
+          "ref": "turn167792850search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://thecampgroundconnection.com/contact",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://thecampgroundconnection.com/parks/subscribe",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://thecampgroundconnection.com/listings/5327",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "hotspringsforsale.com",
+      "region": "US specialty",
+      "q": "site:hotspringsforsale.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "Garden Valley Geothermal Resort – Hot Springs for Sale",
+          "url": "https://hotspringsforsale.com/idaho/garden-valley-geothermal-greenhouses-hot-springs-resort/",
+          "ref": "turn616610418search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Garden Valley Geothermal Greenhouses – Hot Springs for Sale",
+          "url": "https://hotspringsforsale.com/sold-off-market/4-acre-garden-valley-geothermal-business/",
+          "ref": "turn616610418search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "Sierra Hot Springs Resort in CA — Updated Listing – Hot Springs for Sale",
+          "url": "https://hotspringsforsale.com/california/sierra-hot-springs-resort-in-ca-updated-listing/",
+          "ref": "turn616610418search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://hotspringsforsale.com/idaho/garden-valley-geothermal-greenhouses-hot-springs-resort/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://hotspringsforsale.com/sold-off-market/4-acre-garden-valley-geothermal-business/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://hotspringsforsale.com/california/sierra-hot-springs-resort-in-ca-updated-listing/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "preservationdirectory.com",
+      "region": "US specialty",
+      "q": "site:preservationdirectory.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "Fall Promotion: List Your Historic Property for Sale from Just $65 | Preservation Directory",
+          "url": "https://www.preservationdirectory.com/news/fall-promotion-list-your-historic-property-for-sale-from-just-65/",
+          "ref": "turn774764972search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Historic Real Estate for Sale | Preservation Directory",
+          "url": "https://www.preservationdirectory.com/historic-real-estate-for-sale/",
+          "ref": "turn774764972search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "List Historic Real Estate for Sale | Preservation Directory",
+          "url": "https://www.preservationdirectory.com/order/real-estate-listing/",
+          "ref": "turn774764972search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.preservationdirectory.com/news/fall-promotion-list-your-historic-property-for-sale-from-just-65/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.preservationdirectory.com/historic-real-estate-for-sale/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.preservationdirectory.com/order/real-estate-listing/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "bid4assets.com",
+      "region": "Public",
+      "q": "site:bid4assets.com surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Bid4Assets: Klickitat County, WA Tax Title/Surplus Properties Auction",
+          "url": "https://www.bid4assets.com/storefront/KlickitatMay26TaxTitleandSurplus",
+          "ref": "turn499781509search0"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.bid4assets.com/storefront/KlickitatMay26TaxTitleandSurplus",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "historicproperties.com",
+      "region": "US specialty",
+      "q": "site:historicproperties.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "US specialty",
+          "title": "About",
+          "url": "https://www.historicproperties.com/Home/About",
+          "ref": "turn551547426search0"
+        },
+        {
+          "region": "US specialty",
+          "title": "Great B&B Opportunity Near Fort Gibson Lake, Perfect for Destination B&B, Wagoner, OK",
+          "url": "https://www.historicproperties.com/Listing/View/27230",
+          "ref": "turn551547426search1"
+        },
+        {
+          "region": "US specialty",
+          "title": "Find a Home",
+          "url": "https://www.historicproperties.com/Search?IsSubmitted=True",
+          "ref": "turn551547426search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.historicproperties.com/Home/About",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.historicproperties.com/Listing/View/27230",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.historicproperties.com/Search?IsSubmitted=True",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "auction.com",
+      "region": "Public",
+      "q": "site:auction.com surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "1200 Tunnel Rd, Glendale, OR 97442, Douglas County | Auction.com",
+          "url": "https://www.auction.com/details/1200-tunnel-rd-glendale-or-2050462",
+          "ref": "turn404855533search0"
+        },
+        {
+          "region": "Public",
+          "title": "4700 Branscomb Rd., Laytonville, CA 95454, Mendocino County | Auction.com",
+          "url": "https://cdn.auction.com/details/4700-branscomb-rd-laytonville-ca-2249282",
+          "ref": "turn404855533search1"
+        },
+        {
+          "region": "Public",
+          "title": "8155 Castenada Ln, Atascadero, CA 93422, San Luis Obispo County | Auction.com",
+          "url": "https://www.auction.com/details/8155-castenada-ln-atascadero-ca-2112539",
+          "ref": "turn404855533search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.auction.com/details/1200-tunnel-rd-glendale-or-2050462",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://cdn.auction.com/details/4700-branscomb-rd-laytonville-ca-2249282",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://www.auction.com/details/8155-castenada-ln-atascadero-ca-2112539",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        }
+      ]
+    },
+    {
+      "domain": "govdeals.com",
+      "region": "Public",
+      "q": "site:govdeals.com surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "120 Union Avenue SE, Olympia WA 98501 | 12,900 square-foot commercial structure | GovDeals",
+          "url": "https://prod-seo.govdeals.com/de/asset/6/28726",
+          "ref": "turn242843035search0"
+        },
+        {
+          "region": "Public",
+          "title": "Immobili, edifici, strutture for Auction in California | GovDeals",
+          "url": "https://prod-seo.govdeals.com/it/real-estate-buildings-structures/california",
+          "ref": "turn242843035search1"
+        },
+        {
+          "region": "Public",
+          "title": "2 Lots perfect for camping in the nature and possible development with street access | GovDeals",
+          "url": "https://prod-seo.govdeals.com/es/asset/203/26654",
+          "ref": "turn242843035search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://prod-seo.govdeals.com/de/asset/6/28726",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://prod-seo.govdeals.com/it/real-estate-buildings-structures/california",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://prod-seo.govdeals.com/es/asset/203/26654",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        }
+      ]
+    },
+    {
+      "domain": "realestatesales.gov",
+      "region": "Public",
+      "q": "site:realestatesales.gov surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Real Estate Sales Home Page",
+          "url": "https://www.realestatesales.gov/asset-details/?property_id=19",
+          "ref": "turn596055305search0"
+        },
+        {
+          "region": "Public",
+          "title": "Real Estate Sales Home Page",
+          "url": "https://realestatesales.gov/asset-details/?property_id=46",
+          "ref": "turn596055305search1"
+        },
+        {
+          "region": "Public",
+          "title": "Real Estate Sales Home Page",
+          "url": "https://realestatesales.gov/asset-details/?property_id=1",
+          "ref": "turn596055305search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.realestatesales.gov/asset-details/?property_id=19",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://realestatesales.gov/asset-details/?property_id=46",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://realestatesales.gov/asset-details/?property_id=1",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "publicsurplus.com",
+      "region": "Public",
+      "q": "site:publicsurplus.com surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Public Surplus: Government Surplus Auctions",
+          "url": "https://register.publicsurplus.com/sms/northwestsd%2Cwa/browse/home",
+          "ref": "turn262933478search0"
+        },
+        {
+          "region": "Public",
+          "title": "Public Surplus: Government Surplus Auctions",
+          "url": "https://register.publicsurplus.com/sms/bifd%2Cwa/browse/home",
+          "ref": "turn262933478search1"
+        },
+        {
+          "region": "Public",
+          "title": "Public Surplus: Auction #4134818",
+          "url": "https://publicsurplus.com/sms/natedu%2Cca/auction/view?auc=4134818",
+          "ref": "turn262933478search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://register.publicsurplus.com/sms/northwestsd%2Cwa/browse/home",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://register.publicsurplus.com/sms/bifd%2Cwa/browse/home",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://publicsurplus.com/sms/natedu%2Cca/auction/view?auc=4134818",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "disposal.gsa.gov",
+      "region": "Public",
+      "q": "site:disposal.gsa.gov surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Search Properties",
+          "url": "https://disposal.gsa.gov/s/searchproperty",
+          "ref": "turn954087016search0"
+        },
+        {
+          "region": "Public",
+          "title": "U.S. GSA Real Property Disposition",
+          "url": "https://disposal.gsa.gov/s/",
+          "ref": "turn954087016search1"
+        },
+        {
+          "region": "Public",
+          "title": "Property Disposal Notices",
+          "url": "https://disposal.gsa.gov/s/noticetypedetail?type=Surplus+Screening",
+          "ref": "turn954087016search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://disposal.gsa.gov/s/searchproperty",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://disposal.gsa.gov/s/",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        },
+        {
+          "url": "https://disposal.gsa.gov/s/noticetypedetail?type=Surplus+Screening",
+          "status": "unverified",
+          "error": "blocked or insufficient page content"
+        }
+      ]
+    },
+    {
+      "domain": "oregon.gov",
+      "region": "Public",
+      "q": "site:oregon.gov surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Department of Administrative Services : Land Clearinghouse Services : State Facilities and Land : State of Oregon",
+          "url": "https://www.oregon.gov/das/facilities/pages/reslandclrghs.aspx",
+          "ref": "turn566294311search0"
+        },
+        {
+          "region": "Public",
+          "title": "Oregon Department of Forestry : Active listings : State of Oregon",
+          "url": "https://www.oregon.gov/odf/pages/active-listings.aspx",
+          "ref": "turn566294311search1"
+        },
+        {
+          "region": "Public",
+          "title": "Oregon Department of Transportation : Current Listings : Right of Way : State of Oregon",
+          "url": "https://www.oregon.gov/ODOT/ROW/Pages/Current-listings.aspx",
+          "ref": "turn566294311search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.oregon.gov/das/facilities/pages/reslandclrghs.aspx",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.oregon.gov/odf/pages/active-listings.aspx",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.oregon.gov/ODOT/ROW/Pages/Current-listings.aspx",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "siskiyoucounty.gov",
+      "region": "Public",
+      "q": "site:siskiyoucounty.gov surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Surplus County Items | Siskiyou County California",
+          "url": "https://www.siskiyoucounty.gov/administration/page/surplus-county-items",
+          "ref": "turn647011581search0"
+        },
+        {
+          "region": "Public",
+          "title": "How is estate property sold? | Siskiyou County California",
+          "url": "https://www.siskiyoucounty.gov/socialservices/faq/how-estate-property-sold",
+          "ref": "turn647011581search1"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.siskiyoucounty.gov/administration/page/surplus-county-items",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.siskiyoucounty.gov/socialservices/faq/how-estate-property-sold",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "dgs.ca.gov",
+      "region": "Public",
+      "q": "site:dgs.ca.gov surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Statewide Property Inventory",
+          "url": "https://www.dgsapps.dgs.ca.gov/RESD/SPI-Web/wscripts/spi.asp",
+          "ref": "turn539362459search0"
+        },
+        {
+          "region": "Public",
+          "title": "Find State Surplus Real Property",
+          "url": "https://www.dgs.ca.gov/en/RESD/Services/Page-Content/Real-Estate-Services-Division-Services-List-Folder/Find-State-Surplus-Real-Property",
+          "ref": "turn539362459search1"
+        },
+        {
+          "region": "Public",
+          "title": "DGS Real Estate Surplus Property",
+          "url": "https://www.dgs.ca.gov/RESD/Resources/DGS-Real-Estate-Surplus-Property?search=surplus",
+          "ref": "turn539362459search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.dgsapps.dgs.ca.gov/RESD/SPI-Web/wscripts/spi.asp",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.dgs.ca.gov/en/RESD/Services/Page-Content/Real-Estate-Services-Division-Services-List-Folder/Find-State-Surplus-Real-Property",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.dgs.ca.gov/RESD/Resources/DGS-Real-Estate-Surplus-Property?search=surplus",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "fotocasa.es",
+      "region": "Spain",
+      "q": "site:fotocasa.es molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Casa o chalet en venta en Aldea Cañada Provenci, 33, Molinicos, Albacete | fotocasa",
+          "url": "https://www.fotocasa.es/es/comprar/vivienda/molinicos/molinicos/188140327/d",
+          "ref": "turn272839326search0"
+        },
+        {
+          "region": "Spain",
+          "title": "8 Immobilien zum Verkauf in Molinicos, Spanien: Häuser/Wohnungen | fotocasa",
+          "url": "https://www.fotocasa.es/de/tag/kaufen/wohnimmobilien/molinicos/alle-zonen/einfamilienhauser/l",
+          "ref": "turn272839326search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Fincas rústicas en venta baratas en Rías Altas | fotocasa",
+          "url": "https://www.fotocasa.es/es/comprar/casas-rurales/area/rias-altas/l?sortOrderDesc=false&sortType=price",
+          "ref": "turn272839326search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.fotocasa.es/es/comprar/vivienda/molinicos/molinicos/188140327/d",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.fotocasa.es/de/tag/kaufen/wohnimmobilien/molinicos/alle-zonen/einfamilienhauser/l",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.fotocasa.es/es/comprar/casas-rurales/area/rias-altas/l?sortOrderDesc=false&sortType=price",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "idealista.com",
+      "region": "Spain",
+      "q": "site:idealista.com molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Casas y pisos, Aldea A Ortigueira, Cariño — idealista",
+          "url": "https://www.idealista.com/geo/venta-viviendas/aldea-a-ortigueira-carino-a-coruna/",
+          "ref": "turn291257915search0"
+        },
+        {
+          "region": "Spain",
+          "title": "Casas rústicas en Área de Deza, Pontevedra — idealista",
+          "url": "https://www.idealista.com/venta-viviendas/pontevedra/area-de-deza/con-casas-de-pueblo%2Cmetros-cuadrados-mas-de_350/",
+          "ref": "turn291257915search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Casas y pisos exteriores , código postal 15365, Cariño — idealista",
+          "url": "https://www.idealista.com/geo/venta-viviendas/codigo-postal-15365/con-exterior/?ordenado-por=precios-desc",
+          "ref": "turn291257915search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.idealista.com/geo/venta-viviendas/aldea-a-ortigueira-carino-a-coruna/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.idealista.com/venta-viviendas/pontevedra/area-de-deza/con-casas-de-pueblo%2Cmetros-cuadrados-mas-de_350/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.idealista.com/geo/venta-viviendas/codigo-postal-15365/con-exterior/?ordenado-por=precios-desc",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "habitaclia.com",
+      "region": "Spain",
+      "q": "site:habitaclia.com molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Casa rústica en venta en Silleda - habitaclia",
+          "url": "https://www.habitaclia.com/comprar/casa-rustica/silleda/b68e51f8-fb00-4c3a-afd6-84dd37585662/d",
+          "ref": "turn965540601search0"
+        },
+        {
+          "region": "Spain",
+          "title": "Landgüter in La Coruña - habitaclia",
+          "url": "https://deutsch.habitaclia.com/landguter-provinz-la_coruna-2.htm",
+          "ref": "turn965540601search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Case con camino in Vilar de Barrio - habitaclia",
+          "url": "https://italiano.habitaclia.com/case-camino-vilar_de_barrio.htm",
+          "ref": "turn965540601search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.habitaclia.com/comprar/casa-rustica/silleda/b68e51f8-fb00-4c3a-afd6-84dd37585662/d",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://deutsch.habitaclia.com/landguter-provinz-la_coruna-2.htm",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://italiano.habitaclia.com/case-camino-vilar_de_barrio.htm",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "pisos.com",
+      "region": "Spain",
+      "q": "site:pisos.com molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Edificios en Mecina Alfahar, Válor en venta",
+          "url": "https://www.pisos.com/comprar/edificio-mecina_alfahar-39183846265_520105/",
+          "ref": "turn752455338search0"
+        },
+        {
+          "region": "Spain",
+          "title": "Pisos en Aldea de Ebro, Valdeprado del Río - pisos.com",
+          "url": "https://www.pisos.com/venta/pisos-aldea_de_ebro/hasta-420000/",
+          "ref": "turn752455338search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Fincas rústicas con precio rebajado en Iseca Nueva, Liendo - pisos.com",
+          "url": "https://www.pisos.com/venta/fincas_rusticas-iseca_nueva/ascensor/preciorebajado/",
+          "ref": "turn752455338search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.pisos.com/comprar/edificio-mecina_alfahar-39183846265_520105/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.pisos.com/venta/pisos-aldea_de_ebro/hasta-420000/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.pisos.com/venta/fincas_rusticas-iseca_nueva/ascensor/preciorebajado/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "des.wa.gov",
+      "region": "Public",
+      "q": "site:des.wa.gov surplus former school campground property real estate Oregon Washington California for sale",
+      "results": [
+        {
+          "region": "Public",
+          "title": "Properties for Sale | Department of Enterprise Services (DES)",
+          "url": "https://des.wa.gov/services/real-estate/properties-sale",
+          "ref": "turn840142432search0"
+        },
+        {
+          "region": "Public",
+          "title": "Surplus Property Bulletin - 2333 Seaway Blvd, Everett, WA",
+          "url": "https://des.wa.gov/sites/default/files/2022-10/21-08-017-2333SeawayBlvdEverettWA.pdf#page=2",
+          "ref": "turn840142432search12"
+        },
+        {
+          "region": "Public",
+          "title": "Buy Surplus | Department of Enterprise Services (DES)",
+          "url": "https://des.wa.gov/purchase/buy-surplus",
+          "ref": "turn840142432search1"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://des.wa.gov/services/real-estate/properties-sale",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://des.wa.gov/sites/default/files/2022-10/21-08-017-2333SeawayBlvdEverettWA.pdf#page=2",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://des.wa.gov/purchase/buy-surplus",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "inmuebles24.com",
+      "region": "Mexico",
+      "q": "site:inmuebles24.com casa cerca playa cabañas venta USD Yucatán Campeche",
+      "results": [
+        {
+          "region": "Mexico",
+          "title": "15 Casas con terraza y cuarto de servicio en venta en Pueblo Chelem, Progreso - Inmuebles24",
+          "url": "https://www.inmuebles24.com/casas-en-venta-en-pueblo-chelem-con-terraza-y-cuarto-de-servicio.html",
+          "ref": "turn439489045search0"
+        },
+        {
+          "region": "Mexico",
+          "title": "21 Casas en Chuburna Puerto, Progreso - Inmuebles24",
+          "url": "https://www.inmuebles24.com/casas-en-chuburna-puerto.html",
+          "ref": "turn439489045search1"
+        },
+        {
+          "region": "Mexico",
+          "title": "141 Casas playa en Provincia de Yucatán - Inmuebles24",
+          "url": "https://www.inmuebles24.com/casas-en-yucatan-q-playa.html",
+          "ref": "turn439489045search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.inmuebles24.com/casas-en-venta-en-pueblo-chelem-con-terraza-y-cuarto-de-servicio.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.inmuebles24.com/casas-en-chuburna-puerto.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.inmuebles24.com/casas-en-yucatan-q-playa.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "propiedades.com",
+      "region": "Mexico",
+      "q": "site:propiedades.com casa cerca playa cabañas venta USD Yucatán Campeche",
+      "results": [
+        {
+          "region": "Mexico",
+          "title": "Venta casa en Calle 12, Celestún #49, Colonia Celestun, C.P. 97367",
+          "url": "https://propiedades.com/inmuebles/casa-en-venta-calle-12-celestun-49-celestun-yucatan-31994174",
+          "ref": "turn777886767search0"
+        },
+        {
+          "region": "Mexico",
+          "title": "Casa en venta disponible en Celestun, Colonia Celestun, C.P. 97367",
+          "url": "https://propiedades.com/inmuebles/casa-en-venta-celestun-yucatan-31994244",
+          "ref": "turn777886767search1"
+        },
+        {
+          "region": "Mexico",
+          "title": "Casa en venta, calle 24, Colonia Chuburna Puerto, C.P. 97336",
+          "url": "https://propiedades.com/inmuebles/casa-en-venta-calle-24-chuburna-puerto-yucatan-31991985",
+          "ref": "turn777886767search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://propiedades.com/inmuebles/casa-en-venta-calle-12-celestun-49-celestun-yucatan-31994174",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://propiedades.com/inmuebles/casa-en-venta-celestun-yucatan-31994244",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://propiedades.com/inmuebles/casa-en-venta-calle-24-chuburna-puerto-yucatan-31991985",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "thinkspain.com",
+      "region": "Spain",
+      "q": "site:thinkspain.com molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Finca/Casa Rural de 3 habitaciones en Silleda en venta - 199.000 € (Ref: 9271413)",
+          "url": "https://www.thinkspain.com/es/venta-viviendas/9271413",
+          "ref": "turn798255134search0"
+        },
+        {
+          "region": "Spain",
+          "title": "Finca/Casa Rural de 4 habitaciones en A Pobra de Brollón en venta - 39.000 € (Ref: 9382013)",
+          "url": "https://www.thinkspain.com/es/venta-viviendas/9382013",
+          "ref": "turn798255134search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Finca/Casa Rural de 4 habitaciones en San Bartolomé de Tirajana en venta con garaje - 200.000 € (Ref: 10227908)",
+          "url": "https://www.thinkspain.com/es/venta-viviendas/10227908",
+          "ref": "turn798255134search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.thinkspain.com/es/venta-viviendas/9271413",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.thinkspain.com/es/venta-viviendas/9382013",
+          "status": "unverified",
+          "error": "HTTP Error 410: Gone"
+        },
+        {
+          "url": "https://www.thinkspain.com/es/venta-viviendas/10227908",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "spainhouses.net",
+      "region": "Spain",
+      "q": "site:spainhouses.net molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Villa en venta en Coín, Málaga - Noticias Spainhouses.net",
+          "url": "https://noticias.spainhouses.net/2025/04/villa-en-venta-en-coin-malaga/",
+          "ref": "turn234801354search0"
+        },
+        {
+          "region": "Spain",
+          "title": "Casa rural de piedra en plena naturaleza a la venta en Ávila - Noticias Spainhouses.net",
+          "url": "https://noticias.spainhouses.net/2023/09/casa-rural-de-piedra-en-plena-naturaleza-a-la-venta-en-avila/",
+          "ref": "turn234801354search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Preciosa casa de indiano a la venta en Tapia de Casariego, Asturias - Noticias Spainhouses.net",
+          "url": "https://noticias.spainhouses.net/2023/08/preciosa-casa-de-indiano-a-la-venta-en-tapia-de-casariego-asturias/",
+          "ref": "turn234801354search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://noticias.spainhouses.net/2025/04/villa-en-venta-en-coin-malaga/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://noticias.spainhouses.net/2023/09/casa-rural-de-piedra-en-plena-naturaleza-a-la-venta-en-avila/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://noticias.spainhouses.net/2023/08/preciosa-casa-de-indiano-a-la-venta-en-tapia-de-casariego-asturias/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "aldeasabandonadas.com",
+      "region": "Spain",
+      "q": "site:aldeasabandonadas.com molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Una oportunidad perfecta para invertir, aldea molino en venta con río y finca, oferta rebajada en Black Friday 2024. Aldeasabandonadas.com",
+          "url": "https://www.aldeasabandonadas.com/noticias/una-oportunidad-perfecta-para-invertir-aldea-molino-en-venta-con-rio-y-finca-oferta-rebajada-en-black-friday-2024-aldeasabandonadascom.html",
+          "ref": "turn623556119search0"
+        },
+        {
+          "region": "Spain",
+          "title": "En el centro de un bonito prado se vende aldea en el Valle de Eo Lugo de 4,2 has con molino y casa que cruza un río 149.900€",
+          "url": "https://www.aldeasabandonadas.com/inversiones-negocios/negocios/propiedades-no-disponibles-para-comparacion/en-el-centro-de-un-bonito-prado-se-vende-aldea-en-el-valle-de-eo-lugo-de-42-has-con-molino-y-que-cruza-un-rio-149900.html",
+          "ref": "turn623556119search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Molino Aldea rural en venta, Sevilla, 9 casas con 4 hás, al lado del río, Rebajada 790.000€",
+          "url": "https://www.aldeasabandonadas.com/inversiones-negocios/negocios/propiedades-no-disponibles-para-comparacion/molino-conjunto-rural-en-venta-9-casas-con-4-has-de-terreno-al-lado-del-rio-sevilla-600000.html",
+          "ref": "turn623556119search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.aldeasabandonadas.com/noticias/una-oportunidad-perfecta-para-invertir-aldea-molino-en-venta-con-rio-y-finca-oferta-rebajada-en-black-friday-2024-aldeasabandonadascom.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.aldeasabandonadas.com/inversiones-negocios/negocios/propiedades-no-disponibles-para-comparacion/en-el-centro-de-un-bonito-prado-se-vende-aldea-en-el-valle-de-eo-lugo-de-42-has-con-molino-y-que-cruza-un-rio-149900.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.aldeasabandonadas.com/inversiones-negocios/negocios/propiedades-no-disponibles-para-comparacion/molino-conjunto-rural-en-venta-9-casas-con-4-has-de-terreno-al-lado-del-rio-sevilla-600000.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "lamudi.com.mx",
+      "region": "Mexico",
+      "q": "site:lamudi.com.mx casa cerca playa cabañas venta USD Yucatán Campeche",
+      "results": [
+        {
+          "region": "Mexico",
+          "title": "Casa en venta en Celestún, frente al mar | Lamudi.com.mx",
+          "url": "https://www.lamudi.com.mx/detalle/41032-73-22dfb46fc241-5c64-1a22093-8cba-7053",
+          "ref": "turn846252376search0"
+        },
+        {
+          "region": "Mexico",
+          "title": "CASA EN VENTA EN CIUDAD DEL CARMEN, CAMPECHE. | Lamudi.com.mx",
+          "url": "https://www.lamudi.com.mx/detalle/41032-73-5fec36cd8b65-e51b-1a1f6ee-bf0a-72c1",
+          "ref": "turn846252376search1"
+        },
+        {
+          "region": "Mexico",
+          "title": "Casas en Venta en Celestún, Yucatán | Lamudi",
+          "url": "https://www.lamudi.com.mx/yucatan/celestun/casa/for-sale/",
+          "ref": "turn846252376search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.lamudi.com.mx/detalle/41032-73-22dfb46fc241-5c64-1a22093-8cba-7053",
+          "status": "unverified",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "url": "https://www.lamudi.com.mx/detalle/41032-73-5fec36cd8b65-e51b-1a1f6ee-bf0a-72c1",
+          "status": "unverified",
+          "error": "HTTP Error 401: Unauthorized"
+        },
+        {
+          "url": "https://www.lamudi.com.mx/yucatan/celestun/casa/for-sale/",
+          "status": "unverified",
+          "error": "HTTP Error 401: Unauthorized"
+        }
+      ]
+    },
+    {
+      "domain": "galicianrustic.com",
+      "region": "Spain",
+      "q": "site:galicianrustic.com molino aldea casa río venta precio rebajado",
+      "results": [],
+      "inspected": []
+    },
+    {
+      "domain": "kyero.com",
+      "region": "Spain",
+      "q": "site:kyero.com molino aldea casa río venta precio rebajado",
+      "results": [
+        {
+          "region": "Spain",
+          "title": "Casa de campo en venta en Caylus, Tarn y Garona - € 162.000 | Ref: 479 | Kyero",
+          "url": "https://www.kyero.com/es/property/21439283-casa-de-campo-en-venta-caylus",
+          "ref": "turn722724292search0"
+        },
+        {
+          "region": "Spain",
+          "title": "Casa de campo en venta en Castelo Branco, Distrito de Castelo Branco - 31.000 € | Ref: 4645 | Kyero",
+          "url": "https://www.kyero.com/es/property/21131824-casa-de-campo-en-venta-castelo-branco",
+          "ref": "turn722724292search1"
+        },
+        {
+          "region": "Spain",
+          "title": "Casa de campo en venta en Silleda, Pontevedra provincia - € 199.000 | Ref: 2475 | Kyero",
+          "url": "https://www.kyero.com/es/property/19929848-casa-de-campo-en-venta-silleda?prime_boost_id=19929848",
+          "ref": "turn722724292search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.kyero.com/es/property/21439283-casa-de-campo-en-venta-caylus",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.kyero.com/es/property/21131824-casa-de-campo-en-venta-castelo-branco",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.kyero.com/es/property/19929848-casa-de-campo-en-venta-silleda?prime_boost_id=19929848",
+          "status": "unverified",
+          "error": "HTTP Error 410: Gone"
+        }
+      ]
+    },
+    {
+      "domain": "puertoricorealtorsmls.com",
+      "region": "PR",
+      "q": "site:puertoricorealtorsmls.com casa playa finca venta precio reducido Puerto Rico",
+      "results": [
+        {
+          "region": "PR",
+          "title": "PR-4466 MAR BELA CASA DE PLAYA #C214 Isabela, Puerto Rico - Puerto Rico Realtors® MLS",
+          "url": "https://www.puertoricorealtorsmls.com/property/25660",
+          "ref": "turn235788749search0"
+        },
+        {
+          "region": "PR",
+          "title": "PR-4466 MAR BELA CASA DE PLAYA #C214 Isabela, Puerto Rico - Puerto Rico Realtors® MLS",
+          "url": "https://www.puertoricorealtorsmls.com/property/25660?language=es",
+          "ref": "turn235788749search1"
+        },
+        {
+          "region": "PR",
+          "title": "CARR 303 KM 11.3 #11.3 Cabo Rojo, Puerto Rico - Puerto Rico Realtors® MLS",
+          "url": "https://www.puertoricorealtorsmls.com/property/24864",
+          "ref": "turn235788749search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.puertoricorealtorsmls.com/property/25660",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.puertoricorealtorsmls.com/property/25660?language=es",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.puertoricorealtorsmls.com/property/24864",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "mexintl.com.mx",
+      "region": "Mexico",
+      "q": "site:mexintl.com.mx casa cerca playa cabañas venta USD Yucatán Campeche",
+      "results": [
+        {
+          "region": "Mexico",
+          "title": "Classic Chelem Beach House – Welcome to Mexico International Real Estate",
+          "url": "https://mexintl.com.mx/listing/006755/",
+          "ref": "turn772543830search0"
+        },
+        {
+          "region": "Mexico",
+          "title": "Propiedades de playa en la costa del Golfo de Yucatán | Mexico International",
+          "url": "https://mexintl.com.mx/es/propiedades/playa/",
+          "ref": "turn772543830search1"
+        },
+        {
+          "region": "Mexico",
+          "title": "Tranquil San Crisanto – Welcome to Mexico International Real Estate",
+          "url": "https://mexintl.com.mx/listing/006604/",
+          "ref": "turn772543830search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://mexintl.com.mx/listing/006755/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://mexintl.com.mx/es/propiedades/playa/",
+          "status": "unverified",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://mexintl.com.mx/listing/006604/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "clasificadosonline.com",
+      "region": "PR",
+      "q": "site:clasificadosonline.com casa playa finca venta precio reducido Puerto Rico",
+      "results": [
+        {
+          "region": "PR",
+          "title": "VILLA PESQUERA Puerto Rico, ClasificadosOnline, Clasificados Online, Clasificados, Clasificados Puerto Rico, Clasificados PR, ClasificadosPR",
+          "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4911581&Sec=1",
+          "ref": "turn914085321search0"
+        },
+        {
+          "region": "PR",
+          "title": "Guanajibo Homes Puerto Rico, Venta Bienes Raíces Mayagüez Puerto Rico, Real Estate for Sale",
+          "url": "https://dev.clasificadosonline.com/UDRealEstateDetail.asp?ID=4895550",
+          "ref": "turn914085321search1"
+        },
+        {
+          "region": "PR",
+          "title": "Venta Comercial en OPCIONADO en Arecibo Puerto Rico Bienes Raices",
+          "url": "https://dev.clasificadosonline.com/UDRealEstateComDetailimprimir.asp?ID=4906421",
+          "ref": "turn914085321search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4911581&Sec=1",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://dev.clasificadosonline.com/UDRealEstateDetail.asp?ID=4895550",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://dev.clasificadosonline.com/UDRealEstateComDetailimprimir.asp?ID=4906421",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "vivanuncios.com.mx",
+      "region": "Mexico",
+      "q": "site:vivanuncios.com.mx casa cerca playa cabañas venta USD Yucatán Campeche",
+      "results": [
+        {
+          "region": "Mexico",
+          "title": "Casas en venta - 1400m2 - 6 recamaras - Pueblo Celestun - u$s8...",
+          "url": "https://www.vivanuncios.com.mx/a-venta-casa/pueblo-celestun/casa-en-venta-en-celestun-frente-al-mar/151740865",
+          "ref": "turn205703416search0"
+        },
+        {
+          "region": "Mexico",
+          "title": "70 Casas en venta casa frente al mar - Provincia de Yucatán - Vivanuncios",
+          "url": "https://www.vivanuncios.com.mx/s-casas-en-venta/yucatan/casa%2Bfrente%2Bal%2Bmar/v1c1293l1030q0p1",
+          "ref": "turn205703416search1"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.vivanuncios.com.mx/a-venta-casa/pueblo-celestun/casa-en-venta-en-celestun-frente-al-mar/151740865",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.vivanuncios.com.mx/s-casas-en-venta/yucatan/casa%2Bfrente%2Bal%2Bmar/v1c1293l1030q0p1",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "point2homes.com",
+      "region": "Mexico",
+      "q": "site:point2homes.com casa cerca playa cabañas venta USD Yucatán Campeche",
+      "results": [
+        {
+          "region": "Mexico",
+          "title": "Hot Spots: Top 30 Home Buying Destinations in the Americas | Point2Homes News",
+          "url": "https://www.point2homes.com/news/us-real-estate-news/us-top-30-home-buying-destinations-americas.html",
+          "ref": "turn652613445search0"
+        },
+        {
+          "region": "Mexico",
+          "title": "CASA GRANDE APARTMENT HOMES - apartments for rent in Cypress | Point2Homes",
+          "url": "https://www.point2homes.com/US/Apartment-Buildings/CA/Cypress/Casa-Grande-Apartment-Homes.html",
+          "ref": "turn652613445search1"
+        },
+        {
+          "region": "Mexico",
+          "title": "Apartments for rent in Downtown Ventura, Ventura, CA - 27 rentals to choose from | Point2Homes",
+          "url": "https://www.point2homes.com/US/Apartments-For-Rent/CA/Ventura-County/Ventura/Downtown-Ventura.html",
+          "ref": "turn652613445search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.point2homes.com/news/us-real-estate-news/us-top-30-home-buying-destinations-americas.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.point2homes.com/US/Apartment-Buildings/CA/Cypress/Casa-Grande-Apartment-Homes.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.point2homes.com/US/Apartments-For-Rent/CA/Ventura-County/Ventura/Downtown-Ventura.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "compraymudate.com",
+      "region": "PR",
+      "q": "site:compraymudate.com casa playa finca venta precio reducido Puerto Rico",
+      "results": [
+        {
+          "region": "PR",
+          "title": "Para venta en Barrio Cuesta Vieja, Aguadilla",
+          "url": "https://compraymudate.com/items/view/35053/barrio-cuesta-vieja",
+          "ref": "turn865871971search0"
+        },
+        {
+          "region": "PR",
+          "title": "Bcrealty — Corredor de Bienes Raíces en Luquillo, PR | Compraymudate",
+          "url": "https://compraymudate.com/agente/yamilbayon1543594825",
+          "ref": "turn865871971search1"
+        },
+        {
+          "region": "PR",
+          "title": "Para venta en Casa Playa Santa, Guánica",
+          "url": "https://compraymudate.com/items/view/31026/casa-playa-santa",
+          "ref": "turn865871971search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://compraymudate.com/items/view/35053/barrio-cuesta-vieja",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://compraymudate.com/agente/yamilbayon1543594825",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://compraymudate.com/items/view/31026/casa-playa-santa",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "finditpr.com",
+      "region": "PR",
+      "q": "site:finditpr.com casa playa finca venta precio reducido Puerto Rico",
+      "results": [
+        {
+          "region": "PR",
+          "title": "Casas baratas en venta en Salinas (hasta $275,000) | Findit",
+          "url": "https://www.finditpr.com/salinas/casas-baratas-en-venta",
+          "ref": "turn509889447search0"
+        },
+        {
+          "region": "PR",
+          "title": "Casas en venta en Isabela | Findit",
+          "url": "https://www.finditpr.com/isabela/casas-en-venta",
+          "ref": "turn509889447search1"
+        },
+        {
+          "region": "PR",
+          "title": "Casas baratas en venta en Area Sur (hasta $275,000) | Findit",
+          "url": "https://www.finditpr.com/area-sur/casas-baratas-en-venta",
+          "ref": "turn509889447search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.finditpr.com/salinas/casas-baratas-en-venta",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.finditpr.com/isabela/casas-en-venta",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.finditpr.com/area-sur/casas-baratas-en-venta",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "easybroker.com",
+      "region": "Mexico",
+      "q": "site:easybroker.com casa cerca playa cabañas venta USD Yucatán Campeche",
+      "results": [
+        {
+          "region": "Mexico",
+          "title": "Pre-Venta Casas frente al mar",
+          "url": "https://inmobiliariaiideo.easybroker.com/property/pre-venta-casas-frente-al-mar",
+          "ref": "turn801990176search0"
+        },
+        {
+          "region": "Mexico",
+          "title": "Pre-Venta Casas frente al mar",
+          "url": "https://quality-paraiso.easybroker.com/property/pre-venta-casas-frente-al-mar",
+          "ref": "turn801990176search1"
+        },
+        {
+          "region": "Mexico",
+          "title": "VENTA CASA CHUBURNA PUERTO, YUCATÁN",
+          "url": "https://quality-habitat.easybroker.com/property/venta-casa-chuburna-puerto-yucatan",
+          "ref": "turn801990176search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://inmobiliariaiideo.easybroker.com/property/pre-venta-casas-frente-al-mar",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://quality-paraiso.easybroker.com/property/pre-venta-casas-frente-al-mar",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://quality-habitat.easybroker.com/property/venta-casa-chuburna-puerto-yucatan",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "tropicalcoastproperties.com",
+      "region": "PR",
+      "q": "site:tropicalcoastproperties.com casa playa finca venta precio reducido Puerto Rico",
+      "results": [
+        {
+          "region": "PR",
+          "title": "Tropical Coast Properties LLC - Agent details - Junior Ramos",
+          "url": "https://tropicalcoastproperties.com/es/propiedades/listados/detalles/jramos",
+          "ref": "turn708085176search0"
+        },
+        {
+          "region": "PR",
+          "title": "Bienes Raíces en Puerto Rico - Casas y Apartamentos en Venta y Alquiler - Tropical Coast Properties",
+          "url": "https://listings.tropicalcoastproperties.com/pageNumber_74?locale=es_PA",
+          "ref": "turn708085176search1"
+        },
+        {
+          "region": "PR",
+          "title": "Bienes Raíces en Puerto Rico - Casas y Apartamentos en Venta y Alquiler - Tropical Coast Properties",
+          "url": "https://listings.tropicalcoastproperties.com/pageNumber_60?locale=es_PA",
+          "ref": "turn708085176search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://tropicalcoastproperties.com/es/propiedades/listados/detalles/jramos",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://listings.tropicalcoastproperties.com/pageNumber_74?locale=es_PA",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://listings.tropicalcoastproperties.com/pageNumber_60?locale=es_PA",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "optimhome.com",
+      "region": "France",
+      "q": "site:optimhome.com ancien moulin gare école logement à vendre baisse de prix",
+      "results": [
+        {
+          "region": "France",
+          "title": "Maison à vendre SAINT AUBIN EPINAY 5 pièce(s) 78m2 264 000€",
+          "url": "https://jamila-poussin.optimhome.com/fr/immobilier/vente/maison/saint-aubin-epinay/ancien-moulin-du-xvii-siecle-avec-riviere-et-gite-5-pieces-78m2-saint-aubin-epinay-76/509909",
+          "ref": "turn640921274search0"
+        },
+        {
+          "region": "France",
+          "title": "Propriété à vendre MONTMOREAU SAINT CYBARD 4 pièce(s) 120m2 267 500€",
+          "url": "https://charlotte-jaubert.optimhome.com/fr/immobilier/vente/propriete/montmoreau-saint-cybard/ancien-moulin-renove-3-7-hectares-au-calme-avec-dependances-equestres/636167",
+          "ref": "turn640921274search1"
+        },
+        {
+          "region": "France",
+          "title": "Propriété à vendre MONTMOREAU SAINT CYBARD 4 pièce(s) 88m2 194 000€",
+          "url": "https://thierry-dougal.optimhome.com/fr/immobilier/vente/propriete/montmoreau-saint-cybard/moulin-a-renover-avec-dependances-et-plus-de-1-5-ha-de-terrain/635114",
+          "ref": "turn640921274search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://jamila-poussin.optimhome.com/fr/immobilier/vente/maison/saint-aubin-epinay/ancien-moulin-du-xvii-siecle-avec-riviere-et-gite-5-pieces-78m2-saint-aubin-epinay-76/509909",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://charlotte-jaubert.optimhome.com/fr/immobilier/vente/propriete/montmoreau-saint-cybard/ancien-moulin-renove-3-7-hectares-au-calme-avec-dependances-equestres/636167",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://thierry-dougal.optimhome.com/fr/immobilier/vente/propriete/montmoreau-saint-cybard/moulin-a-renover-avec-dependances-et-plus-de-1-5-ha-de-terrain/635114",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "leggett-immo.com",
+      "region": "France",
+      "q": "site:leggett-immo.com ancien moulin gare école logement à vendre baisse de prix",
+      "results": [
+        {
+          "region": "France",
+          "title": "Brochure Propriété A44790PAP07",
+          "url": "https://www.leggett-immo.com/allproperties/printfr_pdf/A44790PAP07/2/#page=2",
+          "ref": "turn791580976search12"
+        },
+        {
+          "region": "France",
+          "title": "Brochure Propriété A43673SOM82",
+          "url": "https://www.leggett-immo.com/allproperties/printfr_pdf/A43673SOM82/2/#page=1",
+          "ref": "turn791580976search13"
+        },
+        {
+          "region": "France",
+          "title": "Brochure Propriété A44027MKE23",
+          "url": "https://www.leggett-immo.com/allproperties/printfr_pdf/A44027MKE23/2/#page=2",
+          "ref": "turn791580976search14"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.leggett-immo.com/allproperties/printfr_pdf/A44790PAP07/2/#page=2",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.leggett-immo.com/allproperties/printfr_pdf/A43673SOM82/2/#page=1",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.leggett-immo.com/allproperties/printfr_pdf/A44027MKE23/2/#page=2",
+          "status": "PDF needs review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "immonot.com",
+      "region": "France",
+      "q": "site:immonot.com ancien moulin gare école logement à vendre baisse de prix",
+      "results": [
+        {
+          "region": "France",
+          "title": "Propriété à vendre Morbihan Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D56/vente-propriete-a-vendre-morbihan.html",
+          "ref": "turn466811417search0"
+        },
+        {
+          "region": "France",
+          "title": "Achat maison à vendre Charente-Maritime Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D17/achat-maison-a-vendre-charente-maritime.html",
+          "ref": "turn466811417search1"
+        },
+        {
+          "region": "France",
+          "title": "Acheter maison à vendre Bouër 72390 Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/Ccom_72041_72390/maison-a-vendre-72390-bouer-sarthe.html",
+          "ref": "turn466811417search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D56/vente-propriete-a-vendre-morbihan.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D17/achat-maison-a-vendre-charente-maritime.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/Ccom_72041_72390/maison-a-vendre-72390-bouer-sarthe.html",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "seloger.com",
+      "region": "France",
+      "q": "site:seloger.com ancien moulin gare école logement à vendre baisse de prix",
+      "results": [
+        {
+          "region": "France",
+          "title": "Maison à vendre T6/F6 121 m² 143000 € Sommery (76440)",
+          "url": "https://www.seloger.com/annonce/2677C94JUTZG",
+          "ref": "turn909887792search0"
+        },
+        {
+          "region": "France",
+          "title": "Maison à vendre T7/F7 298 m² 324000 € Lyon Gare Moulins (03000)",
+          "url": "https://www.seloger.com/annonce/achat/auvergne-rhone-alpes/allier-03/moulins-03000/26WAZFHIJDTA",
+          "ref": "turn909887792search1"
+        },
+        {
+          "region": "France",
+          "title": "Propriété à vendre T13/F13 600 m² 500000 € Couthenans (70400)",
+          "url": "https://www.seloger.com/annonce/achat/bourgogne-franche-comte/haute-saone-70/couthenans-70400/26FMC5U8Q37E",
+          "ref": "turn909887792search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.seloger.com/annonce/2677C94JUTZG",
+          "status": "unverified",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.seloger.com/annonce/achat/auvergne-rhone-alpes/allier-03/moulins-03000/26WAZFHIJDTA",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.seloger.com/annonce/achat/bourgogne-franche-comte/haute-saone-70/couthenans-70400/26FMC5U8Q37E",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "immobilier.notaires.fr",
+      "region": "France",
+      "q": "site:immobilier.notaires.fr ancien moulin gare école logement à vendre baisse de prix",
+      "results": [
+        {
+          "region": "France",
+          "title": "# EN 2023, LE POUVOIR D’ACHAT IMMOBILIER EN FRANCE MÉTROPOLITAINE A DIMINUÉ DE 25 M² PAR RAPPORT À 1999",
+          "url": "https://www.immobilier.notaires.fr/documents/NotesImmobilieres/note_de_conjoncture_63-04_2024_v5.pdf#page=4",
+          "ref": "turn720661304search12"
+        },
+        {
+          "region": "France",
+          "title": "# DOSSIER SPÉCIAL",
+          "url": "https://www.immobilier.notaires.fr/documents/extraits_cdn_489.pdf#page=2",
+          "ref": "turn720661304search13"
+        },
+        {
+          "region": "France",
+          "title": "Notaires de France",
+          "url": "https://www.immobilier.notaires.fr/documents/NotesImmobilieres/Valorisation-biens-immobiliers-Octobre%202019%20-%20Analyse%20detaillee.pdf#page=1",
+          "ref": "turn720661304search14"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.immobilier.notaires.fr/documents/NotesImmobilieres/note_de_conjoncture_63-04_2024_v5.pdf#page=4",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.immobilier.notaires.fr/documents/extraits_cdn_489.pdf#page=2",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.immobilier.notaires.fr/documents/NotesImmobilieres/Valorisation-biens-immobiliers-Octobre%202019%20-%20Analyse%20detaillee.pdf#page=1",
+          "status": "PDF needs review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "casaalertapr.com",
+      "region": "PR",
+      "q": "site:casaalertapr.com casa playa finca venta precio reducido Puerto Rico",
+      "results": [],
+      "inspected": []
+    },
+    {
+      "domain": "remax.com",
+      "region": "PR",
+      "q": "site:remax.com casa playa finca venta precio reducido Puerto Rico",
+      "results": [
+        {
+          "region": "PR",
+          "title": "Vieques, PR 00765 For Sale | REMAX",
+          "url": "https://www.remax.com/pr/vieques/home-details/vieques-pr-00765/5042547138273427527/M00000146/PR9122801",
+          "ref": "turn855966866search0"
+        },
+        {
+          "region": "PR",
+          "title": "112 Cll Muñoz Rivera, Vieques, PR 00765 For Sale | REMAX",
+          "url": "https://www.remax.com/pr/vieques/home-details/112-cll-munoz-rivera-vieques-pr-00765/1170320905621788180/M00000146/PR9119619",
+          "ref": "turn855966866search1"
+        },
+        {
+          "region": "PR",
+          "title": "Destino, Vieques, PR 00765 For Sale | REMAX",
+          "url": "https://www.remax.com/pr/vieques/home-details/destino-vieques-pr-00765/3164162730470924339/M00000146/PR9117696",
+          "ref": "turn855966866search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.remax.com/pr/vieques/home-details/vieques-pr-00765/5042547138273427527/M00000146/PR9122801",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.remax.com/pr/vieques/home-details/112-cll-munoz-rivera-vieques-pr-00765/1170320905621788180/M00000146/PR9119619",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.remax.com/pr/vieques/home-details/destino-vieques-pr-00765/3164162730470924339/M00000146/PR9117696",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "casalerta.com",
+      "region": "Follow-up",
+      "q": "site:casalerta.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [
+        {
+          "region": "Follow-up",
+          "title": "Apto/Walk-up en venta en Vega Alta — 3 habitaciones, 2 baños. $475,000 | Casa Alerta",
+          "url": "https://www.casalerta.com/listings/3350349",
+          "ref": "turn668172460search0"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Apto/Walk-up en venta en Río Grande — 4 habitaciones, 4 baños. $415,000 | Casa Alerta",
+          "url": "https://www.casalerta.com/listings/3443514",
+          "ref": "turn668172460search1"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Multifamiliar en venta en San Juan - Río Piedras. $880,000 | Casa Alerta",
+          "url": "https://www.casalerta.com/listings/2995948",
+          "ref": "turn668172460search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.casalerta.com/listings/3350349",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.casalerta.com/listings/3443514",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.casalerta.com/listings/2995948",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "grupocountryhomes.com",
+      "region": "Follow-up",
+      "q": "site:grupocountryhomes.com Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "Follow-up",
+          "title": "Opportunities | Grupo Country Homes - Galician Country Homes",
+          "url": "https://www.grupocountryhomes.com/en/sale/opportunities",
+          "ref": "turn381494396search0"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Buying and selling rural houses in Galicia and Spain",
+          "url": "https://www.grupocountryhomes.com/en/",
+          "ref": "turn381494396search1"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Sell your country house, pazo, village or villa - Galician Country Homes",
+          "url": "https://www.grupocountryhomes.com/en/sell-rustic-house",
+          "ref": "turn381494396search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.grupocountryhomes.com/en/sale/opportunities",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.grupocountryhomes.com/en/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.grupocountryhomes.com/en/sell-rustic-house",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "oregonsheriffs.org",
+      "region": "Follow-up",
+      "q": "site:oregonsheriffs.org Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "Follow-up",
+          "title": "Sheriff Sales – Oregon State Sheriffs' Association",
+          "url": "https://oregonsheriffs.org/sheriff-sales/",
+          "ref": "turn126585685search0"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Oregon State Sheriffs' Association – Serving You Since 1916",
+          "url": "https://oregonsheriffs.org/",
+          "ref": "turn126585685search1"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Oregon State Sheriffs' Association - Member public profile",
+          "url": "https://site.oregonsheriffs.org/Sys/PublicProfile/61005765",
+          "ref": "turn126585685search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://oregonsheriffs.org/sheriff-sales/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://oregonsheriffs.org/",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://site.oregonsheriffs.org/Sys/PublicProfile/61005765",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "landsofamerica.com",
+      "region": "Follow-up",
+      "q": "site:landsofamerica.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [],
+      "inspected": []
+    },
+    {
+      "domain": "remax-realrealtypr.com",
+      "region": "Follow-up",
+      "q": "site:remax-realrealtypr.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [
+        {
+          "region": "Follow-up",
+          "title": "San Lorenzo, Quebrada Adentro Ward, with water cre - Listing ID: 2042052069",
+          "url": "https://remax-realrealtypr.com/export-pdf/2042052069#page=1",
+          "ref": "turn260250768search12"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Mixed Use Property, Yabucoa - Listing ID: 00195538012",
+          "url": "https://www.remax-realrealtypr.com/export-pdf/00195538012#page=1",
+          "ref": "turn260250768search13"
+        },
+        {
+          "region": "Follow-up",
+          "title": "Bo. Fortuna, Luquillo - Listing ID: 00003245409",
+          "url": "https://remax-realrealtypr.com/export-pdf/00003245409#page=1",
+          "ref": "turn260250768search14"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://remax-realrealtypr.com/export-pdf/2042052069#page=1",
+          "status": "unverified",
+          "error": "HTTP Error 404: Not Found"
+        },
+        {
+          "url": "https://www.remax-realrealtypr.com/export-pdf/00195538012#page=1",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://remax-realrealtypr.com/export-pdf/00003245409#page=1",
+          "status": "unverified",
+          "error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "domain": "campgroundbrokers.com",
+      "region": "Follow-up",
+      "q": "site:campgroundbrokers.com Northern California former hatchery greenhouse resort hot springs RV park liquidation for sale",
+      "results": [
+        {
+          "region": "Follow-up",
+          "title": "RV Parks for Sale in California | Campground Brokers",
+          "url": "https://www.campgroundbrokers.com/rv-parks-for-sale/california",
+          "ref": "turn632081919search0"
+        },
+        {
+          "region": "Follow-up",
+          "title": "RV Parks for Sale in Oregon | Campground Brokers",
+          "url": "https://www.campgroundbrokers.com/rv-parks-for-sale/oregon",
+          "ref": "turn632081919search1"
+        },
+        {
+          "region": "Follow-up",
+          "title": "RV Parks for Sale in Nevada | Campground Brokers",
+          "url": "https://www.campgroundbrokers.com/rv-parks-for-sale/nevada",
+          "ref": "turn632081919search2"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.campgroundbrokers.com/rv-parks-for-sale/california",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.campgroundbrokers.com/rv-parks-for-sale/oregon",
+          "status": "page opened; requires evidence review",
+          "error": null
+        },
+        {
+          "url": "https://www.campgroundbrokers.com/rv-parks-for-sale/nevada",
+          "status": "page opened; requires evidence review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "espaces-atypiques.com",
+      "region": "France",
+      "q": "site:espaces-atypiques.com ancien moulin gare école logement à vendre baisse de prix",
+      "results": [
+        {
+          "region": "France",
+          "title": "# Le Parisien",
+          "url": "https://www.espaces-atypiques.com/wp-content/uploads/2025/11/2025-11-16-www.leparisien.fr-16-novembre-2025-50000000373876215.pdf#page=2",
+          "ref": "turn166990737search12"
+        },
+        {
+          "region": "France",
+          "title": "Jour",
+          "url": "https://www.espaces-atypiques.com/wp-content/uploads/2021/09/2021-09-24-www.nouvelobs.com-24-septembre-2021-50000000355858733.pdf#page=1",
+          "ref": "turn166990737search13"
+        },
+        {
+          "region": "France",
+          "title": "Presse écrite",
+          "url": "https://www.espaces-atypiques.com/wp-content/uploads/2022/04/2022-04-14-BIENVENUE-CHEZ-VOUS-Mai-juin-2022-10000000062890405.pdf#page=1",
+          "ref": "turn166990737search14"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://www.espaces-atypiques.com/wp-content/uploads/2025/11/2025-11-16-www.leparisien.fr-16-novembre-2025-50000000373876215.pdf#page=2",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.espaces-atypiques.com/wp-content/uploads/2021/09/2021-09-24-www.nouvelobs.com-24-septembre-2021-50000000355858733.pdf#page=1",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://www.espaces-atypiques.com/wp-content/uploads/2022/04/2022-04-14-BIENVENUE-CHEZ-VOUS-Mai-juin-2022-10000000062890405.pdf#page=1",
+          "status": "PDF needs review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "gsa.gov",
+      "region": "Follow-up",
+      "q": "site:gsa.gov Washington former scout camp school homestead riverfront for sale reduced price",
+      "results": [
+        {
+          "region": "Follow-up",
+          "title": "GSBCA 16433-RELO　　　　　　　　　　　　　　　　　　　　　　　　　3",
+          "url": "https://gsbca.gsa.gov/relo/s1643323.pdf#page=3",
+          "ref": "turn241592555search12"
+        },
+        {
+          "region": "Follow-up",
+          "title": "GSA Historic Building Stewardship 2023",
+          "url": "https://origin-www.gsa.gov/system/files/Stewardship2023.pdf#page=37",
+          "ref": "turn241592555search13"
+        },
+        {
+          "region": "Follow-up",
+          "title": "IG Transmittal FY24 Auditors' Report (signed).pdf",
+          "url": "https://origin-www.gsa.gov/system/files/FY-2024-GSA-AFR-12-20-2024-508-compliant.pdf#page=16",
+          "ref": "turn241592555search14"
+        }
+      ],
+      "inspected": [
+        {
+          "url": "https://gsbca.gsa.gov/relo/s1643323.pdf#page=3",
+          "status": "unverified",
+          "error": "HTTP Error 503: Service Unavailable"
+        },
+        {
+          "url": "https://origin-www.gsa.gov/system/files/Stewardship2023.pdf#page=37",
+          "status": "PDF needs review",
+          "error": null
+        },
+        {
+          "url": "https://origin-www.gsa.gov/system/files/FY-2024-GSA-AFR-12-20-2024-508-compliant.pdf#page=16",
+          "status": "PDF needs review",
+          "error": null
+        }
+      ]
+    },
+    {
+      "domain": "thecampgroundmarketplace.com",
+      "region": "Follow-up",
+      "q": "site:thecampgroundmarketplace.com Oregon former fishing resort cabin motel or riverfront acres reduced price",
+      "results": [],
+      "inspected": []
+    }
+  ],
+  "sourceCountMethod": "65 domains across direct pages and matched inventory checks; 39 domains in individual candidate review.",
+  "individualCandidateDomains": 39,
+  "snapshot": "before production verification",
+  "documentedAt": "2026-12-01T18:00:02.895446+00:00"
+}
