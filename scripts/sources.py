@@ -10,11 +10,16 @@ class Links(HTMLParser):
     def __init__(self):
         super().__init__()
         self.links=[]
+        self.next_pages=set()
         self.href=None
         self.label=[]
     def handle_starttag(self,tag,attrs):
+        attributes = dict(attrs)
+        href = attributes.get("href")
+        if tag in ("a", "link") and href and "next" in (attributes.get("rel") or "").lower().split():
+            self.next_pages.add(href)
         if tag=="a":
-            self.href=dict(attrs).get("href")
+            self.href=href
             self.label=[]
     def handle_data(self,data):
         if self.href:self.label.append(data.strip())
@@ -48,12 +53,18 @@ def inventory(s):
             parser.feed(body.decode(errors="replace"))
             if not parser.links:raise ValueError("empty or blocked page")
             visits.append({"url":url,"final":final,"links":len(parser.links)})
+            for href in parser.next_pages:
+                following=urljoin(final,href).split("#")[0]
+                if host(following)==host(origin) and following not in seen:
+                    todo.append(following)
             for href,label in parser.links:
                 link=urljoin(final,href).split("#")[0]
                 if host(link)!=host(origin) or urlsplit(link).scheme not in ("http","https"):continue
                 path=urlsplit(link).path
                 if re.search(r"/(?:listing|property|properties|inmueble|annonce|bien|landlots-for-sale|homes-for-sale)/[^/]+",path,re.I):
                     rows[link]={"url":link,"title":label,"region":s["region"]}
+                elif re.fullmatch(r"next(?: page)?[ »›→]*|suivant[e »›]*|siguiente[ »›]*",label,re.I):
+                    if link not in seen:todo.append(link)
                 elif url==origin and re.search(r"properties for sale|campgrounds for sale|current listings|our listings|biens à vendre|nuestras propiedades|surplus real property",label,re.I):
                     todo.append(link)
         except Exception as exc:

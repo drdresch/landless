@@ -22,11 +22,22 @@ import discover
 import publish
 import regions
 import verify
+import sources
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 
 class Pipeline(unittest.TestCase):
+    def test_direct_inventory_follows_next(self):
+        pages={
+            'https://agency.example': '<link rel="next" href="/page/2"><a href="/listing/one">One</a>',
+            'https://agency.example/page/2': '<a href="/listing/two">Two</a><a rel="next" href="/page/2">Next</a>',
+        }
+        with patch.object(sources,"fetch",side_effect=lambda u:(u,"text/html",pages[u].encode())):
+            found=sources.inventory({"domain":"agency.example","region":"OR"})
+        self.assertEqual([r["title"] for r in found["results"]],["One","Two"])
+        self.assertEqual(len(found["visits"]),2)
+
     def test_pages_fallback_recovery(self):
         with tempfile.TemporaryDirectory() as temp:
             root=Path(temp)

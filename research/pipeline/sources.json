@@ -48,5 +48,30 @@
     "domain": "rockwellrealestate.com",
     "region": "OR",
     "firstSeen": "2026-12-01"
+  },
+  {
+    "domain": "meservier.com",
+    "region": "US",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "domain": "maryroyportland.com",
+    "region": "US",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "domain": "firstcommercialoregon.com",
+    "region": "OR",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "domain": "realspeicher.com",
+    "region": "CA",
+    "firstSeen": "2026-12-02"
+  },
+  {
+    "domain": "westcoastrealestateandappraisal.com",
+    "region": "CA",
+    "firstSeen": "2026-12-02"
   }
 ]

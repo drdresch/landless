@@ -59,7 +59,7 @@ def publish(path):
                         continue
                     next_watch,next_catalog,next_archive=candidate_watch,rows,history
                     for key,ids in change.items():
-                        report[key].extend(ids)
+                        report.setdefault(key,[]).extend(ids)
                 if old!=next_catalog:save(c,next_catalog)
                 if archived!=next_archive:save(a,next_archive)
                 if watch!=next_watch:save(w,next_watch)
@@ -77,7 +77,17 @@ def publish(path):
                 try:
                     git(checkout,"push","origin","HEAD:main")
                     expected_commit=git(checkout,"rev-parse","HEAD") if old!=next_catalog else None
-                    report["live"]=verify(c.read_bytes(),expected_commit)
+                    try:
+                        report["live"]=verify(c.read_bytes(),expected_commit)
+                    except RuntimeError:
+                        if not expected_commit or attempt==2:
+                            raise
+                        git(checkout,"fetch","origin","main")
+                        if git(checkout,"rev-parse","origin/main")!=expected_commit:
+                            continue
+                        git(checkout,"commit","--allow-empty","-m","Retry production catalog deployment")
+                        git(checkout,"push","origin","HEAD:main")
+                        report["live"]=verify(c.read_bytes(),git(checkout,"rev-parse","HEAD"))
                     return report
                 except subprocess.CalledProcessError:
                     if attempt==2:raise
