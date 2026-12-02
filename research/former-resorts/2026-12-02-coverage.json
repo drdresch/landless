@@ -1,0 +1,18 @@
+{
+  "scope": "Former Resorts",
+  "results": "../pipeline/2026-12-02-results.json",
+  "candidateDecisions": "../pipeline/2026-12-02-named-review.json",
+  "queryLogs": [
+    "../pipeline/2026-12-02-web.json.gz",
+    "../pipeline/2026-12-02-subareas.json.gz"
+  ],
+  "stages": [
+    "CA",
+    "OR",
+    "WA",
+    "Specialist sources and price reductions",
+    "Publication and production verification"
+  ],
+  "privateCheckpoints": "../pipeline/journal/2026-12-02/resorts",
+  "publicAdditions": 0
+}

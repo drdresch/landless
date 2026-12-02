@@ -278,7 +278,7 @@
     ],
     "distinctCandidatesReviewed": 69,
     "checkedURLs": 3699,
-    "outstandingURLFailures": 1153
+    "outstandingURLFailures": 1026
   },
   "resorts": {
     "distinctQueries": 283,
@@ -417,5 +417,115 @@
   },
   "measurement": "Independent direct source inventories. Accessible means same-domain readable HTML with links. Property review uses distinct named cases with a matching opened page. The two scopes overlap. Search engine hits and photo requests are excluded from candidate counts.",
   "researchStartUTC": "2026-12-02T17:19:13Z",
-  "evidenceSnapshotUTC": "2026-12-02T17:56:35.777424+00:00"
+  "evidenceSnapshotUTC": "2026-12-02T17:56:35.777424+00:00",
+  "scopeRuns": {
+    "all": {
+      "scope": "all",
+      "published": [
+        {
+          "added": [],
+          "expired": [],
+          "unavailable": [],
+          "prices": [],
+          "duplicates": [],
+          "needsReview": [],
+          "live": {
+            "commit": "fbbb309c4e00c0f51be62bd105765e6be5fb58d8",
+            "deploy": "6b105c4059b700e845424dd5",
+            "catalogSHA256": "971868be1ec2fc319cc964eea9555392b7688772bd016fe56e57cdda6d5bec49",
+            "properties": 58,
+            "today": 6,
+            "week": 23
+          }
+        }
+      ],
+      "errors": []
+    },
+    "resorts": {
+      "scope": "resorts",
+      "published": [
+        {
+          "added": [],
+          "expired": [],
+          "unavailable": [],
+          "prices": [],
+          "duplicates": [],
+          "needsReview": [],
+          "live": {
+            "commit": "65ab993fe1cd177afbb5131bc15ebf81ceceab4b",
+            "deploy": "6b10585d106acfc55e6fabb9",
+            "catalogSHA256": "43ca1a8a0a63013832e47f726935f918a3f6e6eb8e8b2b308d1e875f58dbb002",
+            "properties": 63,
+            "today": 6,
+            "week": 26
+          }
+        }
+      ],
+      "errors": []
+    }
+  },
+  "researchEndUTC": "2026-12-02T17:59:03.086986+00:00",
+  "wallSeconds": 2390,
+  "testCasesPassed": 11,
+  "extraFeesUSD": 0,
+  "liveCatalogPhotoChecks": {
+    "scotten": "decoded",
+    "england": "decoded",
+    "ridge": "decoded",
+    "redway": "decoded",
+    "hayforkcabin": "decoded",
+    "dayscreek": "decoded",
+    "timber": "decoded",
+    "alpine": "decoded",
+    "saltcreek": "decoded",
+    "clearlake": "decoded",
+    "ellicottville": "decoded",
+    "norwich": "decoded",
+    "clatskanie-rutters-shepard-5694421": "decoded",
+    "chiloquin-eagle-meadows-5470326": "decoded",
+    "51-fifth-st-moclips-wa": "decoded",
+    "1-private-dr-1752-chama-nm": "decoded",
+    "tbd-buckman-chama-nm": "decoded",
+    "bernhardt-siuslaw-mapleton-or": "decoded",
+    "425-bill-lane-wolf-creek-or": "decoded",
+    "lake-creek-mountain-deadwood-or": "decoded",
+    "city-center-motel-burns-or": "decoded",
+    "mx-el-sargento-casa-bonita-26-4753": "decoded",
+    "es-nijar-calle-mayor-110464608": "no verified photo",
+    "pr-guardarraya-patillas-4911891": "decoded",
+    "pr-yauco-almacigo-alto-4892101": "decoded",
+    "pr-cabo-rojo-llanos-costa-4890544": "decoded",
+    "pr-arroyo-la-minima-4903263": "decoded",
+    "pr-hatillo-santa-rosa-4895443": "decoded",
+    "50-fiddleneck-craig-co-5533954": "decoded",
+    "old-montgomery-creek-rd-ca-5654666": "decoded",
+    "cameron-rd-tehachapi-ca-5521344": "decoded",
+    "1128-dutch-creek-yreka-ca": "decoded",
+    "153-hammer-way-forks-wa": "decoded",
+    "veneta-long-tom-5560084": "decoded",
+    "mad-river-mad9-5683385": "decoded",
+    "34-wayland-paradise-ca": "decoded",
+    "davenport-quill-boat-in-cabin-2593390": "decoded",
+    "fr-mostuejouls-12037-18": "decoded",
+    "fr-les-eyzies-a40888bd24": "decoded",
+    "es-merodio-molino-arriba-u100": "decoded",
+    "fr-ecueille-111009": "decoded",
+    "fr-charenton-du-cher-vm12531": "decoded",
+    "fr-sommery-87301069": "decoded",
+    "es-lugo-pgaad10-21lugo250": "decoded",
+    "pr-cabo-rojo-puerto-real-67264": "decoded",
+    "wa-kettle-falls-siochanta-2564335": "decoded",
+    "es-a-coruna-mill-compound-11-21": "decoded",
+    "fr-quineville-mill-343997": "decoded",
+    "fr-moulines-school-a48717emm50": "decoded",
+    "wa-rainier-beaver-cabin-2563658": "decoded",
+    "me-calais-beaver-lake-1687313": "decoded",
+    "wa-longview-columbia-point-406285088": "decoded",
+    "me-dixfield-lester-1688031": "decoded",
+    "me-abbot-juniper-1677931": "decoded",
+    "or-two-rivers-lot19-615387373": "decoded",
+    "wa-hunters-tract-c-2594698": "decoded",
+    "me-penobscot-1686811": "decoded",
+    "me-penobscot-1686819": "decoded"
+  }
 }
