@@ -1,0 +1,89 @@
+[
+  {
+    "id": "or-two-rivers-lot19-615387373",
+    "record": {
+      "id": "or-two-rivers-lot19-615387373",
+      "mls": "RMLS 615387373",
+      "parcel": "165154",
+      "address": "19 Two Rivers Rd, Crescent Lake, OR 97733",
+      "name": "Little Deschutes riverfront camping lot",
+      "location": "Crescent Lake, Klamath County, Oregon",
+      "state": "OR",
+      "price": 229000,
+      "acres": 1.4,
+      "water": "Broker describes direct frontage on the Little Deschutes River.",
+      "waterfront": true,
+      "waterType": "river",
+      "buildings": "Cleared campsite on vacant land.",
+      "utilities": "New well installed per broker. Power still needed. Septic unverified.",
+      "why": "River frontage, a cleared space for an RV and year-round road maintenance.",
+      "risks": "Confirm camping limits, setbacks, flood exposure and well records. Swimming conditions unknown.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront",
+        "well"
+      ],
+      "source": "Crescent Lake Realty via Rockwell Real Estate",
+      "score": 7.9,
+      "url": "https://www.rockwellrealestate.com/property/615387373/",
+      "image": "https://property-images.realgeeks.com/orreg/b5c6068b5c49915ddae11f3acdd4c044.jpg"
+    },
+    "source": "https://www.coldwellbankerhomes.com/or/crescent-lake/19-two-rivers-rd/pid_74361430/",
+    "originalListed": "2026-10-20",
+    "photoChecked": true,
+    "identityChecked": true,
+    "status": "active",
+    "evidence": "Exact lot and MLS matched against source property history, active broker advertisement and property-specific gallery. Verified photo decode and USD asking price."
+  },
+  {
+    "id": "wa-hunters-tract-c-2594698",
+    "record": {
+      "id": "wa-hunters-tract-c-2594698",
+      "mls": "NWMLS 2594698",
+      "parcel": "1528500",
+      "address": "5078 Hunters Campground Road Tract C, Hunters, WA 99137",
+      "name": "Twenty acres near the Hunters boat launch",
+      "location": "Hunters, Stevens County, Washington",
+      "state": "WA",
+      "price": 189950,
+      "acres": 20,
+      "water": "Near the public Hunters Campground boat launch on Lake Roosevelt. No direct frontage advertised.",
+      "waterfront": false,
+      "waterType": "nearby",
+      "buildings": "Vacant rolling acreage.",
+      "utilities": "Electricity available per MLS. Water source and septic unverified.",
+      "why": "Twenty acres close to a public boat launch for a group getaway.",
+      "risks": "Confirm access, utilities, camping rules and well feasibility. Road name refers to the nearby campground. Swimming conditions unknown.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "power-near"
+      ],
+      "source": "Northwest MLS / Keller Williams Realty Bothell",
+      "score": 7.1,
+      "url": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm",
+      "image": "https://ap.rdcpix.com/d67bff8291d4554ab6754d4b68352d0bl-m3408910129od-w640_h480.jpg"
+    },
+    "source": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm",
+    "originalListed": "2026-10-14",
+    "photoChecked": true,
+    "identityChecked": true,
+    "status": "active",
+    "evidence": "Exact lot and MLS matched against source property history, active broker advertisement and property-specific gallery. Verified photo decode and USD asking price."
+  },
+  {
+    "id": "34329-shaver-springs-auberry-ca-5584944",
+    "originalListed": "2024-11-15",
+    "source": "https://homefinder.com/realestateandhomes-detail/34329-Shaver-Springs-Rd_Auberry_CA_93602_M15187-70571",
+    "evidence": "Fresno history shows a November 2024 listing for the same land prior to the 2026 relist."
+  },
+  {
+    "id": "s-pike-washtucna-wa",
+    "originalListed": "2026-02-19",
+    "source": "https://www.nwmls.com/home-details/0-s-pike-street-washtucna-wa-99371/aNDa4I1PaO5",
+    "evidence": "Northwest MLS 2482568 explicitly reports a February 19 list date."
+  }
+]
