@@ -1,0 +1,84 @@
+[
+  {
+    "id": "11-boulder-creek-curlew-wa",
+    "source": "https://www.realty.com/land-listings/1052060941/Tbd-Hwy-21-N-Curlew-WA-99118",
+    "originalListed": "2025-10-03",
+    "evidence": "Exact MLS 202525027, same 4.37-acre Kettle River parcel and 1,000 feet of frontage as the public LandWatch link. Original offer October 3, 2025."
+  },
+  {
+    "id": "pr-maunabo-matuyas-pr50b28a",
+    "source": "https://www.homes.com/property/0-carretera-p-r-759-km-7-5-bo-matuyas-bajo-mauna-maunabo-pr/138xfvq7gy5xv/",
+    "status": "sold",
+    "evidence": "Sale closed May 12, 2026; cross-checked against Zillow. Exact 4.47 acres, PR3E0000, J-5869, same broker, 3 bedrooms, 2 bathrooms and 1,346 square feet."
+  },
+  {
+    "id": "me-penobscot-1686811",
+    "record": {
+      "id": "me-penobscot-1686811",
+      "mls": "MREIS 1686811",
+      "name": "Penobscot River lot with 700 feet of frontage",
+      "location": "Mattamiscontis Township, Penobscot County, Maine",
+      "state": "ME",
+      "acres": 3.5,
+      "price": 70000,
+      "water": "Advertised 700 feet of direct Penobscot River frontage. A small stream also crosses the lot.",
+      "waterfront": true,
+      "waterType": "river",
+      "buildings": "Vacant wooded land. An old county road follows the shore.",
+      "utilities": "Well needed. No installed utilities verified.",
+      "why": "A small stream also crosses the lot. Wooded riverfront for a fishing getaway.",
+      "risks": "Confirm surveyed boundaries and rights along the old road. Septic, camping permits and swimming conditions need verification.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront"
+      ],
+      "score": 7.8,
+      "source": "United Country Lifestyle Properties of Maine / Maine Listings",
+      "url": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+      "image": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+    },
+    "source": "https://www.coldwellbankerhomes.com/new-england/984-mattamiscontis-rd/pid_74595317/",
+    "evidence": "MREIS 1686811, active separate offering at $70,000 on November 4. Verified parcel description, acreage, frontage, other listing at the shared address and property-specific gallery.",
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "originalListed": "2026-11-04"
+  },
+  {
+    "id": "me-penobscot-1686819",
+    "record": {
+      "id": "me-penobscot-1686819",
+      "mls": "MREIS 1686819",
+      "name": "Penobscot River lot with 400 feet of frontage",
+      "location": "Mattamiscontis Township, Penobscot County, Maine",
+      "state": "ME",
+      "acres": 2.3,
+      "price": 70000,
+      "water": "Advertised 400 feet of direct Penobscot River frontage. The broker identifies an old boat landing.",
+      "waterfront": true,
+      "waterType": "river",
+      "buildings": "Vacant wooded land. An old county road follows the shore.",
+      "utilities": "Well needed. No installed utilities verified.",
+      "why": "The broker identifies an old boat landing. Wooded riverfront for a fishing getaway.",
+      "risks": "Confirm surveyed boundaries and rights along the old road. Septic, camping permits and swimming conditions need verification.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront"
+      ],
+      "score": 7.8,
+      "source": "United Country Lifestyle Properties of Maine / Maine Listings",
+      "url": "https://www.realtor.com/realestateandhomes-detail/984-Mattamiscontis-Rd_Mattamiscontis-Twp_ME_04457_M92228-68524",
+      "image": "https://ap.rdcpix.com/2ab23e184094355623a49e95670fa20al-m3611725842od-w640_h480.jpg"
+    },
+    "source": "https://maryroyportland.com/listing/1686819/984-mattamiscontis-road-mattamiscontis-twp-me-04457/",
+    "evidence": "MREIS 1686819, active separate offering at $70,000 on November 4. Verified parcel description, acreage, frontage, other listing at the shared address and property-specific gallery.",
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "originalListed": "2026-11-04"
+  }
+]

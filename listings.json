@@ -754,34 +754,6 @@
     "added": "2026-11-22"
   },
   {
-    "id": "11-boulder-creek-curlew-wa",
-    "name": "Kettle River cabin and camping",
-    "location": "11 Boulder Creek Road, Curlew, Ferry County",
-    "state": "WA",
-    "price": 190000,
-    "acres": 4.37,
-    "water": "Listing advertises over 1,000 feet of Kettle River frontage and gravel beach.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "One-room recreational cabin and RV hookups.",
-    "utilities": "Electric power and RV electrical hookups advertised; well and septic not specified.",
-    "why": "Riverfront camping land with a cabin and room for guests.",
-    "risks": "Verify occupancy permits, flood risk, swimming conditions and water temperature. Listing was last updated Oct 18; availability needs reconfirmation. LGBTQ+ community climate not assessed.",
-    "categories": [
-      "getaway"
-    ],
-    "features": [
-      "waterfront",
-      "buildings"
-    ],
-    "url": "https://www.landwatch.com/ferry-county-washington-recreational-property-for-sale/pid/428558433",
-    "score": 8.3,
-    "image": "https://assets.acrevalue.com/resizedimages/750/0/h/90/w/6581793291",
-    "updated": "2026-11-22",
-    "source": "LandWatch / John L Scott",
-    "added": "2026-11-22"
-  },
-  {
     "id": "pr-guardarraya-patillas-4911891",
     "name": "Guardarraya cottage, spring and garden land",
     "location": "Guardarraya, Patillas, Puerto Rico",
@@ -1242,35 +1214,6 @@
     "updated": "2026-11-28",
     "added": "2026-11-28",
     "source": "Real Property Associates / Best Choice Realty, NWMLS 2593390"
-  },
-  {
-    "id": "pr-maunabo-matuyas-pr50b28a",
-    "name": "Maunabo hillside home near river and beaches",
-    "location": "Matuyas Bajo, Maunabo, Puerto Rico",
-    "state": "PR",
-    "price": 150000,
-    "acres": 4.47,
-    "water": "River and beaches nearby according to seller; frontage, access route and distances unverified.",
-    "waterfront": false,
-    "waterType": "coast nearby",
-    "buildings": "Existing three-bedroom, two-bath 1,346 sq ft home; seller reports recent roof maintenance and kitchen updates.",
-    "utilities": "Water, electricity and wastewater systems not documented in listing.",
-    "why": "About 4.47 acres with an existing home near Puerto Rico's southeastern coast; older active listing.",
-    "risks": "Cash only. Broker reports 4.6 cuerdas / 18,081 m²; some MLS portal lot fields appear inconsistent, confirm deeded area and title. Verify legal occupancy, roof integrity, utilities, storm/flood exposure, insurance and access. Advertised tax $1,096 for 2026, confirm independently.",
-    "categories": [
-      "getaway",
-      "homestead",
-      "retirement"
-    ],
-    "features": [
-      "buildings"
-    ],
-    "url": "https://tropicalcoastproperties.com/properties/listings/details/pr3e0000-pr3e0000-your-private-paradise-in-maunabo-%E2%80%93-near-river-beach",
-    "score": 8.5,
-    "image": "https://tropicalcoastproperties.com/images/osproperty/properties/737/thumb/737_01.jpg",
-    "updated": "2026-11-29",
-    "source": "Tropical Coast Properties / Amplia MLS PR50B28A",
-    "added": "2026-11-29"
   },
   {
     "id": "fr-mostuejouls-12037-18",
@@ -1966,5 +1909,65 @@
     "updated": "2026-12-02",
     "originalListed": "2026-10-14",
     "originalDateSource": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm"
+  },
+  {
+    "id": "me-penobscot-1686811",
+    "mls": "MREIS 1686811",
+    "name": "Penobscot River lot with 700 feet of frontage",
+    "location": "Mattamiscontis Township, Penobscot County, Maine",
+    "state": "ME",
+    "acres": 3.5,
+    "price": 70000,
+    "water": "Advertised 700 feet of direct Penobscot River frontage. A small stream also crosses the lot.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Vacant wooded land. An old county road follows the shore.",
+    "utilities": "Well needed. No installed utilities verified.",
+    "why": "A small stream also crosses the lot. Wooded riverfront for a fishing getaway.",
+    "risks": "Confirm surveyed boundaries and rights along the old road. Septic, camping permits and swimming conditions need verification.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "score": 7.8,
+    "source": "United Country Lifestyle Properties of Maine / Maine Listings",
+    "url": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+    "image": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498",
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-11-04",
+    "originalDateSource": "https://www.coldwellbankerhomes.com/new-england/984-mattamiscontis-rd/pid_74595317/"
+  },
+  {
+    "id": "me-penobscot-1686819",
+    "mls": "MREIS 1686819",
+    "name": "Penobscot River lot with 400 feet of frontage",
+    "location": "Mattamiscontis Township, Penobscot County, Maine",
+    "state": "ME",
+    "acres": 2.3,
+    "price": 70000,
+    "water": "Advertised 400 feet of direct Penobscot River frontage. The broker identifies an old boat landing.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Vacant wooded land. An old county road follows the shore.",
+    "utilities": "Well needed. No installed utilities verified.",
+    "why": "The broker identifies an old boat landing. Wooded riverfront for a fishing getaway.",
+    "risks": "Confirm surveyed boundaries and rights along the old road. Septic, camping permits and swimming conditions need verification.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "score": 7.8,
+    "source": "United Country Lifestyle Properties of Maine / Maine Listings",
+    "url": "https://www.realtor.com/realestateandhomes-detail/984-Mattamiscontis-Rd_Mattamiscontis-Twp_ME_04457_M92228-68524",
+    "image": "https://ap.rdcpix.com/2ab23e184094355623a49e95670fa20al-m3611725842od-w640_h480.jpg",
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-11-04",
+    "originalDateSource": "https://maryroyportland.com/listing/1686819/984-mattamiscontis-road-mattamiscontis-twp-me-04457/"
   }
 ]

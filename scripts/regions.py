@@ -1,101 +1,162 @@
-"""Free regional inventory and historical-use discovery. Results are research leads."""
+"""Independent regional discovery jobs. Save each result before starting another page."""
 import concurrent.futures
+import hashlib
+import html
+import json
 import re
-import time
 import urllib.parse
 import xml.etree.ElementTree as ET
+from collections import deque
 
 from discover import PRIVATE, ROOT, fetch, read, save, today
 
-TERMS = {
-    "US": ["former scout church summer camp fishing resort campground motel motor court RV park for sale",
-           "closed hot springs bathhouse hatchery mill greenhouse nursery drive-in zoo miniature golf former attraction for sale",
-           "historic ghost town settlement village island school ski lodge fishing club auction surplus real estate",
-           "older active 20 100 acres river runs through property island swimming hole river frontage for sale",
-           "reduced price burned homesite well septic cultivation compound waterfront homestead"],
-    "FR": ["ancien moulin école gare hameau troglodyte maison éclusière à vendre",
-           "ancien camping fermé avec logement vente notariale baisse de prix"],
-    "ES": ["aldea molino casa rural balneario antiguo con vivienda en venta",
-           "rebajado casa costa playa río aldea subasta con vivienda"],
-    "MX": ["cabañas hostería antiguo balneario casa playa se vende USD escritura",
-           "precio reducido rancho con río vivienda costa USD"],
-    "PR": ["antiguo parador campamento finca turística con casa venta",
-           "casa cerca playa terreno con vivienda precio reducido venta"]
+AREAS = {
+    "OR": ["Oregon"], "WA": ["Washington state"], "CA": ["Northern California"],
+    "West": ["New Mexico", "Nevada", "Colorado", "Arizona"],
+    "US": ["Maine", "Vermont", "New York state", "Great Lakes", "warm inland southern USA"],
+    "FR": ["France"], "ES": ["España"], "MX": ["México"], "PR": ["Puerto Rico"],
 }
-AREAS = {"OR": ["Oregon coast", "Wallowa Rogue Umpqua Oregon"], "WA": ["Olympic Peninsula Washington", "Columbia gorge eastern Washington"],
-         "CA": ["Humboldt Trinity Mendocino northern California", "Shasta Siskiyou northern California"],
-         "West": ["Colorado New Mexico Arizona Nevada"], "US": ["Maine New York Vermont Great Lakes", "warm inland southern USA"],
-         "FR": ["Bretagne Normandie Limousin France","Centre Val de Loire Occitanie France"],
-         "ES": ["Galicia Asturias España","Andalucía costa España"], "MX": ["Yucatán Campeche México","costa Jalisco Nayarit México"],
-         "PR": ["Puerto Rico oeste sur","Puerto Rico norte este"]}
-GROUPS = {"Spain":"ES","France":"FR","Mexico":"MX","PR":"PR"}
+SUBAREAS = {"OR":["Oregon coast","Wallowa County Oregon","Rogue River Oregon","Umpqua Oregon"],
+    "WA":["Olympic Peninsula Washington","Columbia Gorge Washington","eastern Washington"],
+    "CA":["Humboldt County California","Trinity County California","Mendocino County California","Shasta County California","Siskiyou County California"],
+    "FR":["Bretagne","Normandie","Limousin","Centre-Val de Loire","Occitanie"],
+    "ES":["Galicia","Asturias","Andalucía"],"MX":["Yucatán","Campeche","Jalisco","Nayarit"],
+    "PR":["oeste de Puerto Rico","sur de Puerto Rico","norte de Puerto Rico","este de Puerto Rico"]}
+RESORTS = ["former campground", "former RV park", "former fishing resort",
+           "former summer camp", "closed hot springs resort", "former mobile home park",
+           "church camp", "scout camp", "cabin court", "campground liquidation"]
+DOMESTIC = RESORTS + ["waterfront acreage", "burned homesite utilities", "former cannabis farm",
+    "retreat center", "former fish hatchery", "former plant nursery", "ghost town",
+    "former company town", "railroad settlement", "western movie ranch", "multi building village",
+    "former roadside attraction", "former motel", "former drive-in theater", "former roadside zoo",
+    "former miniature golf", "multiple dwellings", "multi parcel waterfront", "waterfront homestead",
+    "river island", "former school", "former mill", "river swimming hole", "surplus real estate auction",
+    "bankruptcy real estate sale", "nonprofit camp property", "county tax foreclosure property", "owner listed riverfront", "commercial property with residence", "waterfront price reduced", "closed lodge redevelopment"]
+LOCAL = {
+    "FR": ("à vendre", ["ancien moulin avec habitation", "ancienne école avec logement", "ancienne gare", "hameau",
+                        "maison troglodyte", "maison éclusière", "ancien camping avec logement", "maison bord de rivière", "vente notariale"]),
+    "MX": ("se vende USD", ["casa frente al mar", "cabañas con terreno", "antiguo balneario con vivienda", "rancho con río", "casa cerca playa", "posada en venta"]),
+    "ES": ("en venta", ["aldea con casa", "molino con vivienda", "balneario con alojamiento", "casa cerca playa", "casa rural junto al río", "subasta vivienda"]),
+    "PR": ("en venta", ["antiguo parador", "finca con casa", "casa cerca playa", "campamento con cabañas", "antiguo motel"]),
+}
+GROUPS = {"Spain":"ES","France":"FR","Mexico":"MX","PR":"PR","casalerta.com":"PR",
+          "remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES","realtyofmaine.com":"US",
+          "des.wa.gov":"WA","oregon.gov":"OR","oregonsheriffs.org":"OR","dgs.ca.gov":"CA","siskiyoucounty.gov":"CA"}
 
-
-def plan(day, scope):
+def plan(day, scope, region=None, category=None):
     areas = list(AREAS) if scope == "all" else ["OR","WA","CA"]
-    # Separate categories and locations: search engines interpret long keyword chains as conjunctions.
-    categories = ["former campground for sale", "former fishing resort for sale", "former motel for sale", "RV park for sale", "former summer camp for sale", "riverfront cabin for sale", "creekfront acreage cabin for sale", "former school for sale", "historic mill for sale", "former hot springs resort for sale", "surplus real estate auction", "former roadside attraction for sale", "waterfront homestead price reduced"]
+    sources = read(ROOT/"research/source-coverage/2026-11-30-manual.json")["sources"] + read(PRIVATE/"sources.json",[])
     for area in areas:
-        terms = TERMS.get(area, categories)
-        for where in AREAS[area]:
-            for term in terms:
-                yield area, where + " " + term
-        yield area, AREAS[area][0] + " former closed resort historical closure property sale"
-    sources = read(ROOT / "research/source-coverage/2026-11-30-manual.json")["sources"]
-    extra = read(PRIVATE/"sources.json",[])
-    sources = [*sources,*extra]
-    seen = set()
-    for i,row in enumerate(sources):
-        domain = row["domain"]
-        if domain in seen:
+        if region and area != region:
             continue
-        seen.add(domain)
-        region = GROUPS.get(row["region"],row["region"] if row["region"] in AREAS else None)
-        if region is None:
-            region = {"casalerta.com":"PR","remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES"}.get(domain)
-        area = region or ["OR","WA","CA"][(day.toordinal()+i)%3]
-        if area in areas:
-            terms = TERMS.get(area, categories)
-            for where in AREAS[area]:
-                yield area, f'site:{domain} {where} {terms[i%len(terms)]}'
+        suffix, terms = LOCAL.get(area, ("for sale", RESORTS if scope=="resorts" else DOMESTIC))
+        for where in AREAS[area]+SUBAREAS.get(area,[]):
+            for term in terms:
+                if category is None or category==term:
+                    yield area, f"{where} {term} {suffix}"
+            if category is None or category=="history":
+                yield area, f"{where} historical closure former resort name"
+        if category in (None,"history"):
+            for row in read(PRIVATE/"watchlist.json",[]):
+                if row.get("region")==area or (not row.get("region") and AREAS[area][0].lower() in row.get("name","").lower()):
+                    yield area, '"'+row["name"]+'" property price sale auction'
+        if category not in (None,"sources"):
+            continue
+        for s in sources:
+            domain=s["domain"]
+            match=GROUPS.get(domain,GROUPS.get(s["region"],s["region"]))
+            if area!=match and (match in AREAS or area in LOCAL):
+                continue
+            term=LOCAL[area][1][0] if area in LOCAL else ("campground" if scope=="resorts" else "waterfront real estate")
+            yield area, f"site:{domain} {AREAS[area][0]} {term} {suffix}"
 
+def page(query, number, engine):
+    if engine=="duckduckgo":
+        url="https://html.duckduckgo.com/html/?"+urllib.parse.urlencode({"q":query,"s":number*30})
+        body=fetch(url)[2].decode(errors="replace")
+        rows=[]
+        for attrs,label in re.findall(r"<a\b([^>]*)>(.*?)</a>",body,re.I|re.S):
+            if "result__a" not in attrs:continue
+            href=re.search(r'href="([^"]+)"',attrs)
+            if not href:continue
+            dest=html.unescape(href[1])
+            link=urllib.parse.parse_qs(urllib.parse.urlsplit(dest).query).get("uddg",[dest])[0]
+            rows.append((html.unescape(re.sub("<[^>]+>","",label)),link))
+        return rows
+    if engine=="brave":
+        url="https://search.brave.com/search?"+urllib.parse.urlencode({"q":query,"offset":number})
+        _,_,body=fetch(url)
+        # The public result metadata includes the direct URL even when the HTML link is a redirect.
+        pairs=re.findall(r'title:("(?:[^"\\]|\\.)*"),url:("(?:[^"\\]|\\.)*"),(?:meta_url:|full_title:)',body.decode(errors="replace"))
+        rows=[]
+        for title,link in pairs:
+            try: rows.append((json.loads(title),json.loads(link)))
+            except ValueError: continue
+        return rows
+    url="https://www.bing.com/search?"+urllib.parse.urlencode({"q":query,"format":"rss","first":1+10*number})
+    root=ET.fromstring(fetch(url)[2])
+    return [(e.findtext("title",""),e.findtext("link","")) for e in root.findall(".//item")]
 
 def search(job):
-    area, q = job
-    url = "https://www.bing.com/search?" + urllib.parse.urlencode({"format":"rss","q":q})
-    for i in range(2):
+    area,q,number=job
+    attempts=[]
+    domain=q.split()[0][5:] if q.startswith("site:") else None
+    for engine in ("brave","duckduckgo","bing"):
         try:
-            _,_,body = fetch(url)
-            feed = ET.fromstring(body)
-            if feed.tag != "rss":
-                raise ValueError("non-RSS search response")
-            rows = [{"region":area,"url":el.findtext("link"),"title":el.findtext("title")}
-                    for el in feed.findall(".//item") if el.findtext("link","").startswith("https://")]
-            domain = q.split()[0][5:] if q.startswith("site:") else None
-            def relevant(row):
-                host = urllib.parse.urlsplit(row["url"]).hostname or ""
-                if domain and host != domain and not host.endswith("." + domain):
-                    return False
-                return bool(re.search(r"real estate|propert|for sale|land for|campground|camp |resort|RV park|motel|auction|surplus|acre|waterfront|riverfront|molino|venta|cabaña|inmobili|maison|moulin|à vendre|immobili|hameau|finca|casa ",row["title"]+" "+row["url"],re.I))
-            rows = [row for row in rows if relevant(row)]
-            return {"area":area,"results":rows,"attempts":i+1,"coverage":"leads" if rows else "needs alternate search"}
-        except (OSError,ValueError,ET.ParseError) as error:
-            msg = str(error)
-            if i == 0:
-                time.sleep(1)
-    return {"area":area,"results":[],"error":msg,"attempts":2}
+            rows=page(q,number,engine)
+            hits={}
+            for title,url in rows:
+                host=urllib.parse.urlsplit(url).hostname or ""
+                if not url.startswith(("https://","http://")) or (domain and host!=domain and not host.endswith("."+domain)):
+                    continue
+                if re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront",title+" "+url,re.I):
+                    hits[url]={"title":title,"url":url,"region":area}
+            attempts.append({"engine":engine,"matches":len(hits)})
+            if hits: return list(hits.values()),attempts
+        except Exception as exc:
+            attempts.append({"engine":engine,"error":str(exc)})
+    return [],attempts
 
-
-def discover(scope):
-    day = today()
-    path = PRIVATE / f"{day}-{scope}-queries.json"
-    state = read(path, {})
-    jobs = [j for j in plan(day,scope) if j[1] not in state or state[j[1]].get("error") or not state[j[1]].get("results")]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
-        futures = {pool.submit(search,j):j for j in jobs}
-        for future in concurrent.futures.as_completed(futures):
-            area,q = futures[future]
-            state[q] = future.result()
-            save(path,state)
-    leads = [r for s in state.values() for r in s["results"]]
-    return leads
+def discover(scope, region=None, category=None, workers=6, checkpoint=None):
+    folder=PRIVATE/"jobs"/str(today())/scope
+    todo=deque()
+    prior_days=sorted((PRIVATE/"jobs").glob("????-??-??"))
+    if category is None:
+        for prior in prior_days:
+            if prior.name>=str(today()):continue
+            for path in (prior/scope).glob((region or "*")+"/*.json"):
+                state=read(path)
+                if state.get("next",0)>0 and not state.get("done"):
+                    todo.append((path,state))
+    for area,q in dict.fromkeys(plan(today(),scope,region,category)):
+        path=folder/area/(hashlib.sha256(q.encode()).hexdigest()[:20]+".json")
+        state=read(path,{"query":q,"area":area,"pages":[],"results":{},"done":False})
+        if state["done"]:
+            yield from state["results"].values()
+        else:
+            yield from state["results"].values()
+            todo.append((path,state))
+    with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
+        active={}
+        while todo or active:
+            while todo and len(active)<workers:
+                path,state=todo.popleft()
+                number=state.get("next",0)
+                active[pool.submit(search,(state["area"],state["query"],number))]=(path,state,number)
+            finished,_=concurrent.futures.wait(active,return_when=concurrent.futures.FIRST_COMPLETED)
+            for future in finished:
+                path,state,number=active.pop(future)
+                rows,attempts=future.result()
+                novel=[r for r in rows if r["url"] not in state["results"]]
+                state["results"].update({r["url"]:r for r in novel})
+                state["pages"].append({"number":number,"attempts":attempts})
+                if novel:
+                    state["next"]=number+1
+                    todo.append((path,state))
+                elif rows:
+                    state["done"]=True
+                # Empty or blocked pages stay retryable on the next invocation.
+                save(path,state)
+                if checkpoint:
+                    checkpoint(path,state)
+                yield from novel

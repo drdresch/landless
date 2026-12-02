@@ -91,7 +91,7 @@ def inspect(task, cache=None):
     parser = Text()
     parser.feed(body.decode(errors="replace"))
     plain = " ".join(" ".join(parser.parts).split())
-    if len(plain) < 180 or re.search(r"verify you are human|checking your browser|access denied|captcha challenge", plain[:1000], re.I):
+    if len(plain) < 180 or re.search(r"verify you are human|checking your browser|access denied|captcha challenge|enable javascript and cookies to continue|just a moment|unusual traffic", plain[:1000], re.I):
         raise ValueError("blocked or insufficient page content")
     result["status"] = "page opened; requires evidence review"
     pattern = r"(?:Originally listed|Listing date|Original list date|New listing|Listed for sale|Price reduced|Off market|Sale pending|Sold on|Property status)"
@@ -100,31 +100,46 @@ def inspect(task, cache=None):
 
 
 def run(args):
+    from checkpoint import Checkpoints, restore_all
+    from regions import discover
+    if args.sync:
+        restore_all()
+    journal=Checkpoints(args.scope,args.sync)
+    last_flush=time.monotonic()
+    def record(path,payload):
+        nonlocal last_flush
+        journal.add(path,payload)
+        if time.monotonic()-last_flush>=60:
+            journal.flush()
+            last_flush=time.monotonic()
     day = today().isoformat()
-    path = PRIVATE / (day + "-" + args.scope + "-checks.json")
+    shard = "-".join(filter(None,[args.scope,args.region,args.category]))
+    shard = re.sub(r"[^\w-]", "_", shard)
+    path = PRIVATE / (day + "-" + shard + "-checks.json")
     state = read(path, {"date": day, "elapsedSeconds": 0, "checks": {}})
     checks = state["checks"]
-    tasks = []
-    for row in read(ROOT / "listings.json"):
-        for kind, key in [("listing", "url"), ("photo", "image")]:
-            tasks.append({"kind": kind, "id": row["id"], "url": row[key]})
-    if args.leads:
-        leads = read(args.leads)
-    else:
-        from regions import discover
-        leads = discover(args.scope)
-    earlier = sorted(PRIVATE.glob("*-"+args.scope+"-checks.json"))
-    for prior in [p for p in earlier if p.name < path.name][-1:]:
-        for check in read(prior,{}).get("checks",{}).values():
-            if check["kind"]=="discovery" and check["status"]=="unverified":
-                leads.append({"url":check["url"],"region":check.get("region")})
-    for watch in read(PRIVATE/"watchlist.json",[]):
-        tasks.append({"kind":"watch","id":watch["id"],"url":watch["url"]})
-    for row in leads:
-        tasks.append({"kind": "discovery", "url": row["url"], "region": row.get("region")})
-    def key(t):
-        return t["kind"] + ":" + t["url"]
-    queue = {key(t): t for t in tasks}
+    def tasks():
+        if not args.region and not args.category:
+            for row in read(ROOT / "listings.json"):
+                for kind, field in [("listing","url"),("photo","image")]:
+                    yield {"kind":kind,"id":row["id"],"url":row.get(field,"")}
+        for watch in read(PRIVATE/"watchlist.json",[]):
+            yield {"kind":"watch","id":watch["id"],"url":watch["url"]}
+        # Retry unresolved evidence across interruptions, including an opened page
+        # with no reviewed disposition. A successful HTTP request is not a decision.
+        reviewed = set()
+        for report in PRIVATE.glob("*-decisions.json"):
+            for row in read(report,[]):
+                if row.get("final"):
+                    reviewed.add(row["url"])
+        priors = PRIVATE.glob("*-"+args.scope+"*-checks.json")
+        for prior in sorted(priors, reverse=True):
+            for item in read(prior,{}).get("checks",{}).values():
+                if item["kind"]=="discovery" and item["url"] not in reviewed and (not args.region or args.region==item.get("region")):
+                    yield {k:item[k] for k in ("kind","url","region") if k in item}
+        leads = read(args.leads) if args.leads else discover(args.scope,args.region,args.category,args.workers,record)
+        for row in leads:
+            yield {"kind":"discovery","url":row["url"],"region":row.get("region"),"title":row.get("title","")}
     def work(t):
         for attempt in range(2):
             try:
@@ -138,29 +153,61 @@ def run(args):
         return {"status": "unverified", "error": error, "attempts": attempt+1}
     start = time.monotonic()
     previous = state["elapsedSeconds"]
+    seen = set()
     with concurrent.futures.ThreadPoolExecutor(max_workers=args.workers) as pool:
-        jobs = {pool.submit(work,t): (k,t) for k,t in queue.items()
-                if k not in checks or checks[k]["status"] == "unverified"}
-        for future in concurrent.futures.as_completed(jobs):
-            k,t = jobs[future]
-            checks[k] = dict(t, **future.result())
+        pending = {}
+        def drain():
+            finished,_ = concurrent.futures.wait(pending,return_when=concurrent.futures.FIRST_COMPLETED)
+            changed={}
+            for future in finished:
+                k,t = pending.pop(future)
+                try:
+                    checks[k] = dict(t, **future.result())
+                except Exception as exc:
+                    checks[k] = dict(t,status="unverified",error=str(exc))
+                changed[k]=checks[k]
             state["elapsedSeconds"] = previous + round(time.monotonic()-start,2)
             save(path,state)
+            record(path,dict(state,checks=changed))
+        for task in tasks():
+            k = task["kind"] + ":" + (task["url"] or task.get("id",""))
+            if k in seen or (k in checks and checks[k]["status"]!="unverified"):
+                continue
+            seen.add(k)
+            pending[pool.submit(work,task)] = (k,task)
+            if len(pending)>=args.workers:
+                drain()
+        while pending:
+            drain()
+    journal.flush()
     register=PRIVATE/"sources.json"
     sources={r["domain"]:r for r in read(register,[])}
     for check in checks.values():
-        if check["kind"]=="discovery" and check["status"].startswith("page opened") and check.get("evidenceHints"):
+        if check["kind"]=="discovery" and check["status"].startswith("page opened") and re.search(r"realty|realtors?|immobilier|inmobiliaria|real estate group|property brokers",check.get("title",""),re.I):
             host=urllib.parse.urlsplit(check["final"]).hostname
             if host:
                 domain=host.lower().removeprefix("www.")
                 sources.setdefault(domain,{"domain":domain,"region":check.get("region") or "US","firstSeen":day})
-    save(register,list(sources.values()))
+    import fcntl
+    with (PRIVATE/".sources.lock").open("w") as lock:
+        fcntl.flock(lock,fcntl.LOCK_EX)
+        merged={r["domain"]:r for r in read(register,[])}
+        merged.update(sources)
+        save(register,list(merged.values()))
+    if args.sync:
+        journal.add(register,list(merged.values()))
+        journal.flush()
     print(path, len(checks), "checks")
+    if journal.errors:
+        raise RuntimeError("private checkpoint push failed: "+"; ".join(journal.errors))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--scope", choices=("all","resorts"), default="all")
+    parser.add_argument("--sync",action="store_true",help="Push durable batches to private Git main")
+    parser.add_argument("--region",choices=REGIONS)
+    parser.add_argument("--category")
     parser.add_argument("--leads", type=Path)
     parser.add_argument("--cache", type=Path)
     parser.add_argument("--workers", type=int, default=6)

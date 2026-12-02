@@ -1814,5 +1814,70 @@
     "archived": "2026-12-02",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://homefinder.com/realestateandhomes-detail/34329-Shaver-Springs-Rd_Auberry_CA_93602_M15187-70571"
+  },
+  {
+    "id": "pr-maunabo-matuyas-pr50b28a",
+    "name": "Maunabo hillside home near river and beaches",
+    "location": "Matuyas Bajo, Maunabo, Puerto Rico",
+    "state": "PR",
+    "price": 150000,
+    "acres": 4.47,
+    "water": "River and beaches nearby according to seller; frontage, access route and distances unverified.",
+    "waterfront": false,
+    "waterType": "coast nearby",
+    "buildings": "Existing three-bedroom, two-bath 1,346 sq ft home; seller reports recent roof maintenance and kitchen updates.",
+    "utilities": "Water, electricity and wastewater systems not documented in listing.",
+    "why": "About 4.47 acres with an existing home near Puerto Rico's southeastern coast; older active listing.",
+    "risks": "Cash only. Broker reports 4.6 cuerdas / 18,081 m²; some MLS portal lot fields appear inconsistent, confirm deeded area and title. Verify legal occupancy, roof integrity, utilities, storm/flood exposure, insurance and access. Advertised tax $1,096 for 2026, confirm independently.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://tropicalcoastproperties.com/properties/listings/details/pr3e0000-pr3e0000-your-private-paradise-in-maunabo-%E2%80%93-near-river-beach",
+    "score": 8.5,
+    "image": "https://tropicalcoastproperties.com/images/osproperty/properties/737/thumb/737_01.jpg",
+    "updated": "2026-11-29",
+    "source": "Tropical Coast Properties / Amplia MLS PR50B28A",
+    "added": "2026-11-29",
+    "archived": "2026-12-02",
+    "removalReason": "sold",
+    "statusSource": "https://www.homes.com/property/0-carretera-p-r-759-km-7-5-bo-matuyas-bajo-mauna-maunabo-pr/138xfvq7gy5xv/"
+  },
+  {
+    "id": "11-boulder-creek-curlew-wa",
+    "name": "Kettle River cabin and camping",
+    "location": "11 Boulder Creek Road, Curlew, Ferry County",
+    "state": "WA",
+    "price": 190000,
+    "acres": 4.37,
+    "water": "Listing advertises over 1,000 feet of Kettle River frontage and gravel beach.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "One-room recreational cabin and RV hookups.",
+    "utilities": "Electric power and RV electrical hookups advertised; well and septic not specified.",
+    "why": "Riverfront camping land with a cabin and room for guests.",
+    "risks": "Verify occupancy permits, flood risk, swimming conditions and water temperature. Listing was last updated Oct 18; availability needs reconfirmation. LGBTQ+ community climate not assessed.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.landwatch.com/ferry-county-washington-recreational-property-for-sale/pid/428558433",
+    "score": 8.3,
+    "image": "https://assets.acrevalue.com/resizedimages/750/0/h/90/w/6581793291",
+    "updated": "2026-11-22",
+    "source": "LandWatch / John L Scott",
+    "added": "2026-11-22",
+    "originalListed": "2025-10-03",
+    "originalDateSource": "https://www.realty.com/land-listings/1052060941/Tbd-Hwy-21-N-Curlew-WA-99118",
+    "archived": "2026-12-02",
+    "removalReason": "Original listing exceeds four calendar months.",
+    "statusSource": "https://www.realty.com/land-listings/1052060941/Tbd-Hwy-21-N-Curlew-WA-99118"
   }
 ]

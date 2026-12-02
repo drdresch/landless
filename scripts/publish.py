@@ -1,5 +1,6 @@
 """Apply reviewed decisions and fast-forward main. Replay on fresh main after a race."""
 import argparse
+import hashlib
 import json
 import subprocess
 import tempfile
@@ -7,6 +8,7 @@ import time
 from pathlib import Path
 
 from catalog import apply
+from verify import verify
 from discover import PRIVATE, ROOT, read, save, today
 
 
@@ -44,21 +46,38 @@ def publish(path):
                 w=checkout/"research/pipeline/watchlist.json"
                 old=read(c)
                 archived=read(a,[])
-                next_catalog,next_archive,report=apply(old,archived,observations,day)
+                next_catalog,next_archive,report=apply(old,archived,[],day)
+                watch=read(w,[])
+                next_watch=watch
+                report["needsReview"]=[]
+                for obs in observations:
+                    try:
+                        candidate_watch=update_watchlist(next_watch,[obs],day)
+                        rows,history,change=apply(next_catalog,next_archive,[obs],day)
+                    except (ValueError,KeyError,TypeError) as exc:
+                        report["needsReview"].append({"id":obs.get("id"),"error":str(exc)})
+                        continue
+                    next_watch,next_catalog,next_archive=candidate_watch,rows,history
+                    for key,ids in change.items():
+                        report[key].extend(ids)
                 if old!=next_catalog:save(c,next_catalog)
                 if archived!=next_archive:save(a,next_archive)
-                watch=read(w,[])
-                next_watch=update_watchlist(watch,observations,day)
                 if watch!=next_watch:save(w,next_watch)
                 log=checkout/"research/pipeline"/path.name
+                if log.exists() and read(log)!=observations:
+                    digest=hashlib.sha256(json.dumps(observations,sort_keys=True).encode()).hexdigest()[:16]
+                    log=log.with_name(log.stem+"-"+digest+".json")
                 if read(log,[])!=observations:save(log,observations)
                 if not git(checkout,"status","--porcelain"):
+                    report["live"]=verify(c.read_bytes())
                     return report
                 git(checkout,"add","--all")
                 suffix=" [skip netlify]" if old==next_catalog else ""
                 git(checkout,"commit","-m",f"Apply reviewed Landless findings for {day}{suffix}")
                 try:
                     git(checkout,"push","origin","HEAD:main")
+                    expected_commit=git(checkout,"rev-parse","HEAD") if old!=next_catalog else None
+                    report["live"]=verify(c.read_bytes(),expected_commit)
                     return report
                 except subprocess.CalledProcessError:
                     if attempt==2:raise

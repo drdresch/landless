@@ -19,12 +19,19 @@ def keys(row):
     for field in ("parcel","mls"):
         if row.get(field):
             keys.add((field,row["state"],row[field].upper().strip()))
+    if row.get("address"):
+        address = re.sub(r"[^a-z0-9]+"," ",row["address"].casefold()).strip()
+        keys.add(("address",row["state"],address))
+    # Many legacy records put their street address in location.
+    street=row["location"].split(",")[0]
+    if re.match(r"^\d+\s+\w",street):
+        keys.add(("street",row["state"],re.sub(r"[^a-z0-9]+"," ",street.casefold()).strip(),row["location"].split(",")[1].strip().casefold() if "," in row["location"] else ""))
     keys.add(("location-name",row["state"],re.sub(r"\W","",row["location"]+row["name"]).lower()))
     return keys
 
 
 def apply(catalog, archive, observations, day):
-    public = {r["id"]:dict(r) for r in catalog}
+    public = {r["id"]:dict(r,priceHistory=list(r["priceHistory"])) if "priceHistory" in r else dict(r) for r in catalog}
     if len(public) != len(catalog):
         raise ValueError("duplicate catalog ID")
     archived = list(archive)

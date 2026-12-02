@@ -10,3 +10,11 @@ Use the full criteria saved in the two existing research tasks. Daily Finds cove
 
 ## Mandatory publication
 Every manual and scheduled search must publish verified catalog changes and check the current production deploy. Never defer publication of validated changes because other leads remain unresolved. Report no qualifying changes explicitly. Never publish unverified leads.
+
+## Executable daily searches
+
+Use `python3 scripts/daily.py --scope all` for Daily Finds and `--scope resorts` for Former Resorts. Both existing tasks can use the same private main. For independent work select `--region OR --category "former campground"`. Use the category strings in scripts/regions.py. The executable checks direct source inventories, pages regional searches, writes immutable compressed checkpoints to private Git, applies four-month expiration, then compares the Netlify release marker and live listings.json. Restore previous partial batches before fresh discovery. Verified batches can be published immediately with scripts/publish.py while other jobs run.
+
+Use the connected free web search for every regional, specialist or domain query whose public search engine returns a block, irrelevant results or an empty page. Feed the actual links back through --leads. Search prior names and addresses independently, including earlier MLS numbers and changes of ownership. Review individual property pages, images and timelines before writing observations. Keep the complete query and source ledger private. Report unresolved cases separately. A home page, directory, syndicated copy or successful response alone cannot count as a reviewed property.
+
+In connector-only environments fetch a consistent main tree, replay the observations against its catalog and archive with scripts/catalog.py, merge watchlist observations with scripts/publish.py, and use a fast-forward-only Git ref update. Transfer the immutable journal files after each batch. Run scripts/verify.py against the exact catalog and expected public commit, confirm Netlify reports the same published commit, and verify both tabs in the live UI. A private checkpoint-only commit may follow the latest public release. The public release must still match the catalog bytes on main.
