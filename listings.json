@@ -2158,5 +2158,38 @@
     "updated": "2026-12-01",
     "originalListed": "2026-11-25",
     "originalDateSource": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088"
+  },
+  {
+    "id": "me-dixfield-lester-1688031",
+    "name": "Off-grid camp on Aunt Hannah Brook",
+    "address": "Lot 023 Lester Way, Dixfield, ME 04224",
+    "location": "Dixfield, Oxford County, Maine",
+    "state": "ME",
+    "mls": "MREIS 1688031",
+    "price": 160000,
+    "acres": 6,
+    "water": "Broker reports about 1,315 feet along Aunt Hannah Brook per deed.",
+    "waterfront": true,
+    "waterType": "stream",
+    "buildings": "One-bedroom, 680-square-foot camp with an enclosed porch and wood stove.",
+    "utilities": "Solar panels, propane generator, hand-pump well and separate outhouse per listing.",
+    "why": "Wooded brook frontage with an existing camp and independent power.",
+    "risks": "Gated private road. Winter access by snowmobile or privately arranged plowing. Verify water quality, deeded boundary and occupancy. Swimming suitability unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.realtor.com/realestateandhomes-detail/Lester-Way-Lot-23_Dixfield_ME_04224_M98096-32770",
+    "source": "Maine Listings / Keller Williams Realty",
+    "image": "https://ap.rdcpix.com/50b9cef7322df24ea58303b70ed13a19l-m3328565675od-w640_h480.jpg",
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-11-17",
+    "originalDateSource": "https://www.portsiderealestategroup.com/property/lot-023-lester-way-dixfield-me-04224/112030407/"
   }
 ]
