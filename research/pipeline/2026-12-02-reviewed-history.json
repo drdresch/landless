@@ -1,0 +1,120 @@
+[
+  {
+    "id": "5743-stream-way-somerset-ca",
+    "source": "https://www.zillow.com/homedetails/5743-Stream-Way-Somerset-CA-95684/18588154_zpid/",
+    "evidence": "MetroList history shows offers in 2023, 2024, 2025 and 2026 following the recorded sale in 2002.",
+    "originalListed": "2023-11-01"
+  },
+  {
+    "id": "00-e-bartlett-florence-az",
+    "source": "https://www.compass.com/homedetails/0-E-Bartlett-Rd-Florence-AZ-85132/10FFGY_pid/",
+    "evidence": "United Country 15.21-acre listing, MLS 7025159, offered by May 7.",
+    "originalListed": "2026-05-07"
+  },
+  {
+    "id": "1786-county-line-creek-mad-river-ca",
+    "source": "https://www.trulia.com/home/1786-county-line-creek-rd-mad-river-ca-95526-2058140921",
+    "evidence": "Address history traces the same homesite through Trinity County 2111836 and 2112941. Prior recorded sale was in 2003.",
+    "originalListed": "2023-04-06"
+  },
+  {
+    "id": "308-county-road-198a-adin-ca",
+    "source": "https://www.redfin.com/CA/Adin/308-County-Road-198-96006/home/193424411",
+    "evidence": "Same street number and cabin in Modoc County, listed March 21, 2025.",
+    "originalListed": "2025-03-21"
+  },
+  {
+    "id": "amboy-tum-tum-log-cabin-club-770333815",
+    "source": "https://www.movoto.com/amboy-wa/000-ne-yale-bridge-rd-amboy-wa-98601-491_21431370/",
+    "evidence": "Same MLS 770333815, historical Tum Tum Log Cabin Club. Listing history reaches October 2025.",
+    "originalListed": "2025-10-14"
+  },
+  {
+    "id": "logsden-siletz-island-5386682",
+    "source": "https://www.realtor.com/realestateandhomes-detail/Tl-090929000020300-Siletz-Riv_Logsden_OR_97357_M96238-96612",
+    "evidence": "MLS history for tax lot 203, Siletz River island. Listed July 6 for $65,000.",
+    "originalListed": "2026-07-06"
+  },
+  {
+    "id": "4851-best-chance-usk-wa",
+    "source": "https://www.compass.com/homedetails/4851-Best-Chance-Rd-Usk-WA-99180/2090047050028105497_lid/",
+    "evidence": "Spokane MLS 202616910 lists the same fixer in May before its September listing.",
+    "originalListed": "2026-05-07"
+  },
+  {
+    "id": "horse-creek-highway-96-lots-71-30-20260232",
+    "source": "https://www.realtor.com/realestateandhomes-detail/Highway-96-Lots-71-30_Horse-Creek_CA_96050_M90399-64682",
+    "evidence": "Siskiyou County MLS 20260232 shows both lots for sale March 11.",
+    "originalListed": "2026-03-11"
+  },
+  {
+    "id": "reardan-horseshoe-lake-5572834",
+    "source": "https://homefinder.com/realestateandhomes-detail/249015-W-Kitt-Rd_Reardan_WA_99029_M91803-62233",
+    "evidence": "10 acres at the exact street address, offered March 20 after the recorded 2021 sale.",
+    "originalListed": "2025-03-20"
+  },
+  {
+    "id": "hayforkcabin",
+    "source": "https://www.redfin.com/CA/Hayfork/15147-Ca-3-96041/home/124475055",
+    "evidence": "November listing follows a closed sale in March 2024.",
+    "originalListed": "2026-11-16"
+  },
+  {
+    "id": "ridge",
+    "source": "https://www.highrises.com/realestateandhomes-detail/57-Acres-Ridge-Rd_Mad-River_CA_95526_M98945-83302",
+    "evidence": "57 acres, Humboldt County price history. August 31 listing at $199,000, $169,000 already reflected in catalog.",
+    "originalListed": "2026-08-31"
+  },
+  {
+    "id": "51-fifth-st-moclips-wa",
+    "source": "https://www.compass.com/homedetails/51-5th-St-Moclips-WA-98562/1RXNBU_pid/",
+    "evidence": "NWMLS 2591250 shows this two-lot fishing camp listed October 6.",
+    "originalListed": "2026-10-06"
+  },
+  {
+    "id": "me-abbot-juniper-1677931",
+    "source": "https://www.redfin.com/ME/Abbot/6-04406/home/205198406",
+    "evidence": "MLS 1677931 dated listing and November reduction. Portside reports active asking price and acreage. Property-specific Realtor.com gallery photo decoded.",
+    "photoChecked": true,
+    "identityChecked": true,
+    "status": "active",
+    "record": {
+      "id": "me-abbot-juniper-1677931",
+      "name": "Kingsbury Stream camp and bunkhouse",
+      "address": "6 Juniper Lane, Abbot, ME 04406",
+      "location": "Abbot, Piscataquis County, Maine",
+      "state": "ME",
+      "mls": "MREIS 1677931",
+      "parcel": "ABBO-000002-000000-000004-000005",
+      "price": 179000,
+      "acres": 5.1,
+      "water": "About 318 feet of Kingsbury Stream frontage per MLS.",
+      "waterfront": true,
+      "waterType": "stream",
+      "buildings": "One-room camp with a separate bunkhouse and a storage shed.",
+      "utilities": "Off-grid, with generator hookup, wood stove, rainwater outdoor shower and privy. No septic system reported.",
+      "why": "Two sleeping spaces on a wooded stream lot. Asking price dropped from $199,900 on November 9.",
+      "risks": "Right-of-way access. Confirm potable water, winter access and permitted uses. Swimming conditions unknown.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront",
+        "buildings"
+      ],
+      "score": 8,
+      "url": "https://www.portsiderealestategroup.com/property/6-juniper-lane-abbot-me-04406/108617200/",
+      "image": "https://ap.rdcpix.com/b434011ab1f2f55417ba0926b32a1b87l-m2683238502od-w640_h480.jpg",
+      "source": "Maine Listings via Portside Real Estate Group",
+      "priceHistory": [
+        {
+          "date": "2026-11-09",
+          "source": "https://www.redfin.com/ME/Abbot/6-04406/home/205198406",
+          "from": 199900,
+          "to": 179000
+        }
+      ]
+    },
+    "originalListed": "2026-08-26"
+  }
+]

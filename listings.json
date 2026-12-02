@@ -95,7 +95,9 @@
     "image": "https://photos.prod.cirrussystem.net/1010/33e01755e64ba5e028ba919e9b99678f/1765677171.jpeg?d=s",
     "updated": "2026-11-20",
     "source": "Public listing",
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "originalListed": "2026-08-31",
+    "originalDateSource": "https://www.highrises.com/realestateandhomes-detail/57-Acres-Ridge-Rd_Mad-River_CA_95526_M98945-83302"
   },
   {
     "id": "redway",
@@ -153,7 +155,9 @@
     "image": "https://ap.rdcpix.com/9e98905d7947476716ae7b2721ae92fdl-m423043520rd-w960_h720.webp",
     "updated": "2026-11-20",
     "source": "Public listing",
-    "added": "2026-11-20"
+    "added": "2026-11-20",
+    "originalListed": "2026-11-16",
+    "originalDateSource": "https://www.redfin.com/CA/Hayfork/15147-Ca-3-96041/home/124475055"
   },
   {
     "id": "dayscreek",
@@ -411,38 +415,6 @@
     "originalDateSource": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421"
   },
   {
-    "id": "reardan-horseshoe-lake-5572834",
-    "name": "Horseshoe Lake access and well acreage",
-    "location": "Reardan, Spokane County",
-    "state": "WA",
-    "price": 125000,
-    "acres": 10,
-    "water": "Seasonal pond on parcel. Recorded shared-lot access to 63-acre Horseshoe Lake for swimming and non-motorized boating; parcel itself is NOT lakefront.",
-    "waterfront": false,
-    "waterType": "seasonal",
-    "buildings": "Undeveloped meadow and treed acreage with possible building locations; no existing dwelling.",
-    "utilities": "Well drilled in 2022, reported 10+ GPM. Underground power at property line. Septic application begun; engineered septic needed.",
-    "why": "A genuine swimming-lake access right plus 10 acres and an existing well for $125K.",
-    "risks": "Not lake-adjacent; verify recorded lake access, well production, septic design and winter access on county summer road.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "well",
-      "power-near",
-      "seasonal"
-    ],
-    "url": "https://www.landsearch.com/properties/249015-w-kitt-rd-reardan-wa-99029/5572834",
-    "score": 8.5,
-    "image": "https://cdn.landsearch.com/listings/4WQ44/large/reardan-wa-180230134.jpg",
-    "updated": "2026-11-21",
-    "source": "LandSearch / Spokane MLS",
-    "added": "2026-11-21",
-    "originalListed": "2026-09-20",
-    "originalDateSource": "https://www.landsearch.com/properties/249015-w-kitt-rd-reardan-wa-99029/5572834"
-  },
-  {
     "id": "chiloquin-eagle-meadows-5470326",
     "name": "Eagle Meadows container camping cabin",
     "location": "Chiloquin, Klamath County",
@@ -535,70 +507,9 @@
     "image": "https://ssl.cdn-redfin.com/photo/1/bigphoto/250/2591250_0.jpg",
     "updated": "2026-11-21",
     "source": "ByOwner / NWMLS",
-    "added": "2026-11-21"
-  },
-  {
-    "image": "https://cdn.landsearch.com/listings/4WyQp/large/usk-wa-179301554.jpg",
-    "updated": "2026-11-21",
     "added": "2026-11-21",
-    "id": "4851-best-chance-usk-wa",
-    "name": "Forest-edge fixer cabin with well",
-    "location": "4851 Best Chance Rd, Usk, Pend Oreille County",
-    "state": "WA",
-    "price": 179000,
-    "acres": 5.75,
-    "water": "Year-round creek across from driveway, frontage not established.",
-    "waterfront": false,
-    "waterType": "creek nearby",
-    "buildings": "Two-bedroom loft-style fixer cabin and workshop.",
-    "utilities": "Reported high-producing well, active power at pole, two septic tanks; interior plumbing and electrical unfinished.",
-    "why": "Cabin and major utilities on wooded land near national forest.",
-    "risks": "Owner occupied; verify septic approval, cabin permits, creek rights and repair costs.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "buildings",
-      "well",
-      "septic"
-    ],
-    "url": "https://www.landsearch.com/properties/4851-best-chance-rd-usk-wa-99180/5544674",
-    "score": 8.1,
-    "source": "LandSearch / Keller Williams",
-    "originalListed": "2026-09-08",
-    "originalDateSource": "https://www.landsearch.com/properties/4851-best-chance-rd-usk-wa-99180/5544674"
-  },
-  {
-    "image": "https://cdn.landsearch.com/listings/4XQ3s/large/mad-river-ca-183873850.jpg",
-    "updated": "2026-11-21",
-    "added": "2026-11-21",
-    "id": "1786-county-line-creek-mad-river-ca",
-    "name": "Burned homesite with permitted well",
-    "location": "1786 County Line Creek Rd, Mad River, Trinity County",
-    "state": "CA",
-    "price": 100000,
-    "acres": 9.9,
-    "water": "Mad River several hundred yards away, not riverfront.",
-    "waterfront": false,
-    "waterType": "river nearby",
-    "buildings": "Former dry cabin reportedly burned; garden terraces and flats remain.",
-    "utilities": "Permitted 185-foot well drilled 2013, seller-reported 8 gpm; power and septic unconfirmed.",
-    "why": "Affordable former homesite with established well, sunny flats and nearby recreation.",
-    "risks": "Rough 4WD access, wildfire exposure, debris cleanup and building rights need verification.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "burned",
-      "well"
-    ],
-    "url": "https://www.landsearch.com/properties/1786-county-line-creek-rd-mad-river-ca-95552/5683397",
-    "score": 8.3,
-    "source": "LandSearch",
-    "originalListed": "2026-11-13",
-    "originalDateSource": "https://www.landsearch.com/properties/1786-county-line-creek-rd-mad-river-ca-95552/5683397"
+    "originalListed": "2026-10-06",
+    "originalDateSource": "https://www.compass.com/homedetails/51-5th-St-Moclips-WA-98562/1RXNBU_pid/"
   },
   {
     "image": "https://cdn.landsearch.com/listings/4WGnd/large/chama-nm-179724088.jpg",
@@ -658,34 +569,6 @@
     "image": "https://images.homes.com/listings/102/9447340105-129742422/0-buckman-rd-chama-nm-unit-20263078-primaryphoto.jpg",
     "updated": "2026-11-21",
     "source": "United Country / Northern New Mexico Real Estate",
-    "added": "2026-11-21"
-  },
-  {
-    "id": "00-e-bartlett-florence-az",
-    "name": "Gated off-grid desert retreat",
-    "location": "00 E Bartlett Rd, Florence, Pinal County",
-    "state": "AZ",
-    "price": 130000,
-    "acres": 15.21,
-    "water": "No waterfront; Gila River is a regional attraction, not parcel frontage.",
-    "waterfront": false,
-    "waterType": "",
-    "buildings": "Undeveloped desert acreage, no buildings advertised.",
-    "utilities": "Off-grid; no verified well, septic or power.",
-    "why": "15 acres of gated desert land with space for camping or future homestead subject to permits.",
-    "risks": "Verify deeded access, legal camping, water feasibility, heat exposure and development costs.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "oddity"
-    ],
-    "url": "https://www.unitedcountry.com/properties/az/1521-acre-off-grid-retreat-in-pinal-county-arizona/1148163/",
-    "score": 6.8,
-    "image": "https://ssl.cdn-redfin.com/photo/86/bigphoto/159/7025159_4.jpg",
-    "updated": "2026-11-21",
-    "source": "United Country / AZ Ranch Land & Homes",
     "added": "2026-11-21"
   },
   {
@@ -812,38 +695,6 @@
     "source": "LandSearch",
     "originalListed": "2026-11-19",
     "originalDateSource": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674"
-  },
-  {
-    "id": "308-county-road-198a-adin-ca",
-    "name": "Rush Creek cabin and guest shed",
-    "location": "308 County Road 198A, Adin, Modoc County",
-    "state": "CA",
-    "price": 180000,
-    "acres": 2.57,
-    "water": "Listing says property borders Rush Creek.",
-    "waterfront": true,
-    "waterType": "creek",
-    "buildings": "One-bedroom home and separate guest shed; RV parking area.",
-    "utilities": "RV water hookup advertised; water source and septic details need confirmation.",
-    "why": "Small creekfront home with a separate guest space and RV parking.",
-    "risks": "Confirm flood risk, water source, wastewater and whether guest shed can legally be occupied.",
-    "categories": [
-      "getaway",
-      "homestead",
-      "retirement"
-    ],
-    "features": [
-      "waterfront",
-      "buildings"
-    ],
-    "url": "https://www.landsearch.com/properties/308-county-road-198a-adin-ca-96006/5662421",
-    "score": 8.9,
-    "image": "https://cdn.landsearch.com/listings/4XCWs/large/adin-ca-183195009.jpg",
-    "updated": "2026-11-22",
-    "added": "2026-11-22",
-    "source": "LandSearch",
-    "originalListed": "2026-11-03",
-    "originalDateSource": "https://www.landsearch.com/properties/308-county-road-198a-adin-ca-96006/5662421"
   },
   {
     "id": "city-center-motel-burns-or",
@@ -1334,35 +1185,6 @@
     "originalDateSource": "https://www.redfin.com/WA/Forks/153-Hammer-Way-98331/home/69021916"
   },
   {
-    "id": "5743-stream-way-somerset-ca",
-    "name": "Cosumnes River swimming cabin",
-    "location": "5743 Stream Way, Somerset, El Dorado County, California",
-    "state": "CA",
-    "price": 239000,
-    "acres": 0.13,
-    "water": "Advertised riverside home on the Middle Fork Cosumnes River with swimming access.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "1936 riverside cabin, 978 sq ft, 1 legal bedroom plus optional second room.",
-    "utilities": "Public water and electricity/internet mentioned; existing septic needs full replacement according to agent.",
-    "why": "A genuine swimming-oriented riverside cabin with an existing home on a small lot.",
-    "risks": "Major septic replacement required; verify permit approvals and bids before relying on listed price. Very small 0.13-acre parcel, high-flow currents, river flood/erosion risk, condition of 1936 home and water rights. Listing's prose says two bedrooms but MLS specifies 1 bedroom plus optional room.",
-    "categories": [
-      "getaway",
-      "retirement"
-    ],
-    "features": [
-      "waterfront",
-      "buildings"
-    ],
-    "url": "https://www.coldwellbankerhomes.com/ca/somerset/5743-stream-way/pid_74314261/",
-    "score": 8.6,
-    "image": "https://m1.cbhomes.com/p/371/226128729/64A6ae05c2d14DE/pds23tp.webp",
-    "updated": "2026-11-23",
-    "source": "Coldwell Banker / eXp Realty / MetroList 226128729",
-    "added": "2026-11-23"
-  },
-  {
     "waterfront": true,
     "waterType": "river",
     "buildings": "No buildings advertised.",
@@ -1390,34 +1212,6 @@
     "source": "LandSearch / United Real Estate Properties / RMLS 611918294",
     "originalListed": "2026-09-15",
     "originalDateSource": "https://www.landsearch.com/properties/veneta-or-97487/5560084"
-  },
-  {
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "No buildings advertised.",
-    "categories": [
-      "getaway"
-    ],
-    "features": [
-      "waterfront",
-      "oddity"
-    ],
-    "updated": "2026-11-24",
-    "added": "2026-11-24",
-    "id": "logsden-siletz-island-5386682",
-    "name": "Siletz River island retreat",
-    "location": "TL 203 Siletz River, Logsden, Lincoln County",
-    "state": "OR",
-    "price": 65000,
-    "acres": 2.34,
-    "water": "250+ feet of Siletz River frontage and island advertised.",
-    "utilities": "No utilities confirmed.",
-    "why": "Unusual low-cost island and riverbank recreational property.",
-    "risks": "No recorded road easement advertised; timberland access only by verbal permission or water. Verify legal access, boundaries, TC zoning, flood risk and swimming safety.",
-    "url": "https://www.landsearch.com/properties/tl-203-siletz-riv-logsden-or-97357/5386682",
-    "score": 8,
-    "image": "https://cdn.landsearch.com/listings/4V8fT/large/logsden-or-173687037.jpg",
-    "source": "LandSearch / Harcourts Coast Realty / LCMLS 26-1861"
   },
   {
     "id": "mad-river-mad9-5683385",
@@ -1485,36 +1279,6 @@
     "originalDateSource": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606"
   },
   {
-    "id": "amboy-tum-tum-log-cabin-club-770333815",
-    "name": "Historic Tum Tum Log Cabin Club",
-    "location": "000 NE Yale Bridge Road, Amboy / Chelatchie Prairie, Clark County",
-    "state": "WA",
-    "price": 210000,
-    "acres": 1,
-    "water": "Near Lewis River Recreation Area; no deeded waterfront advertised.",
-    "waterfront": false,
-    "waterType": "none",
-    "buildings": "Circa-1935 log club/lodge, advertised at over 5,000 sq ft; restoration project.",
-    "utilities": "Power available at road; water, sewer/septic and connections unconfirmed.",
-    "why": "A genuinely unusual historic lodge near Mount St. Helens, still marketed by the listing broker.",
-    "risks": "Marketed as mixed-use land; verify structural integrity, historic restrictions, parcel zoning, permitted uses, conversion to residential lodging, well/septic feasibility and insurance. No lawful occupancy confirmed.",
-    "categories": [
-      "getaway",
-      "income"
-    ],
-    "features": [
-      "buildings",
-      "oddity",
-      "power-near"
-    ],
-    "url": "https://www.countrybroker.com/property-search/detail/53/770333815/000-ne-yale-bridge-rd-amboy-wa-98601/",
-    "score": 9.2,
-    "image": "https://cdn.listingphotos.sierrastatic.com/pics3x/v1760476451/53/53_770333815_01.jpg",
-    "updated": "2026-11-28",
-    "added": "2026-11-28",
-    "source": "Jared Ritz Country Broker / United Country, RMLS 770333815"
-  },
-  {
     "id": "davenport-quill-boat-in-cabin-2593390",
     "name": "Spokane River boat-in cabin",
     "location": "44458 Quill Drive N, Davenport, Lincoln County",
@@ -1543,36 +1307,6 @@
     "updated": "2026-11-28",
     "added": "2026-11-28",
     "source": "Real Property Associates / Best Choice Realty, NWMLS 2593390"
-  },
-  {
-    "id": "horse-creek-highway-96-lots-71-30-20260232",
-    "name": "Klamath River two-bank fishing retreat",
-    "location": "Horse Creek, Siskiyou County, California",
-    "state": "CA",
-    "price": 150000,
-    "acres": 23.23,
-    "water": "Klamath River frontage on two banks according to the broker; opposite parcel is boat-access only.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "Vacant acreage; no existing cabin or campground facilities documented.",
-    "utilities": "Well and septic needed; power unverified.",
-    "why": "Two riverfront parcels for fishing and primitive camping; listed since March 2026, not a new-to-market listing.",
-    "risks": "Broker's narrative acreage figures do not reconcile with the MLS total of 23.23 acres; verify surveyed area, APNs 007-480-030 and 007-490-170, legal access, slope, high flood risk, water rights, camping and building permission. No swimming safety or water temperature verification.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "multi-parcel",
-      "oddity"
-    ],
-    "url": "https://sunshinerealty530.com/properties/lot-71-30-highway-96-horse-creek-ca-96050-20260232",
-    "score": 8.5,
-    "image": "https://property-images.realgeeks.com/casiskiyou/7ea6585fd0938e7d20a5c13976ba4b53.jpg",
-    "updated": "2026-11-29",
-    "source": "Sunshine Realty / Siskiyou MLS 20260232",
-    "added": "2026-11-29"
   },
   {
     "id": "pr-maunabo-matuyas-pr50b28a",
@@ -2191,5 +1925,46 @@
     "updated": "2026-12-02",
     "originalListed": "2026-11-17",
     "originalDateSource": "https://www.portsiderealestategroup.com/property/lot-023-lester-way-dixfield-me-04224/112030407/"
+  },
+  {
+    "id": "me-abbot-juniper-1677931",
+    "name": "Kingsbury Stream camp and bunkhouse",
+    "address": "6 Juniper Lane, Abbot, ME 04406",
+    "location": "Abbot, Piscataquis County, Maine",
+    "state": "ME",
+    "mls": "MREIS 1677931",
+    "parcel": "ABBO-000002-000000-000004-000005",
+    "price": 179000,
+    "acres": 5.1,
+    "water": "About 318 feet of Kingsbury Stream frontage per MLS.",
+    "waterfront": true,
+    "waterType": "stream",
+    "buildings": "One-room camp with a separate bunkhouse and a storage shed.",
+    "utilities": "Off-grid, with generator hookup, wood stove, rainwater outdoor shower and privy. No septic system reported.",
+    "why": "Two sleeping spaces on a wooded stream lot. Asking price dropped from $199,900 on November 9.",
+    "risks": "Right-of-way access. Confirm potable water, winter access and permitted uses. Swimming conditions unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.portsiderealestategroup.com/property/6-juniper-lane-abbot-me-04406/108617200/",
+    "image": "https://ap.rdcpix.com/b434011ab1f2f55417ba0926b32a1b87l-m2683238502od-w640_h480.jpg",
+    "source": "Maine Listings via Portside Real Estate Group",
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "source": "https://www.redfin.com/ME/Abbot/6-04406/home/205198406",
+        "from": 199900,
+        "to": 179000
+      }
+    ],
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-08-26",
+    "originalDateSource": "https://www.redfin.com/ME/Abbot/6-04406/home/205198406"
   }
 ]
