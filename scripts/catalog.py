@@ -72,6 +72,14 @@ def apply(catalog, archive, observations, day):
                 raise ValueError("future original date")
             if not row.get("originalListed") or row["originalListed"] >= original.isoformat():
                 row.update(originalListed=original.isoformat(),originalDateSource=obs["source"])
+        image = obs.get("image")
+        if image and row.get("image") != image:
+            if not (obs.get("photoChecked") and obs.get("identityChecked") and image.startswith("https://")):
+                raise ValueError("unverified replacement photo")
+            if row.get("image") != obs.get("previousImage"):
+                raise ValueError("concurrent photo change")
+            row["image"] = image
+            result.setdefault("photos", []).append(identifier)
         if obs.get("status") in ("sold","withdrawn","pending-no-offers"):
             archived.append(dict(row, archived=day.isoformat(), removalReason=obs["status"],statusSource=obs["source"]))
             del public[identifier]

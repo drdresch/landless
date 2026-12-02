@@ -5,13 +5,18 @@ import json
 import tempfile
 from pathlib import Path
 from checkpoint import restore_all
-from discover import REGIONS,PRIVATE,read,run,save,today
-from publish import publish
+from discover import ROOT,REGIONS,PRIVATE,read,run,save,today
+from publish import publish,update_watchlist
+from verify import verify
+from catalog import apply
 from sources import run as inventories
 
 def daily(args):
-    if args.sync:
-        restore_all()
+    connector=getattr(args,"connector",False)
+    if connector:
+        args.sync=False
+    if connector or args.sync:
+        restore_all(args.scope)
     errors=[]
     # The two inputs are independent. One failed provider must not discard the other.
     with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
@@ -34,7 +39,20 @@ def daily(args):
     for p in args.review or [PRIVATE/(str(today())+"-"+args.scope+"-expiry.json")]:
         if not args.review and not p.exists():save(p,[])
         try:
-            result=publish(p)
+            if connector:
+                current=read(ROOT/"listings.json")
+                archive=read(ROOT/"archived-listings.json",[])
+                watch=read(PRIVATE/"watchlist.json",[])
+                observations=read(p)
+                rows,history,result=apply(current,archive,observations,today())
+                watched=update_watchlist(watch,observations,today())
+                if rows!=current or history!=archive or watch!=watched:
+                    errors.append("Connector publication required for "+str(p))
+                    continue
+                result["needsReview"]=[]
+                result["live"]=verify((ROOT/"listings.json").read_bytes())
+            else:
+                result=publish(p)
             results.append(result)
             if result["needsReview"]:
                 errors.append("Unresolved observations in "+p.name)
@@ -52,5 +70,6 @@ if __name__=="__main__":
     p.add_argument("--workers",type=int,default=6)
     p.add_argument("--cache",type=Path)
     p.add_argument("--leads",type=Path)
+    p.add_argument("--connector",action="store_true",help="Use connector-supplied main and verify reviewed batches after fast-forward publication")
     p.add_argument("--sync",action=argparse.BooleanOptionalAction,default=True)
     daily(p.parse_args())

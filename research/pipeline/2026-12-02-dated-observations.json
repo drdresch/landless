@@ -1,0 +1,53 @@
+[
+  {
+    "id": "mx-chuburna-006371",
+    "source": "https://mexintl.com.mx/listing/006371/",
+    "originalListed": "2025-02-04",
+    "evidence": "Listing-specific broker publication timestamp, 2025-02-04."
+  },
+  {
+    "id": "mx-santa-clara-006720",
+    "source": "https://mexintl.com.mx/listing/006720/",
+    "originalListed": "2025-11-16",
+    "evidence": "Listing-specific broker publication timestamp, 2025-11-16."
+  },
+  {
+    "id": "421-beaver-creek-klamath-river-ca",
+    "source": "https://www.westcoastrealestateandappraisal.com/property/20260999/",
+    "originalListed": "2026-08-01",
+    "evidence": "Listing-specific broker publication timestamp, 2026-08-01."
+  },
+  {
+    "id": "fr-saint-vaury-633157",
+    "source": "https://www.optimhome.com/fr/immobilier/vente/maison/saint-vaury/magnifique-moulin-de-peurousseau-142m2-4-chambres-sur-terrain-de-4663m2-174-000-eur/633157",
+    "originalListed": "2026-07-27",
+    "evidence": "Listing-specific broker publication timestamp, 2026-07-27."
+  },
+  {
+    "id": "159-bloom-rd-wolf-creek-or",
+    "source": "https://www.redfin.com/OR/Wolf-Creek/159-Bloom-Rd-97497/home/165819715",
+    "originalListed": "2026-03-25",
+    "evidence": "Same 159 Bloom Road. MLSCO 220217831 listed March 25 for $275,000, price changed May 28, subsequently removed. Current broker advertises same parcel."
+  },
+  {
+    "id": "fr-moulines-school-a48717emm50",
+    "source": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+    "image": "https://image.hestia.immo/A4HEpHgHF43dQ0R6YEkAeny71t-JeePs58-8-9AjO8s/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMS9ET0NZQUZZOFAzNjYucG5n.jpg",
+    "previousImage": "https://image.hestia.immo/A4HEpHgHF43dQ0R6YEkAeny71t-JeePs58-8-9AjO8s/w%3A800/h%3A600/rt%3Afit/dpr%3A1/el%3Afalse/ex%3Afalse/mb%3A0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMS9ET0NZQUZZOFAzNjYucG5n.jpg",
+    "identityChecked": true,
+    "photoChecked": true,
+    "evidence": "Listing A48717EMM50 publishes this exact image URL; decoded JPEG, 800 by 600 pixels."
+  },
+  {
+    "id": "watch-ca-apple-tree-sn26191341",
+    "watch": {
+      "id": "watch-ca-apple-tree-sn26191341",
+      "url": "https://realspeicher.com/home-search/listings/3231148334493475719-1400-Kilcrease-Circle",
+      "name": "Apple Tree Village Mobile Home Park",
+      "region": "Northern California",
+      "askingUSD": 3800000
+    },
+    "source": "https://realspeicher.com/home-search/listings/3231148334493475719-1400-Kilcrease-Circle",
+    "evidence": "MLS SN26191341, active 1400 Kilcrease Circle mobile home park offered for $3,800,000."
+  }
+]

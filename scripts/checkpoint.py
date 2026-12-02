@@ -41,8 +41,8 @@ def restore(events):
             current.update(date=payload["date"],elapsedSeconds=max(current.get("elapsedSeconds",0),payload["elapsedSeconds"]))
             save(path,current)
 
-def restore_all():
-    for p in sorted((PRIVATE/"journal").glob("*/*/*.gz")):
+def restore_all(scope="*"):
+    for p in sorted((PRIVATE/"journal").glob("*/"+scope+"/*.gz")):
         restore(json.loads(gzip.decompress(p.read_bytes())))
 
 def push(path):

@@ -103,7 +103,7 @@ def run(args):
     from checkpoint import Checkpoints, restore_all
     from regions import discover
     if args.sync:
-        restore_all()
+        restore_all(args.scope)
     journal=Checkpoints(args.scope,args.sync)
     last_flush=time.monotonic()
     def record(path,payload):
@@ -118,6 +118,12 @@ def run(args):
     path = PRIVATE / (day + "-" + shard + "-checks.json")
     state = read(path, {"date": day, "elapsedSeconds": 0, "checks": {}})
     checks = state["checks"]
+    # Share today's successful network checks across shards. Retry failures once
+    # per invocation; preserve outstanding work for a later source or next run.
+    reusable={}
+    for prev in PRIVATE.glob(day+"-"+args.scope+"*-checks.json"):
+        for k,row in read(prev,{}).get("checks",{}).items():
+            if row["status"]!="unverified":reusable[k]=row
     def tasks():
         if not args.region and not args.category:
             for row in read(ROOT / "listings.json"):
@@ -132,7 +138,7 @@ def run(args):
             for row in read(report,[]):
                 if row.get("final"):
                     reviewed.add(row["url"])
-        priors = PRIVATE.glob("*-"+args.scope+"*-checks.json")
+        priors = PRIVATE.glob("*-"+(shard if args.category or args.region else args.scope+"*")+"-checks.json")
         for prior in sorted(priors, reverse=True):
             for item in read(prior,{}).get("checks",{}).values():
                 if item["kind"]=="discovery" and item["url"] not in reviewed and (not args.region or args.region==item.get("region")):
@@ -174,11 +180,15 @@ def run(args):
             if k in seen or (k in checks and checks[k]["status"]!="unverified"):
                 continue
             seen.add(k)
+            if k in reusable:
+                checks[k]=dict(reusable[k],**task)
+                continue
             pending[pool.submit(work,task)] = (k,task)
             if len(pending)>=args.workers:
                 drain()
         while pending:
             drain()
+    save(path,state)
     journal.flush()
     register=PRIVATE/"sources.json"
     sources={r["domain"]:r for r in read(register,[])}
