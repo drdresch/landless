@@ -1525,37 +1525,6 @@
     "added": "2026-11-30"
   },
   {
-    "id": "wa-rainier-beaver-cabin-2563658",
-    "name": "Deschutes River solar recreation cabin",
-    "location": "14231 SE Beaver Drive, Rainier, Thurston County, Washington",
-    "state": "WA",
-    "price": 155000,
-    "acres": 0.54,
-    "water": "Advertised direct Deschutes River frontage; swimming safety and access rights unverified.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "210 sq ft recreational cabin with kitchenette, wood stove, outhouse and outdoor gathering areas.",
-    "utilities": "Solar electricity; no indoor plumbing. Well and septic not confirmed.",
-    "why": "Quirky riverfront camping retreat with existing cabin. Older active listing, originally listed in August 2026; new to Landless, not newly listed tonight.",
-    "risks": "Recreational cabin described as permitted, not confirmed for full-time residential occupancy. Verify floodplain, access, sanitation and seasonal water conditions.",
-    "categories": [
-      "getaway"
-    ],
-    "features": [
-      "waterfront",
-      "buildings",
-      "oddity"
-    ],
-    "url": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784",
-    "score": 8.5,
-    "image": "https://ssl.cdn-redfin.com/photo/1/bigphoto/658/2563658_1.jpg",
-    "updated": "2026-11-30",
-    "source": "NWMLS / eXp Realty via Redfin",
-    "added": "2026-11-30",
-    "originalListed": "2026-08-03",
-    "originalDateSource": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784"
-  },
-  {
     "id": "me-calais-beaver-lake-1687313",
     "mls": "MREIS 1687313",
     "name": "Beaver Lake off-grid camp",
@@ -1813,5 +1782,39 @@
     "updated": "2026-12-02",
     "originalListed": "2026-11-04",
     "originalDateSource": "https://maryroyportland.com/listing/1686819/984-mattamiscontis-road-mattamiscontis-twp-me-04457/"
+  },
+  {
+    "id": "pr-yabucoa-playa-guayanes-pr9125649",
+    "name": "Two beach-near fixer homes in Yabucoa",
+    "location": "162 Playa Guayanés, Yabucoa, Puerto Rico",
+    "address": "162 Playa Guayanés",
+    "state": "PR",
+    "mls": "PR9125649",
+    "parcel": "353-099-007-17-000",
+    "price": 220000,
+    "acres": 0.227,
+    "water": "The listing describes a short walk to Playa Guayanés. Not beachfront; public access, water conditions and swimming suitability are unverified.",
+    "waterfront": false,
+    "waterType": "ocean",
+    "buildings": "Two existing residences on one lot, including a four-bedroom main residence and a separate two-bedroom residence. Both are sold as-is and need major repairs.",
+    "utilities": "MLS reports public water and sewer; confirm connections, grid service and whether both structures are separately served.",
+    "why": "Two dwellings near the coast make this a potential shared getaway with separate spaces, if the rehabilitation is practical.",
+    "risks": "Verify title, permits and lawful occupancy for both dwellings, structural and roof condition, flood and storm-surge exposure, insurance and beach access before relying on the listing.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+    "score": 8,
+    "image": "https://images.finditpr.com/stellar/PR9125649/1-5daad263914d53ca458c55d759a054df-m1-b97edf5f9a.jpg",
+    "updated": "2026-12-04",
+    "source": "Stellar MLS / Annette Y. Cruz Castro via Findit",
+    "added": "2026-12-04",
+    "originalListed": "2026-11-12",
+    "originalDateSource": "https://www.compass.com/homedetails/162-Playa-Guayanes-Yabucoa-YABUCOA-00767/2KVMS5_pid/"
   }
 ]

@@ -2060,5 +2060,39 @@
     "archived": "2026-12-02",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://mexintl.com.mx/listing/006720/"
+  },
+  {
+    "id": "wa-rainier-beaver-cabin-2563658",
+    "name": "Deschutes River solar recreation cabin",
+    "location": "14231 SE Beaver Drive, Rainier, Thurston County, Washington",
+    "state": "WA",
+    "price": 155000,
+    "acres": 0.54,
+    "water": "Advertised direct Deschutes River frontage; swimming safety and access rights unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "210 sq ft recreational cabin with kitchenette, wood stove, outhouse and outdoor gathering areas.",
+    "utilities": "Solar electricity; no indoor plumbing. Well and septic not confirmed.",
+    "why": "Quirky riverfront camping retreat with existing cabin. Older active listing, originally listed in August 2026; new to Landless, not newly listed tonight.",
+    "risks": "Recreational cabin described as permitted, not confirmed for full-time residential occupancy. Verify floodplain, access, sanitation and seasonal water conditions.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784",
+    "score": 8.5,
+    "image": "https://ssl.cdn-redfin.com/photo/1/bigphoto/658/2563658_1.jpg",
+    "updated": "2026-11-30",
+    "source": "NWMLS / eXp Realty via Redfin",
+    "added": "2026-11-30",
+    "originalListed": "2026-08-03",
+    "originalDateSource": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784",
+    "archived": "2026-12-04",
+    "removalReason": "Original listing exceeds four calendar months.",
+    "statusSource": "https://www.redfin.com/WA/Rainier/14231-Beaver-Dr-98576/home/15719784"
   }
 ]
