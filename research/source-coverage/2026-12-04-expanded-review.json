@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "partial": true,
+  "selection": "Independent regional follow-up to the missed scheduled run. These properties are newly added to Landless, not newly advertised today.",
+  "primaryFinds": [
+    {
+      "region": "MN",
+      "listing": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "originalDateEvidence": "https://www.redfin.com/MN/Cloquet/4103-Munger-Shaw-Rd-55720/home/55814859",
+      "photo": "https://ssl.cdn-redfin.com/photo/114/bigphoto/160/7148160_0.jpg"
+    },
+    {
+      "region": "FR",
+      "listing": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "originalDateEvidence": "https://www.superimmo.com/achat/franche-comte/haute-saone/a-renover/p/3",
+      "photo": "https://lh3.googleusercontent.com/Mb5j4KHWMtaoKkaEhRdCfTIx149pZOj78fv7NugR6OxrBcjIpBJyST1p6ghJUE6nN2SUUJ6ZBKopI85UeaBFIZT2wUxLrf-YEJqqir0=rw-w940-h605-l80"
+    },
+    {
+      "region": "CA",
+      "listing": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "originalDateEvidence": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "photo": "https://ssl.cdn-redfin.com/photo/334/bigphoto/189/26-6189_0.jpg"
+    }
+  ],
+  "notPublished": [
+    {
+      "region": "WA",
+      "url": "https://www.pnwresidences.com/property-search/detail/69/2603292/226-antoine-creek-rd-tonasket-wa-98855/",
+      "reason": "Both MLS versions of the same 40-acre cabin property were marked pending."
+    },
+    {
+      "region": "OR",
+      "url": "https://www.redfin.com/OR/Wolf-Creek/425-Bill-Ln-97497/home/133169314",
+      "reason": "425 Bill Lane is already in Landless; no new listing ID."
+    },
+    {
+      "region": "OR",
+      "url": "https://www.coldwellbankerhomes.com/or/wolf-creek/159-bloom-rd/pid_74828827/",
+      "reason": "Former motel already in archive; older listing history does not qualify as a new find."
+    },
+    {
+      "region": "CA",
+      "url": "https://www.landsearch.com/properties/15147-ca-3-hayfork-ca-96041/5687633",
+      "reason": "Same address is already in Landless."
+    },
+    {
+      "region": "US",
+      "url": "https://www.redfin.com/MN/Wadena/12213-200th-St-56482/home/201552912",
+      "reason": "Earlier sale listing for the property is outside the original-date window."
+    },
+    {
+      "region": "FR",
+      "url": "https://nat-immobilier.fr/fr/propriete/vente%2Bmaison%2Bvitry-le-francois%2Bancien-moulin-avec-riviere%2B87087697",
+      "reason": "Rehosted older July property and conflicting status; do not count as fresh."
+    },
+    {
+      "region": "ES",
+      "url": "https://www.idealista.com/inmueble/113215529/",
+      "reason": "Matching Tormaleo syndication identified. Original advertising date and hotlinked photo not verified."
+    },
+    {
+      "region": "MX",
+      "url": "https://www.cbhouse.com.mx/properties/mexico/house-type?sort_by=price-asc",
+      "reason": "Checked brokerage inventory. Candidate checks did not yet establish all required original-date, USD pricing, and dwelling evidence."
+    },
+    {
+      "region": "PR",
+      "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "reason": "Already published earlier December 4; not an additional find."
+    }
+  ]
+}

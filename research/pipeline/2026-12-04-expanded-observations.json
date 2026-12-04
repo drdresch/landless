@@ -1,0 +1,127 @@
+[
+  {
+    "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+    "source": "https://www.redfin.com/MN/Cloquet/4103-Munger-Shaw-Rd-55720/home/55814859",
+    "originalListed": "2026-09-18",
+    "identityChecked": true,
+    "photoChecked": true,
+    "status": "active",
+    "evidence": "Two matching MLS records (LSAR 6128085 and Northstar 7148160) at the same street address document the original Sept 18 entry, Nov 20 return to active and Dec 1 reduction. Agent IDX identifies it as active at $72,500. Property-specific MLS cover decoded with the Landless referrer.",
+    "record": {
+      "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+      "name": "Old schoolhouse turned into a home",
+      "location": "4103 Munger Shaw Rd, Cloquet, Minnesota",
+      "address": "4103 Munger Shaw Rd",
+      "mls": "6128085",
+      "state": "MN",
+      "price": 72500,
+      "acres": 0.5,
+      "water": "No waterfront or documented swimming access.",
+      "waterfront": false,
+      "waterType": "none",
+      "buildings": "Former schoolhouse converted to a two-bedroom home, with a large lower-level garage.",
+      "utilities": "Listing reports a pit well and Minnesota Power service. Confirm water quality and waste system.",
+      "why": "An already-converted schoolhouse near Duluth with unusually large rooms and room for a workshop, at a modest asking price.",
+      "risks": "Fixer sold with possible debris left behind. Inspect structure, moisture, well, waste system and actual renovation costs.",
+      "categories": [
+        "getaway",
+        "homestead"
+      ],
+      "features": [
+        "buildings",
+        "oddity",
+        "well"
+      ],
+      "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "score": 8.1,
+      "image": "https://ssl.cdn-redfin.com/photo/114/bigphoto/160/7148160_0.jpg",
+      "source": "Kris Lindahl Real Estate / LSAR MLS",
+      "updated": "2026-12-04",
+      "added": "2026-12-04"
+    }
+  },
+  {
+    "id": "fr-melincourt-mill-orpi-704",
+    "source": "https://www.superimmo.com/achat/franche-comte/haute-saone/a-renover/p/3",
+    "originalListed": "2026-09-28",
+    "identityChecked": true,
+    "photoChecked": true,
+    "status": "active",
+    "evidence": "Matching original date for Orpi agency reference 704, 12,059 m² and €199,900 in Superimmo's dated syndication; direct Orpi page and Figaro display same listing. Used the Orpi-branded third gallery photograph on Figaro, a real aerial view, not the AI-marked façade. Image decoded with Landless referrer.",
+    "record": {
+      "id": "fr-melincourt-mill-orpi-704",
+      "name": "Partly restored mill with meadow and stables",
+      "location": "Melincourt, Haute-Saône, France",
+      "state": "FR",
+      "price": 215912,
+      "originalPrice": 199900,
+      "originalCurrency": "EUR",
+      "acres": 2.98,
+      "water": "No river frontage or swimming access confirmed in the agency listing.",
+      "waterfront": false,
+      "waterType": "none",
+      "buildings": "Partly renovated 138.44 m² mill dwelling with four listed bedrooms, a garage, horse stalls and an additional outbuilding.",
+      "utilities": "Existing kitchen and bathroom; the bathroom needs work. Confirm heating, water supply and sanitation.",
+      "why": "An existing mill home with almost three acres of meadow and several usable or adaptable structures.",
+      "risks": "Check actual condition, planning rules for adapting outbuildings, sanitation and any flood exposure. Approximate USD at €1 = $1.0801 per ECB on December 4, 2026; exchange rate can change.",
+      "categories": [
+        "getaway",
+        "homestead"
+      ],
+      "features": [
+        "buildings",
+        "oddity"
+      ],
+      "url": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "score": 8.4,
+      "image": "https://lh3.googleusercontent.com/Mb5j4KHWMtaoKkaEhRdCfTIx149pZOj78fv7NugR6OxrBcjIpBJyST1p6ghJUE6nN2SUUJ6ZBKopI85UeaBFIZT2wUxLrf-YEJqqir0=rw-w940-h605-l80",
+      "source": "Orpi Remiremont Centre",
+      "updated": "2026-12-04",
+      "added": "2026-12-04"
+    },
+    "residentialVerified": true,
+    "fxSource": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.es.html",
+    "fxDate": "2026-12-04"
+  },
+  {
+    "id": "ca-junction-city-hayfork-summit-26-6189",
+    "source": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+    "originalListed": "2026-10-13",
+    "identityChecked": true,
+    "photoChecked": true,
+    "status": "active",
+    "evidence": "Exact MLS 26-6189, 80 acres across two parcels, and $235,000 match broker and MLS pages; Redfin's MLS timeline dated the original Oct 13, before the Nov 13 portal update. LandWatch explicitly reports active. The property-specific MLS photo decoded with the Landless referrer.",
+    "record": {
+      "id": "ca-junction-city-hayfork-summit-26-6189",
+      "name": "80-acre mountain cabin on Hayfork Summit",
+      "location": "Hayfork Summit Road, Junction City, Trinity County, California",
+      "address": "80ac Hayfork Summit Road",
+      "mls": "26-6189",
+      "state": "CA",
+      "price": 235000,
+      "acres": 80,
+      "water": "Private well advertised; no verified water frontage or swimming access.",
+      "waterfront": false,
+      "waterType": "none",
+      "buildings": "Nearly finished off-grid cabin with covered and upper decks; listing includes two storage containers.",
+      "utilities": "Private well advertised. Verify output, off-grid power, wastewater and year-round access.",
+      "why": "Two parcels with broad mountain views and an existing cabin, not just a vacant tract.",
+      "risks": "Confirm permits or occupancy, access easements, snow, wildfire exposure and insurance. No shared water or public swimming access assumed.",
+      "categories": [
+        "getaway",
+        "homestead"
+      ],
+      "features": [
+        "buildings",
+        "well",
+        "multi-parcel"
+      ],
+      "url": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "score": 7.9,
+      "image": "https://ssl.cdn-redfin.com/photo/334/bigphoto/189/26-6189_0.jpg",
+      "source": "Big Valley Properties / Shasta MLS",
+      "updated": "2026-12-04",
+      "added": "2026-12-04"
+    }
+  }
+]
