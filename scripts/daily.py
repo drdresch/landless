@@ -4,12 +4,13 @@ import concurrent.futures
 import json
 import tempfile
 from pathlib import Path
-from checkpoint import restore_all
+from checkpoint import Checkpoints,restore_all
+from search_coverage import summarize as summarize_coverage
 from discover import ROOT,REGIONS,PRIVATE,read,run,save,today
 from publish import publish,update_watchlist
 from verify import verify
 from catalog import apply
-from sources import run as inventories
+from sources import configured_sources,run as inventories
 
 def daily(args):
     connector=getattr(args,"connector",False)
@@ -18,9 +19,11 @@ def daily(args):
     if connector or args.sync:
         restore_all(args.scope)
     errors=[]
+    full=not args.region and not args.category
+    configured=configured_sources(args.scope) if full else {}
     # The two inputs are independent. One failed provider must not discard the other.
     with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
-        future=pool.submit(inventories,args.scope,args.workers,args.sync) if not args.region and not args.category else None
+        future=pool.submit(inventories,args.scope,args.workers,args.sync) if full else None
         try:
             run(args)
         except Exception as exc:
@@ -58,7 +61,25 @@ def daily(args):
                 errors.append("Unresolved observations in "+p.name)
         except Exception as exc:
             errors.append("publication: "+str(exc))
-    print(json.dumps({"scope":args.scope,"published":results,"errors":errors}))
+    coverage_summary=None
+    if full:
+        try:
+            day=today()
+            report=summarize_coverage(PRIVATE,day,args.scope,configured)
+            path=PRIVATE/(str(day)+"-"+args.scope+"-coverage.json")
+            save(path,report)
+            journal=Checkpoints(args.scope,args.sync)
+            journal.add(path,report)
+            journal.flush()
+            errors.extend(journal.errors)
+            coverage_summary={key:report[key] for key in ("coverageComplete","counts")}
+            coverage_summary["regions"]={name:region["counts"] for name,region in report["regions"].items()}
+            coverage_summary["report"]=path.name
+            if not report["coverageComplete"]:
+                errors.append("Incomplete search coverage; do not report a clean no-results run")
+        except Exception as exc:
+            errors.append("Coverage report failed: "+str(exc))
+    print(json.dumps({"scope":args.scope,"published":results,"coverage":coverage_summary,"errors":errors}))
     if errors:raise SystemExit(1)
 
 if __name__=="__main__":

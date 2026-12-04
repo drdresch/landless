@@ -29,10 +29,18 @@ def restore(events):
         elif name.parts[0]=="jobs":
             if current.get("done") or current.get("next",0)>payload.get("next",0):
                 continue
+            if (current.get("next",0)==payload.get("next",0) and not payload.get("done")
+                    and current.get("updatedAt","")>payload.get("updatedAt","")):
+                continue
             payload["results"]={**current.get("results",{}),**payload["results"]}
             save(path,payload)
         elif name.name.endswith("-inventory.json"):
             save(path,{**payload,**current})
+        elif name.name.endswith("-coverage.json"):
+            # Coverage receipts are reports, not live catalog state. Keep the
+            # latest receipt across same-day reruns (or an old one if undated).
+            if not current or payload.get("generatedAt","")>current.get("generatedAt",""):
+                save(path,payload)
         elif name.name.endswith("-checks.json"):
             checks=current.setdefault("checks",{})
             for key,row in payload["checks"].items():

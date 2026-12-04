@@ -23,6 +23,7 @@ import publish
 import regions
 import verify
 import sources
+import search_coverage
 
 class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
@@ -51,6 +52,93 @@ class Pipeline(unittest.TestCase):
                 self.assertEqual(provider.call_count,9)
                 self.assertEqual(len(list(regions.discover("resorts",workers=1))),2)
                 self.assertEqual(provider.call_count,9)
+
+    def test_blocked_first_page_retries_next_day_even_if_query_changes(self):
+        first = dt.date(2026, 12, 3)
+        second = first + dt.timedelta(days=1)
+        old = "Oregon camp for sale"
+        fresh = "France mill for sale"
+        with tempfile.TemporaryDirectory() as temp:
+            private = Path(temp)
+            with patch.object(regions,"PRIVATE",private), patch.object(regions,"today",return_value=first), \
+                    patch.object(regions,"plan",return_value=[("OR",old)]), \
+                    patch.object(regions,"search",return_value=([],[{"engine":"brave","error":"HTTP 403"}])):
+                self.assertEqual(list(regions.discover("all",workers=1)),[])
+            with patch.object(regions,"PRIVATE",private), patch.object(regions,"today",return_value=second), \
+                    patch.object(regions,"plan",return_value=[("FR",fresh)]), \
+                    patch.object(regions,"search",return_value=([],[{"engine":"brave","matches":0}])) as search:
+                list(regions.discover("all",workers=1))
+                self.assertEqual([call.args[0] for call in search.call_args_list],
+                                 [("FR",fresh,0),("OR",old,0)])
+            path=next((private/"jobs"/str(second)/"all"/"OR").glob("*.json"))
+            self.assertEqual([page["date"] for page in discover.read(path)["pages"]],[str(first),str(second)])
+
+    def test_backlog_and_fresh_pass_both_run_when_query_is_still_planned(self):
+        day=dt.date(2026,12,4)
+        query="Oregon camp for sale"
+        with tempfile.TemporaryDirectory() as temp:
+            private=Path(temp)
+            previous=private/"jobs"/"2026-12-03"/"all"/"OR"/"prior.json"
+            discover.save(previous,{"query":query,"area":"OR","pages":[{"number":0,"attempts":[]}],
+                                    "next":1,"results":{},"done":False})
+            with patch.object(regions,"PRIVATE",private), patch.object(regions,"today",return_value=day), \
+                    patch.object(regions,"plan",return_value=[("OR",query)]), \
+                    patch.object(regions,"search",return_value=([],[{"engine":"brave","matches":0}])) as search:
+                list(regions.discover("all",workers=1))
+            self.assertEqual([call.args[0][2] for call in search.call_args_list],[0,1])
+
+    def test_coverage_discloses_real_gaps_by_region_and_source(self):
+        day=dt.date(2026,12,4)
+        with tempfile.TemporaryDirectory() as temp:
+            private=Path(temp)
+            root=private/"jobs"/str(day)/"all"
+            plan=[("OR","camp"),("OR","blocked"),("FR","mill"),("MX","casa")]
+            for area,q,attempt in [
+                ("OR","camp",{"matches":2}),("OR","blocked",{"error":"HTTP 403"}),
+                ("FR","mill",{"matches":0}),
+            ]:
+                discover.save(root/area/(q+".json"),{"area":area,"query":q,"done":q=="camp",
+                    "pages":[{"date":str(day),"attempts":[attempt]}]})
+            sources_list={domain:{"region":region} for domain,region in
+                          [("one.example","OR"),("two.example","OR"),("three.example","FR"),("four.example","PR")]}
+            discover.save(private/(str(day)+"-all-inventory.json"),{
+                "one.example":{"visits":[{"links":20}],"results":[{"url":"listing"}]},
+                "two.example":{"visits":[{"error":"HTTP 403"}],"results":[]},
+                "three.example":{"visits":[{"links":20}],"results":[]},
+            })
+            with patch.object(search_coverage,"plan",return_value=plan):
+                report=search_coverage.summarize(private,day,"all",sources_list)
+            self.assertFalse(report["coverageComplete"])
+            self.assertEqual(report["counts"]["sources"],dict(searched=1,blocked=1,notReached=1,unverified=1))
+            self.assertEqual(report["regions"]["OR"]["counts"]["queries"]["searched"],1)
+            self.assertEqual(report["regions"]["FR"]["counts"]["queries"]["unverified"],1)
+            self.assertEqual(report["regions"]["MX"]["counts"]["queries"]["notReached"],1)
+
+    def test_full_daily_run_saves_incomplete_receipt_without_skipping_publication(self):
+        with tempfile.TemporaryDirectory() as temp, contextlib.ExitStack() as stack:
+            private=Path(temp)
+            day=dt.date(2026,12,4)
+            stack.enter_context(patch.object(daily,"PRIVATE",private))
+            stack.enter_context(patch.object(checkpoint,"PRIVATE",private))
+            stack.enter_context(patch.object(daily,"today",return_value=day))
+            stack.enter_context(patch.object(checkpoint,"today",return_value=day))
+            stack.enter_context(patch.object(daily,"run"))
+            stack.enter_context(patch.object(daily,"inventories",return_value=[]))
+            stack.enter_context(patch.object(daily,"configured_sources",return_value={"a.example":{"region":"FR"}}))
+            stack.enter_context(patch.object(search_coverage,"plan",return_value=[("FR","moulin à vendre")]))
+            pub=stack.enter_context(patch.object(daily,"publish",return_value={"needsReview":[],"added":["verified"]}))
+            with self.assertRaises(SystemExit) as stopped:
+                daily.daily(argparse.Namespace(scope="all",region=None,category=None,sync=False,
+                                                workers=1,review=None))
+            self.assertEqual(stopped.exception.code,1)
+            self.assertEqual(pub.call_count,1)
+            receipt=discover.read(private/"2026-12-04-all-coverage.json")
+            self.assertFalse(receipt["coverageComplete"])
+            self.assertEqual(receipt["regions"]["FR"]["counts"]["queries"]["notReached"],1)
+            bundle=next((private/"journal"/str(day)/"all").glob("*.gz"))
+            (private/"2026-12-04-all-coverage.json").unlink()
+            checkpoint.restore_all("all")
+            self.assertEqual(discover.read(private/"2026-12-04-all-coverage.json"),receipt)
 
     def test_end_to_end(self):
         with tempfile.TemporaryDirectory() as temp,contextlib.ExitStack() as stack:

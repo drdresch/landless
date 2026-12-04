@@ -7,6 +7,7 @@ import re
 import urllib.parse
 import xml.etree.ElementTree as ET
 from collections import deque
+from datetime import datetime, timezone
 
 from discover import PRIVATE, ROOT, fetch, read, save, today
 
@@ -119,23 +120,46 @@ def search(job):
 
 def discover(scope, region=None, category=None, workers=6, checkpoint=None):
     folder=PRIVATE/"jobs"/str(today())/scope
-    todo=deque()
-    prior_days=sorted((PRIVATE/"jobs").glob("????-??-??"))
+    fresh=deque()
+    resumed=deque()
+    planned=dict.fromkeys(plan(today(),scope,region,category))
+    # Only the newest checkpoint for a query can require a retry. A failed
+    # first page has no "next" field, but its saved attempts still count.
+    seen=set()
     if category is None:
-        for prior in prior_days:
+        previous=sorted((PRIVATE/"jobs").glob("????-??-??"),reverse=True)
+        for prior in previous:
             if prior.name>=str(today()):continue
-            for path in (prior/scope).glob((region or "*")+"/*.json"):
+            for path in sorted((prior/scope).glob((region or "*")+"/*.json"),
+                               key=lambda p:(not p.stem.endswith("-retry"),p.name)):
                 state=read(path)
-                if state.get("next",0)>0 and not state.get("done"):
-                    todo.append((path,state))
-    for area,q in dict.fromkeys(plan(today(),scope,region,category)):
+                key=(state["area"],state["query"])
+                if key in seen:continue
+                seen.add(key)
+                if state.get("done") or not state.get("pages"):continue
+                area,q=key
+                slug=hashlib.sha256(q.encode()).hexdigest()[:20]
+                if key in planned and state.get("next",0)==0:continue
+                current=folder/area/(slug+"-retry.json")
+                if current.exists():
+                    state=read(current)
+                else:
+                    for page in state["pages"]:
+                        page.setdefault("date",prior.name)
+                yield from state["results"].values()
+                if not state["done"]:
+                    resumed.append((current,state))
+    for area,q in planned:
         path=folder/area/(hashlib.sha256(q.encode()).hexdigest()[:20]+".json")
         state=read(path,{"query":q,"area":area,"pages":[],"results":{},"done":False})
-        if state["done"]:
-            yield from state["results"].values()
-        else:
-            yield from state["results"].values()
-            todo.append((path,state))
+        yield from state["results"].values()
+        if not state["done"]:
+            fresh.append((path,state))
+    # Old unfinished searches cannot crowd out the fresh morning pass.
+    todo=deque()
+    while fresh or resumed:
+        if fresh:todo.append(fresh.popleft())
+        if resumed:todo.append(resumed.popleft())
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
         active={}
         while todo or active:
@@ -149,13 +173,14 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None):
                 rows,attempts=future.result()
                 novel=[r for r in rows if r["url"] not in state["results"]]
                 state["results"].update({r["url"]:r for r in novel})
-                state["pages"].append({"number":number,"attempts":attempts})
+                state["pages"].append({"date":str(today()),"number":number,"attempts":attempts})
                 if novel:
                     state["next"]=number+1
                     todo.append((path,state))
                 elif rows:
                     state["done"]=True
                 # Empty or blocked pages stay retryable on the next invocation.
+                state["updatedAt"]=datetime.now(timezone.utc).isoformat()
                 save(path,state)
                 if checkpoint:
                     checkpoint(path,state)

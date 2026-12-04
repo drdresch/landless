@@ -18,3 +18,23 @@ Use `python3 scripts/daily.py --scope all` for Daily Finds and `--scope resorts`
 Use the connected free web search for every regional, specialist or domain query whose public search engine returns a block, irrelevant results or an empty page. Feed the actual links back through --leads. Search prior names and addresses independently, including earlier MLS numbers and changes of ownership. Review individual property pages, images and timelines before writing observations. Keep the complete query and source ledger private. Report unresolved cases separately. A home page, directory, syndicated copy or successful response alone cannot count as a reviewed property.
 
 In connector-only environments use --connector. It restores local copies of Git checkpoints and verifies batches against production. It exits incomplete if reviewed changes still need publication. Fetch a consistent main tree, replay the observations against its catalog and archive with scripts/catalog.py, merge watchlist observations with scripts/publish.py, and use a fast-forward-only Git ref update. Transfer the immutable journal files after each batch. Run scripts/verify.py against the exact catalog and expected public commit, confirm Netlify reports the same published commit, and verify both tabs in the live UI. A private checkpoint-only commit may follow the latest public release. The public release must still match the catalog bytes on main.
+
+
+## Source coverage receipt
+
+Every full scheduled run must run the executable and save the dated
+`YYYY-MM-DD-<scope>-coverage.json` receipt in the private research journal.
+A scheduler run marked completed is not evidence that discovery finished. If
+the receipt is missing, belongs to another date or scope, or says coverage was
+incomplete, report **INCOMPLETE SEARCH**, not an unqualified "no new finds."
+Report what was verified separately and do not hold up safely validated
+publication because coverage has gaps. If necessary, save the receipt and
+checkpoints before returning from a partial run.
+
+Report counts by region and by the configured source groups for queries and
+inventory: searched (listing leads surfaced), blocked or unavailable, not
+reached, and unverified (such as an empty/unparseable result or a homepage
+without verified inventory). A surfaced lead is not a reviewed listing.
+Preserve first-page failures for the next pass, alongside fresh discovery.
+When no changes qualify, say "no new verified finds from the sources reached"
+and disclose any remaining gaps.

@@ -71,11 +71,7 @@ def inventory(s):
             visits.append({"url":url,"error":str(exc)})
     return {"visits":visits,"results":list(rows.values())}
 
-def run(scope,workers=6,sync=False):
-    from checkpoint import Checkpoints
-    journal=Checkpoints(scope,sync)
-    path=PRIVATE/(str(today())+"-"+scope+"-inventory.json")
-    state=read(path,{})
+def configured_sources(scope):
     items=read(ROOT/"research/source-coverage/2026-11-30-manual.json")["sources"] + read(PRIVATE/"sources.json",[])
     sources={}
     for item in items:
@@ -83,6 +79,14 @@ def run(scope,workers=6,sync=False):
         region=GROUPS.get(domain,GROUPS.get(item["region"],item["region"]))
         if scope=="resorts" and region in {*LOCAL,"US","West"}:continue
         sources[domain]=dict(item,region=region)
+    return sources
+
+def run(scope,workers=6,sync=False):
+    from checkpoint import Checkpoints
+    journal=Checkpoints(scope,sync)
+    path=PRIVATE/(str(today())+"-"+scope+"-inventory.json")
+    state=read(path,{})
+    sources=configured_sources(scope)
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
         jobs={pool.submit(inventory,s):d for d,s in sources.items() if not state.get(d,{}).get("results")}
         for job in concurrent.futures.as_completed(jobs):
