@@ -53,6 +53,20 @@ class Pipeline(unittest.TestCase):
                 self.assertEqual(len(list(regions.discover("resorts",workers=1))),2)
                 self.assertEqual(provider.call_count,9)
 
+    def test_morning_queue_starts_each_region_before_more_queries_in_one(self):
+        day = dt.date(2026, 12, 4)
+        planned = [("OR", "Oregon 1"), ("OR", "Oregon 2"),
+                   ("WA", "Washington 1"), ("WA", "Washington 2"),
+                   ("FR", "France 1"), ("PR", "Puerto Rico 1")]
+        with tempfile.TemporaryDirectory() as temp:
+            private = Path(temp)
+            with patch.object(regions, "PRIVATE", private), patch.object(regions, "today", return_value=day), \
+                    patch.object(regions, "plan", return_value=planned), \
+                    patch.object(regions, "search", return_value=([], [{"engine": "brave", "matches": 0}])) as search:
+                list(regions.discover("all", workers=1))
+            self.assertEqual([call.args[0][0] for call in search.call_args_list],
+                             ["OR", "WA", "FR", "PR", "OR", "WA"])
+
     def test_blocked_first_page_retries_next_day_even_if_query_changes(self):
         first = dt.date(2026, 12, 3)
         second = first + dt.timedelta(days=1)

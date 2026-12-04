@@ -155,8 +155,21 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None):
         yield from state["results"].values()
         if not state["done"]:
             fresh.append((path,state))
-    # Old unfinished searches cannot crowd out the fresh morning pass.
+    # Give every region a first pass before filling the queue with one
+    # region's backlog. Preserve alternation between fresh work and retries.
+    def region_round_robin(queue):
+        by_area={}
+        for item in queue:
+            by_area.setdefault(item[1]["area"], deque()).append(item)
+        while by_area:
+            for area, pending in list(by_area.items()):
+                yield pending.popleft()
+                if not pending:
+                    del by_area[area]
+
     todo=deque()
+    fresh=deque(region_round_robin(fresh))
+    resumed=deque(region_round_robin(resumed))
     while fresh or resumed:
         if fresh:todo.append(fresh.popleft())
         if resumed:todo.append(resumed.popleft())
