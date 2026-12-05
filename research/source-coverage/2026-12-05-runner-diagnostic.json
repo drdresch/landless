@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-05",
+  "kind": "read-only-runner-test",
+  "scheduledRun": "4a36488f-59f4-8329-a78a-eb6ac559de5e",
+  "isScheduledCoverageReceipt": false,
+  "coverageComplete": false,
+  "published": false,
+  "previousIssue": "Scheduled task reported GitHub accessible but no listing internet from inherited environment; only partial connected search, with no durable receipt.",
+  "configurationChange": "Existing Daily Finds now explicitly requests the managed Dot cloud runner, bounded HTTPS probes, and a dated private fallback record. Schedule unchanged.",
+  "probes": [
+    {
+      "url": "https://landless.netlify.app/listings.json",
+      "status": 200
+    },
+    {
+      "url": "https://www.landsearch.com/",
+      "status": 403
+    },
+    {
+      "url": "https://www.finditpr.com/",
+      "status": 200
+    },
+    {
+      "url": "https://www.orpi.com/",
+      "status": 200
+    }
+  ],
+  "regionalSmokeTest": {
+    "OR": {
+      "query": "Oregon former campground for sale",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 2
+        }
+      ],
+      "leads": 2
+    },
+    "West": {
+      "query": "New Mexico former campground for sale",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 10
+        }
+      ],
+      "leads": 10
+    },
+    "CA": {
+      "query": "Northern California former campground for sale",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 1
+        }
+      ],
+      "leads": 1
+    },
+    "US": {
+      "query": "Maine former campground for sale",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 1
+        }
+      ],
+      "leads": 1
+    },
+    "PR": {
+      "query": "Puerto Rico antiguo parador en venta",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 3
+        }
+      ],
+      "leads": 3
+    },
+    "FR": {
+      "query": "France ancien moulin avec habitation à vendre",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 3
+        }
+      ],
+      "leads": 3
+    },
+    "ES": {
+      "query": "España aldea con casa en venta",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 0
+        },
+        {
+          "engine": "duckduckgo",
+          "matches": 10
+        }
+      ],
+      "leads": 10
+    },
+    "WA": {
+      "query": "Washington state former campground for sale",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 0
+        },
+        {
+          "engine": "duckduckgo",
+          "matches": 9
+        }
+      ],
+      "leads": 9
+    },
+    "MX": {
+      "query": "México casa frente al mar se vende USD",
+      "attempts": [
+        {
+          "engine": "brave",
+          "matches": 0
+        },
+        {
+          "engine": "duckduckgo",
+          "matches": 11
+        }
+      ],
+      "leads": 11
+    }
+  },
+  "verificationRemaining": "Confirm next scheduled run attaches the intended runner and writes its coverage receipt."
+}
