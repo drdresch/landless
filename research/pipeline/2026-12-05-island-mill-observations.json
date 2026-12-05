@@ -1,0 +1,45 @@
+[
+  {
+    "id": "fr-saint-hilaire-sur-benaize-island-mill-3011445137",
+    "source": "https://www.immo-reseau.com/achats/annonce-46404/",
+    "originalListed": "2026-08-27",
+    "identityChecked": true,
+    "photoChecked": true,
+    "status": "active",
+    "residentialVerified": true,
+    "fxSource": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD.EUR.SP00.A?startPeriod=2026-12-04&endPeriod=2026-12-04&format=csvdata",
+    "fxDate": "2026-12-04",
+    "evidence": "The broker's canonical page matches property reference 40377 and feed ID 3011445137. Fresh HTML lists €125,000 and explicit itemprop availability InStock. Its JSON-LD datePublished is 2026-08-27T11:43:18+00:00; dateModified 2026-12-05 is not the original. The agent also lists the same property under current homes for sale. Bien’ici’s September 2 portal date is later; a Zilek copy is archived, which does not establish that the broker's active mandate is withdrawn. Broker describes existing residential use, 80 m² living area and a 1,828 m² plot. Exact agent page image returned HTTP 200 and decoded with Landless referrer; visually checked. The other CRM URL returned 503 and was not used. No matching property in catalog or archive.",
+    "record": {
+      "id": "fr-saint-hilaire-sur-benaize-island-mill-3011445137",
+      "name": "Riverside mill with an island and lock",
+      "location": "Saint-Hilaire-sur-Benaize, Indre, France",
+      "mls": "3011445137",
+      "state": "FR",
+      "price": 135013,
+      "originalPrice": 125000,
+      "originalCurrency": "EUR",
+      "acres": 0.452,
+      "water": "The broker advertises river frontage, an island and a lock. Swimming conditions and water rights are unverified.",
+      "waterfront": true,
+      "waterType": "river",
+      "buildings": "An existing 80 m², three-room stone mill marketed as a home or getaway.",
+      "utilities": "Service connections, wastewater and heating are not verified.",
+      "why": "An unusual riverside mill advertised with its own island and lock, about 10 minutes from Le Blanc.",
+      "risks": "Check flood exposure, insurability, title to the island, and who maintains the lock. USD estimate uses the Dec 4, 2026 ECB rate of $1.0801 per euro.",
+      "categories": [
+        "getaway",
+        "homestead"
+      ],
+      "features": [
+        "waterfront",
+        "buildings",
+        "oddity"
+      ],
+      "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+      "score": 8.6,
+      "image": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+      "source": "Immo Réseau"
+    }
+  }
+]

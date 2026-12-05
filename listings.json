@@ -1889,5 +1889,40 @@
     "added": "2026-12-05",
     "originalListed": "2026-09-04",
     "originalDateSource": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/"
+  },
+  {
+    "id": "fr-saint-hilaire-sur-benaize-island-mill-3011445137",
+    "name": "Riverside mill with an island and lock",
+    "location": "Saint-Hilaire-sur-Benaize, Indre, France",
+    "mls": "3011445137",
+    "state": "FR",
+    "price": 135013,
+    "originalPrice": 125000,
+    "originalCurrency": "EUR",
+    "acres": 0.452,
+    "water": "The broker advertises river frontage, an island and a lock. Swimming conditions and water rights are unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "An existing 80 m², three-room stone mill marketed as a home or getaway.",
+    "utilities": "Service connections, wastewater and heating are not verified.",
+    "why": "An unusual riverside mill advertised with its own island and lock, about 10 minutes from Le Blanc.",
+    "risks": "Check flood exposure, insurability, title to the island, and who maintains the lock. USD estimate uses the Dec 4, 2026 ECB rate of $1.0801 per euro.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+    "score": 8.6,
+    "image": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+    "source": "Immo Réseau",
+    "added": "2026-12-05",
+    "updated": "2026-12-05",
+    "originalListed": "2026-08-27",
+    "originalDateSource": "https://www.immo-reseau.com/achats/annonce-46404/"
   }
 ]
