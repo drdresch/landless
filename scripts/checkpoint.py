@@ -35,7 +35,21 @@ def restore(events):
             payload["results"]={**current.get("results",{}),**payload["results"]}
             save(path,payload)
         elif name.name.endswith("-inventory.json"):
-            save(path,{**payload,**current})
+            for domain,row in payload.items():
+                old=current.get(domain)
+                if old is None or row.get("updatedAt","")>old.get("updatedAt",""):
+                    current[domain]=row
+            save(path,current)
+        elif name.name.endswith("-leads.json"):
+            union={row["url"]:row for row in (current or [])}
+            for row in payload:
+                existing=union.get(row["url"])
+                if existing:
+                    for key in ("lanes","regions"):
+                        existing[key]=list(dict.fromkeys(existing.get(key,[])+row.get(key,[])))
+                else:
+                    union[row["url"]]=row
+            save(path,list(union.values()))
         elif name.name.endswith("-coverage.json"):
             # Coverage receipts are reports, not live catalog state. Keep the
             # latest receipt across same-day reruns (or an old one if undated).

@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-05",
+  "scope": "all",
+  "profile": "daily",
+  "generatedAt": "2026-12-05T19:32:06.179729+00:00",
+  "requestedSeconds": 85,
+  "coverageComplete": false,
+  "counts": {
+    "queries": {
+      "searched": 9,
+      "blocked": 0,
+      "notReached": 146,
+      "unverified": 55
+    },
+    "sources": {
+      "searched": 22,
+      "blocked": 23,
+      "notReached": 0,
+      "unverified": 43
+    }
+  },
+  "rawLeadCount": 863,
+  "searchErrors": [],
+  "perRegion": {
+    "OR": {
+      "queries": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 6,
+        "unverified": 8
+      },
+      "sources": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 0,
+        "unverified": 6
+      }
+    },
+    "WA": {
+      "queries": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 4,
+        "unverified": 7
+      },
+      "sources": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 0,
+        "unverified": 3
+      }
+    },
+    "CA": {
+      "queries": {
+        "searched": 3,
+        "blocked": 0,
+        "notReached": 5,
+        "unverified": 4
+      },
+      "sources": {
+        "searched": 2,
+        "blocked": 0,
+        "notReached": 0,
+        "unverified": 2
+      }
+    },
+    "West": {
+      "queries": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 25,
+        "unverified": 7
+      },
+      "sources": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 0,
+        "unverified": 0
+      }
+    },
+    "US": {
+      "queries": {
+        "searched": 3,
+        "blocked": 0,
+        "notReached": 72,
+        "unverified": 4
+      },
+      "sources": {
+        "searched": 15,
+        "blocked": 12,
+        "notReached": 0,
+        "unverified": 12
+      }
+    },
+    "FR": {
+      "queries": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 9,
+        "unverified": 7
+      },
+      "sources": {
+        "searched": 1,
+        "blocked": 0,
+        "notReached": 0,
+        "unverified": 6
+      }
+    },
+    "ES": {
+      "queries": {
+        "searched": 0,
+        "blocked": 0,
+        "notReached": 10,
+        "unverified": 7
+      },
+      "sources": {
+        "searched": 1,
+        "blocked": 4,
+        "notReached": 0,
+        "unverified": 6
+      }
+    },
+    "MX": {
+      "queries": {
+        "searched": 1,
+        "blocked": 0,
+        "notReached": 8,
+        "unverified": 6
+      },
+      "sources": {
+        "searched": 0,
+        "blocked": 4,
+        "notReached": 0,
+        "unverified": 5
+      }
+    },
+    "PR": {
+      "queries": {
+        "searched": 2,
+        "blocked": 0,
+        "notReached": 7,
+        "unverified": 5
+      },
+      "sources": {
+        "searched": 3,
+        "blocked": 3,
+        "notReached": 0,
+        "unverified": 3
+      }
+    }
+  },
+  "notes": [
+    "Read-only live pilot. No catalog writes or listing decisions.",
+    "Site visits include blocked and unverified inventory. A raw lead is not an eligible or reviewed listing.",
+    "Daily open-page, availability, age, price and photo evidence must be verified separately."
+  ]
+}

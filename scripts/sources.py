@@ -1,10 +1,13 @@
 """Visit mandatory source inventories directly and return property links for verification."""
 import concurrent.futures
 import re
+import time
+import urllib.error
+from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlsplit
 from discover import ROOT,PRIVATE,fetch,read,save,today
-from regions import GROUPS,LOCAL
+from regions import AREAS,source_region
 
 class Links(HTMLParser):
     def __init__(self):
@@ -31,66 +34,116 @@ class Links(HTMLParser):
 def host(url):
     return (urlsplit(url).hostname or "").lower().removeprefix("www.")
 
-def inventory(s):
+DETAIL = re.compile(
+    r"/(?:listing|listings|property|properties|inmueble|annonce|bien|homes-for-sale)/[^/]+|"
+    r"/(?:homedetails|realestateandhomes-detail|rv-parks|mobile-home-parks)/[^/]+|"
+    r"/land/\d+|/home/\d+", re.I)
+DIRECTORY = re.compile(
+    r"properties for sale|campgrounds for sale|current listings|our listings|biens à vendre|"
+    r"nuestras propiedades|surplus real property|search listings|all properties|"
+    r"browse listings|land for sale|annonces immobilières|inmuebles en venta", re.I)
+CHALLENGE = re.compile(
+    r"<title>[^<]*(just a moment|access denied|verify you are human)|"
+    r"cf-chl-|enable javascript and cookies to continue|unusual traffic", re.I)
+
+def retryable(error):
+    if isinstance(error, urllib.error.HTTPError):
+        return error.code in (408, 425, 429) or 500 <= error.code < 600
+    return isinstance(error, (OSError, TimeoutError))
+
+def inventory(s, prior=None, deadline=None, max_pages=8):
     domain=s["domain"]
     origin="https://"+domain
-    todo=[origin]
-    seen=set()
-    rows={}
-    visits=[]
-    while todo:
+    prior=prior if prior and prior.get("version")==2 else {}
+    todo=list(dict.fromkeys(prior.get("remaining",s.get("inventoryUrls") or [origin])))
+    visits={row["url"]:row for row in prior.get("visits",[])}
+    rows={row["url"]:row for row in prior.get("results",[])}
+    attempted=set()
+    failed=[]
+    while todo and len(attempted)<max_pages:
+        if deadline is not None and time.monotonic()>=deadline:
+            break
         url=todo.pop(0)
-        if url in seen:continue
-        seen.add(url)
-        try:
-            final,mime,body=fetch(url)
-            if host(final)!=host(origin):
-                visits.append({"url":url,"redirect":final})
-                continue
-            if mime not in ("text/html","application/xhtml+xml"):
-                raise ValueError("not an HTML inventory")
-            parser=Links()
-            parser.feed(body.decode(errors="replace"))
-            if not parser.links:raise ValueError("empty or blocked page")
-            visits.append({"url":url,"final":final,"links":len(parser.links)})
-            for href in parser.next_pages:
-                following=urljoin(final,href).split("#")[0]
-                if host(following)==host(origin) and following not in seen:
-                    todo.append(following)
-            for href,label in parser.links:
-                link=urljoin(final,href).split("#")[0]
-                if host(link)!=host(origin) or urlsplit(link).scheme not in ("http","https"):continue
-                path=urlsplit(link).path
-                if re.search(r"/(?:listing|property|properties|inmueble|annonce|bien|landlots-for-sale|homes-for-sale)/[^/]+",path,re.I):
-                    rows[link]={"url":link,"title":label,"region":s["region"]}
-                elif re.fullmatch(r"next(?: page)?[ »›→]*|suivant[e »›]*|siguiente[ »›]*",label,re.I):
-                    if link not in seen:todo.append(link)
-                elif url==origin and re.search(r"properties for sale|campgrounds for sale|current listings|our listings|biens à vendre|nuestras propiedades|surplus real property",label,re.I):
-                    todo.append(link)
-        except Exception as exc:
-            visits.append({"url":url,"error":str(exc)})
-    return {"visits":visits,"results":list(rows.values())}
+        if url in attempted or (url in visits and "links" in visits[url]):
+            continue
+        if urlsplit(url).scheme!="https" or host(url)!=host(origin):
+            continue
+        attempted.add(url)
+        attempts=0
+        for attempt in range(2):
+            attempts+=1
+            try:
+                final,mime,body=fetch(url)
+                if host(final)!=host(origin):
+                    visits[url]={"url":url,"redirect":final,"attempts":attempts}
+                    failed.append(url)
+                    break
+                if mime not in ("text/html","application/xhtml+xml"):
+                    raise ValueError("not an HTML inventory")
+                markup=body.decode(errors="replace")
+                if CHALLENGE.search(markup):
+                    raise ValueError("blocked or challenge page")
+                parser=Links()
+                parser.feed(markup)
+                if not parser.links:
+                    raise ValueError("empty or unsupported inventory format")
+                visits[url]={"url":url,"final":final,"links":len(parser.links),"attempts":attempts}
+                following=set(parser.next_pages)
+                for href,label in parser.links:
+                    link=urljoin(final,href).split("#")[0]
+                    if host(link)!=host(origin) or urlsplit(link).scheme!="https":
+                        continue
+                    if re.fullmatch(r"next(?: page)?[ »›→]*|suivant[e »›]*|siguiente[ »›]*",label,re.I):
+                        following.add(href)
+                    elif url==origin and DIRECTORY.search(label):
+                        following.add(href)
+                    elif DETAIL.search(urlsplit(link).path):
+                        rows[link]={"url":link,"title":label,"region":s["region"],"source":domain}
+                for href in sorted(following):
+                    link=urljoin(final,href).split("#")[0]
+                    if (host(link)==host(origin) and urlsplit(link).scheme=="https"
+                            and link not in attempted and link not in visits and link not in todo):
+                        todo.append(link)
+                break
+            except Exception as exc:
+                visits[url]={"url":url,"error":str(exc),"attempts":attempts}
+                if attempt==0 and retryable(exc) and (deadline is None or time.monotonic()+0.5<deadline):
+                    # Rate limiting is retried on a later invocation, not immediately.
+                    if not (isinstance(exc,urllib.error.HTTPError) and exc.code==429):
+                        time.sleep(0.5)
+                        continue
+                failed.append(url)
+                break
+    return {"version":2,"updatedAt":datetime.now(timezone.utc).isoformat(),
+            "visits":list(visits.values()),"results":list(rows.values()),
+            "remaining":list(dict.fromkeys(todo+failed))}
 
 def configured_sources(scope):
     items=read(ROOT/"research/source-coverage/2026-11-30-manual.json")["sources"] + read(PRIVATE/"sources.json",[])
     sources={}
     for item in items:
         domain=item["domain"]
-        region=GROUPS.get(domain,GROUPS.get(item["region"],item["region"]))
-        if scope=="resorts" and region in {*LOCAL,"US","West"}:continue
+        region=source_region(item)
+        if scope=="resorts" and region not in {"OR","WA","CA"} and item["region"] not in {"US rural","US specialty","Public","Follow-up"}:
+            continue
+        if region not in AREAS:region="US"
         sources[domain]=dict(item,region=region)
     return sources
 
-def run(scope,workers=6,sync=False):
+def run(scope,workers=6,sync=False,deadline=None):
     from checkpoint import Checkpoints
     journal=Checkpoints(scope,sync)
     path=PRIVATE/(str(today())+"-"+scope+"-inventory.json")
     state=read(path,{})
     sources=configured_sources(scope)
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
-        jobs={pool.submit(inventory,s):d for d,s in sources.items() if not state.get(d,{}).get("results")}
+        jobs={pool.submit(inventory,s,state.get(d),deadline):d for d,s in sources.items()
+              if state.get(d,{}).get("version")!=2 or state[d].get("remaining")}
         for job in concurrent.futures.as_completed(jobs):
-            state[jobs[job]]=job.result()
+            row=job.result()
+            if not row["visits"] and deadline is not None:
+                continue
+            state[jobs[job]]=row
             save(path,state)
             journal.add(path,{jobs[job]:state[jobs[job]]})
             if len(journal.events.get(path.name,{}))>=20:journal.flush()

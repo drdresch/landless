@@ -15,11 +15,11 @@ def counts(items):
     return {status: tally[status] for status in STATES}
 
 
-def summarize(private, day, scope, configured):
-    root = private / "jobs" / str(day) / scope
+def summarize(private, day, scope, configured, planner=None, job_scope=None):
+    root = private / "jobs" / str(day) / (job_scope or scope)
     queries = {
         (area, query): root / area / (hashlib.sha256(query.encode()).hexdigest()[:20] + ".json")
-        for area, query in plan(day, scope)
+        for area, query in (planner or plan)(day, scope)
     }
     # Include prior-day retries that aren't in this morning's query plan.
     query_state = {}
@@ -36,7 +36,7 @@ def summarize(private, day, scope, configured):
         attempts = [attempt for page in pages for attempt in page["attempts"]]
         if not attempts:
             state = "notReached"
-        elif any(attempt.get("matches", 0) for attempt in attempts):
+        elif any(attempt.get("matches", 0) or attempt.get("confirmedEmpty") for attempt in attempts):
             state = "searched"
         elif all("error" in attempt for attempt in attempts):
             state = "blocked"
@@ -45,6 +45,8 @@ def summarize(private, day, scope, configured):
             state = "unverified"
         per_region.setdefault(area, {"queries": [], "sources": []})["queries"].append(
             {"query": query, "status": state, "pages": pages,
+             "verifiedEmptyPages":sum(any(a.get("confirmedEmpty") for a in p["attempts"]) for p in pages),
+             "pageLimitReached": any(row.get("pageLimitReached") for row in states),
              "unfinishedPagination": any(not row.get("done") for row in states)}
         )
 
@@ -64,6 +66,7 @@ def summarize(private, day, scope, configured):
             state = "unverified"
         per_region.setdefault(source["region"], {"queries": [], "sources": []})["sources"].append(
             {"domain": domain, "status": state, "visits": visits, "unresolvedVisits": gaps,
+             "pendingPages": len(row.get("remaining", [])),
              "candidateLinks": len(row.get("results", []))}
         )
 
@@ -75,8 +78,9 @@ def summarize(private, day, scope, configured):
     full = bool(queries and configured) and all(
         not (totals["blocked"] or totals["notReached"] or totals["unverified"])
         for totals in combined.values()
-    ) and not any(item["unresolvedVisits"] for region in per_region.values() for item in region["sources"]
-    ) and not any(item["unfinishedPagination"] for region in per_region.values() for item in region["queries"])
+    ) and not any((item["unresolvedVisits"] or item["pendingPages"]) for region in per_region.values() for item in region["sources"]
+    ) and not any((item["unfinishedPagination"] or item["pageLimitReached"]) for region in per_region.values() for item in region["queries"])
     return {"date": str(day), "generatedAt": datetime.now(timezone.utc).isoformat(),
             "scope": scope, "coverageComplete": full,
-            "counts": combined, "regions": per_region}
+            "counts": combined, "regions": per_region,
+            "queriesAtPageLimit": sum(q["pageLimitReached"] for r in per_region.values() for q in r["queries"])}

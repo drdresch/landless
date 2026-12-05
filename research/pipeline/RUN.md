@@ -38,3 +38,28 @@ without verified inventory). A surfaced lead is not a reviewed listing.
 Preserve first-page failures for the next pass, alongside fresh discovery.
 When no changes qualify, say "no new verified finds from the sources reached"
 and disclose any remaining gaps.
+
+## Revised collector (shadow mode)
+
+`python3 scripts/collect.py --scope all --seconds 240` collects from every named
+source and a balanced set of regional queries in parallel. `--plan` prints
+the exact source/query manifest without network; `--deep` opts into the full
+long-tail query matrix. Access failures and unfinished pages remain in the day's
+checkpoints. Run again to continue, rather than restarting successful pages.
+Source hits and search hits are deduplicated into a private queue while retaining
+which routes found them. A separate review queue removes URLs already in the catalog
+or archive and prioritizes independently surfaced leads. The source plan is configuration, not evidence of a
+visit. A configured page or deadline limit may leave coverage incomplete.
+
+Look at `YYYY-MM-DD-all-daily-coverage.json` for the split between searched,
+blocked, unverified, and unreached. Exit 2 means partial. The date, scope and
+profile must match the run. A lead is not a qualified property. The collector
+does not alter live listings. After assessing lead quality, use
+`python3 scripts/discover.py --scope all --leads PATH` for page and current
+catalog photo checks, then use the existing evidence and publication steps
+above. Do not turn search-only evidence into an automatic publication.
+
+Rollout gate: first validate that the scheduled execution environment can make
+actual source requests and save a private receipt and review queue. Keep the
+existing 8 a.m. task as the single reporting cadence. Do not enable billable
+overage or move the source repository into public visibility to run a pilot.
