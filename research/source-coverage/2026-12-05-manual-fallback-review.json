@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "runId": "37fac73d-4800-832c-bd5a-3d3c5ff202c7",
+  "execution": "The scheduled task's manual invocation lacked the computer attachment tool and reported nine first-pass web queries, without a private checkpoint. Root reviewed its leads independently.",
+  "coverageComplete": false,
+  "isExecutableCoverageReceipt": false,
+  "reportedRegionalCoverage": {
+    "OR": "attempted",
+    "WA": "candidates",
+    "CA": "candidates",
+    "West": "attempted",
+    "US": "candidates",
+    "PR": "candidates",
+    "MX": "candidates",
+    "ES": "attempted",
+    "FR": "candidates"
+  },
+  "fullStatusAudit": false,
+  "fullPhotoAudit": false,
+  "photoChecks": {
+    "fr-ferrieres-saint-mary-mill-v30000582": {
+      "decoded": true,
+      "width": 1024,
+      "height": 768,
+      "referrer": "https://landless.netlify.app/"
+    }
+  },
+  "dispositions": {
+    "fr-ferrieres-saint-mary-mill-v30000582": "add",
+    "pr-guardarraya-patillas-4911891": "archive unavailable original ad, not confirmed sold",
+    "wa-kettle-falls-siochanta-2564335": "archive after four calendar months",
+    "WA_Tonasket_2603292": "hold; Nov 13 original and Dec 1 Pending in residential NWMLS, same parcel in parallel land listing; status conflicts",
+    "NY_Forestport_S1702545": "exclude July 30 original listing before August 5 cutoff",
+    "MX_Ensenada_142020538": "hold; current seller and original list date insufficiently verified",
+    "FR_Saint_Hilaire_3011445137": "hold; portal active, archived copy and insufficient original date/status reconciliation",
+    "FR_Vitry_87087697": "exclude; July 6 previously advertised and current status inconsistent"
+  }
+}

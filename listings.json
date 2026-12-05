@@ -721,36 +721,6 @@
     "added": "2026-11-22"
   },
   {
-    "id": "pr-guardarraya-patillas-4911891",
-    "name": "Guardarraya cottage, spring and garden land",
-    "location": "Guardarraya, Patillas, Puerto Rico",
-    "state": "PR",
-    "price": 139000,
-    "acres": 0.97,
-    "water": "A natural spring on property is advertised; beach approximately five minutes away by car, not beachfront.",
-    "waterfront": false,
-    "waterType": "spring",
-    "buildings": "Existing concrete 1-bedroom, 1-bath cottage with kitchen; cosmetic fixer.",
-    "utilities": "Solar panels and batteries are LEASED, not owned. Municipal water, septic and grid connection unverified.",
-    "why": "Almost an acre, an existing cottage and a reported spring, close to the warm southern coast.",
-    "risks": "CASH ONLY; as-is repairs. Solar/battery lease transfer needs approval. Verify water rights and potable quality, dwelling permits and title, zoning, flood and hurricane insurance. Beach is nearby, not on parcel. Conflicting advertised price on current broker pages: headline $149,000, longer description and broker index $139,000; confirm true asking price before relying on the $139,000 shown.",
-    "categories": [
-      "getaway",
-      "homestead",
-      "retirement"
-    ],
-    "features": [
-      "buildings",
-      "oddity"
-    ],
-    "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4911891&Sec=1",
-    "score": 9,
-    "image": "https://imgcache.clasificadosonline.com/PP/FS/2026/11/19/1119202681037PM0zqdyvab.jpg",
-    "updated": "2026-11-23",
-    "source": "Clasificados Online / Gabriel González Real Estate",
-    "added": "2026-11-22"
-  },
-  {
     "id": "pr-yauco-almacigo-alto-4892101",
     "name": "Five-cuerda finca with remodeled house",
     "location": "Almácigo Alto, Yauco, Puerto Rico",
@@ -1396,38 +1366,6 @@
     "updated": "2026-11-30"
   },
   {
-    "id": "wa-kettle-falls-siochanta-2564335",
-    "name": "Kettle River dry log cabin",
-    "location": "Kettle Falls, Stevens County, Washington",
-    "state": "WA",
-    "price": 145000,
-    "acres": 4.55,
-    "water": "Advertised Kettle River frontage; float and kayak potential. Swimming conditions unverified.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "New custom-built dry log cabin.",
-    "utilities": "Power runs through property; water, septic and connection to cabin unconfirmed.",
-    "why": "Riverfront cabin on 4.55 acres; listed at $200,000 Aug 4, reduced to $150,000 Nov 2 and $145,000 Nov 20, 2026 (NWMLS #2564335).",
-    "risks": "Marketed as vacant land; verify residential permits, legal access, floodplain, water/septic, and seasonal river conditions. Dry cabin is not a confirmed legal dwelling.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "buildings",
-      "oddity"
-    ],
-    "url": "https://www.redfin.com/WA/Kettle-Falls/0-58TBD-Siochanta-Dr-99141/unit-4/home/204401871",
-    "score": 8.9,
-    "image": "https://ssl.cdn-redfin.com/photo/1/mbphotov3/335/genMid.2564335_4_1.jpg",
-    "updated": "2026-11-30",
-    "source": "NWMLS / Lighthouse Brokerage via Redfin",
-    "added": "2026-11-30",
-    "originalListed": "2026-08-04",
-    "originalDateSource": "https://www.redfin.com/WA/Kettle-Falls/0-58TBD-Siochanta-Dr-99141/unit-4/home/204401871"
-  },
-  {
     "id": "es-a-coruna-mill-compound-11-21",
     "name": "Galician watermill and stone-house compound",
     "location": "A Coruña province, Galicia, Spain (exact municipality undisclosed)",
@@ -1917,5 +1855,39 @@
     "added": "2026-12-04",
     "originalListed": "2026-10-13",
     "originalDateSource": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107"
+  },
+  {
+    "id": "fr-ferrieres-saint-mary-mill-v30000582",
+    "name": "Former mill house with advertised water rights",
+    "location": "Ferrières-Saint-Mary, Cantal, France",
+    "mls": "V30000582",
+    "state": "FR",
+    "price": 160935,
+    "originalPrice": 149000,
+    "originalCurrency": "EUR",
+    "acres": 0.747,
+    "water": "Broker advertises water rights. Direct frontage, current rights and swimming suitability are unverified.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing 68 m² village mill house with three bedrooms, workshop, garage and cellars.",
+    "utilities": "Individual wastewater system needed, electrical repairs indicated and oil boiler missing. Verify water service and repair costs.",
+    "why": "A former mill with an existing home and about three-quarters of an acre, plus space for a workshop.",
+    "risks": "Fixer. Verify the water rights, flood risk, condition and fiber-cement outbuilding roof before relying on them. Approximate USD using ECB €1 = $1.0801 on December 4, 2026; exchange rates change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+    "score": 8,
+    "image": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_ea328807960e42f0165a2f823819089b-12673-4-1024x768.jpg",
+    "source": "Mon Agence Immobilière",
+    "updated": "2026-12-05",
+    "added": "2026-12-05",
+    "originalListed": "2026-09-04",
+    "originalDateSource": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/"
   }
 ]

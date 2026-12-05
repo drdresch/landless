@@ -1,0 +1,52 @@
+[
+  {
+    "id": "fr-ferrieres-saint-mary-mill-v30000582",
+    "source": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+    "originalListed": "2026-09-04",
+    "identityChecked": true,
+    "photoChecked": true,
+    "status": "active",
+    "residentialVerified": true,
+    "fxSource": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+    "fxDate": "2026-12-04",
+    "evidence": "The direct broker page for mandate V30000582 still shows the home for sale at €149,000; the broker page’s structured original publication date is September 4, 2026. Matching agency reference and listing details cross-check against Alentoor and Leboncoin; the later Leboncoin first-publication date refers to its copy. The photo from the exact broker gallery decoded at 1024 × 768 using the Landless referrer. No matching public or archived property found.",
+    "record": {
+      "id": "fr-ferrieres-saint-mary-mill-v30000582",
+      "name": "Former mill house with advertised water rights",
+      "location": "Ferrières-Saint-Mary, Cantal, France",
+      "mls": "V30000582",
+      "state": "FR",
+      "price": 160935,
+      "originalPrice": 149000,
+      "originalCurrency": "EUR",
+      "acres": 0.747,
+      "water": "Broker advertises water rights. Direct frontage, current rights and swimming suitability are unverified.",
+      "waterfront": false,
+      "waterType": "none",
+      "buildings": "Existing 68 m² village mill house with three bedrooms, workshop, garage and cellars.",
+      "utilities": "Individual wastewater system needed, electrical repairs indicated and oil boiler missing. Verify water service and repair costs.",
+      "why": "A former mill with an existing home and about three-quarters of an acre, plus space for a workshop.",
+      "risks": "Fixer. Verify the water rights, flood risk, condition and fiber-cement outbuilding roof before relying on them. Approximate USD using ECB €1 = $1.0801 on December 4, 2026; exchange rates change.",
+      "categories": [
+        "getaway",
+        "homestead"
+      ],
+      "features": [
+        "buildings",
+        "oddity"
+      ],
+      "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+      "score": 8,
+      "image": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_ea328807960e42f0165a2f823819089b-12673-4-1024x768.jpg",
+      "source": "Mon Agence Immobilière",
+      "updated": "2026-12-05",
+      "added": "2026-12-05"
+    }
+  },
+  {
+    "id": "pr-guardarraya-patillas-4911891",
+    "status": "withdrawn",
+    "source": "https://dev.clasificadosonline.com/m/NoAdIDM.asp?Sec=1&EventCode=9&ID=4911891",
+    "evidence": "Exact existing ad ID redirects on direct HTTP fetch to an explicit ‘ESTE NO ESTA DISPONIBLE’ page; the current source inventory does not show this $149,000 spring cottage. No current confirmed cross-listing found. Archive the existing listing as ad unavailable, not sold."
+  }
+]
