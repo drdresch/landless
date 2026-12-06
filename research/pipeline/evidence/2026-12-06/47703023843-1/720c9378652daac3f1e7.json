@@ -1,0 +1,111 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $95,995      3 Beds ⋅    2 Baths ⋅    26-7100 MLS    Discover comfortable, low-maintenance living in the desirable Los Robles Estates, a welcoming 55+ community offering a relaxed lifestyle and wonderful amenities. This well-maintained manufactured home features a desirable split floor plan, spacious open living area, and a bright, functional kitchen with an island, abundant cabinetry, and newer appliances. Walk-in closets, indoor laundry, and a thoughtful layout add everyday convenience, while a combination of laminate flooring and carpet creates a warm and inviting atmosphere. Major updates include a new roof and water heater in 2022. Enjoy the outdoors on the beautifully landscaped backyard patio, accented with colorful flowers and decorative white rock for easy-care enjoyment. A large covered carport, storage shed, and low-maintenance landscaping add to the home's appeal. Los Robles Estates residents enjoy access to a clubhouse, swimming pool, exercise room, and library, providing plenty of opportunities to stay active and connected. If you're ready to enjoy a simpler lifestyle without giving up comfort or community, this home is worth a look!   936 Tuberose Trail, Redding                 Listing courtesy of Clifford Realty.     ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-06T21:19:26.913368+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+  "sha256": "e3717396f4f1a15f63807d3b7f3faedecb0d6d54dfb3043006d724dcbf2ee730",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 936 Tuberose Trail, Redding, 96003 has 3 bedrooms, 2 bathrooms with 1560 square feet.",
+    "keywords": "936 Tuberose Trail, Redding, 96003, MLS® Number 26-7100",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+    "og:type": "website",
+    "og:title": "936 Tuberose Trail, Redding, 96003",
+    "og:image": "https://property-images.realgeeks.com/cashasta/2be9c90b3b8af9c2b9fd0be583cd98c0.jpg",
+    "og:description": "Property 936 Tuberose Trail, Redding, 96003 has 3 bedrooms, 2 bathrooms with 1560 square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "936 Tuberose Trail",
+    "og:locality": "Redding",
+    "og:postal-code": "96003",
+    "og:latitude": "40.6202",
+    "og:longitude": "-122.380096",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b15bf552cb6b31fbc5d26b9"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+      "name": "936 Tuberose Trail, Redding",
+      "description": "Discover comfortable, low-maintenance living in the desirable Los Robles Estates, a welcoming 55+ community offering a relaxed lifestyle and wonderful amenities. This well-maintained manufactured home features a desirable split floor plan, spacious open living area, and a bright, functional kitchen with an island, abundant cabinetry, and newer appliances. Walk-in closets, indoor laundry, and a thoughtful layout add everyday convenience, while a combination of laminate flooring and carpet creates a warm and inviting atmosphere. Major updates include a new roof and water heater in 2022. Enjoy the outdoors on the beautifully landscaped backyard patio, accented with colorful flowers and decorative white rock for easy-care enjoyment. A large covered carport, storage shed, and low-maintenance landscaping add to the home's appeal. Los Robles Estates residents enjoy access to a clubhouse, swimming pool, exercise room, and library, providing plenty of opportunities to stay active and connected. If you're ready to enjoy a simpler lifestyle without giving up comfort or community, this home is worth a look!",
+      "image": [
+        "https://property-images.realgeeks.com/cashasta/2be9c90b3b8af9c2b9fd0be583cd98c0.jpg",
+        "https://property-images.realgeeks.com/cashasta/1039c845be3447f871fd5b0a042767ce.jpg",
+        "https://property-images.realgeeks.com/cashasta/acd6ed5b24c26e7489ceecc6143b1de8.jpg",
+        "https://property-images.realgeeks.com/cashasta/c299b99b8f9faf9195b09e3fa70bef8d.jpg",
+        "https://property-images.realgeeks.com/cashasta/c1dcd206d223b654a14842bdfa11d24b.jpg"
+      ],
+      "datePosted": "2026-12-06",
+      "mainEntity": {
+        "@type": "Residence",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "936 Tuberose Trail",
+          "addressLocality": "Redding",
+          "addressRegion": "CA",
+          "postalCode": "96003"
+        },
+        "numberOfBedrooms": 3,
+        "numberOfBathroomsTotal": 2,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.6202,
+          "longitude": -122.380096
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 1560,
+          "unitText": "square feet"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 95995,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "936 Tuberose Trail, Redding, 96003\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n936 Tuberose Trail, Redding, CA 96003\n$95,995\n3\nBD\n2\nBA\n1,560\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$95,995\nStatus\nACTIVE\nDays on Market\n0\nMLS#\n26-7100\nSubtype\nManufactured In Park\nYear Built\n2002\nBedrooms\n3\nBathrooms\n2\nLiving Area\n1,560\nNeighborhood\nRedding NW\nMLS Area Major\nRedding Nw\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nDiscover comfortable, low-maintenance living in the desirable Los Robles Estates, a welcoming 55+ community offering a relaxed lifestyle and wonderful amenities. This well-maintained manufactured home features a desirable split floor plan, spacious open living area, and a bright, functional kitchen with an island, abundant cabinetry, and newer appliances. Walk-in closets, indoor laundry, and a thoughtful layout add everyday convenience, while a combination of laminate flooring and carpet creates a warm and inviting atmosphere. Major updates include a new roof and water heater in 2022. Enjoy the outdoors on the beautifully landscaped backyard patio, accented with colorful flowers and decorative white rock for easy-care enjoyment. A large covered carport, storage shed, and low-maintenance landscaping add to the home's appeal. Los Robles Estates residents enjoy access to a clubhouse, swimming pool, exercise room, and library, providing plenty of opportunities to stay active and connected. If you're ready to enjoy a simpler lifestyle without giving up comfort or community, this home is worth a look!\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nFlooring\nVinyl, Carpet, Laminate\nRoof\nComposition\nFoundation\nPier and Post, Concrete Perimeter\nParking Features\nAttached Carport\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of Clifford Realty.\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

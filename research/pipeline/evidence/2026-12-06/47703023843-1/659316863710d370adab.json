@@ -1,0 +1,292 @@
+{
+  "kind": "existing",
+  "id": "mx-el-sargento-casa-bonita-26-4753",
+  "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+  "checkedAt": "2026-12-06T21:19:23.550634+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+  "canonical": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+  "sha256": "38887cca6425c6f373078e3260e1da4f956973feba694dd37a312551df9483bb",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0",
+    "description": "1-bedroom ocean-view home for sale in El Sargento with a rooftop palapa terrace, Sea of Cortez views and good rental history. View photos and details.",
+    "og:site_name": "Cabo For Sale",
+    "og:type": "article",
+    "og:title": "1BR Home for Sale in El Sargento, La Paz | $225K",
+    "og:description": "1-bedroom ocean-view home for sale in El Sargento with a rooftop palapa terrace, Sea of Cortez views and good rental history. View photos and details.",
+    "og:url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+    "og:image": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171652687628000000-o.jpg",
+    "og:image:width": "1509",
+    "og:image:height": "1024",
+    "og:locale": "en_US",
+    "product:price:amount": "225000",
+    "product:price:currency": "USD",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@caboforsale",
+    "twitter:title": "1BR Home for Sale in El Sargento, La Paz | $225K",
+    "twitter:description": "1-bedroom ocean-view home for sale in El Sargento with a rooftop palapa terrace, Sea of Cortez views and good rental history. View photos and details.",
+    "twitter:image": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171652687628000000-o.jpg",
+    "twitter:label1": "Price",
+    "twitter:data1": "$225,000 USD",
+    "twitter:label2": "Location",
+    "twitter:data2": "El Sargento, La Paz",
+    "robots": "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+    "og:updated_time": "2026-11-12T16:20:04-07:00",
+    "og:image:secure_url": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171652687628000000-o.jpg",
+    "og:image:alt": "El Sargento, La Paz",
+    "og:image:type": "image/jpeg",
+    "generator": "WP Rocket 3.24.2"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Organization",
+            "RealEstateAgent"
+          ],
+          "@id": "https://caboforsale.mx/#organization",
+          "name": "caboforsale",
+          "url": "https://caboforsale.mx/",
+          "logo": "https://caboforsale.mx/wp-content/themes/caboforsale-theme/assets/brand/logo-inline-ink.png",
+          "telephone": "+1 (619) 604-9007",
+          "email": "info@caboforsale.mx",
+          "address": "Carretera Transpeninsular SJC-CSL Km. 4.3, Plaza Providencia Local 1, El Tezal, 23410 Cabo San Lucas, B.C.S., Mexico"
+        },
+        {
+          "@type": "RealEstateListing",
+          "@id": "https://caboforsale.mx/properties/el-sargento-la-paz-2/#listing",
+          "name": "El Sargento, La Paz",
+          "description": "Explore El Sargento, La Paz in El Sargento, La Paz. 1 bed, 1 bath, 1,175 sq ft luxury residence offered at $225,000 USD. View photos, details, and request a.",
+          "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+          "datePosted": "2026-11-10T05:00:00-07:00",
+          "dateModified": "2026-11-12T16:20:04-07:00",
+          "about": {
+            "@id": "https://caboforsale.mx/properties/el-sargento-la-paz-2/#property"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": 225000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/"
+          }
+        },
+        {
+          "@type": "SingleFamilyResidence",
+          "@id": "https://caboforsale.mx/properties/el-sargento-la-paz-2/#property",
+          "name": "El Sargento, La Paz",
+          "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "El Sargento",
+            "addressLocality": "La Paz",
+            "addressRegion": "Baja California Sur",
+            "addressCountry": "MX"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 24.084875,
+            "longitude": -109.999163
+          },
+          "numberOfBedrooms": 1,
+          "numberOfBathroomsTotal": 1,
+          "floorSize": {
+            "@type": "QuantitativeValue",
+            "value": 1174.99,
+            "unitCode": "FTK"
+          },
+          "additionalProperty": {
+            "@type": "PropertyValue",
+            "name": "Lot size (sq ft)",
+            "value": 2664.07
+          },
+          "image": [
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171652687628000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109180959178545000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171653760980000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109181000314060000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171702138658000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171703297591000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109181002240701000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171654598888000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171655517784000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171635951548000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171636739321000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171648709482000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171640881117000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171656372583000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171651653039000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171657415270000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171659191975000000-o.jpg",
+              "caption": "",
+              "category": ""
+            },
+            {
+              "src": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171659946543000000-o.jpg",
+              "caption": "",
+              "category": ""
+            }
+          ],
+          "containedInPlace": {
+            "@type": "Place",
+            "name": "El Sargento"
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://caboforsale.mx/properties/el-sargento-la-paz-2/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://caboforsale.mx/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Properties",
+              "item": "https://caboforsale.mx/properties/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "El Sargento, La Paz",
+              "item": "https://caboforsale.mx/properties/el-sargento-la-paz-2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How big is this house in El Sargento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The home has 1,175 sq ft (109 m2) of living space on a 2,664 sq ft (247 m2) lot."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many bedrooms and bathrooms does it have?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It has one bedroom, one full bathroom and one half bathroom."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What can you see from the house?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The listing describes views of the Sea of Cortez, the surrounding mountains and Cerralvo Island."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the home come furnished, and is it finished?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, it is sold furnished, and construction is completed."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is there outdoor space to enjoy the views?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, there is a rooftop terrace with a palapa, set up for relaxing and taking in the views."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Has this El Sargento home been used as a rental?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The remarks mention a good rental history. They describe it as an option for a full-time residence, vacation home or investment."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Where is it located in La Paz?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is in the El Sargento area of La Paz, near local amenities and just minutes from the beach."
+          }
+        }
+      ]
+    }
+  ],
+  "text": "1BR Home for Sale in El Sargento, La Paz | $225K\nSkip to main content\nSearch\nCommunities\nCabo San Lucas\nPedregal\nThe Saddles & Sunset Beach Road\nCabo San Lucas North-West\nUptown Cabo San Lucas\nCabo San Lucas North-East\nView all 10 →\nTourist Corridor – Cabo side\nEl Tezal\nCabo del Sol\nCabo Real / Las Ventanas\nChileno Bay / Montage\nCabo Bello\nView all 8 →\nTourist Corridor – San José side\nPalmilla\nQuerencia\nEl Tule\nCerro Colorado\nLadera San José\nView all 5 →\nSan José del Cabo\nClub Campestre\nPuerto Los Cabos\nSan José del Cabo Golf & Hills (Fonatur)\nSan José del Cabo North-West\nSan José del Cabo Beach\nView all 13 →\nEast Cape\nCosta Palmas\nLos Barriles & Buena Vista\nEl Cardonal & North of Los Barriles\nLa Ribera\nZacatitos & Punta Perfecta\nView all 8 →\nCabo Pacific\nQuivira\nDiamante\nRolling Hills\nRancho San Lucas\nSan Cristóbal\nView all 5 →\nTodos Santos & Pescadero\nPescadero & Cerritos\nTodos Santos\nMigriño\nElías Calles\nView all 4 →\nLa Paz\nDowntown La Paz\nEl Centenario\nEl Sargento\nLa Paz Beach Communities\nChametla\nView all 19 →\nLoreto\nLoreto Bay\nDowntown Loreto\nNopoló\nZaragoza\nLoreto North Beach\nView all 8 →\nRest of Baja California Sur\nSan Juanico\nBahía Concepción\nCentro Mulegé\nConstitución\nLópez Mateos\nView all 6 →View all communities →\nServices\nBuy\nSell\nProperty Management\nGuides\nBlog\n0\nTalk to our team\nSearch\nCommunities\nBuy\nSell\nProperty Management\nGuides\nBlog\nLog in\nRegister\nSaved favourites\n0\nDirect Contact\nTalk to our team\nCall direct\nEmail our team\nMessage on WhatsApp\nSearch properties\nPrice\nType\nBeds\nBaths\nMore\nBrowse\nFilters\nNext\nFilters\nPrice (USD)\nto\nUnder $500k\n$500k to $1M\n$1M to $2M\n$2M to $5M\n$5M and up\nReset\nShow 1 listing\nCategory\nHomes\nCondos\nLand and lots\nCommercial\nProperty type\nCommercial\nCondos\nFractional\nHouses\nLand\nPre-Construction Reservations\nReset\nShow 1 listing\nBedrooms\nAny\n1+\n2+\n3+\n4+\n5+\nReset\nShow 1 listing\nBathrooms\nAny\n1+\n2+\n3+\n4+\n5+\nReset\nShow 1 listing\nArea\nAll areas\nBaja California Sur\nCabo Pacific\nCabo San Lucas\nEast Cape\nLa Paz\nLoreto\nSan José del Cabo\nTodos Santos & Pescadero\nTourist Corridor – Cabo side\nTourist Corridor – San José side\nCommunity\nAny community\nBahía Concepción\nBay of Dreams\nBellavista (La Paz)\nCabo Bello\nCabo del Sol\nCabo Real / Las Ventanas\nCabo San Lucas Country Club\nCabo San Lucas Marina\nCabo San Lucas Near Beach & Marina\nCabo San Lucas North-East\nCabo San Lucas North-West\nCentro Mulegé\nCerro Colorado\nChametla\nChileno Bay / Montage\nClub Campestre\nColina del Sol (La Paz)\nConstitución\nCosta Azul\nCosta Palmas\nDanzante Bay\nDiamante\nDowntown Cabo San Lucas\nDowntown La Paz\nDowntown Loreto\nDowntown San José del Cabo\nEl Cardonal & North of Los Barriles\nEl Centenario\nEl Comitán\nEl Encanto & La Laguna\nEl Mogote (Paraíso del Mar)\nEl Sargento\nEl Tezal\nEl Tule\nElías Calles\nEsterito\nFidepaz\nForjadores SJD\nGringo & Lito Hills\nHacienda Beach Club\nLa Paz Beach Communities\nLa Paz West\nLa Posada (La Paz)\nLa Ribera\nLa Ventana\nLadera San José\nLigui\nLópez Mateos\nLoreto Bay\nLoreto North Beach\nLos Barriles & Buena Vista\nLos Planes\nMédano Beach, Cabo San Lucas\nMigriño\nMiraflores & Santiago\nMiramar (Loreto)\nMisiones del Cabo\nNopoló\nPalmilla\nPedregal\nPescadero & Cerritos\nPuerta Bugambilias\nPuerto Los Cabos\nPunta Ballena\nQuerencia\nQuivira\nRancho San Lucas\nRolling Hills\nSan Bartolo\nSan Cristóbal\nSan José del Cabo Above Highway 1\nSan José del Cabo Beach\nSan José del Cabo Golf & Hills (Fonatur)\nSan José del Cabo Marina, La Playita & La Choya\nSan José del Cabo North-East\nSan José del Cabo North-West\nSan Juan de la Costa\nSan Juanico\nSan Pedro\nSanta Rosalía\nThe Saddles & Sunset Beach Road\nTodos Santos\nUptown Cabo San Lucas\nVinorama & Cabo Pulmo\nZacatitos & Punta Perfecta\nZaragoza\nStatus\nActive\nSold\nOff market\nAll statuses\nDays on site\nAny\nLast 7 days\nLast 30 days\nLast 90 days\nSquare feet\nto\nLot size in sq ft\nto\nYear built\nto\nFeatures\nPool\nOcean View\nOcean Front\nFurnished\nPet Friendly\nOwner Financing\nGarage\nGolf Community\nPrice reduced\nReset all filters\nShow 1 listing\nReset\nShow 1 listing\nBrowse all properties\nPrevious\nNext\nAny beds\n1+\n2+\n3+\n4+\n5+\nAny baths\n1+\n2+\n3+\n4+\n5+\nSearch\nHome\n/\nProperties\n/\nEl Sargento, La Paz\nEl Sargento, La Paz\nEl Sargento, El Sargento · La Paz\nMLS 26-4753\nActive\nHouse\n$225,000 USD\nSave\nWhatsApp\nEmail\nFacebook\nX\nLinkedIn\nCopy link\nLink copied\nShare\nWhatsApp\nBeds\n1\nBaths\n1 full + 1 half\nInterior\n1,175 ft²\nLot\n2,664 ft²\nFeatured view\nView all 18 photos\nOverview\nThe Residence\nThis 1-bedroom ocean-view home for sale in El Sargento looks across the Sea of Cortez to Cerralvo Island and the surrounding mountains. A rooftop terrace with a palapa is the place to relax and take in the views, and the furnished home comes with a BBQ area and storage. With a good rental history and the beach minutes away, it works as a residence, getaway or investment in Baja California Sur.\nCharming one-bedroom home located in the El Sargento area, offering beautiful views of the Sea of Cortez, surrounding mountains and Cerralvo Island.\nThe property features a rooftop terrace with a palapa, providing a great space to relax and enjoy the views.\nWith a good rental history, this property is a great option as a full-time residence, vacation home or investment opportunity.\nConveniently located near local amenities and just minutes from the beach.\nFAQ\nQuestions about this property\nHow big is this house in El Sargento?\nThe home has 1,175 sq ft (109 m2) of living space on a 2,664 sq ft (247 m2) lot.How many bedrooms and bathrooms does it have?\nIt has one bedroom, one full bathroom and one half bathroom.What can you see from the house?\nThe listing describes views of the Sea of Cortez, the surrounding mountains and Cerralvo Island.Does the home come furnished, and is it finished?\nYes, it is sold furnished, and construction is completed.Is there outdoor space to enjoy the views?\nYes, there is a rooftop terrace with a palapa, set up for relaxing and taking in the views.Has this El Sargento home been used as a rental?\nThe remarks mention a good rental history. They describe it as an option for a full-time residence, vacation home or investment.Where is it located in La Paz?\nIt is in the El Sargento area of La Paz, near local amenities and just minutes from the beach.Preguntas frecuentes en español\n¿Qué tamaño tiene esta casa en El Sargento?\nLa casa tiene 109 m2 (1,175 sq ft) de construcción en un terreno de 247 m2 (2,664 sq ft).\n¿Cuántas recámaras y baños tiene?\nTiene una recámara, un baño completo y un medio baño.\n¿Qué vista tiene la propiedad?\nEl anuncio habla de vista al Mar de Cortés, a las montañas de los alrededores y a la Isla Cerralvo.\n¿La casa se vende amueblada y está terminada?\nSí, se vende amueblada y la construcción está terminada.\n¿Tiene algún espacio al aire libre para disfrutar la vista?\nSí, cuenta con una terraza en la azotea con palapa, ideal para relajarse y disfrutar las vistas.\n¿Esta casa de El Sargento se ha usado como renta?\nSegún la descripción, tiene un buen historial de renta. Se presenta como opción para vivir todo el año, como casa de vacaciones o como inversión.\n¿Dónde se ubica dentro de La Paz?\nEstá en la zona de El Sargento, en La Paz, cerca de servicios locales y a pocos minutos de la playa.\nSpecifications\nProperty Details\nListing details\nMLS ID\n26-4753\nStatus\nActive\nProperty type\nHouse\nInterior and build\nAC living area\n1,175 ft²\nTotal construction\n1,175 ft²\nTerraces\n32 ft²\nStyle\nOne Story\nConstruction status\nCompleted\nConstruction type\nConcrete / Cinder Block\nFurnished\nFurnished\nViews\nPrimary view\nOcean\nSecondary view\nMountain\nOwnership and costs\nTitle\nFideicomiso (Scotia)\nUtilities and services\nElectricity\nCFE\nWater\nMuni\nWater heater\nTank\nInternet\nInfinitum\nIncluded Equipment\nAppliances\nMicrowave, Refrigerator\nNeighborhood\nLocation & Neighborhood\nEl Sargento, El Sargento · La Paz\nLoading location map...\n×\nReal estate data provided for consumers’ personal, non-commercial use. Information is deemed reliable but not guaranteed. Read the full MLS listing disclaimer.\nPrivate Guidance\nInterested in this residence?\nConnect directly with our local advisory team for verified details, private showings, and acquisition assistance.\nLeave this empty\nName *\nEmail *\nPhone\nHow can our team help?\nRequest Private Details\nVerified MLS data and private advisory from the CaboForSale team. No unsolicited contacts.\nCurated Collection\nSimilar Properties in Los Cabos\nView all properties\nEl Sargento · La Paz\nLot in El Sargento, La Paz\n$125,000 USD\nEl Sargento · La Paz\nLot in El Sargento, La Paz\n$1,695,000 USD\nEl Sargento · La Paz\nS/N Proyecto futura Carretera, El Sargento, La Paz\n$76,000 USD\nRequest Info\nWhatsApp\nIndependent real estate guidance and MLS property search across Los Cabos, Baja California Sur.\nContact\n+1 (619) 604-9007\n[email protected]\nWhatsApp +52 624 147 1728\nTalk to our team\nMessage on WhatsApp\nExplore\nAll listings\nSingle family homes\nCondominiums\nLand & lots\nCommercial properties\nSearch by map\nCommunities\nPedregal\nPalmilla\nQuerencia\nPuerto Los Cabos\nCabo del Sol\nChileno Bay\nView all communities →\nServices\nBuying in Mexico\nSelling your property\nProperty management\nGuides\n© 2026 Cabo for Sale. All rights reserved. Independently owned and operated.\nAbout\nPrivacy\nTerms\nListing disclaimer\nReal estate data provided for consumers' personal, non-commercial use. Information is deemed reliable but not guaranteed accurate by the MLS.\nChat with our team\nUnlock Full Listing Details\nRegister free to see every photo, the price history, and save your favorite listings.\nLeave this empty\nFirst Name\nLast Name\nEmail Address\nPhone Number (with area code, used to log in)\nUnlock Full Access\nAlready registered? Log in\nBack to search\nSave this search\nSave your search to come back to it anytime and get new matches by email.\nSearch name\nAlert frequency\nInstantly\nDaily\nEvery 3 days\nWeekly\nEvery 14 days\nMonthly\nCancel\nSave search"
+}
