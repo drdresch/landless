@@ -1,0 +1,108 @@
+{
+  "kind": "existing",
+  "id": "city-center-motel-burns-or",
+  "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+  "checkedAt": "2026-12-06T21:00:51.081168+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+  "canonical": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+  "sha256": "f0a6c51620bf2a446eb7848418fba11b270c462a1d86c5dec0da35f883eb31a7",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0",
+    "google-site-verification": "Zzj61IfUL6HU1pe9p40OXD5AeZCzcoDFwTCFtGjNMqQ",
+    "description": "\r\n\r\nCommercial\r\nRedevelopment Opportunity – Former Motel in Burns\r\n\r\nLocated at 73 W Monroe Street in\r\nBurns, Oregon, this former motel property offer",
+    "og:image": "https://media.unitedcountry.com/uc-media/listings/pictures/1155475/63f12475-4324-4116-a39a-acb74248527e.jpg?w=1200&h=600",
+    "twitter:card": "summary",
+    "twitter:description": "\r\n\r\nCommercial\r\nRedevelopment Opportunity – Former Motel in Burns\r\n\r\nLocated at 73 W Monroe Street in\r\nBurns, Oregon, this former motel property offer",
+    "twitter:title": "United Country Real Estate - United Country Real Estate Eastern Oregon Commercial Redevelopment Opportunity in Burns",
+    "twitter:image": "https://media.unitedcountry.com/uc-media/listings/pictures/1155475/63f12475-4324-4116-a39a-acb74248527e.jpg",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Eastern Oregon Commercial Redevelopment Opportunity in Burns",
+    "og:description": "\r\n\r\nCommercial\r\nRedevelopment Opportunity – Former Motel in Burns\r\n\r\nLocated at 73 W Monroe Street in\r\nBurns, Oregon, this former motel property offer",
+    "og:url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+    "og:site_name": "United Country Real Estate",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Facebook",
+    "og:image:type": "image/jpeg"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+      "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+      "name": "Eastern Oregon Commercial Redevelopment Opportunity in Burns",
+      "description": "CommercialRedevelopment Opportunity – Former Motel in BurnsLocated at 73 W Monroe Street inBurns, Oregon, this former motel property offer",
+      "image": "https://media.unitedcountry.com/uc-media/listings/pictures/1155475/63f12475-4324-4116-a39a-acb74248527e.jpg",
+      "datePosted": "2026-12-06",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Burns",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "73 W Monroe St",
+          "addressLocality": "Burns",
+          "addressRegion": "Oregon",
+          "postalCode": "97720",
+          "addressCountry": "United States"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "43.5859",
+          "longitude": "-119.0553"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "160000.00",
+        "priceCurrency": "USD",
+        "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+        "availability": "https://schema.org/InStock",
+        "priceValidUntil": "2027-12-06",
+        "seller": {
+          "@type": "Organization",
+          "name": "United Country Real Estate"
+        }
+      },
+      "about": {
+        "@type": "Residence",
+        "name": "Eastern Oregon Commercial Redevelopment Opportunity in Burns",
+        "description": "CommercialRedevelopment Opportunity – Former Motel in BurnsLocated at 73 W Monroe Street inBurns, Oregon, this former motel property offer",
+        "numberOfRooms": 0,
+        "numberOfBedrooms": 0,
+        "numberOfBathroomsTotal": 24,
+        "yearBuilt": 1948,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "8,120 SqFt",
+          "unitCode": "FTK"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "73 W Monroe St",
+          "addressLocality": "Burns",
+          "addressRegion": "Oregon",
+          "postalCode": "97720",
+          "addressCountry": "United States"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "43.5859",
+          "longitude": "-119.0553"
+        }
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "@id": "https://media.unitedcountry.com/uc-media/listings/pictures/1155475/63f12475-4324-4116-a39a-acb74248527e.jpg?w=320&h=180",
+        "url": "https://media.unitedcountry.com/uc-media/listings/pictures/1155475/63f12475-4324-4116-a39a-acb74248527e.jpg?w=320&h=180",
+        "contentUrl": "https://media.unitedcountry.com/uc-media/listings/pictures/1155475/63f12475-4324-4116-a39a-acb74248527e.jpg?w=320&h=180",
+        "caption": "Eastern Oregon Commercial Redevelopment Opportunity in Burns",
+        "width": 320,
+        "height": 180
+      }
+    }
+  ],
+  "text": "Eastern Oregon Commercial Redevelopment Opportunity in Burns\n800-999-1020\nContact\n|\nSearch\nAll Properties\nAll Auctions\nUC Ranch Properties\nRealtree UC Hunting Properties\nUC Commercial Properties\nProperty Types\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial Properties\nBusinesses For Sale\nHospitality\nBed & Breakfast\nHotel & Motel\nResort Property\nRestaurants & Bars\nPoultry Farms\nInvestment Properties\nAuctions\nReal Estate\nPersonal Property\nEquipment\nInternational\nCanada\nColombia\nCosta Rica\nPanama\nContact United Country\nBuyers & Sellers\nAbout\nAbout United Country\nAbout UC Auction Services\nFind an Office\nUnited Country News\nReal Estate News\nJoin United Country\nRequest a Free UC Catalog\nOffice Locations\nJoin Our Team\nOwn a Franchise\nAgents\nAuctioneers\nSIGN IN\n800-999-1020\nContact\n|\nX\nSearch\nAll Properties\nAll Auctions\nUC Ranch Properties\nRealtree UC\nUC Commercial Properties\nProperty Types\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial Properties\nBusinesses For Sale\nHospitality\nBed & Breakfast\nHotel & Motel\nResort Property\nRestaurants & Bars\nPoultry Farms\nInvestment Properties\nAuctions\nAuctions\nReal Estate\nPersonal Property\nEquipment\nInternational\nInternational\nCanada\nColombia\nCosta Rica\nPanama\nContact United Country\nBuyers & Sellers\nAbout\nAbout United Country\nAbout UC Auction Services\nFind an Office\nUnited Country News\nReal Estate News\nJoin United Country\nRequest a Free UC Catalog\nOffice Locations\nJoin Our Team\nOwn a Franchise\nAgents\nAuctioneers\nSIGN IN\nPENDING\n$160,000\n24.0\nbaths\n8,120 SqFt\n0.42 Acres\nEastern Oregon Commercial Redevelopment Opportunity in Burns\n73 W Monroe St, Burns, Oregon 97720 | Harney County\nPhotos\nMap\nDocuments\nSearch\nEastern Oregon Commercial Redevelopment Opportunity in Burns\nAgent Information\nMardy Stewart\n(541) 413-5770\nmardystewart@yahoo.com\nOpen Profile\nI would like to inquire about the property located at 73 W Monroe St, Burns, OR, 97720 (#36102-000184)\nSubmit\nMardy Stewart\nJett Blackburn Real Estate Inc.\nBroker\nMardy Stewart has been in real estate since 1999. Encouraged to join the Blackburn Real Estate family from her mother who had been in real estate since 1980. Mardy had been in the grocery industry for the 20 years prior to going into real estate. Mardy, who was raised in Harney County, enjoys the outdoors. Camping, fishing and hunting are activities that she enjoys while gardening and cooking for her family is her passion. Mardy has four children and 6 grandchildren. She lives on a few acres outside of town where she grows hay and raises her own beef. She specializes in home sales but handles small acreages, hobby farms and rural properties as well.\nProperty Details\nCommercial\nRedevelopment Opportunity – Former Motel in Burns\nLocated at 73 W Monroe Street in\nBurns, Oregon, this former motel property offers an opportunity for an\ninvestor, developer, or buyer looking for a commercial redevelopment project in\nthe heart of Burns. Previously operated as the City Center Motel, the property\nconsists of approximately 8,120 square feet of improvements situated on 0.42±\nacres of commercially zoned land.\nThe existing motel contains 23\nindividual motel units, each with its own bathroom. An office area includes an\nattached 2-bedroom, 1-bathroom living quarters, providing additional space that\nwas historically used in conjunction with the motel operation. The property\nalso includes a separate laundry unit this is unusable.\nThe motel is currently in significant\nneed of repair and renovation. Depending on a buyer's plans and evaluation of\nthe existing structures, the property may be considered for extensive\nrehabilitation or demolition and redevelopment. The commercial zoning provides\nan opportunity for buyers to explore a variety of potential future uses,\nsubject to City of Burns zoning, permitting, and development requirements.\nPublic property records identify the\nparcel as 23S 31E 7CD Tax Lot 10300 and confirm approximately 8,120 square feet\nof building area and commercial land use. The property is situated within\nBurns, providing convenient access to downtown businesses, shopping, services,\nand Highway 20.\nFor the right buyer, this property\npresents an opportunity to reimagine an established commercial site—whether\nthrough restoration of the existing motel configuration or redevelopment for a\nnew commercial use. Motel not currently in use but a couple units have fulltime\nrenters.\nProperty Details:\nAddress: 73 W Monroe St, Burns, OR 97720\nProperty Type: Former Motel / Commercial\nZoning: Commercial\nLot Size: 0.42± Acres\nBuilding Area: Approximately 8,120 Sq. Ft.\nMotel Units: 23\nBathrooms: 24 total\nOffice with Attached Living Quarters: 2 Bedrooms / 1\nBathroom\nAdditional Laundry Unit\nTaxes: $3,844.11\nCondition: Significant repairs/renovation needed or\npotential demolition and redevelopment\nProperty Features\nEastern Oregon Commercial\nCommercial Building For Sale\nOld Motel For Sale\n23 Motel Units\n24 Bathrooms\nLiving Quarters 2bed/1bath\nCommercial Property\nHotels / Motels\nCall Mardy (541) 413-5668\nProperty Details\nStreet Address:\n73 W Monroe St\nCity:\nBurns\nState:\nOregon\nPostal Code:\n97720\nCountry:\nUnited States\nCounty:\nHarney\nListing ID:\n36102-000184\nCourtesy of:\nJett Blackburn Real Estate Inc.\nMap View\nDocuments\n73 W Monroe St - Bailey\nDone\nListing added to Favorites\nDone\nListing removed from Favorites\nProperty For Sale by Type\nCountry Homes\nRanches\nFarms\nHunting Properties\nFishing Properties\nLand\nWaterfront Properties\nMountain Homes\nCommercial\nAuctions\nMore\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial\nBusinesses For Sale\nHospitality\nBed & Breakfast\nHotel & Motel\nResort Property\nRestaurants & Bars\nPoultry Farms\nInvestment Properties\nAuctions\nReal Estate\nPersonal Property\nEquipment\nInternational\nCanada\nCosta Rica\nPanama\nReal Estate For Sale by State\nTexas\nMissouri\nKansas\nMontana\nColorado\nFlorida\nCalifornia\nTennessee\nMississippi\nWisconsin\nMore\nAlabama\nAlaska\nArizona\nArkansas\nCalifornia\nColorado\nConnecticut\nDelaware\nFlorida\nGeorgia\nHawaii\nIdaho\nIllinois\nIndiana\nIowa\nKansas\nKentucky\nLouisiana\nMaine\nMaryland\nMassachusetts\nMichigan\nMinnesota\nMississippi\nMissouri\nMontana\nNebraska\nNevada\nNew Hampshire\nNew Jersey\nNew Mexico\nNew York\nNorth Carolina\nNorth Dakota\nOhio\nOklahoma\nOregon\nPennsylvania\nRhode Island\nSouth Carolina\nSouth Dakota\nTennessee\nTexas\nUtah\nVermont\nVirginia\nWashington\nWest Virginia\nWisconsin\nWyoming\nAbout Us\nAbout United Country\nContact Us\nJoin Our Team\nNews\nSign In\nSite Map\nPrivacy Policy\nTerms of Use\nEach Office Independently Owned And Operated.\nThe information provided herein is deemed accurate,\nbut subject to errors, omissions, price changes,\nprior sale or withdrawal. United Country does not guarantee\nor is anyway responsible for the accuracy or completeness of information,\nand provides said information without warranties of any kind.\nPlease verify all facts with the affiliate.\n\"TREC Consumer Protection Notice\"\n800.999.1020\nContact\nV 4.8.7.7\nThe Digital Millennium Copyright Act of 1998, 17 U.S.C. § 512 (the “DMCA”) provides recourse for copyright owners who believe that material appearing on the Internet infringes their rights under U.S. copyright law. If you believe in good faith that any content or material made available in connection with our website or services infringes your copyright, you (or your agent) may send us a notice requesting that the content or material be removed, or access to it blocked. Notices must be sent in writing by email to: Legal@UnitedRealEstate.com\nThe DMCA requires that your notice of alleged copyright infringement include the following information: (1) description of the copyrighted work that is the subject of claimed infringement; (2) description of the alleged infringing content and information sufficient to permit us to locate the content; (3) contact information for you, including your address, telephone number and email address; (4) a statement by you that you have a good faith belief that the content in the manner complained of is not authorized by the copyright owner, or its agent, or by the operation of any law; (5) a statement by you, signed under penalty of perjury, that the information in the notification is accurate and that you have the authority to enforce the copyrights that are claimed to be infringed; and (6) a physical or electronic signature of the copyright owner or a person authorized to act on the copyright owner’s behalf. Failure to include all of the above information may result in the delay of the processing of your complaint.\nWe use cookies and similar technologies to improve your experience, analyze site traffic, and personalize content.\nYou can choose which categories to allow. For more details, see our\nPrivacy Policy.\nAccept All\nReject All\nManage Preferences\nEssential Cookies\nRequired for the website to function. Cannot be disabled.\nFunctional Cookies\nRemember your preferences and enable enhanced features.\nAnalytics Cookies\nHelp us understand how visitors use our site (Google Analytics, Hotjar).\nMarketing Cookies\nUsed for advertising and remarketing (Google Ads, social media pixels).\nSave Preferences"
+}
