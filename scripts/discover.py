@@ -19,7 +19,7 @@ PRIVATE = ROOT / "research" / "pipeline"
 REGIONS = {"OR": "Oregon", "WA": "Washington", "CA": "Northern California",
            "West": "New Mexico Nevada Colorado Arizona", "US": "Other eligible U.S. areas",
            "PR": "Puerto Rico", "MX": "México", "ES": "España", "FR": "France",
-           "SX": "Sint Maarten"}
+           "SX": "Sint Maarten", "VI": "St. Croix"}
 
 MAINE_SOURCES = {
     "realtyofmaine.com", "acres-away.com", "meservier.com", "maryroyportland.com",
@@ -32,8 +32,9 @@ def is_maine_state(value):
     return str(value or "").strip().upper() in {"ME", "MAINE"}
 
 
-def is_sint_maarten_apartment(row):
-    if row.get("region") != "SX" and row.get("state") != "SX":
+def is_excluded_island_apartment(row):
+    house_only_regions = {"SX", "VI"}
+    if row.get("region") not in house_only_regions and row.get("state") not in house_only_regions:
         return False
     # A house with a separate studio still meets the search preference.
     label = row.get("title") or row.get("name") or ""
@@ -49,7 +50,7 @@ def is_maine_lead(row):
     host = (parts.hostname or row.get("domain") or "").lower()
     if any(host == domain or host.endswith("." + domain) for domain in MAINE_SOURCES):
         return True
-    if row.get("region") in {"FR", "ES", "MX", "PR", "SX", "France", "Spain", "Mexico"}:
+    if row.get("region") in {"FR", "ES", "MX", "PR", "SX", "VI", "France", "Spain", "Mexico"}:
         return False
     if re.search(r"/(?:me|maine)/|[-_/]me[-_]0[34]\d{3}(?!\d)", parts.path, re.I):
         return True
@@ -182,7 +183,7 @@ def run(args):
                     yield {k:item[k] for k in ("kind","url","region","title") if k in item}
         leads = read(args.leads) if args.leads else discover(args.scope,args.region,args.category,args.workers,record)
         for row in leads:
-            if not (is_maine_lead(row) or is_sint_maarten_apartment(row)):
+            if not (is_maine_lead(row) or is_excluded_island_apartment(row)):
                 yield {"kind":"discovery","url":row["url"],"region":row.get("region"),"title":row.get("title","")}
     def work(t):
         for attempt in range(2):
@@ -214,7 +215,7 @@ def run(args):
             save(path,state)
             record(path,dict(state,checks=changed))
         for task in tasks():
-            if is_maine_lead(task) or is_sint_maarten_apartment(task):
+            if is_maine_lead(task) or is_excluded_island_apartment(task):
                 continue
             k = task["kind"] + ":" + (task["url"] or task.get("id",""))
             if k in seen or (k in checks and checks[k]["status"]!="unverified"):

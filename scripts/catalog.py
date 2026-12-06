@@ -54,7 +54,7 @@ def apply(catalog, archive, observations, day):
             if not (has_size and 0<r["price"]<=250000 and r["state"] not in ("MT","ID")
                     and r["url"].startswith("https://") and r.get("categories") and isinstance(r.get("features"),list)):
                 raise ValueError("invalid property")
-            if r["state"] in ("MX","ES","PR","FR","SX") and not obs.get("residentialVerified"):
+            if r["state"] in ("MX","ES","PR","FR","SX","VI") and not obs.get("residentialVerified"):
                 raise ValueError("existing dwelling required")
             if r["state"] in ("ES","FR") and not (r.get("originalCurrency")=="EUR" and r.get("originalPrice") and obs.get("fxSource") and obs.get("fxDate")):
                 raise ValueError("missing euro conversion evidence")
@@ -64,8 +64,19 @@ def apply(catalog, archive, observations, day):
                 raise ValueError("Sint Maarten asking price must be advertised in USD")
             if r["state"] == "SX" and r.get("propertyType") not in ("house", "cottage", "townhouse"):
                 raise ValueError("Sint Maarten listings must be houses, cottages or separately deeded townhouses")
+            if r["state"] == "VI":
+                if r.get("island") != "St. Croix" or r.get("propertyType") not in ("house", "cottage", "townhouse"):
+                    raise ValueError("Only St. Croix houses, cottages and separately deeded townhouses qualify")
+                if r["price"] >= 250000 or not obs.get("advertisedUSD"):
+                    raise ValueError("St. Croix asking prices must be below $250,000 USD")
             original = dt.date.fromisoformat(obs["originalListed"])
-            if original < cutoff(day) or original > day or occupied & keys(r):
+            # A specifically requested St. Croix house can remain while advertised
+            # active. Only a reviewed observation can grant this age exception.
+            keep_while_available = r["state"] == "VI" and obs.get("keepWhileAvailable") is True
+            r.pop("keepWhileAvailable", None)
+            if keep_while_available:
+                r["keepWhileAvailable"] = True
+            if (original < cutoff(day) and not keep_while_available) or original > day or occupied & keys(r):
                 result["duplicates" if occupied & keys(r) else "expired"].append(identifier)
                 continue
             public[identifier] = dict(r,added=day.isoformat(),updated=day.isoformat())
@@ -95,13 +106,16 @@ def apply(catalog, archive, observations, day):
         elif "currentPrice" in obs and obs.get("status")=="active" and row["price"]!=obs["currentPrice"]:
             if not 0 < obs["currentPrice"] <= 250000:
                 raise ValueError("price outside public budget; review for private watchlist")
+            if row["state"] == "VI" and obs["currentPrice"] == 250000:
+                raise ValueError("St. Croix asking prices must be below $250,000 USD")
             if row["price"] != obs["previousPrice"]:
                 raise ValueError("concurrent price change")
             row.setdefault("priceHistory",[]).append({"from":row["price"],"to":obs["currentPrice"],"date":day.isoformat(),"source":obs["source"]})
             row.update(price=obs["currentPrice"],updated=day.isoformat())
             result["prices"].append(identifier)
     for identifier,row in list(public.items()):
-        if row.get("originalDateSource") and row.get("originalListed","9999") < cutoff(day).isoformat():
+        if (row.get("originalDateSource") and row.get("originalListed", "9999") < cutoff(day).isoformat()
+                and not (row["state"] == "VI" and row.get("keepWhileAvailable") is True)):
             archived.append(dict(row, archived=day.isoformat(), removalReason="Original listing exceeds four calendar months.",statusSource=row["originalDateSource"]))
             del public[identifier]
             result["expired"].append(identifier)

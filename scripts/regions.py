@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 from collections import deque
 from datetime import datetime, timezone
 
-from discover import PRIVATE, ROOT, fetch, is_maine_lead, is_sint_maarten_apartment, read, save, today
+from discover import PRIVATE, ROOT, fetch, is_maine_lead, is_excluded_island_apartment, read, save, today
 
 AREAS = {
     "OR": ["Oregon"], "WA": ["Washington state"], "CA": ["Northern California"],
@@ -18,6 +18,7 @@ AREAS = {
     "US": ["Vermont", "New York state", "Great Lakes", "warm inland southern USA"],
     "FR": ["France"], "ES": ["España"], "MX": ["México"], "PR": ["Puerto Rico"],
     "SX": ["Sint Maarten", "St Maarten"],
+    "VI": ["St. Croix USVI"],
 }
 SUBAREAS = {"OR":["Oregon coast","Wallowa County Oregon","Rogue River Oregon","Umpqua Oregon"],
     "WA":["Olympic Peninsula Washington","Columbia Gorge Washington","eastern Washington"],
@@ -26,7 +27,8 @@ SUBAREAS = {"OR":["Oregon coast","Wallowa County Oregon","Rogue River Oregon","U
     "ES":["Galicia","Asturias","Andalucía"],"MX":["Yucatán","Campeche","Jalisco","Nayarit"],
     "PR":["oeste de Puerto Rico","sur de Puerto Rico","norte de Puerto Rico","este de Puerto Rico"],
     "SX":["Simpson Bay Sint Maarten","Cole Bay Sint Maarten","Maho Sint Maarten",
-          "Cupecoy Sint Maarten","Philipsburg Sint Maarten","Point Blanche Sint Maarten"]}
+          "Cupecoy Sint Maarten","Philipsburg Sint Maarten","Point Blanche Sint Maarten"],
+    "VI":["Frederiksted St. Croix","Christiansted St. Croix","Kingshill St. Croix"]}
 RESORTS = ["former campground", "former RV park", "former fishing resort",
            "former summer camp", "closed hot springs resort", "former mobile home park",
            "church camp", "scout camp", "cabin court", "campground liquidation"]
@@ -45,6 +47,8 @@ LOCAL = {
     "PR": ("en venta", ["antiguo parador", "finca con casa", "casa cerca playa", "campamento con cabañas", "antiguo motel"]),
     "SX": ("for sale under $250,000 USD", ["small detached house", "cottage",
                                           "standalone fixer-upper house", "separately deeded townhouse"]),
+    "VI": ("for sale under $250,000 USD", ["single-family house", "fixer-upper house",
+                                          "detached cottage", "small house near the beach"]),
 }
 GROUPS = {"Spain":"ES","France":"FR","Mexico":"MX","PR":"PR","casalerta.com":"PR",
           "remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES",
@@ -59,7 +63,7 @@ def source_region(item):
 def is_excluded_query(area, query):
     domain = query.split()[0][5:] if query.startswith("site:") else ""
     row = {"region": area, "title": query, "domain": domain}
-    return is_maine_lead(row) or is_sint_maarten_apartment(row)
+    return is_maine_lead(row) or is_excluded_island_apartment(row)
 
 def plan(day, scope, region=None, category=None):
     areas = list(AREAS) if scope == "all" else ["OR","WA","CA"]
@@ -73,7 +77,7 @@ def plan(day, scope, region=None, category=None):
             for term in terms:
                 if category is None or category==term:
                     yield area, f"{where} {term} {suffix}"
-            if category is None or category=="history":
+            if area != "VI" and (category is None or category=="history"):
                 yield area, f"{where} historical closure former resort name"
         if category in (None,"history"):
             for row in read(PRIVATE/"watchlist.json",[]):
@@ -173,7 +177,7 @@ def search(job):
                 if not url.startswith(("https://","http://")) or (domain and host!=domain and not host.endswith("."+domain)):
                     continue
                 row = {"title": title, "url": url, "region": area}
-                if not (is_maine_lead(row) or is_sint_maarten_apartment(row)) and re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront|condo|apartment|house|cottage",title+" "+url,re.I):
+                if not (is_maine_lead(row) or is_excluded_island_apartment(row)) and re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront|condo|apartment|house|cottage",title+" "+url,re.I):
                     hits[url]=row
             attempt={"engine":engine,"matches":len(hits)}
             if getattr(rows,"confirmed_empty",False):

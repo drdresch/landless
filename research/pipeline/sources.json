@@ -94,5 +94,32 @@
       "https://www.4u-realestate.org/our-properties-for-sale/"
     ],
     "query": "Sint Maarten detached house or cottage for sale under $250,000 USD"
+  },
+  {
+    "domain": "coldwellbankervi.com",
+    "region": "VI",
+    "firstSeen": "2026-12-06",
+    "inventoryUrls": [
+      "https://coldwellbankervi.com/listings/residential-single/"
+    ],
+    "query": "St. Croix USVI single-family house for sale under $250,000 USD"
+  },
+  {
+    "domain": "seaglassproperties.com",
+    "region": "VI",
+    "firstSeen": "2026-12-06",
+    "inventoryUrls": [
+      "https://www.seaglassproperties.com/st-croix-homes/?sort=%2Bprice"
+    ],
+    "query": "St. Croix USVI single-family house for sale under $250,000 USD"
+  },
+  {
+    "domain": "caribbeanlifeproperties.com",
+    "region": "VI",
+    "firstSeen": "2026-12-06",
+    "inventoryUrls": [
+      "https://caribbeanlifeproperties.com/listings/st-croix/"
+    ],
+    "query": "St. Croix USVI single-family house for sale under $250,000 USD"
   }
 ]

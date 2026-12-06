@@ -1870,5 +1870,75 @@
     "updated": "2026-12-06",
     "originalListed": "2026-12-02",
     "originalDateSource": "https://www.landsearch.com/properties/4595-stone-rd-hesperia-mi-49421/5713073"
+  },
+  {
+    "id": "vi-st-croix-williams-delight-26-679",
+    "name": "177 William’s De WE fixer-upper",
+    "address": "177 William’s De WE",
+    "location": "Frederiksted, St. Croix, U.S. Virgin Islands",
+    "state": "VI",
+    "island": "St. Croix",
+    "propertyType": "house",
+    "mls": "26-679",
+    "price": 57000,
+    "acres": 0.23,
+    "water": "No waterfront. Broker describes beaches nearby.",
+    "waterfront": false,
+    "waterType": "ocean nearby",
+    "buildings": "Two-bedroom, one-bath concrete-block house and a carport. Major rehabilitation needed.",
+    "utilities": "MLS lists a cistern and septic system. Their condition and serviceability are unknown.",
+    "why": "A low-priced single-family fixer on roughly a quarter acre near Frederiksted.",
+    "risks": "Broker also markets it as land with improvements needing rehabilitation. Verify structural condition, habitability, utilities and the reported $50 annual association fee.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "septic"
+    ],
+    "score": 8,
+    "url": "https://stthomasusvirginislandsrealestate.com/idx/177-William-s-De-WE-St-Croix-00840-mls_26-679/",
+    "image": "https://cdn.photos.sparkplatform.com/vir/20260407173808794375000000-o.jpg",
+    "source": "Coldwell Banker St. Croix Realty / USVI MLS",
+    "keepWhileAvailable": true,
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-03-09",
+    "originalDateSource": "https://stthomasusvirginislandsrealestate.com/idx/177-William-s-De-WE-St-Croix-00840-mls_26-679/"
+  },
+  {
+    "id": "vi-st-croix-adventure-pr-26-1811",
+    "name": "250 Adventure PR three-bedroom house",
+    "address": "250 Adventure PR",
+    "location": "Frederiksted, St. Croix, U.S. Virgin Islands",
+    "state": "VI",
+    "island": "St. Croix",
+    "propertyType": "house",
+    "mls": "26-1811",
+    "price": 215000,
+    "acres": 0.15,
+    "water": "MLS reports a neighborhood view and no waterfront.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Three-bedroom, one-bath 807-square-foot single-family house with a carport.",
+    "utilities": "MLS lists a cistern and septic system.",
+    "why": "A detached three-bedroom house near Queen Mary Highway with existing water and wastewater infrastructure advertised.",
+    "risks": "Confirm condition, zoning, recorded restrictions and cistern and septic operation.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "septic"
+    ],
+    "score": 7.8,
+    "url": "https://www.seaglassvi.com/agents/briannanelthropp/search/homes-for-sale/250-adventure-pr-st-croix-00840-26-1811-84067/",
+    "image": "https://cdn.resize.sparkplatform.com/vir/640x480/true/20260920105407451446000000-o.jpg",
+    "source": "RE/MAX USVI Real Estate Brokers / USVI MLS",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-09-19",
+    "originalDateSource": "https://fedeles.com/idx/250-Adventure-PR-St-Croix-00840-mls_26-1811?StandardStatus=Active&m=20000814162956310481000000"
   }
 ]

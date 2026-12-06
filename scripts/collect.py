@@ -9,7 +9,7 @@ import time
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 from checkpoint import Checkpoints, restore_all
-from discover import PRIVATE, ROOT, is_maine_lead, is_sint_maarten_apartment, read, save, today
+from discover import PRIVATE, ROOT, is_maine_lead, is_excluded_island_apartment, read, save, today
 from regions import discover, focused_plan, plan
 from search_coverage import summarize
 from sources import configured_sources, run as inventories
@@ -39,12 +39,12 @@ def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
            for row in read(ROOT/name,[]) if row.get("url")}
     # A crash after a source finishes can be recovered from its own checkpoint.
     queue={url_key(row["url"]):row for row in read(path,[])
-           if not (is_maine_lead(row) or is_sint_maarten_apartment(row))}
+           if not (is_maine_lead(row) or is_excluded_island_apartment(row))}
     last_save=time.monotonic()
     faults=[]
 
     def ingest(row, lane):
-        if is_maine_lead(row) or is_sint_maarten_apartment(row):
+        if is_maine_lead(row) or is_excluded_island_apartment(row):
             return
         key=url_key(row["url"])
         entry=queue.setdefault(key,dict(row,lanes=[],regions=[]))
