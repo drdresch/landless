@@ -29,3 +29,5 @@ jobs:
       - run: python -m unittest discover -s tests
       - run: python scripts/redact_evidence.py
       - run: python scripts/review.py --publish
+      - run: python scripts/hosted_audit.py
+      - run: python scripts/run_report.py
