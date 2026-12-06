@@ -84,13 +84,39 @@ The hosted workflow is the single active daily discovery schedule: 8:00 AM
 in `America/Los_Angeles`, including daylight-saving changes. Manual dispatch
 remains available. There is no push trigger. GitHub scheduling can be delayed.
 
-This completes the runner and schedule handoff, not autonomous property review
-or publication. Those remain unresolved and must not be represented as fixed.
+The hosted workflow now runs source review and the conflict-safe publisher after
+collection, including when collection exits partial. It then fetches fresh main
+for the production audit and writes an Actions summary. The discovery budget is
+900 seconds, with a 35-minute overall job bound. No paid inference API is used.
+
+`scripts/review.py --publish` assesses all current catalog entries and up to 40
+candidate pages from the private queue. A price/status decision requires one
+exact-subject structured offer, matching address or MLS, and corroborating
+visible primary-page evidence. Related offers and ambiguous pending status fail
+closed. New records additionally require explicit original-list-date evidence
+(not datePosted/datePublished), supported geography, advertised full ownership,
+specific address, supported land-area units, distinctiveness, deduplication,
+a source-bound photographic gallery, and a decoded image passing local visual
+screening. Original age and archive checks also run in the existing publisher.
+
+The current source-native adapter automates supported USD advertisements and
+supported US new-record shapes. Other formats, foreign conversion changes,
+missing original dates and uncertain identity/ownership remain unverified in
+the private receipt. International discovery and all original criteria remain
+in force. This is not a claim of complete source coverage or universal parser
+support. Photo classification is screening, not proof of provenance or AI-image
+detection; gallery identity is checked separately.
+
+A captured public map key caused the first publication build to fail Netlify
+secret scanning. Historical evidence was redacted and `evidence.redact` now
+removes these tokens before storage. Secret scanning remains enabled.
+The schoolhouse price change from $72,500 to $70,000 was verified live after
+the corrected deployment.
 
 Collector evidence is not publication evidence. The December 6 pilot surfaced
 irrelevant search links as well as property inventory links; its raw lead count
 must never be described as qualifying properties. Search-engine 429 responses,
 timeouts, unresolved domains and unparseable inventories remain source gaps.
 Use the original evidence-review and conflict-safe publication process above.
-The hosted workflow does not replace the reviewer, infer original listing dates,
-use "detected today" as age evidence, change favorites, or publish raw leads.
+The hosted reviewer never treats "detected today" as original listing age,
+changes favorites, or publishes raw leads. Unsupported evidence stays private.
