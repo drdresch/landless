@@ -2,11 +2,12 @@
 import concurrent.futures
 import json
 import os
-from checkpoint import Checkpoints, push
+from checkpoint import Checkpoints, push, restore_all
 from discover import ROOT, PRIVATE, read, save, today, inspect
 from verify import verify
 
 def audit():
+    restore_all("all")
     tasks=[dict(kind=kind,id=r["id"],url=r.get(field,""))
            for r in read(ROOT/"listings.json") for kind,field in
            (("listing","url"),("photo","image"))]
@@ -29,8 +30,15 @@ def audit():
     # Immutable, readable receipt for connector-only evidence review.
     run_id=os.environ.get("GITHUB_RUN_ID","manual")
     attempt=os.environ.get("GITHUB_RUN_ATTEMPT","1")
+    from collect import url_key
+    known={url_key(r["url"]) for name in ("listings.json","archived-listings.json")
+           for r in read(ROOT/name,[]) if r.get("url")}
+    queue=read(PRIVATE/f"{today()}-all-review-queue.json",None)
+    if queue is None:
+        queue=[r for r in read(PRIVATE/f"{today()}-all-leads.json",[])
+               if url_key(r["url"]) not in known]
     receipt=dict(report,coverage=read(PRIVATE/f"{today()}-all-daily-coverage.json",{}),
-                 reviewQueue=read(PRIVATE/f"{today()}-all-review-queue.json",[]))
+                 reviewQueue=queue)
     durable=PRIVATE/f"{today()}-all-hosted-{run_id}-{attempt}.json"
     save(durable,receipt)
     push(durable)
