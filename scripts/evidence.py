@@ -12,7 +12,7 @@ from urllib.parse import urljoin, urlsplit
 
 from checkpoint import restore_all
 from collect import url_key
-from discover import ROOT, PRIVATE, fetch, is_maine_lead, read, save, today
+from discover import ROOT, PRIVATE, fetch, is_maine_lead, is_sint_maarten_apartment, read, save, today
 from publish import git
 
 
@@ -86,7 +86,8 @@ def candidates(limit=40):
     known={url_key(r['url']) for name in ('listings.json','archived-listings.json')
            for r in read(ROOT/name,[]) if r.get('url')}
     queue={url_key(r['url']):r for p in sorted(PRIVATE.glob('*-all-leads.json'))
-           for r in read(p,[]) if r.get('url') and not is_maine_lead(r) and url_key(r['url']) not in known}
+           for r in read(p,[]) if r.get('url') and not (is_maine_lead(r) or is_sint_maarten_apartment(r))
+           and url_key(r['url']) not in known}
     unusual=re.compile(r'camp|resort|mill|moulin|école|school|gare|station|island|isla|molino|aldea|river|creek|brook|waterfront|cabañ|parador|beach|playa|finca|retreat|nursery|hatchery|lodge',re.I)
     groups=defaultdict(list)
     for row in queue.values():
@@ -97,7 +98,7 @@ def candidates(limit=40):
         if price and float(price[1].replace(',',''))>250000:continue
         title = row.get('title', '')
         island_home = row.get('region') == 'SX' and re.search(
-            r'\bstudio\b|\bcondo\b|\bapartment\b|\bhouse\b|\bhome\b|\btownhouse\b', title, re.I)
+            r'\b(?:houses?|cottages?|bungalows?|villas?|homes?|townhouses?)\b', title, re.I)
         if not island_home and not unusual.search(title):continue
         groups[(row.get('region','US'),host)].append(row)
     groups={k:deque(v) for k,v in sorted(groups.items())}

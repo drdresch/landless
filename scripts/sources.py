@@ -6,7 +6,7 @@ import urllib.error
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlsplit
-from discover import ROOT,PRIVATE,fetch,is_maine_lead,read,save,today
+from discover import ROOT,PRIVATE,fetch,is_maine_lead,is_sint_maarten_apartment,read,save,today
 from regions import AREAS,source_region
 
 class Links(HTMLParser):
@@ -102,7 +102,9 @@ def inventory(s, prior=None, deadline=None, max_pages=8):
                     elif url==origin and DIRECTORY.search(label):
                         following.add(href)
                     elif DETAIL.search(urlsplit(link).path):
-                        rows[link]={"url":link,"title":label,"region":s["region"],"source":domain}
+                        row = {"url": link, "title": label, "region": s["region"], "source": domain}
+                        if not is_sint_maarten_apartment(row):
+                            rows[link] = row
                 for href in sorted(following):
                     link=urljoin(final,href).split("#")[0]
                     if (host(link)==host(origin) and urlsplit(link).scheme=="https"
@@ -156,4 +158,4 @@ def run(scope,workers=6,sync=False,deadline=None):
     journal.flush()
     if journal.errors:raise RuntimeError(str(journal.errors))
     return [row for domain in sources for row in state.get(domain, {}).get("results", [])
-            if not is_maine_lead(row)]
+            if not (is_maine_lead(row) or is_sint_maarten_apartment(row))]

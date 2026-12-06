@@ -6,9 +6,9 @@ import unittest
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from catalog import apply
-from discover import cutoff,save,read
+from discover import cutoff,is_sint_maarten_apartment,save,read
 from publish import update_watchlist
-from regions import focused_plan, plan
+from regions import focused_plan, is_excluded_query, plan
 
 DAY=dt.date(2026,12,1)
 BASE={"id":"test","name":"Camp","location":"Example","state":"OR","url":"https://example.org/camp","price":120000,"added":"2025-01-01"}
@@ -54,21 +54,29 @@ class DiscoveryTests(unittest.TestCase):
         for planner in (plan, focused_plan):
             queries = list(planner(DAY, "all"))
             self.assertFalse(any("maine" in query.lower() for _, query in queries))
-            self.assertTrue(any(area == "SX" and "studio condo" in query and "$250,000" in query
+            self.assertTrue(any(area == "SX" and "detached house" in query and "$250,000" in query
                                 for area, query in queries))
 
-    def test_publication_rejects_maine_and_supports_sint_maarten_condos(self):
-        record = dict(BASE, acres=0, floorAreaSqFt=510, categories=["getaway"],
+    def test_sint_maarten_apartment_queries_and_leads_are_excluded(self):
+        self.assertTrue(is_excluded_query("SX", "Sint Maarten studio condo for sale"))
+        self.assertTrue(is_sint_maarten_apartment({"region": "SX", "title": "Studio apartment in Maho"}))
+        self.assertFalse(is_sint_maarten_apartment({"region": "SX", "title": "House with a guest studio"}))
+        self.assertFalse(is_sint_maarten_apartment({"region": "FR", "title": "Condo in France"}))
+
+    def test_publication_rejects_maine_and_only_admits_sint_maarten_houses(self):
+        record = dict(BASE, acres=.2, categories=["getaway"],
                       features=["buildings"], image="https://example.org/unit.jpg")
         observation = observe(status="active", identityChecked=True, photoChecked=True,
                               originalListed="2026-11-10")
         with self.assertRaisesRegex(ValueError, "Maine"):
             apply([], [], [dict(observation, record=dict(record, state="ME", acres=2))], DAY)
-        condo = dict(observation, record=dict(record, state="SX"), residentialVerified=True,
+        house = dict(observation, record=dict(record, state="SX", propertyType="house"), residentialVerified=True,
                      advertisedUSD=True)
-        self.assertEqual(apply([], [], [condo], DAY)[2]["added"], ["test"])
+        self.assertEqual(apply([], [], [house], DAY)[2]["added"], ["test"])
         with self.assertRaisesRegex(ValueError, "existing dwelling"):
-            apply([], [], [dict(condo, residentialVerified=False)], DAY)
+            apply([], [], [dict(house, residentialVerified=False)], DAY)
+        with self.assertRaisesRegex(ValueError, "must be houses"):
+            apply([], [], [dict(house, record=dict(house["record"], propertyType="condo"))], DAY)
 
     def test_checkpoint(self):
         with tempfile.TemporaryDirectory() as d:

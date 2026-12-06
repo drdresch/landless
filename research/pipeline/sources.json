@@ -66,7 +66,7 @@
     "inventoryUrls": [
       "https://kwsintmaarten.com/listings/"
     ],
-    "query": "Sint Maarten studio condo or small home for sale under $250,000 USD"
+    "query": "Sint Maarten detached house or cottage for sale under $250,000 USD"
   },
   {
     "domain": "myrealestatesxm.com",
@@ -75,16 +75,16 @@
     "inventoryUrls": [
       "https://myrealestatesxm.com/search-results/"
     ],
-    "query": "Sint Maarten studio condo or small home for sale under $250,000 USD"
+    "query": "Sint Maarten detached house or cottage for sale under $250,000 USD"
   },
   {
     "domain": "realestatesxm.com",
     "region": "SX",
     "firstSeen": "2026-12-06",
     "inventoryUrls": [
-      "https://realestatesxm.com/property-type/condo-apartment/for-sale?sort=pl"
+      "https://realestatesxm.com/property-type/house-villa/for-sale?page=1"
     ],
-    "query": "Sint Maarten studio condo or small home for sale under $250,000 USD"
+    "query": "Sint Maarten detached house or cottage for sale under $250,000 USD"
   },
   {
     "domain": "4u-realestate.org",
@@ -93,6 +93,6 @@
     "inventoryUrls": [
       "https://www.4u-realestate.org/our-properties-for-sale/"
     ],
-    "query": "Sint Maarten studio condo or small home for sale under $250,000 USD"
+    "query": "Sint Maarten detached house or cottage for sale under $250,000 USD"
   }
 ]

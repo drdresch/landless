@@ -32,6 +32,15 @@ def is_maine_state(value):
     return str(value or "").strip().upper() in {"ME", "MAINE"}
 
 
+def is_sint_maarten_apartment(row):
+    if row.get("region") != "SX" and row.get("state") != "SX":
+        return False
+    # A house with a separate studio still meets the search preference.
+    label = row.get("title") or row.get("name") or ""
+    match = re.search(r"\b(studios?|condominiums?|condos?|apartments?|houses?|townhouses?|cottages?|bungalows?|villas?|homes?)\b", label, re.I)
+    return bool(match and match.group(1).lower().startswith(("studio", "condo", "apartment")))
+
+
 def is_maine_lead(row):
     if is_maine_state(row.get("state")) or is_maine_state(row.get("region")):
         return True
@@ -173,7 +182,7 @@ def run(args):
                     yield {k:item[k] for k in ("kind","url","region","title") if k in item}
         leads = read(args.leads) if args.leads else discover(args.scope,args.region,args.category,args.workers,record)
         for row in leads:
-            if not is_maine_lead(row):
+            if not (is_maine_lead(row) or is_sint_maarten_apartment(row)):
                 yield {"kind":"discovery","url":row["url"],"region":row.get("region"),"title":row.get("title","")}
     def work(t):
         for attempt in range(2):
@@ -205,7 +214,7 @@ def run(args):
             save(path,state)
             record(path,dict(state,checks=changed))
         for task in tasks():
-            if is_maine_lead(task):
+            if is_maine_lead(task) or is_sint_maarten_apartment(task):
                 continue
             k = task["kind"] + ":" + (task["url"] or task.get("id",""))
             if k in seen or (k in checks and checks[k]["status"]!="unverified"):

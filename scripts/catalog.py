@@ -50,10 +50,7 @@ def apply(catalog, archive, observations, day):
                 raise ValueError("new property needs verified identity and status")
             if not obs.get("photoChecked") or not r["image"].startswith("https://"):
                 raise ValueError("missing verified listing photo")
-            floor_area = r.get("floorAreaSqFt", 0)
-            has_size = math.isfinite(r["acres"]) and (
-                r["acres"] > 0 or (r["state"] == "SX" and r["acres"] == 0
-                                  and math.isfinite(floor_area) and floor_area > 0))
+            has_size = math.isfinite(r["acres"]) and r["acres"] > 0
             if not (has_size and 0<r["price"]<=250000 and r["state"] not in ("MT","ID")
                     and r["url"].startswith("https://") and r.get("categories") and isinstance(r.get("features"),list)):
                 raise ValueError("invalid property")
@@ -65,6 +62,8 @@ def apply(catalog, archive, observations, day):
                 raise ValueError("Mexican asking price must be advertised in USD")
             if r["state"]=="SX" and not obs.get("advertisedUSD"):
                 raise ValueError("Sint Maarten asking price must be advertised in USD")
+            if r["state"] == "SX" and r.get("propertyType") not in ("house", "cottage", "townhouse"):
+                raise ValueError("Sint Maarten listings must be houses, cottages or separately deeded townhouses")
             original = dt.date.fromisoformat(obs["originalListed"])
             if original < cutoff(day) or original > day or occupied & keys(r):
                 result["duplicates" if occupied & keys(r) else "expired"].append(identifier)

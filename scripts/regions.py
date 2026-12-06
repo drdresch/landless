@@ -10,7 +10,7 @@ import xml.etree.ElementTree as ET
 from collections import deque
 from datetime import datetime, timezone
 
-from discover import PRIVATE, ROOT, fetch, is_maine_lead, read, save, today
+from discover import PRIVATE, ROOT, fetch, is_maine_lead, is_sint_maarten_apartment, read, save, today
 
 AREAS = {
     "OR": ["Oregon"], "WA": ["Washington state"], "CA": ["Northern California"],
@@ -43,8 +43,8 @@ LOCAL = {
     "MX": ("se vende USD", ["casa frente al mar", "cabañas con terreno", "antiguo balneario con vivienda", "rancho con río", "casa cerca playa", "posada en venta"]),
     "ES": ("en venta", ["aldea con casa", "molino con vivienda", "balneario con alojamiento", "casa cerca playa", "casa rural junto al río", "subasta vivienda"]),
     "PR": ("en venta", ["antiguo parador", "finca con casa", "casa cerca playa", "campamento con cabañas", "antiguo motel"]),
-    "SX": ("for sale under $250,000 USD", ["studio condo", "one-bedroom apartment",
-                                          "small house", "swimmable beach nearby home"]),
+    "SX": ("for sale under $250,000 USD", ["small detached house", "cottage",
+                                          "standalone fixer-upper house", "separately deeded townhouse"]),
 }
 GROUPS = {"Spain":"ES","France":"FR","Mexico":"MX","PR":"PR","casalerta.com":"PR",
           "remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES",
@@ -56,9 +56,10 @@ def source_region(item):
     label=item["region"]
     return GROUPS.get(item["domain"].removeprefix("www."),GROUPS.get(label,SOURCE_GROUP_REGIONS.get(label,label)))
 
-def is_maine_query(area, query):
+def is_excluded_query(area, query):
     domain = query.split()[0][5:] if query.startswith("site:") else ""
-    return is_maine_lead({"region": area, "title": query, "domain": domain})
+    row = {"region": area, "title": query, "domain": domain}
+    return is_maine_lead(row) or is_sint_maarten_apartment(row)
 
 def plan(day, scope, region=None, category=None):
     areas = list(AREAS) if scope == "all" else ["OR","WA","CA"]
@@ -172,7 +173,7 @@ def search(job):
                 if not url.startswith(("https://","http://")) or (domain and host!=domain and not host.endswith("."+domain)):
                     continue
                 row = {"title": title, "url": url, "region": area}
-                if not is_maine_lead(row) and re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront|condo|apartment",title+" "+url,re.I):
+                if not (is_maine_lead(row) or is_sint_maarten_apartment(row)) and re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront|condo|apartment|house|cottage",title+" "+url,re.I):
                     hits[url]=row
             attempt={"engine":engine,"matches":len(hits)}
             if getattr(rows,"confirmed_empty",False):
@@ -190,7 +191,7 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
     fresh=deque()
     resumed=deque()
     planned=dict.fromkeys((area, query) for area, query in (planner or plan)(today(),scope,region,category)
-                          if not is_maine_query(area, query))
+                          if not is_excluded_query(area, query))
     if priority and category is None:
         # Sample multiple categories in every region before long-tail local
         # variants; try catalog domains before exhausting all subareas.
@@ -219,7 +220,7 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
                                key=lambda p:(not p.stem.endswith("-retry"),p.name)):
                 state=read(path)
                 key=(state["area"],state["query"])
-                if key in seen or is_maine_query(*key):continue
+                if key in seen or is_excluded_query(*key):continue
                 seen.add(key)
                 if state.get("done") or not state.get("pages"):continue
                 area,q=key
