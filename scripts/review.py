@@ -17,6 +17,7 @@ from collect import url_key
 from discover import ROOT, PRIVATE, read, save, today, cutoff, inspect
 from evidence import gather, persist
 from publish import publish, git
+from photo_review import check_photo
 
 ALLOWED_STATES={'OR','WA','NM','NV','CO','AZ','ME','VT','NY','MN','MI','WI','MA','NH','CT','RI','NJ','MD','DE','HI'}
 DWELLINGS={'House','SingleFamilyResidence','Apartment','Residence','Accommodation'}
@@ -116,7 +117,7 @@ def original_date(node,text):
     return str(value)
 
 
-def new_record(evidence,node,offer,price,known,photo_check=inspect):
+def new_record(evidence,node,offer,price,known,photo_check=check_photo):
     """Admit only complete source-native facts; unknowns do not become defaults."""
     entity=node.get('mainEntity') or node.get('about') or node
     if not isinstance(entity,dict):raise ValueError('property entity missing')
@@ -149,7 +150,7 @@ def new_record(evidence,node,offer,price,known,photo_check=inspect):
     photo=next((i for i in images if isinstance(i,str) and str(identifier) in i and re.search(r'listingphotos\.sierrastatic\.com/|media\.unitedcountry\.com/uc-media/listings/pictures/',i)),None)
     if not photo:raise ValueError('supported property-specific photographic gallery missing')
     checked=photo_check(dict(kind='photo',url=photo))
-    if checked.get('status')!='decoded' or min(checked.get('pixels',[0]))<200:
+    if checked.get('status')!='decoded' or min(checked.get('pixels',[0]))<200 or checked.get('photoType')!='photograph':
         raise ValueError('property photo failed retrieval and decode')
     location=', '.join([address['streetAddress'],address['addressLocality'],state])
     slug=state.lower()+'-'+re.sub(r'[^a-z0-9]+','-',str(identifier).lower()).strip('-')
@@ -165,7 +166,7 @@ def new_record(evidence,node,offer,price,known,photo_check=inspect):
     return record,original
 
 
-def decide(evidence,catalog,archive,photo_check=inspect):
+def decide(evidence,catalog,archive,photo_check=check_photo):
     node,offer,price=primary_offer(evidence)
     existing=next((r for r in catalog if url_key(r['url'])==url_key(evidence['url'])),None)
     status=status_and_price(evidence,node,offer,price)
