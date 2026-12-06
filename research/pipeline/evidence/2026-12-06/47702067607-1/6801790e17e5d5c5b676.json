@@ -1,0 +1,309 @@
+{
+  "lanes": [
+    "kyero.com"
+  ],
+  "region": "ES",
+  "regions": [
+    "ES"
+  ],
+  "source": "kyero.com",
+  "title": "With video Remote viewing available Apartment in Hacienda Riquelme Golf Resort, Murcia province € 165,000 2 2 bedrooms 1 1 bathroom 75 m² 75 m² build size Pool Garden This well presented, bright and sunny, south and west facing, first floor apartment is located on Phase 5 of this Jack Niklaus designed 18 hole go... Quattro Property Management Spain S.L. (QPM) Contact",
+  "url": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+  "kind": "discovery",
+  "checkedAt": "2026-12-06T21:11:00.257119+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+  "canonical": "https://www.kyero.com/en/property/21325421-apartment-for-sale-sucina",
+  "sha256": "45eb5d0911ff62327463698cb55b63b845d457606945868e96765d35b79078b9",
+  "meta": {
+    "viewport": "width=device-width,initial-scale=1",
+    "description": "2 bedroom apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | QD-QPMS-FJFG1841A-1-C",
+    "robots": "index, follow",
+    "owner": "Kyero.com",
+    "copyright": "Portal47 Ltd. 2026",
+    "google": "notranslate",
+    "og:site_name": "Kyero.com",
+    "og:locale": "en_GB",
+    "article:author": "https://www.facebook.com/KyeroProperty",
+    "article:publisher": "https://www.facebook.com/KyeroProperty",
+    "fb:app_id": "1715127658749705",
+    "og:title": "Apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | Ref: QD-QPMS-FJFG1841A-1-C",
+    "og:description": "2 bedroom apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | QD-QPMS-FJFG1841A-1-C",
+    "og:image": "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919719.jpg",
+    "og:image:url": "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919719.jpg",
+    "og:image:secure_url": "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919719.jpg",
+    "og:image:type": "image/jpeg",
+    "og:image:width": "1200",
+    "og:type": "article",
+    "og:url": "https://www.kyero.com/en/property/21325421-apartment-for-sale-sucina",
+    "twitter:site": "@kyero",
+    "twitter:domain": "kyero.com",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | Ref: QD-QPMS-FJFG1841A-1-C",
+    "twitter:description": "2 bedroom apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | QD-QPMS-FJFG1841A-1-C",
+    "twitter:image": "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919719.jpg",
+    "twitter:url": "https://www.kyero.com/en/property/21325421-apartment-for-sale-sucina",
+    "apple-mobile-web-app-title": "Kyero",
+    "application-name": "Kyero",
+    "msapplication-config": "https://assets.kyero.com/frontend/favicon/browserconfig.xml",
+    "theme-color": "#1F4DEF",
+    "sentry-trace": "f021d05316cf40bc875880a65d5ec29e-9bcc3dc41f0c8c7d-0",
+    "baggage": "sentry-environment=production,sentry-release=89555fa4a6be8abd438354abfc8562776d3273a8,sentry-public_key=6155dd0f2e1e4dd19d5d7ca025d3250f,sentry-trace_id=f021d05316cf40bc875880a65d5ec29e,sentry-org_id=45470,sentry-transaction=GET%20%2F%3Alocale%2Fproperty%2F%3ApropertySlug,sentry-sampled=false,sentry-sample_rand=0.379373464246862,sentry-sample_rate=0",
+    "sentry-release": "89555fa4a6be8abd438354abfc8562776d3273a8"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort#listing",
+      "url": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+      "name": "Apartment in Hacienda Riquelme Golf Resort, Murcia province",
+      "description": "2 bedroom apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | QD-QPMS-FJFG1841A-1-C",
+      "datePosted": "2026-09-08T00:38:25.000Z",
+      "mainEntity": {
+        "@type": "Apartment",
+        "@id": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort#property",
+        "url": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+        "mainEntityOfPage": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+        "name": "Apartment in Hacienda Riquelme Golf Resort, Murcia province",
+        "description": "This well presented, bright and sunny, south and west facing, first floor apartment is located on Phase 5 of this Jack Niklaus designed 18 hole golf Resort, which is very well known as being one of the best courses in the area.\nThe apartment is accessed via a lobby entrance with the kitchen to the right.\nThe kitchen comprises of a range base units with work top over, wall units, oven, hob, extractor, dishwasher, fridge freezer and microwave. A double-glazed door leads to the utility area which houses the washing machine and boiler. There are lovely views across the communal gardens to the mountains in the distance.\nWith a little imagination, the kitchen and utility could be made into one room and the wall between the kitchen and lounge removed to counter-top height, giving this apartment a modern, trendy feel. \nThe good size dual aspect lounge / diner leads to the main terrace via double sliding patio doors and enjoys views to one of the 19 swimming pools, communal gardens, golf course and mountains in the distance. The Juliette balcony, to the side aspect, also benefits from views of the communal gardens and the mountains in the distance.\nThere are two good sized bedrooms both of which have built in wardrobes providing ample drawer and hanging space. The main bedroom enjoys the same views as the lounge and the second bedroom looks over the atrium of the building.\nThe bathroom consists of a modern style vanity unit with mirror above, WC, bidet and bath with shower over.\nThe property comes fully furnished.\nThe Resort town centre with its restaurant, bar, supermarket and club house is about a five  minute walk away.\nThe friendly and typical Spanish village of Sucina with its bars, restaurants and church square is just a few minutes away by car.\nMurcia International airport is located approximately 20 minutes away by car and Alicante airport approximately 1 hour 15 minutes by car.\nThe historic cities of Murcia and Cartagena are both located approximately 40 minutes away by car.\nThe Costa Calida beaches running along the Mediterranean coastline are only a 20 minute drive away by car.\nVisit the gallery on our website to view photographs of places to visit in the local area and beyond.\n ",
+        "image": [
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919719.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919720.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919722.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919723.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919725.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919726.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919727.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919729.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919730.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919732.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919733.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919734.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919736.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919737.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919739.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919740.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919741.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919743.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919744.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919746.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919747.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919748.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919750.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919751.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919752.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21304/21304107/426919754.jpg"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Hacienda Riquelme Golf Resort",
+          "addressRegion": "Murcia province",
+          "addressCountry": "ES"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.894,
+          "longitude": -0.969
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Pool",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Communal pool",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Garden",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Terrace",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Patio",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Balcony",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Covered terrace",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Tennis court",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Gymnasium",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Paddle tennis",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Lift",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Gated complex",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Electric gates",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "24h security system",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Air conditioning",
+            "value": true
+          }
+        ],
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "propertySubType",
+            "value": "Apartment"
+          }
+        ],
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 75,
+          "unitCode": "MTK"
+        }
+      },
+      "offers": {
+        "@type": "OfferForPurchase",
+        "@id": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort#offer",
+        "url": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+        "price": 165000,
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@id": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort#property"
+        },
+        "seller": {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.kyero.com/en/spain/estate-agents/profile/quattro-property-management-spain-s-l-qpm-a12742#agent",
+          "name": "Quattro Property Management Spain S.L. (QPM)",
+          "url": "https://www.kyero.com/en/spain/estate-agents/profile/quattro-property-management-spain-s-l-qpm-a12742",
+          "image": "https://img.kyero.com/fit/125x125/agents/logos/12/12742.jpg?checksum=736a79108b80e9367ab2dd83f7d643e4"
+        }
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Kyero",
+        "url": "https://www.kyero.com"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the nearest airports to Hacienda Riquelme Golf Resort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The nearest airports to the centre of Hacienda Riquelme Golf Resort are Murcia airport (19 km), Alicante airport (56 km), and Albacete airport (140 km)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the nearest international schools to Hacienda Riquelme Golf Resort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "International schools near Hacienda Riquelme Golf Resort include King's College The British School of Murcia (8 km, ages 3-18, English), Phoenix International School (16 km, ages 4-18, English), and El Limonar International School Villamartin (17 km, ages 3-18, English)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many expats live in Hacienda Riquelme Golf Resort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are 535,076 foreign residents in Murcia province out of 2,080,991 total residents (25.71%). The largest expat communities: United Kingdom (12.75%) and Colombia (10.85%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the climate like in Hacienda Riquelme Golf Resort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hacienda Riquelme Golf Resort is warmest in July at around 27°C and coolest in December at around 12°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the additional costs of buying this property in Hacienda Riquelme Golf Resort?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Additional purchase costs for a resale property in Hacienda Riquelme Golf Resort are around 11% of the price, including ITP, notary, land registry and lawyer fees. For a € 165,000 property, estimated additional costs are approximately €17,325."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.kyero.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spain",
+          "item": "https://www.kyero.com/en/spain"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Murcia province",
+          "item": "https://www.kyero.com/en/murcia-province-property-for-sale-0l30"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Costa Calida",
+          "item": "https://www.kyero.com/en/costa-calida-property-for-sale-0l55626"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Hacienda Riquelme Golf Resort",
+          "item": "https://www.kyero.com/en/hacienda-riquelme-golf-resort-property-for-sale-0l55680"
+        }
+      ]
+    }
+  ],
+  "text": "Apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | Ref: QD-QPMS-FJFG1841A-1-C | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nMurcia province\nCosta Calida\nHacienda Riquelme Golf Resort\nApartment for sale\nImages counter1/26\n+ 21 more\n€ 165,000Convert price€2,200 per m²\nApartment in Hacienda Riquelme Golf Resort, Murcia province\nAdded 3 months ago\nBedrooms\n2\nBathrooms\n1\nBuild size\n75 m²\n2 Bedrooms\n1 Bathroom\n75 m² Build size\nHacienda Riquelme Golf Resort, Costa Calida, Murcia province, Murcia region, Spain\nMarketed by Quattro Property Management Spain S.L. (QPM)\nEnglish spoken\nAbout this apartment for sale\nThis well presented, bright and sunny, south and west facing, first floor apartment is located on Phase 5 of this Jack Niklaus designed 18 hole golf Resort, which is very well known as being one of the best courses in the area.\nThe apartment is accessed via a lobby entrance with the kitchen to the right.\nThe kitchen comprises of a range base units with work top over, wall units, oven, hob, extractor, dishwasher, fridge freezer and microwave. A double-glazed door leads to the utility area which houses the washing machine and boiler. There are lovely views across the communal gardens to the mountains in the distance.\nWith a little imagination, the kitchen and utility could be made into one room and the wall between the kitchen and lounge removed to counter-top height, giving this apartment a modern, trendy feel.\nThe good size dual aspect lounge / diner leads to the main terrace via double sliding patio doors and enjoys views to one of the 19 swimming pools, communal gardens, golf course and mountains in the distance. The Juliette balcony, to the side aspect, also benefits from views of the communal gardens and the mountains in the distance.\nThere are two good sized bedrooms both of which have built in wardrobes providing ample drawer and hanging space. The main bedroom enjoys the same views as the lounge and the second bedroom looks over the atrium of the building.\nThe bathroom consists of a modern style vanity unit with mirror above, WC, bidet and bath with shower over.\nThe property comes fully furnished.\nThe Resort town centre with its restaurant, bar, supermarket and club house is about a five minute walk away.\nThe friendly and typical Spanish village of Sucina with its bars, restaurants and church square is just a few minutes away by car.\nMurcia International airport is located approximately 20 minutes away by car and Alicante airport approximately 1 hour 15 minutes by car.\nThe historic cities of Murcia and Cartagena are both located approximately 40 minutes away by car.\nThe Costa Calida beaches running along the Mediterranean coastline are only a 20 minute drive away by car.\nVisit the gallery on our website to view photographs of places to visit in the local area and beyond.\nShow more\nVideo tour\nOverview\nInside\nLocation\nCosts\nAgent\nKey features\n27 features\nPool\nCommunal pool\nLocation\nCentral • Close to golf • Close to restaurants\nQuality\nWell presented • Modern\nOutside\nGarden • Terrace • Patio • Balcony • Covered terrace\nLeisure\nTennis court • Gymnasium • Paddle tennis\nInterior features\nFurnished • Lift • Fitted wardrobes • Lounge • Utility room • Fitted kitchen+ 3 more\nEnergy & utilities\nGas water heating • Internet possible • Air conditioningShow more\nLiving in Hacienda Riquelme Golf Resort\nApproximate location\nPlease ask Quattro Property Management Spain S.L. (QPM) for more information about the location - request details\nAirports\nMurcia airport, 19 km\nAlicante airport, 56 km\nAlbacete airport, 140 km* Distance from the centre of Hacienda Riquelme Golf Resort\nInternational schools\nKing's College The British School of Murcia, 8 km\nDistance*\n8 kilometers\nAges\n3 to 18 years old\nLanguages\nEnglish\nLearn more\nwww.murcia.kingscollegeschools.org\nPhoenix International School, 16 km\nDistance*\n16 kilometers\nAges\n4 to 18 years old\nLanguages\nEnglish\nLearn more\nphoenixinternationalschool.es\nEl Limonar International School Villamartin, 17 km\nDistance*\n17 kilometers\nAges\n3 to 18 years old\nLanguages\nEnglish\nLearn more\nelisvillamartin.com* Distance from the centre of Hacienda Riquelme Golf Resort\nExpats and climate\nExpats25.71% foreign residents in Murcia province\nThere are 2,080,991 total residents in Murcia province including 535,076 foreign residents (25.71%)\nCountry of originResidents% of expats\nUnited Kingdom68,24312.75%\nColombia58,03410.85%\nMorocco52,5539.82%\nUkraine36,7376.87%\nAlgeria28,5415.33%\nRomania24,3134.54%\nRussian Federation22,6424.23%\nNetherlands20,5303.84%\nItaly18,3053.42%\nVenezuela17,4383.26%Shown, top ten nationalities.Source: Ministerio de Trabajo y Economía Social*Expat population data covers the broader Murcia province, in which Hacienda Riquelme Golf Resort is located. Specific figures for Hacienda Riquelme Golf Resort are not currently available.\nClimateAverage 19°C, warmest in July at 27°C\nMonthly average temperaturesTemperature (°C)\n30°\n25°\n20°\n15°\n10°\n5°\n0°\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDry daysRainfallAvgMinMax\nJan230.5mm13.5°C5.4°C25.8°C\nFeb220.3mm14.3°C5.1°C25°C\nMar200.9mm15.4°C7.2°C29.1°C\nApr190.4mm16.9°C7.8°C29.4°C\nMay260.3mm19.8°C8.7°C31.9°C\nJun181.1mm23.3°C15°C33.9°C\nJul290mm27.4°C18.7°C38.7°C\nAug230.5mm27.4°C20.1°C36.7°C\nSep120.8mm23.4°C14.8°C32°C\nOct173.1mm20.6°C9.4°C32.2°C\nNov170.7mm16.7°C9.9°C23.4°C\nDec210.7mm12.3°C3°C23.2°CSource: Open-Meteo.com\nWhat it costs\nPurchase costs\nProperty price\n€\nConvert price\nGBP British PoundUSD US DollarCHF Swiss FrancSEK Swedish KronaNOK Norwegian KroneDKK Danish KronePLN Polish ZlotyCZK Czech KorunaHUF Hungarian ForintCAD Canadian DollarAUD Australian DollarAED United Arab Emirates Dirham\nTransfer tax\nITP: 7.75%,€12,788€12,788\nNotary fees\n0.2%-0.5% of the purchase price€825\nLand registry\n0.1%-0.25% of the purchase price€413\nLawyer fees\nTypically 1%-2% of the purchase price€3,300\nThis is based on market information for Hacienda Riquelme Golf Resort. Other potential costs include hiring an agent, surveyor fees, obtaining suitable identity documents and translation fees.\nTotal additional costs\n€17,325*\nFinal cost of purchase\n€182,325* These cost of purchase details are to be used for the purposes of illustration only. It is not intended to be a substitute for professional advice which we always encourage you to obtain.:\nMortgage\nCalculate your monthly repaymentsAbout €610 a month with a 30% deposit\nLoading...\nAbout the agent\nQuattro Property Management Spain S.L. (QPM)\nOn Kyero since 2020\n36 homes for sale\nSpeaks English and Spanish\nHelps withTax numberBank accountResidency and visas+14 more\nRequest more informationMore about this agent\nRemote viewings are available for this property\nArrange a time for a live video from the agent, and see the property from the comfort of your living room.Book a viewing\nAd\nRequest more information\nMarketed by Quattro Property Management Spain S.L. (QPM)\nEnglish spoken\nName *\nEmail *\nPhone number (optional)\nAfghanistan +93Albania +355Algeria +213Andorra +376Angola +244Antigua and Barbuda +1268Argentina +54Armenia +374Aruba +297Australia +61Austria +43Azerbaijan +994Bahamas +1242Bahrain +973Bangladesh +880Barbados +1246Belarus +375Belgium +32Belize +501Benin +229Bhutan +975Bolivia +591Bosnia and Herzegovina +387Botswana +267Brazil +55British Indian Ocean Territory +246Brunei +673Bulgaria +359Burkina Faso +226Burundi +257Cambodia +855Cameroon +237Canada +1Cape Verde +238Caribbean Netherlands +599Cayman Islands +1Central African Republic +236Chad +235Chile +56China +86Colombia +57Comoros +269Congo +243Congo +242Costa Rica +506Côte d'Ivoire +225Croatia +385Cuba +53Curaçao +599Cyprus +357Czech Republic +420Denmark +45Djibouti +253Dominica +1767Dominican Republic +1Ecuador +593Egypt +20El Salvador +503Equatorial Guinea +240Eritrea +291Estonia +372Ethiopia +251Faroe Islands +298Fiji +679Finland +358France +33French Guiana +594French Polynesia +689Gabon +241Gambia +220Georgia +995Germany +49Ghana +233Gibraltar +350Greece +30Greenland +299Grenada +1473Guadeloupe +590Guam +1671Guatemala +502Guinea +224Guinea-Bissau +245Guyana +592Haiti +509Honduras +504Hong Kong +852Hungary +36Iceland +354India +91Indonesia +62Iran +98Iraq +964Ireland +353Israel +972Italy +39Jamaica +1876Japan +81Jordan +962Kazakhstan +7Kenya +254Kiribati +686Kosovo +383Kuwait +965Kyrgyzstan +996Laos +856Latvia +371Lebanon +961Lesotho +266Liberia +231Libya +218Liechtenstein +423Lithuania +370Luxembourg +352Macau +853Macedonia +389Madagascar +261Malawi +265Malaysia +60Maldives +960Mali +223Malta +356Marshall Islands +692Martinique +596Mauritania +222Mauritius +230Mayotte +262Mexico +52Micronesia +691Moldova +373Monaco +377Mongolia +976Montenegro +382Morocco +212Mozambique +258Myanmar +95Namibia +264Nauru +674Nepal +977Netherlands +31New Caledonia +687New Zealand +64Nicaragua +505Niger +227Nigeria +234North Korea +850Norway +47Oman +968Pakistan +92Palau +680Palestine +970Panama +507Papua New Guinea +675Paraguay +595Peru +51Philippines +63Poland +48Portugal +351Puerto Rico +1Qatar +974Réunion +262Romania +40Russia +7Rwanda +250Saint Kitts and Nevis +1869Saint Lucia +1758Saint Pierre & Miquelon +508Saint Vincent and the Grenadines +1784Samoa +685San Marino +378São Tomé and Príncipe +239Saudi Arabia +966Senegal +221Serbia +381Seychelles +248Sierra Leone +232Singapore +65Slovakia +421Slovenia +386Solomon Islands +677Somalia +252South Africa +27South Korea +82South Sudan +211Spain +34Sri Lanka +94Sudan +249Suriname +597Swaziland +268Sweden +46Switzerland +41Syria +963Taiwan +886Tajikistan +992Tanzania +255Thailand +66Timor-Leste +670Togo +228Tonga +676Trinidad and Tobago +1868Tunisia +216Turkey +90Turkmenistan +993Tuvalu +688Uganda +256Ukraine +380United Arab Emirates +971United Kingdom +44United States +1Uruguay +598Uzbekistan +998Vanuatu +678Vatican City +39Venezuela +58Vietnam +84Wallis & Futuna +681Yemen +967Zambia +260Zimbabwe +263\nMessage (optional)\nSend me top properties and inspiration\nSee how Wise can save you money when buying this propertySend\nNo obligation. Quattro Property Management Spain S.L. (QPM) replies to you directly. We never sell your details. View our terms and privacy policy.\nOr contact directly\nWhatsAppsee numberCall agent\nIs there anything wrong with this listing?Let us know here\nProperty reference: QD-QPMS-FJFG1841A-1-C\nNumber of images26\n€ 165,000\nApartment in Hacienda Riquelme Golf Resort, Murcia province\nBedrooms\n2\nBathrooms\n1\nBuild size\n75 m²Request more information\nWhatsAppsee numberCall agent\nBuying from abroad? See rates and fees →\nMore properties like this\nRequest more information\nAd\nFind property\nProperty for sale in Spain\nProperty for sale in Portugal\nProperty for sale in France\nProperty for sale in Italy\nHoliday homes for sale in Spain\nCave houses for sale in Spain\nBuying property in Marbella\nInspiration\nAll locations\nResources\nEstate agents in Spain\nEstate agents in France\nEstate agents in Italy\nEstate agents in Portugal\nBuyer Advice\nBuyer's Guide\nProperty Podcasts\nMortgage Calculator\nLocation Guides\nKyero\nAbout us\nContact us\nVisitor FAQs\nWork with us\nKyero Logos\nSign in or create an account\nProfessionals\nAdvertise on Kyero\nAgent contact\nEstate agent FAQs\nMarket Data\nMarket Insight\n© Portal47 Ltd\nTerms\nPrivacy\nCookies\nCookie preferences\nSitemap\nStay up to date\nReceive property recommendations, inspiration and tips on moving abroad.\nYour countrySpainInterested in other countries?\nYour emailSubscribe\nYour privacy is important to us. Read our privacy policy and terms"
+}

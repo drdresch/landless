@@ -1,0 +1,231 @@
+{
+  "lanes": [
+    "kyero.com"
+  ],
+  "region": "ES",
+  "regions": [
+    "ES"
+  ],
+  "source": "kyero.com",
+  "title": "Remote viewing available Villa in Itrabo, Granada € 119,900 2 2 bedrooms 1 1 bathroom 85 m² 85 m² build size 1,938 m² 1,938 m² plot size This 85m2 brick finca with panoramic views over the countryside and the sea. The house is located in the area of ​​Itrabo and it's  approx. 19 min... Sunny Palm Properties Contact",
+  "url": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+  "kind": "discovery",
+  "checkedAt": "2026-12-06T21:11:02.276337+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+  "canonical": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+  "sha256": "317ff9ee713fb66bcf3b7db2e0c56dee05752b197d5a7a1093add12e9bc64045",
+  "meta": {
+    "viewport": "width=device-width,initial-scale=1",
+    "description": "2 bedroom villa for sale in Itrabo, Granada - € 119,900 | SP118s",
+    "robots": "index, follow",
+    "owner": "Kyero.com",
+    "copyright": "Portal47 Ltd. 2026",
+    "google": "notranslate",
+    "og:site_name": "Kyero.com",
+    "og:locale": "en_GB",
+    "article:author": "https://www.facebook.com/KyeroProperty",
+    "article:publisher": "https://www.facebook.com/KyeroProperty",
+    "fb:app_id": "1715127658749705",
+    "og:title": "Villa for sale in Itrabo, Granada - € 119,900 | Ref: SP118s",
+    "og:description": "2 bedroom villa for sale in Itrabo, Granada - € 119,900 | SP118s",
+    "og:image": "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566413.jpg",
+    "og:image:url": "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566413.jpg",
+    "og:image:secure_url": "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566413.jpg",
+    "og:image:type": "image/jpeg",
+    "og:image:width": "1200",
+    "og:type": "article",
+    "og:url": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+    "twitter:site": "@kyero",
+    "twitter:domain": "kyero.com",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Villa for sale in Itrabo, Granada - € 119,900 | Ref: SP118s",
+    "twitter:description": "2 bedroom villa for sale in Itrabo, Granada - € 119,900 | SP118s",
+    "twitter:image": "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566413.jpg",
+    "twitter:url": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+    "apple-mobile-web-app-title": "Kyero",
+    "application-name": "Kyero",
+    "msapplication-config": "https://assets.kyero.com/frontend/favicon/browserconfig.xml",
+    "theme-color": "#1F4DEF",
+    "sentry-trace": "ffec10080c5a4d93a547804d73416a10-9004f0411c4d6aa4-0",
+    "baggage": "sentry-environment=production,sentry-release=89555fa4a6be8abd438354abfc8562776d3273a8,sentry-public_key=6155dd0f2e1e4dd19d5d7ca025d3250f,sentry-trace_id=ffec10080c5a4d93a547804d73416a10,sentry-org_id=45470,sentry-transaction=GET%20%2F%3Alocale%2Fproperty%2F%3ApropertySlug,sentry-sampled=false,sentry-sample_rand=0.6778429416456591,sentry-sample_rate=0",
+    "sentry-release": "89555fa4a6be8abd438354abfc8562776d3273a8"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo#listing",
+      "url": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+      "name": "Villa in Itrabo, Granada",
+      "description": "2 bedroom villa for sale in Itrabo, Granada - € 119,900 | SP118s",
+      "datePosted": "2026-03-26T00:48:02.000Z",
+      "mainEntity": {
+        "@type": "House",
+        "@id": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo#property",
+        "url": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+        "mainEntityOfPage": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+        "name": "Villa in Itrabo, Granada",
+        "description": "This 85m2 brick finca with panoramic views over the countryside and the sea. The house is located in the area of ​​Itrabo and it's  approx. 19 minutes drive to the sea and a 25 minutes drive to Almuñécar or Salobreña. \n\nThe road to the house has a section of 2,8 km which is not optimal and a 4x4 car is recommended. There's also another access from Salobreña side, which is longer but better.\n\nThe house has 2 bedrooms, 1 bathroom, open living room, kitchen with fireplace and wood stove. There's a fantastic covered terrace, half of which is with opening accordion glass.  There's an outdoor area with bar/kitchen BBQ and a small workshop. \n\nThe plot is 1938m2, of which 250-300m2 flat. The plot is closed with a gate. There's the possibility to make an above ground pool on the plot. There is enough parking space on the plot. There's electricity, not from the power plant, but possible to get in. The mast is right next to the house. However there's electricity via solar panels.",
+        "image": [
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566413.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566414.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566415.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566416.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566417.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566418.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566419.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566420.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566421.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566422.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566423.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566424.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566425.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566426.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566427.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566428.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566429.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566430.jpg",
+          "https://img.kyero.com/crop/480x320/properties/20666/20666965/410566431.jpg"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Itrabo",
+          "addressRegion": "Granada",
+          "addressCountry": "ES"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 36.799389,
+          "longitude": -3.639221
+        },
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "propertySubType",
+            "value": "Villa"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "lotSize",
+            "value": 1938,
+            "unitCode": "MTK"
+          }
+        ],
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 85,
+          "unitCode": "MTK"
+        }
+      },
+      "offers": {
+        "@type": "OfferForPurchase",
+        "@id": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo#offer",
+        "url": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo",
+        "price": 119900,
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@id": "https://www.kyero.com/en/property/20666965-villa-for-sale-itrabo#property"
+        },
+        "seller": {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.kyero.com/en/spain/estate-agents/profile/sunny-palm-properties-a1947#agent",
+          "name": "Sunny Palm Properties",
+          "url": "https://www.kyero.com/en/spain/estate-agents/profile/sunny-palm-properties-a1947",
+          "image": "https://img.kyero.com/fit/125x125/agents/logos/1/1947.jpg?checksum=11414fbe796af137da9d3a64e579cecb"
+        }
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Kyero",
+        "url": "https://www.kyero.com"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the nearest airports to Itrabo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The nearest airports to the centre of Itrabo are Granada airport (44 km), Malaga airport (77 km), and Almeria airport (113 km)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the nearest international schools to Itrabo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "International schools near Itrabo include Almunecar International School (7 km, ages 3-18, English), Colegio Internacional de Granada (29 km, ages 3-18, English and Spanish), and Granada International Montessori School (34 km, ages 3-12, English and Spanish)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many expats live in Itrabo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are 93,618 foreign residents in Granada out of 957,055 total residents (9.78%). The largest expat communities: Morocco (22.66%) and Colombia (9.27%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the climate like in Itrabo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Itrabo is warmest in August at around 26°C and coolest in December at around 11°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the additional costs of buying this property in Itrabo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Additional purchase costs for a resale property in Itrabo are around 10% of the price, including ITP, notary, land registry and lawyer fees. For a € 119,900 property, estimated additional costs are approximately €11,690."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.kyero.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spain",
+          "item": "https://www.kyero.com/en/spain"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Andalucia",
+          "item": "https://www.kyero.com/en/andalucia-property-for-sale-0l55531"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Granada",
+          "item": "https://www.kyero.com/en/granada-property-for-sale-0l18"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Itrabo",
+          "item": "https://www.kyero.com/en/itrabo-property-for-sale-0l23675"
+        }
+      ]
+    }
+  ],
+  "text": "Villa for sale in Itrabo, Granada - € 119,900 | Ref: SP118s | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nAndalucia\nGranada\nItrabo\nVilla for sale\nImages counter1/19\n+ 14 more\n€ 119,900Convert price€1,411 per m²\nVilla in Itrabo, Granada\nAdded 9 months ago\nBedrooms\n2\nBathrooms\n1\nBuild size\n85 m²\nPlot size\n1,938 m²\n2 Bedrooms\n1 Bathroom\n85 m² Build size\n1,938 m² Plot size\nItrabo, Granada, Andalucia, Spain\nMarketed by Sunny Palm Properties\nEnglish spoken\nAbout this villa for sale\nThis 85m2 brick finca with panoramic views over the countryside and the sea. The house is located in the area of ​​Itrabo and it's approx. 19 minutes drive to the sea and a 25 minutes drive to Almuñécar or Salobreña.\nThe road to the house has a section of 2,8 km which is not optimal and a 4x4 car is recommended. There's also another access from Salobreña side, which is longer but better.\nThe house has 2 bedrooms, 1 bathroom, open living room, kitchen with fireplace and wood stove. There's a fantastic covered terrace, half of which is with opening accordion glass. There's an outdoor area with bar/kitchen BBQ and a small workshop.\nThe plot is 1938m2, of which 250-300m2 flat. The plot is closed with a gate. There's the possibility to make an above ground pool on the plot. There is enough parking space on the plot. There's electricity, not from the power plant, but possible to get in. The mast is right next to the house. However there's electricity via solar panels.Show more\nOverview\nInside\nLocation\nCosts\nAgent\nKey features\n1 feature\nInterior features\nFurnished\nLiving in Itrabo\nApproximate location\nPlease ask Sunny Palm Properties for more information about the location - request details\nAirports\nGranada airport, 44 km\nMalaga airport, 77 km\nAlmeria airport, 113 km* Distance from the centre of Itrabo\nInternational schools\nAlmunecar International School, 7 km\nDistance*\n7 kilometers\nAges\n3 to 18 years old\nLanguages\nEnglish\nLearn more\nwww.almunecarinternationalschool.org\nColegio Internacional de Granada, 29 km\nDistance*\n29 kilometers\nAges\n3 to 18 years old\nLanguages\nEnglish and Spanish\nLearn more\nwww.colegioig.com\nGranada International Montessori School, 34 km\nDistance*\n34 kilometers\nAges\n3 to 12 years old\nLanguages\nEnglish and Spanish\nLearn more\nmontessorischoolgranada.com* Distance from the centre of Itrabo\nExpats and climate\nExpats9.78% foreign residents in Granada\nThere are 957,055 total residents in Granada including 93,618 foreign residents (9.78%)\nCountry of originResidents% of expats\nMorocco21,21222.66%\nColombia8,6809.27%\nRomania7,4888.00%\nUnited Kingdom6,1606.58%\nVenezuela4,1354.42%\nSenegal3,5653.81%\nItaly3,2443.47%\nArgentina2,9813.18%\nHonduras2,5782.75%\nChina2,2962.45%Shown, top ten nationalities.Source: Ministerio de Trabajo y Economía Social*Expat population data covers the broader Granada, in which Itrabo is located. Specific figures for Itrabo are not currently available.\nClimateAverage 18°C, warmest in August at 26°C\nMonthly average temperaturesTemperature (°C)\n30°\n25°\n20°\n15°\n10°\n5°\n0°\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDry daysRainfallAvgMinMax\nJan231.3mm12.4°C3.9°C22.3°C\nFeb211.7mm12.8°C5.9°C22.5°C\nMar168mm13.8°C5.4°C27°C\nApr221mm15°C4.8°C27.4°C\nMay280mm18.2°C8.8°C27.3°C\nJun270.3mm21.4°C14°C34.1°C\nJul300mm26°C17.6°C36.2°C\nAug230.3mm26.2°C20.2°C37.5°C\nSep210.7mm21.9°C15.5°C29.5°C\nOct172.6mm18.7°C8.4°C29.6°C\nNov231.2mm15.7°C10°C22°C\nDec240.2mm11.4°C4.4°C22.5°CSource: Open-Meteo.com\nWhat it costs\nPurchase costs\nProperty price\n€\nConvert price\nGBP British PoundUSD US DollarCHF Swiss FrancSEK Swedish KronaNOK Norwegian KroneDKK Danish KronePLN Polish ZlotyCZK Czech KorunaHUF Hungarian ForintCAD Canadian DollarAUD Australian DollarAED United Arab Emirates Dirham\nTransfer tax\nITP: 7%,€8,393€8,393\nNotary fees\n0.2%-0.5% of the purchase price€600\nLand registry\n0.1%-0.25% of the purchase price€300\nLawyer fees\nTypically 1%-2% of the purchase price€2,398\nThis is based on market information for Itrabo. Other potential costs include hiring an agent, surveyor fees, obtaining suitable identity documents and translation fees.\nTotal additional costs\n€11,690*\nFinal cost of purchase\n€131,590* These cost of purchase details are to be used for the purposes of illustration only. It is not intended to be a substitute for professional advice which we always encourage you to obtain.:\nMortgage\nCalculate your monthly repaymentsAbout €444 a month with a 30% deposit\nLoading...\nAbout the agent\nSunny Palm Properties\nOffice in Torrox Costa, on Kyero since 2007\n29 homes for sale\nSpeaks English, Dutch and 3 more\nHelps withTax numberBank accountFinancial and tax planning+16 more\nRequest more informationMore about this agent\nRemote viewings are available for this property\nArrange a time for a live video from the agent, and see the property from the comfort of your living room.Book a viewing\nAd\nRequest more information\nMarketed by Sunny Palm Properties\nEnglish spoken\nName *\nEmail *\nPhone number (optional)\nAfghanistan +93Albania +355Algeria +213Andorra +376Angola +244Antigua and Barbuda +1268Argentina +54Armenia +374Aruba +297Australia +61Austria +43Azerbaijan +994Bahamas +1242Bahrain +973Bangladesh +880Barbados +1246Belarus +375Belgium +32Belize +501Benin +229Bhutan +975Bolivia +591Bosnia and Herzegovina +387Botswana +267Brazil +55British Indian Ocean Territory +246Brunei +673Bulgaria +359Burkina Faso +226Burundi +257Cambodia +855Cameroon +237Canada +1Cape Verde +238Caribbean Netherlands +599Cayman Islands +1Central African Republic +236Chad +235Chile +56China +86Colombia +57Comoros +269Congo +243Congo +242Costa Rica +506Côte d'Ivoire +225Croatia +385Cuba +53Curaçao +599Cyprus +357Czech Republic +420Denmark +45Djibouti +253Dominica +1767Dominican Republic +1Ecuador +593Egypt +20El Salvador +503Equatorial Guinea +240Eritrea +291Estonia +372Ethiopia +251Faroe Islands +298Fiji +679Finland +358France +33French Guiana +594French Polynesia +689Gabon +241Gambia +220Georgia +995Germany +49Ghana +233Gibraltar +350Greece +30Greenland +299Grenada +1473Guadeloupe +590Guam +1671Guatemala +502Guinea +224Guinea-Bissau +245Guyana +592Haiti +509Honduras +504Hong Kong +852Hungary +36Iceland +354India +91Indonesia +62Iran +98Iraq +964Ireland +353Israel +972Italy +39Jamaica +1876Japan +81Jordan +962Kazakhstan +7Kenya +254Kiribati +686Kosovo +383Kuwait +965Kyrgyzstan +996Laos +856Latvia +371Lebanon +961Lesotho +266Liberia +231Libya +218Liechtenstein +423Lithuania +370Luxembourg +352Macau +853Macedonia +389Madagascar +261Malawi +265Malaysia +60Maldives +960Mali +223Malta +356Marshall Islands +692Martinique +596Mauritania +222Mauritius +230Mayotte +262Mexico +52Micronesia +691Moldova +373Monaco +377Mongolia +976Montenegro +382Morocco +212Mozambique +258Myanmar +95Namibia +264Nauru +674Nepal +977Netherlands +31New Caledonia +687New Zealand +64Nicaragua +505Niger +227Nigeria +234North Korea +850Norway +47Oman +968Pakistan +92Palau +680Palestine +970Panama +507Papua New Guinea +675Paraguay +595Peru +51Philippines +63Poland +48Portugal +351Puerto Rico +1Qatar +974Réunion +262Romania +40Russia +7Rwanda +250Saint Kitts and Nevis +1869Saint Lucia +1758Saint Pierre & Miquelon +508Saint Vincent and the Grenadines +1784Samoa +685San Marino +378São Tomé and Príncipe +239Saudi Arabia +966Senegal +221Serbia +381Seychelles +248Sierra Leone +232Singapore +65Slovakia +421Slovenia +386Solomon Islands +677Somalia +252South Africa +27South Korea +82South Sudan +211Spain +34Sri Lanka +94Sudan +249Suriname +597Swaziland +268Sweden +46Switzerland +41Syria +963Taiwan +886Tajikistan +992Tanzania +255Thailand +66Timor-Leste +670Togo +228Tonga +676Trinidad and Tobago +1868Tunisia +216Turkey +90Turkmenistan +993Tuvalu +688Uganda +256Ukraine +380United Arab Emirates +971United Kingdom +44United States +1Uruguay +598Uzbekistan +998Vanuatu +678Vatican City +39Venezuela +58Vietnam +84Wallis & Futuna +681Yemen +967Zambia +260Zimbabwe +263\nMessage (optional)\nSend me top properties and inspiration\nSee how Wise can save you money when buying this propertySend\nNo obligation. Sunny Palm Properties replies to you directly. We never sell your details. View our terms and privacy policy.\nOr contact directly\nWhatsAppsee numberCall agent\nIs there anything wrong with this listing?Let us know here\nProperty reference: SP118s\nNumber of images19\n€ 119,900\nVilla in Itrabo, Granada\nBedrooms\n2\nBathrooms\n1\nBuild size\n85 m²\nPlot size\n1,938 m²Request more information\nWhatsAppsee numberCall agent\nBuying from abroad? See rates and fees →\nMore properties like this\nRequest more information\nAd\nFind property\nProperty for sale in Spain\nProperty for sale in Portugal\nProperty for sale in France\nProperty for sale in Italy\nHoliday homes for sale in Spain\nCave houses for sale in Spain\nBuying property in Marbella\nInspiration\nAll locations\nResources\nEstate agents in Spain\nEstate agents in France\nEstate agents in Italy\nEstate agents in Portugal\nBuyer Advice\nBuyer's Guide\nProperty Podcasts\nMortgage Calculator\nLocation Guides\nKyero\nAbout us\nContact us\nVisitor FAQs\nWork with us\nKyero Logos\nSign in or create an account\nProfessionals\nAdvertise on Kyero\nAgent contact\nEstate agent FAQs\nMarket Data\nMarket Insight\n© Portal47 Ltd\nTerms\nPrivacy\nCookies\nCookie preferences\nSitemap\nStay up to date\nReceive property recommendations, inspiration and tips on moving abroad.\nYour countrySpainInterested in other countries?\nYour emailSubscribe\nYour privacy is important to us. Read our privacy policy and terms"
+}
