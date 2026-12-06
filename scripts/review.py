@@ -19,7 +19,7 @@ from evidence import gather, persist
 from publish import publish, git
 from photo_review import check_photo
 
-ALLOWED_STATES={'OR','WA','NM','NV','CO','AZ','ME','VT','NY','MN','MI','WI','MA','NH','CT','RI','NJ','MD','DE','HI'}
+ALLOWED_STATES={'OR','WA','NM','NV','CO','AZ','VT','NY','MN','MI','WI','MA','NH','CT','RI','NJ','MD','DE','HI'}
 DWELLINGS={'House','SingleFamilyResidence','Apartment','Residence','Accommodation'}
 
 

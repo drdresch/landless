@@ -17,8 +17,35 @@ from zoneinfo import ZoneInfo
 ROOT = Path(__file__).resolve().parents[1]
 PRIVATE = ROOT / "research" / "pipeline"
 REGIONS = {"OR": "Oregon", "WA": "Washington", "CA": "Northern California",
-           "West": "New Mexico Nevada Colorado Arizona", "US": "Maine and other welcoming areas",
-           "PR": "Puerto Rico", "MX": "México", "ES": "España", "FR": "France"}
+           "West": "New Mexico Nevada Colorado Arizona", "US": "Other eligible U.S. areas",
+           "PR": "Puerto Rico", "MX": "México", "ES": "España", "FR": "France",
+           "SX": "Sint Maarten"}
+
+MAINE_SOURCES = {
+    "realtyofmaine.com", "acres-away.com", "meservier.com", "maryroyportland.com",
+    "crownlakesrealty.com", "merealestateco.com", "mainehomesearcher.com",
+    "discovermainehomes.com", "sargentre.com", "mainelistings.com",
+}
+
+
+def is_maine_state(value):
+    return str(value or "").strip().upper() in {"ME", "MAINE"}
+
+
+def is_maine_lead(row):
+    if is_maine_state(row.get("state")) or is_maine_state(row.get("region")):
+        return True
+    url = row.get("url") or ""
+    parts = urllib.parse.urlsplit(url)
+    host = (parts.hostname or row.get("domain") or "").lower()
+    if any(host == domain or host.endswith("." + domain) for domain in MAINE_SOURCES):
+        return True
+    if row.get("region") in {"FR", "ES", "MX", "PR", "SX", "France", "Spain", "Mexico"}:
+        return False
+    if re.search(r"/(?:me|maine)/|[-_/]me[-_]0[34]\d{3}(?!\d)", parts.path, re.I):
+        return True
+    label = " ".join(row.get(key) or "" for key in ("title", "name", "location", "address"))
+    return bool(re.search(r"\bMaine\b(?!-)|,\s*ME\s*(?:[,|•–—]|0[34]\d{3}|$)", label, re.I))
 
 
 def read(path, default=None):
@@ -130,7 +157,8 @@ def run(args):
                 for kind, field in [("listing","url"),("photo","image")]:
                     yield {"kind":kind,"id":row["id"],"url":row.get(field,"")}
         for watch in read(PRIVATE/"watchlist.json",[]):
-            yield {"kind":"watch","id":watch["id"],"url":watch["url"]}
+            if not is_maine_lead(watch):
+                yield {"kind":"watch","id":watch["id"],"url":watch["url"]}
         # Retry unresolved evidence across interruptions, including an opened page
         # with no reviewed disposition. A successful HTTP request is not a decision.
         reviewed = set()
@@ -142,10 +170,11 @@ def run(args):
         for prior in sorted(priors, reverse=True):
             for item in read(prior,{}).get("checks",{}).values():
                 if item["kind"]=="discovery" and item["url"] not in reviewed and (not args.region or args.region==item.get("region")):
-                    yield {k:item[k] for k in ("kind","url","region") if k in item}
+                    yield {k:item[k] for k in ("kind","url","region","title") if k in item}
         leads = read(args.leads) if args.leads else discover(args.scope,args.region,args.category,args.workers,record)
         for row in leads:
-            yield {"kind":"discovery","url":row["url"],"region":row.get("region"),"title":row.get("title","")}
+            if not is_maine_lead(row):
+                yield {"kind":"discovery","url":row["url"],"region":row.get("region"),"title":row.get("title","")}
     def work(t):
         for attempt in range(2):
             try:
@@ -176,6 +205,8 @@ def run(args):
             save(path,state)
             record(path,dict(state,checks=changed))
         for task in tasks():
+            if is_maine_lead(task):
+                continue
             k = task["kind"] + ":" + (task["url"] or task.get("id",""))
             if k in seen or (k in checks and checks[k]["status"]!="unverified"):
                 continue
@@ -193,7 +224,7 @@ def run(args):
     register=PRIVATE/"sources.json"
     sources={r["domain"]:r for r in read(register,[])}
     for check in checks.values():
-        if check["kind"]=="discovery" and check["status"].startswith("page opened") and re.search(r"realty|realtors?|immobilier|inmobiliaria|real estate group|property brokers",check.get("title",""),re.I):
+        if check["kind"]=="discovery" and not is_maine_lead(check) and check["status"].startswith("page opened") and re.search(r"realty|realtors?|immobilier|inmobiliaria|real estate group|property brokers",check.get("title",""),re.I):
             host=urllib.parse.urlsplit(check["final"]).hostname
             if host:
                 domain=host.lower().removeprefix("www.")

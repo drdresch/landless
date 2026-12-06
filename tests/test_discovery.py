@@ -8,7 +8,7 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/"scripts"))
 from catalog import apply
 from discover import cutoff,save,read
 from publish import update_watchlist
-from regions import plan
+from regions import focused_plan, plan
 
 DAY=dt.date(2026,12,1)
 BASE={"id":"test","name":"Camp","location":"Example","state":"OR","url":"https://example.org/camp","price":120000,"added":"2025-01-01"}
@@ -48,9 +48,27 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_regional_and_historical_queries(self):
         all_jobs=list(plan(DAY,"all"))
-        self.assertEqual(len({area for area,_ in all_jobs}),9)
+        self.assertEqual(len({area for area,_ in all_jobs}),10)
         self.assertEqual({area for area,_ in plan(DAY,"resorts")},{"OR","CA","WA"})
         self.assertTrue(any("historical closure" in q for _,q in all_jobs))
+        for planner in (plan, focused_plan):
+            queries = list(planner(DAY, "all"))
+            self.assertFalse(any("maine" in query.lower() for _, query in queries))
+            self.assertTrue(any(area == "SX" and "studio condo" in query and "$250,000" in query
+                                for area, query in queries))
+
+    def test_publication_rejects_maine_and_supports_sint_maarten_condos(self):
+        record = dict(BASE, acres=0, floorAreaSqFt=510, categories=["getaway"],
+                      features=["buildings"], image="https://example.org/unit.jpg")
+        observation = observe(status="active", identityChecked=True, photoChecked=True,
+                              originalListed="2026-11-10")
+        with self.assertRaisesRegex(ValueError, "Maine"):
+            apply([], [], [dict(observation, record=dict(record, state="ME", acres=2))], DAY)
+        condo = dict(observation, record=dict(record, state="SX"), residentialVerified=True,
+                     advertisedUSD=True)
+        self.assertEqual(apply([], [], [condo], DAY)[2]["added"], ["test"])
+        with self.assertRaisesRegex(ValueError, "existing dwelling"):
+            apply([], [], [dict(condo, residentialVerified=False)], DAY)
 
     def test_checkpoint(self):
         with tempfile.TemporaryDirectory() as d:

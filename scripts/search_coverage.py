@@ -4,7 +4,7 @@ from datetime import datetime, timezone
 from collections import Counter
 
 from discover import read
-from regions import plan
+from regions import is_maine_query, plan
 
 
 STATES = ("searched", "blocked", "notReached", "unverified")
@@ -19,13 +19,15 @@ def summarize(private, day, scope, configured, planner=None, job_scope=None):
     root = private / "jobs" / str(day) / (job_scope or scope)
     queries = {
         (area, query): root / area / (hashlib.sha256(query.encode()).hexdigest()[:20] + ".json")
-        for area, query in (planner or plan)(day, scope)
+        for area, query in (planner or plan)(day, scope) if not is_maine_query(area, query)
     }
     # Include prior-day retries that aren't in this morning's query plan.
     query_state = {}
     for path in sorted(root.glob("*/*.json")):
         row = read(path)
         key = (row["area"], row["query"])
+        if is_maine_query(*key):
+            continue
         query_state.setdefault(key, []).append(row)
         queries.setdefault(key, path)
     per_region = {}

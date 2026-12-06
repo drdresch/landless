@@ -29,6 +29,19 @@ class Quiet(http.server.SimpleHTTPRequestHandler):
     def log_message(self,*args):pass
 
 class Pipeline(unittest.TestCase):
+    def test_maine_search_checkpoint_is_not_retried(self):
+        day = dt.date(2026, 12, 6)
+        with tempfile.TemporaryDirectory() as temp:
+            private = Path(temp)
+            prior = private/"jobs"/"2026-12-05"/"all"/"US"/"prior.json"
+            discover.save(prior, {"query": "Maine camp for sale", "area": "US",
+                                  "pages": [{"number": 0, "attempts": []}],
+                                  "next": 1, "results": {}, "done": False})
+            with patch.object(regions, "PRIVATE", private), patch.object(regions, "today", return_value=day), \
+                    patch.object(regions, "search") as search:
+                self.assertEqual(list(regions.discover("all", planner=lambda *args: [])), [])
+                search.assert_not_called()
+
     def test_direct_inventory_follows_next(self):
         pages={
             'https://agency.example': '<link rel="next" href="/page/2"><a href="/listing/one">One</a>',

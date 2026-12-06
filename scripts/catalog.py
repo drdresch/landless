@@ -1,10 +1,11 @@
 """Apply evidence-reviewed observations to a current checkout. Publish outputs in one Git commit."""
 import argparse
 import datetime as dt
+import math
 import re
 from urllib.parse import urlsplit, urlunsplit
 from pathlib import Path
-from discover import ROOT, cutoff, read, save, today
+from discover import ROOT, cutoff, is_maine_state, read, save, today
 
 
 def canonical(url):
@@ -43,19 +44,27 @@ def apply(catalog, archive, observations, day):
         identifier = obs["id"]
         if obs.get("record") and identifier not in public:
             r = dict(obs["record"])
+            if is_maine_state(r["state"]):
+                raise ValueError("Maine is outside the listing area")
             if identifier != r["id"] or obs.get("status") != "active" or not obs.get("identityChecked"):
                 raise ValueError("new property needs verified identity and status")
             if not obs.get("photoChecked") or not r["image"].startswith("https://"):
                 raise ValueError("missing verified listing photo")
-            if not (r["acres"]>0 and 0<r["price"]<=250000 and r["state"] not in ("MT","ID")
+            floor_area = r.get("floorAreaSqFt", 0)
+            has_size = math.isfinite(r["acres"]) and (
+                r["acres"] > 0 or (r["state"] == "SX" and r["acres"] == 0
+                                  and math.isfinite(floor_area) and floor_area > 0))
+            if not (has_size and 0<r["price"]<=250000 and r["state"] not in ("MT","ID")
                     and r["url"].startswith("https://") and r.get("categories") and isinstance(r.get("features"),list)):
                 raise ValueError("invalid property")
-            if r["state"] in ("MX","ES","PR","FR") and not obs.get("residentialVerified"):
+            if r["state"] in ("MX","ES","PR","FR","SX") and not obs.get("residentialVerified"):
                 raise ValueError("existing dwelling required")
             if r["state"] in ("ES","FR") and not (r.get("originalCurrency")=="EUR" and r.get("originalPrice") and obs.get("fxSource") and obs.get("fxDate")):
                 raise ValueError("missing euro conversion evidence")
             if r["state"]=="MX" and not obs.get("advertisedUSD"):
                 raise ValueError("Mexican asking price must be advertised in USD")
+            if r["state"]=="SX" and not obs.get("advertisedUSD"):
+                raise ValueError("Sint Maarten asking price must be advertised in USD")
             original = dt.date.fromisoformat(obs["originalListed"])
             if original < cutoff(day) or original > day or occupied & keys(r):
                 result["duplicates" if occupied & keys(r) else "expired"].append(identifier)

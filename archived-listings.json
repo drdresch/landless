@@ -2162,5 +2162,250 @@
     "archived": "2026-12-05",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://www.redfin.com/WA/Kettle-Falls/0-58TBD-Siochanta-Dr-99141/unit-4/home/204401871"
+  },
+  {
+    "id": "me-calais-beaver-lake-1687313",
+    "mls": "MREIS 1687313",
+    "name": "Beaver Lake off-grid camp",
+    "location": "L94-2+95 Beaver Lake, Calais, Washington County, Maine",
+    "state": "ME",
+    "price": 249000,
+    "acres": 92,
+    "water": "Broker reports Beaver Lake shorefront. Length and swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "One-bedroom camp built in 2005.",
+    "utilities": "Off-grid with an outhouse. Potable water and septic unverified.",
+    "why": "A camp already stands on 92 wooded acres beside the lake.",
+    "risks": "Broker reports right-of-way access. Confirm recorded easement, year-round access and occupancy.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://acres-away.com/listing/1687313/l94-295-beaver-lake-calais-me-04619/",
+    "image": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXZ0dGA/1024/1/l94-295--beaver-lake-calais-me-04619.webp?t=1795082819",
+    "source": "Due East Real Estate / Maine Listings via Acres Away Realty",
+    "score": 8.8,
+    "added": "2026-12-01",
+    "updated": "2026-12-01",
+    "originalListed": "2026-11-09",
+    "originalDateSource": "https://acres-away.com/listing/1687313/l94-295-beaver-lake-calais-me-04619/",
+    "archived": "2026-12-06",
+    "removalReason": "Maine removed from Landless search area."
+  },
+  {
+    "id": "me-dixfield-lester-1688031",
+    "name": "Off-grid camp on Aunt Hannah Brook",
+    "address": "Lot 023 Lester Way, Dixfield, ME 04224",
+    "location": "Dixfield, Oxford County, Maine",
+    "state": "ME",
+    "mls": "MREIS 1688031",
+    "price": 160000,
+    "acres": 6,
+    "water": "Broker reports about 1,315 feet along Aunt Hannah Brook per deed.",
+    "waterfront": true,
+    "waterType": "stream",
+    "buildings": "One-bedroom, 680-square-foot camp with an enclosed porch and wood stove.",
+    "utilities": "Solar panels, propane generator, hand-pump well and separate outhouse per listing.",
+    "why": "Wooded brook frontage with an existing camp and independent power.",
+    "risks": "Gated private road. Winter access by snowmobile or privately arranged plowing. Verify water quality, deeded boundary and occupancy. Swimming suitability unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.realtor.com/realestateandhomes-detail/Lester-Way-Lot-23_Dixfield_ME_04224_M98096-32770",
+    "source": "Maine Listings / Keller Williams Realty",
+    "image": "https://ap.rdcpix.com/50b9cef7322df24ea58303b70ed13a19l-m3328565675od-w640_h480.jpg",
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-11-17",
+    "originalDateSource": "https://www.portsiderealestategroup.com/property/lot-023-lester-way-dixfield-me-04224/112030407/",
+    "archived": "2026-12-06",
+    "removalReason": "Maine removed from Landless search area."
+  },
+  {
+    "id": "me-abbot-juniper-1677931",
+    "name": "Kingsbury Stream camp and bunkhouse",
+    "address": "6 Juniper Lane, Abbot, ME 04406",
+    "location": "Abbot, Piscataquis County, Maine",
+    "state": "ME",
+    "mls": "MREIS 1677931",
+    "parcel": "ABBO-000002-000000-000004-000005",
+    "price": 179000,
+    "acres": 5.1,
+    "water": "About 318 feet of Kingsbury Stream frontage per MLS.",
+    "waterfront": true,
+    "waterType": "stream",
+    "buildings": "One-room camp with a separate bunkhouse and a storage shed.",
+    "utilities": "Off-grid, with generator hookup, wood stove, rainwater outdoor shower and privy. No septic system reported.",
+    "why": "Two sleeping spaces on a wooded stream lot. Asking price dropped from $199,900 on November 9.",
+    "risks": "Right-of-way access. Confirm potable water, winter access and permitted uses. Swimming conditions unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.portsiderealestategroup.com/property/6-juniper-lane-abbot-me-04406/108617200/",
+    "image": "https://ap.rdcpix.com/b434011ab1f2f55417ba0926b32a1b87l-m2683238502od-w640_h480.jpg",
+    "source": "Maine Listings via Portside Real Estate Group",
+    "priceHistory": [
+      {
+        "date": "2026-11-09",
+        "source": "https://www.redfin.com/ME/Abbot/6-04406/home/205198406",
+        "from": 199900,
+        "to": 179000
+      }
+    ],
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-08-26",
+    "originalDateSource": "https://www.redfin.com/ME/Abbot/6-04406/home/205198406",
+    "archived": "2026-12-06",
+    "removalReason": "Maine removed from Landless search area."
+  },
+  {
+    "id": "me-penobscot-1686811",
+    "mls": "MREIS 1686811",
+    "name": "Penobscot River lot with 700 feet of frontage",
+    "location": "Mattamiscontis Township, Penobscot County, Maine",
+    "state": "ME",
+    "acres": 3.5,
+    "price": 70000,
+    "water": "Advertised 700 feet of direct Penobscot River frontage. A small stream also crosses the lot.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Vacant wooded land. An old county road follows the shore.",
+    "utilities": "Well needed. No installed utilities verified.",
+    "why": "A small stream also crosses the lot. Wooded riverfront for a fishing getaway.",
+    "risks": "Confirm surveyed boundaries and rights along the old road. Septic, camping permits and swimming conditions need verification.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "score": 7.8,
+    "source": "United Country Lifestyle Properties of Maine / Maine Listings",
+    "url": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+    "image": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498",
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-11-04",
+    "originalDateSource": "https://www.coldwellbankerhomes.com/new-england/984-mattamiscontis-rd/pid_74595317/",
+    "archived": "2026-12-06",
+    "removalReason": "Maine removed from Landless search area."
+  },
+  {
+    "id": "me-penobscot-1686819",
+    "mls": "MREIS 1686819",
+    "name": "Penobscot River lot with 400 feet of frontage",
+    "location": "Mattamiscontis Township, Penobscot County, Maine",
+    "state": "ME",
+    "acres": 2.3,
+    "price": 70000,
+    "water": "Advertised 400 feet of direct Penobscot River frontage. The broker identifies an old boat landing.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Vacant wooded land. An old county road follows the shore.",
+    "utilities": "Well needed. No installed utilities verified.",
+    "why": "The broker identifies an old boat landing. Wooded riverfront for a fishing getaway.",
+    "risks": "Confirm surveyed boundaries and rights along the old road. Septic, camping permits and swimming conditions need verification.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "score": 7.8,
+    "source": "United Country Lifestyle Properties of Maine / Maine Listings",
+    "url": "https://www.realtor.com/realestateandhomes-detail/984-Mattamiscontis-Rd_Mattamiscontis-Twp_ME_04457_M92228-68524",
+    "image": "https://ap.rdcpix.com/2ab23e184094355623a49e95670fa20al-m3611725842od-w640_h480.jpg",
+    "added": "2026-12-02",
+    "updated": "2026-12-02",
+    "originalListed": "2026-11-04",
+    "originalDateSource": "https://maryroyportland.com/listing/1686819/984-mattamiscontis-road-mattamiscontis-twp-me-04457/",
+    "archived": "2026-12-06",
+    "removalReason": "Maine removed from Landless search area."
+  },
+  {
+    "id": "me-second-chain-lake-1687418",
+    "name": "Second Chain Lake off-grid camp",
+    "address": "Lot 3L Upton Road",
+    "parcel": "WA003 LOT 3L",
+    "mls": "MREIS 1687418",
+    "location": "T26 ED BPP near Wesley, Washington County, Maine",
+    "state": "ME",
+    "price": 170000,
+    "acres": 1.1,
+    "water": "MLS reports 167 feet of owned frontage on Second Chain Lake. Swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "One-bedroom, 320-square-foot camp with a metal roof and separate privy.",
+    "utilities": "Off-grid. Wood stove. The listing reports no water source or sewer.",
+    "why": "A small existing camp with owned lake frontage in Downeast Maine.",
+    "risks": "MLS reports a $250 annual association fee. Confirm road maintenance, winter access and shoreland rules.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.nexthome.com/listing/ME/T26-Ed-Bpp/Lot-3L-Upton-Road/304134/",
+    "image": "https://data.nexthome.com/Listing/Image/304134/1.jpg",
+    "source": "NextHome Experience / Maine Listings",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-11-10",
+    "originalDateSource": "https://www.compass.com/homedetails/Lot-3-Upton-Rd-Dennysville-ME-04628/2KU7TD_pid/",
+    "archived": "2026-12-06",
+    "removalReason": "Maine removed from Landless search area."
+  },
+  {
+    "id": "me-lower-macwahoc-lake-1675807",
+    "name": "Lower Macwahoc Lake camp",
+    "address": "AR013 01 3.2",
+    "parcel": "MAP AR013 LOT 3.2 T2 R4 WELS",
+    "mls": "MREIS 1675807",
+    "location": "T2 R4 WELS, Aroostook County, Maine",
+    "state": "ME",
+    "price": 159000,
+    "acres": 0.92,
+    "water": "Broker reports about 201 feet of owned frontage on Lower Macwahoc Lake and an adjacent boat launch. Swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "Two-bedroom, 600-square-foot camp with a loft, enclosed porch and woodshed.",
+    "utilities": "Off-grid. Propane lights and cook stove, wood heat and an outhouse. No well.",
+    "why": "An existing furnished camp on owned lakefront, with a boat launch nearby.",
+    "risks": "The gravel road is seasonal and unplowed in winter. Confirm legal access and shoreland rules.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.crownlakesrealty.com/property-search/detail/295/1675807/ar013-01-32-t2-r4-wels-me-04497/",
+    "image": "https://cdn.listingphotos.sierrastatic.com/large/v1795018117/295/295_1675807_01.jpg",
+    "source": "Crown Lakes Realty / Maine Listings",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-08-11",
+    "originalDateSource": "https://www.redfin.com/ME/Haynesville/AR013-01-3-2-04497/home/204544699",
+    "archived": "2026-12-06",
+    "removalReason": "Maine removed from Landless search area."
   }
 ]

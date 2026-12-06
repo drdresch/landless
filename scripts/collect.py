@@ -9,7 +9,7 @@ import time
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 from checkpoint import Checkpoints, restore_all
-from discover import PRIVATE, ROOT, read, save, today
+from discover import PRIVATE, ROOT, is_maine_lead, read, save, today
 from regions import discover, focused_plan, plan
 from search_coverage import summarize
 from sources import configured_sources, run as inventories
@@ -38,11 +38,13 @@ def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
     known={url_key(row["url"]) for name in ("listings.json","archived-listings.json")
            for row in read(ROOT/name,[]) if row.get("url")}
     # A crash after a source finishes can be recovered from its own checkpoint.
-    queue={url_key(row["url"]):row for row in read(path,[])}
+    queue={url_key(row["url"]):row for row in read(path,[]) if not is_maine_lead(row)}
     last_save=time.monotonic()
     faults=[]
 
     def ingest(row, lane):
+        if is_maine_lead(row):
+            return
         key=url_key(row["url"])
         entry=queue.setdefault(key,dict(row,lanes=[],regions=[]))
         if lane not in entry["lanes"]:

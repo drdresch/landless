@@ -6,7 +6,7 @@ import urllib.error
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from urllib.parse import urljoin,urlsplit
-from discover import ROOT,PRIVATE,fetch,read,save,today
+from discover import ROOT,PRIVATE,fetch,is_maine_lead,read,save,today
 from regions import AREAS,source_region
 
 class Links(HTMLParser):
@@ -66,6 +66,8 @@ def inventory(s, prior=None, deadline=None, max_pages=8):
         url=todo.pop(0)
         if url in attempted or (url in visits and "links" in visits[url]):
             continue
+        if is_maine_lead({"url": url, "region": s["region"]}):
+            continue
         if urlsplit(url).scheme!="https" or host(url)!=host(origin):
             continue
         attempted.add(url)
@@ -92,6 +94,8 @@ def inventory(s, prior=None, deadline=None, max_pages=8):
                 for href,label in parser.links:
                     link=urljoin(final,href).split("#")[0]
                     if host(link)!=host(origin) or urlsplit(link).scheme!="https":
+                        continue
+                    if is_maine_lead({"url": link, "title": label, "region": s["region"]}):
                         continue
                     if re.fullmatch(r"next(?: page)?[ »›→]*|suivant[e »›]*|siguiente[ »›]*",label,re.I):
                         following.add(href)
@@ -122,6 +126,8 @@ def configured_sources(scope):
     items=read(ROOT/"research/source-coverage/2026-11-30-manual.json")["sources"] + read(PRIVATE/"sources.json",[])
     sources={}
     for item in items:
+        if is_maine_lead(item):
+            continue
         domain=item["domain"]
         region=source_region(item)
         if scope=="resorts" and region not in {"OR","WA","CA"} and item["region"] not in {"US rural","US specialty","Public","Follow-up"}:
@@ -149,4 +155,5 @@ def run(scope,workers=6,sync=False,deadline=None):
             if len(journal.events.get(path.name,{}))>=20:journal.flush()
     journal.flush()
     if journal.errors:raise RuntimeError(str(journal.errors))
-    return [row for item in state.values() for row in item["results"]]
+    return [row for domain in sources for row in state.get(domain, {}).get("results", [])
+            if not is_maine_lead(row)]

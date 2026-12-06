@@ -10,20 +10,23 @@ import xml.etree.ElementTree as ET
 from collections import deque
 from datetime import datetime, timezone
 
-from discover import PRIVATE, ROOT, fetch, read, save, today
+from discover import PRIVATE, ROOT, fetch, is_maine_lead, read, save, today
 
 AREAS = {
     "OR": ["Oregon"], "WA": ["Washington state"], "CA": ["Northern California"],
     "West": ["New Mexico", "Nevada", "Colorado", "Arizona"],
-    "US": ["Maine", "Vermont", "New York state", "Great Lakes", "warm inland southern USA"],
+    "US": ["Vermont", "New York state", "Great Lakes", "warm inland southern USA"],
     "FR": ["France"], "ES": ["España"], "MX": ["México"], "PR": ["Puerto Rico"],
+    "SX": ["Sint Maarten", "St Maarten"],
 }
 SUBAREAS = {"OR":["Oregon coast","Wallowa County Oregon","Rogue River Oregon","Umpqua Oregon"],
     "WA":["Olympic Peninsula Washington","Columbia Gorge Washington","eastern Washington"],
     "CA":["Humboldt County California","Trinity County California","Mendocino County California","Shasta County California","Siskiyou County California"],
     "FR":["Bretagne","Normandie","Limousin","Centre-Val de Loire","Occitanie"],
     "ES":["Galicia","Asturias","Andalucía"],"MX":["Yucatán","Campeche","Jalisco","Nayarit"],
-    "PR":["oeste de Puerto Rico","sur de Puerto Rico","norte de Puerto Rico","este de Puerto Rico"]}
+    "PR":["oeste de Puerto Rico","sur de Puerto Rico","norte de Puerto Rico","este de Puerto Rico"],
+    "SX":["Simpson Bay Sint Maarten","Cole Bay Sint Maarten","Maho Sint Maarten",
+          "Cupecoy Sint Maarten","Philipsburg Sint Maarten","Point Blanche Sint Maarten"]}
 RESORTS = ["former campground", "former RV park", "former fishing resort",
            "former summer camp", "closed hot springs resort", "former mobile home park",
            "church camp", "scout camp", "cabin court", "campground liquidation"]
@@ -40,9 +43,11 @@ LOCAL = {
     "MX": ("se vende USD", ["casa frente al mar", "cabañas con terreno", "antiguo balneario con vivienda", "rancho con río", "casa cerca playa", "posada en venta"]),
     "ES": ("en venta", ["aldea con casa", "molino con vivienda", "balneario con alojamiento", "casa cerca playa", "casa rural junto al río", "subasta vivienda"]),
     "PR": ("en venta", ["antiguo parador", "finca con casa", "casa cerca playa", "campamento con cabañas", "antiguo motel"]),
+    "SX": ("for sale under $250,000 USD", ["studio condo", "one-bedroom apartment",
+                                          "small house", "swimmable beach nearby home"]),
 }
 GROUPS = {"Spain":"ES","France":"FR","Mexico":"MX","PR":"PR","casalerta.com":"PR",
-          "remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES","realtyofmaine.com":"US",
+          "remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES",
           "des.wa.gov":"WA","oregon.gov":"OR","oregonsheriffs.org":"OR","dgs.ca.gov":"CA","siskiyoucounty.gov":"CA"}
 
 SOURCE_GROUP_REGIONS = {"US rural": "US", "US specialty": "US", "Public": "US", "Follow-up": "US"}
@@ -51,9 +56,14 @@ def source_region(item):
     label=item["region"]
     return GROUPS.get(item["domain"].removeprefix("www."),GROUPS.get(label,SOURCE_GROUP_REGIONS.get(label,label)))
 
+def is_maine_query(area, query):
+    domain = query.split()[0][5:] if query.startswith("site:") else ""
+    return is_maine_lead({"region": area, "title": query, "domain": domain})
+
 def plan(day, scope, region=None, category=None):
     areas = list(AREAS) if scope == "all" else ["OR","WA","CA"]
     sources = read(ROOT/"research/source-coverage/2026-11-30-manual.json")["sources"] + read(PRIVATE/"sources.json",[])
+    sources = [source for source in sources if not is_maine_lead(source)]
     for area in areas:
         if region and area != region:
             continue
@@ -66,7 +76,7 @@ def plan(day, scope, region=None, category=None):
                 yield area, f"{where} historical closure former resort name"
         if category in (None,"history"):
             for row in read(PRIVATE/"watchlist.json",[]):
-                if row.get("region")==area or (not row.get("region") and AREAS[area][0].lower() in row.get("name","").lower()):
+                if not is_maine_lead(row) and (row.get("region")==area or (not row.get("region") and AREAS[area][0].lower() in row.get("name","").lower())):
                     yield area, '"'+row["name"]+'" property price sale auction'
         if category not in (None,"sources"):
             continue
@@ -102,7 +112,7 @@ def focused_plan(day, scope, region=None, category=None):
                     yield area,f"{where} {term} {suffix}"
         if category in (None,"history"):
             for row in read(PRIVATE/"watchlist.json",[]):
-                if row.get("region")==area and row.get("name"):
+                if row.get("region")==area and row.get("name") and not is_maine_lead(row):
                     yield area,f'"{row["name"]}" property price sale auction'
         if category not in (None,"sources"):
             continue
@@ -161,8 +171,9 @@ def search(job):
                 host=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
                 if not url.startswith(("https://","http://")) or (domain and host!=domain and not host.endswith("."+domain)):
                     continue
-                if re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront",title+" "+url,re.I):
-                    hits[url]={"title":title,"url":url,"region":area}
+                row = {"title": title, "url": url, "region": area}
+                if not is_maine_lead(row) and re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront|condo|apartment",title+" "+url,re.I):
+                    hits[url]=row
             attempt={"engine":engine,"matches":len(hits)}
             if getattr(rows,"confirmed_empty",False):
                 attempt["confirmedEmpty"]=True
@@ -178,7 +189,8 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
     folder=PRIVATE/"jobs"/str(today())/job_scope
     fresh=deque()
     resumed=deque()
-    planned=dict.fromkeys((planner or plan)(today(),scope,region,category))
+    planned=dict.fromkeys((area, query) for area, query in (planner or plan)(today(),scope,region,category)
+                          if not is_maine_query(area, query))
     if priority and category is None:
         # Sample multiple categories in every region before long-tail local
         # variants; try catalog domains before exhausting all subareas.
@@ -207,7 +219,7 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
                                key=lambda p:(not p.stem.endswith("-retry"),p.name)):
                 state=read(path)
                 key=(state["area"],state["query"])
-                if key in seen:continue
+                if key in seen or is_maine_query(*key):continue
                 seen.add(key)
                 if state.get("done") or not state.get("pages"):continue
                 area,q=key
@@ -219,13 +231,13 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
                 else:
                     for page in state["pages"]:
                         page.setdefault("date",prior.name)
-                yield from state["results"].values()
+                yield from (row for row in state["results"].values() if not is_maine_lead(row))
                 if not state["done"]:
                     resumed.append((current,state))
     for area,q in planned:
         path=folder/area/(hashlib.sha256(q.encode()).hexdigest()[:20]+".json")
         state=read(path,{"query":q,"area":area,"pages":[],"results":{},"done":False})
-        yield from state["results"].values()
+        yield from (row for row in state["results"].values() if not is_maine_lead(row))
         if not state["done"]:
             fresh.append((path,state))
     # Give every region a first pass before filling the queue with one
