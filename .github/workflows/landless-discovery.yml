@@ -28,12 +28,16 @@ jobs:
         run: python -m unittest discover -s tests
       - name: Collect fresh leads and persist private checkpoints
         run: python scripts/collect.py --scope all --seconds 240 --sync
+      - name: Audit current listing pages, decode photos, and verify production
+        if: always()
+        run: python scripts/hosted_audit.py
       - name: Retain diagnostic receipts even on partial coverage
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: landless-discovery-receipts
           path: |
+            research/pipeline/*hosted-audit.json
             research/pipeline/*coverage.json
             research/pipeline/*review-queue.json
             research/pipeline/*leads.json
