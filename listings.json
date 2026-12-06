@@ -1767,5 +1767,108 @@
     "updated": "2026-12-05",
     "originalListed": "2026-08-27",
     "originalDateSource": "https://www.immo-reseau.com/achats/annonce-46404/"
+  },
+  {
+    "id": "ca-trinity-boulder-creek-26-6996",
+    "name": "Boulder Creek former cabin site",
+    "address": "151 Lion Lake Trail",
+    "location": "Trinity Center, Trinity County, California",
+    "state": "CA",
+    "mls": "SHASTA 26-6996",
+    "parcel": "004-380-006-000",
+    "price": 85000,
+    "acres": 4.65,
+    "water": "Listing describes year-round Boulder Creek beside the building site and a gentle approach to the water.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Former cabin site with a water filtration shed. No standing dwelling advertised.",
+    "utilities": "Existing septic and solar-powered water pump and filtration advertised. Condition and permitted capacity unverified.",
+    "why": "A low-cost creekside former homesite with useful infrastructure and Forest Service land on three sides.",
+    "risks": "Dirt Forest Service approach and gated access. Confirm legal access, acreage, water rights, septic condition, flood and fire exposure, and whether rebuilding is permitted.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "septic",
+      "oddity"
+    ],
+    "score": 9,
+    "url": "https://www.trinitycountyproperties.com/home/detail-76_20311241-151-Lion-Lake-Trail-Trinity-Center-CA-96091",
+    "image": "https://cdn.landsearch.com/listings/4XZkb/large/trinity-center-ca-184450939.jpg",
+    "source": "Big Valley Properties / Shasta MLS",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-11-23",
+    "originalDateSource": "https://www.landsearch.com/properties/151-lion-lake-trl-trinity-center-ca-96091/5702488"
+  },
+  {
+    "id": "ca-igo-yolla-bolly-26-6856",
+    "name": "Cottonwood Creek acreage with off-grid shop",
+    "address": "259 Yolla Bolly Road",
+    "location": "Igo, Shasta County, California",
+    "state": "CA",
+    "mls": "SHASTA 26-6856",
+    "parcel": "043-050-004",
+    "price": 170000,
+    "acres": 40.1,
+    "water": "Listing narrative says year-round Cottonwood Creek crosses the property. The MLS waterfront field differs. Confirm the surveyed location and access.",
+    "waterfront": false,
+    "waterType": "creek",
+    "buildings": "Large shop with a loft and oversized RV door, plus a second building pad. The MLS lists the parcel as land.",
+    "utilities": "Private well, solar equipment and 5,000-gallon water tank advertised. Septic and potable-water status unverified.",
+    "why": "40 wooded and open acres with existing off-grid infrastructure and an advertised year-round creek.",
+    "risks": "Confirm dwelling permits, septic, the well and solar equipment, surveyed creek location, association terms and wildfire insurance.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "tank",
+      "oddity"
+    ],
+    "score": 8.8,
+    "url": "https://www.landsearch.com/properties/259-yolla-bolly-rd-igo-ca-96047/5683403",
+    "image": "https://cdn.landsearch.com/listings/4XQ3z/large/igo-ca-183873987.jpg",
+    "source": "eXp Realty of California / Shasta MLS",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-11-12",
+    "originalDateSource": "https://www.landsearch.com/properties/259-yolla-bolly-rd-igo-ca-96047/5683403"
+  },
+  {
+    "id": "mi-hesperia-rollaway-mud-26062446",
+    "name": "Rollaway Lake and Mud Lake frontage",
+    "address": "4595 Stone Road, Parcel B",
+    "location": "Hesperia, Newaygo County, Michigan",
+    "state": "MI",
+    "mls": "MichRIC 26062446",
+    "price": 89900,
+    "acres": 3.57,
+    "water": "Broker advertises frontage on both Rollaway Lake and Mud Lake, with kayaking access toward Manistee National Forest. Swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "Vacant land. No structures conveyed in the listing.",
+    "utilities": "Power advertised at the road entrance. No well or septic advertised.",
+    "why": "Two lake frontages for under $90,000. The broker also advertises all three neighboring parcels together for $200,000.",
+    "risks": "Gated private road with a reported $500 annual maintenance fee. Confirm the surveyed boundaries, two township tax bills, road rights and building or camping rules.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "power-near"
+    ],
+    "score": 8,
+    "url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+    "image": "https://cdn.landsearch.com/listings/4Y5VH/large/hesperia-mi-184850253.jpg",
+    "source": "Greenridge Realty Muskegon / MichRIC",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-12-02",
+    "originalDateSource": "https://www.landsearch.com/properties/4595-stone-rd-hesperia-mi-49421/5713073"
   }
 ]
