@@ -3,8 +3,8 @@
   "migrationComplete": false,
   "legacyAutomation": "6b00ec14b85881919deb9eda4cde5162",
   "legacyUpdateError": "Automation does not exist in the app and could not be updated.",
-  "scheduleChanged": false,
-  "hostedScheduleEnabled": false,
+  "scheduleChanged": true,
+  "hostedScheduleEnabled": true,
   "discoveryRuns": [
     47696601396,
     47696798320
@@ -29,8 +29,19 @@
   "supportedExpiredCatalogRecords": 0,
   "existingRecordsWithUnknownDateSource": 24,
   "blockers": [
-    "Legacy ChatGPT schedule requires authenticated access before replacement can avoid duplicates.",
     "Search rate limits, unparseable responses, unavailable source domains.",
     "No autonomous evidence reviewer; raw leads cannot meet publication gates without review."
-  ]
+  ],
+  "runnerAndScheduleMigrationComplete": true,
+  "legacyTasksObservedPaused": [
+    "Landless Daily Finds",
+    "Landless Former Resorts"
+  ],
+  "legacyPauseVerifiedAt": "2026-12-06T20:45:43Z",
+  "hostedSchedule": {
+    "time": "08:00",
+    "timezone": "America/Los_Angeles",
+    "workflowId": 443345509
+  },
+  "remainingScope": "Autonomous evidence review and validated publication remain incomplete; first actual scheduled trigger has not occurred."
 }
