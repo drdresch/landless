@@ -1762,7 +1762,7 @@
     "address": "4103 Munger Shaw Rd",
     "mls": "6128085",
     "state": "MN",
-    "price": 72500,
+    "price": 70000.0,
     "acres": 0.5,
     "water": "No waterfront or documented swimming access.",
     "waterfront": false,
@@ -1784,10 +1784,18 @@
     "score": 8.1,
     "image": "https://ssl.cdn-redfin.com/photo/114/bigphoto/160/7148160_0.jpg",
     "source": "Kris Lindahl Real Estate / LSAR MLS",
-    "updated": "2026-12-04",
+    "updated": "2026-12-06",
     "added": "2026-12-04",
     "originalListed": "2026-09-18",
-    "originalDateSource": "https://www.redfin.com/MN/Cloquet/4103-Munger-Shaw-Rd-55720/home/55814859"
+    "originalDateSource": "https://www.redfin.com/MN/Cloquet/4103-Munger-Shaw-Rd-55720/home/55814859",
+    "priceHistory": [
+      {
+        "from": 72500,
+        "to": 70000.0,
+        "date": "2026-12-06",
+        "source": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/"
+      }
+    ]
   },
   {
     "id": "fr-melincourt-mill-orpi-704",

@@ -1,0 +1,13 @@
+[
+  {
+    "source": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+    "status": "active",
+    "evidence": "Exact-subject structured offer corroborated by primary visible page status and price; evidence SHA256 6903649ce7975a412406cd8a5f5e4d2c8eb229ed46ce835779a9bf5d5cca71c6",
+    "identityChecked": true,
+    "reviewEngine": "source-native-v1",
+    "evidenceSHA256": "6903649ce7975a412406cd8a5f5e4d2c8eb229ed46ce835779a9bf5d5cca71c6",
+    "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+    "previousPrice": 72500,
+    "currentPrice": 70000.0
+  }
+]
