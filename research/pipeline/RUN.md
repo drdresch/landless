@@ -81,8 +81,8 @@ The rollout is NOT complete. The legacy ChatGPT automation
 `6b00ec14b85881919deb9eda4cde5162` could not be updated through the desktop
 automation endpoint, which reports that it does not exist in that app.
 Do not add a second daily schedule while its status is unresolved. The hosted
-workflow currently has only pilot push and manual triggers.
-After confirming the legacy task is paused, replace the pilot push trigger with
+workflow currently has only a manual trigger; pilot push triggers were removed after verification.
+After confirming the legacy task is paused, add
 one schedule entry: cron `0 8 * * *`, timezone `America/Los_Angeles`.
 Keep workflow_dispatch and concurrency. GitHub scheduling can be delayed.
 
