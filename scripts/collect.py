@@ -82,6 +82,7 @@ def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
     pending=[row for key,row in queue.items() if key not in known]
     pending.sort(key=lambda row:(-len(row["lanes"]),row["url"]))
     save(review_path,pending)
+    journal.add(review_path,pending)
     receipt=summarize(PRIVATE,day,scope,configured,planner,job_scope)
     receipt.update(profile=profile,rawLeadCount=len(queue), reviewQueueCount=len(pending), searchErrors=[*faults,*journal.errors],
                    requestedSeconds=seconds, maxQueryPages=max_pages, reviewQueue=review_path.name)
