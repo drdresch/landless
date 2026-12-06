@@ -221,11 +221,17 @@ def run(do_publish=False,existing_only=False):
                 sourceCoverageComplete=False,publication=None)
     # Expiration is applied by the established publisher even if no new source
     # observation qualifies. Unknown-age records are retained.
-    if do_publish:result['publication']=publish(path)
+    publication_error=None
+    if do_publish:
+        try:result['publication']=publish(path)
+        except Exception as exc:
+            publication_error=str(exc)
+            result['publication']=dict(error=publication_error,verifiedLive=False)
     save(receipt,result)
     persist([path,receipt])
     print(json.dumps(dict(receipt=str(receipt.relative_to(ROOT)),observations=len(observations),publication=result['publication'],
                          reviewed=len(dispositions),unverified=sum(r['result']=='unverified' for r in dispositions))))
+    if publication_error:raise RuntimeError('Publication or production verification failed: '+publication_error)
     return result
 
 
