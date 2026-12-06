@@ -10,14 +10,13 @@
     47696798320
   ],
   "verifiedAuditRun": 47697671180,
-  "testsPassed": 23,
+  "testsPassed": 34,
   "receipt": "research/pipeline/2026-12-06-all-hosted-47697671180-1.json",
   "rawLeads": 1195,
   "coverageComplete": false,
   "production": {
-    "commit": "da250176191039e98bd0eec3433c0a1595127936",
-    "deploy": "6b1469ff5512c67c9e9d3898",
-    "catalogSHA256": "73788c1bc5f998be7bb839beec44a6d6fcc81bb67a2bb27d360f1c93285c61e9",
+    "commit": "1107b4ecb5f54dd28f26041d71e3c0115767df23",
+    "deploy": "6b15cf3d2ed89ab978c626c2",
     "properties": 61,
     "today": 0,
     "week": 23
@@ -29,8 +28,8 @@
   "supportedExpiredCatalogRecords": 0,
   "existingRecordsWithUnknownDateSource": 24,
   "blockers": [
-    "Search rate limits, unparseable responses, unavailable source domains.",
-    "No autonomous evidence reviewer; raw leads cannot meet publication gates without review."
+    "Rate limits and unavailable/unparseable listing providers.",
+    "Most candidate pages lack sufficient source-native original-date, ownership, identity, currency or photo evidence for automatic publication."
   ],
   "runnerAndScheduleMigrationComplete": true,
   "legacyTasksObservedPaused": [
@@ -43,5 +42,24 @@
     "timezone": "America/Los_Angeles",
     "workflowId": 443345509
   },
-  "remainingScope": "Autonomous evidence review and validated publication remain incomplete; first actual scheduled trigger has not occurred."
+  "remainingScope": "Full source coverage remains incomplete. Source-native adapters retain unsupported formats, foreign conversion changes and missing evidence privately. First actual 8 AM scheduled trigger is still pending.",
+  "reviewPublicationImplemented": true,
+  "reviewEngine": "source-native-v1",
+  "verifiedIntegrationRun": 47703023843,
+  "verifiedPriceChanges": [
+    {
+      "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+      "previousPrice": 72500,
+      "currentPrice": 70000
+    }
+  ],
+  "secretsScan": {
+    "enabled": true,
+    "scannedFiles": 341,
+    "secretMatches": 0,
+    "smartMatches": 0,
+    "fix": "Redact unnecessary third-party map keys from stored evidence and before future saves."
+  },
+  "sourcePagesAssessed": 101,
+  "unverifiedSourcePages": 99
 }
