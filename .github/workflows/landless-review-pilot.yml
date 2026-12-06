@@ -20,7 +20,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install Pillow
+      - run: python -m pip install Pillow 'transformers>=4.48,<5'
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python scripts/photo_review.py
       - run: |
           git config user.name "Landless discovery"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
