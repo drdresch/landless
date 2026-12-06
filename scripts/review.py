@@ -149,7 +149,8 @@ def new_record(evidence,node,offer,price,known,photo_check=check_photo):
     images=images if isinstance(images,list) else [images]
     photo=next((i for i in images if isinstance(i,str) and str(identifier) in i and re.search(r'listingphotos\.sierrastatic\.com/|media\.unitedcountry\.com/uc-media/listings/pictures/',i)),None)
     if not photo:raise ValueError('supported property-specific photographic gallery missing')
-    checked=photo_check(dict(kind='photo',url=photo))
+    try:checked=photo_check(dict(kind='photo',url=photo))
+    except Exception as exc:raise ValueError('property photo screening unavailable: '+str(exc)) from exc
     if checked.get('status')!='decoded' or min(checked.get('pixels',[0]))<200 or checked.get('photoType')!='photograph':
         raise ValueError('property photo failed retrieval and decode')
     location=', '.join([address['streetAddress'],address['addressLocality'],state])
