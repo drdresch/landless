@@ -88,14 +88,14 @@ class ReviewSafety(unittest.TestCase):
                     image='https://cdn.listingphotos.sierrastatic.com/large/6128085_01.jpg',
                     lotSize=dict(value=.5,unitCode='ACR'),additionalProperty=[dict(name='Ownership',value='Fee Simple')])
         with patch.object(review,'today',return_value=dt.date(2026,12,6)):
-            result=review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800]))
+            result=review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='photograph'))
             self.assertTrue(result['photoChecked'])
             self.assertEqual(result['record']['price'],70000)
             with self.assertRaisesRegex(ValueError,'photo failed'):
                 review.decide(item,[],[],photo_check=lambda _:dict(status='unverified',error='403'))
             del node['originalListDate']
             with self.assertRaisesRegex(ValueError,'original'):
-                review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800]))
+                review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='photograph'))
 
     def test_same_property_in_archive_cannot_be_reintroduced(self):
         item=evidence()
@@ -104,7 +104,7 @@ class ReviewSafety(unittest.TestCase):
                     image='https://cdn.listingphotos.sierrastatic.com/large/6128085_01.jpg',
                     lotSize=dict(value=.5,unitCode='ACR'),additionalProperty=[dict(name='Ownership',value='Fee Simple')])
         with patch.object(review,'today',return_value=dt.date(2026,12,6)),self.assertRaisesRegex(ValueError,'duplicate'):
-            review.decide(item,[],[row()],photo_check=lambda _:dict(status='decoded',pixels=[1200,800]))
+            review.decide(item,[],[row()],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='photograph'))
 
 
 if __name__=='__main__':unittest.main()
