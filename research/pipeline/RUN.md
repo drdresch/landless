@@ -63,3 +63,33 @@ Rollout gate: first validate that the scheduled execution environment can make
 actual source requests and save a private receipt and review queue. Keep the
 existing 8 a.m. task as the single reporting cadence. Do not enable billable
 overage or move the source repository into public visibility to run a pilot.
+
+## Hosted execution pilot (December 6, 2026)
+
+The private GitHub Actions workflow `.github/workflows/landless-discovery.yml`
+now runs the existing collector on an Ubuntu hosted runner, installs Pillow,
+tests the pipeline, serializes runs, saves immutable private checkpoints, and
+retains seven-day diagnostic artifacts even on collector exit 2. A separate
+hosted catalog audit opens listing pages, decodes images, and verifies the
+exact production catalog bytes and release hash. It makes no property decisions.
+
+This removes the need for a scheduled chat to discover or attach a Dot computer.
+No API key or paid search service is required. Repository visibility and billing
+settings are unchanged; existing GitHub account usage limits still apply.
+
+The rollout is NOT complete. The legacy ChatGPT automation
+`6b00ec14b85881919deb9eda4cde5162` could not be updated through the desktop
+automation endpoint, which reports that it does not exist in that app.
+Do not add a second daily schedule while its status is unresolved. The hosted
+workflow currently has only pilot push and manual triggers.
+After confirming the legacy task is paused, replace the pilot push trigger with
+one schedule entry: cron `0 8 * * *`, timezone `America/Los_Angeles`.
+Keep workflow_dispatch and concurrency. GitHub scheduling can be delayed.
+
+Collector evidence is not publication evidence. The December 6 pilot surfaced
+irrelevant search links as well as property inventory links; its raw lead count
+must never be described as qualifying properties. Search-engine 429 responses,
+timeouts, unresolved domains and unparseable inventories remain source gaps.
+Use the original evidence-review and conflict-safe publication process above.
+The hosted workflow does not replace the reviewer, infer original listing dates,
+use "detected today" as age evidence, change favorites, or publish raw leads.
