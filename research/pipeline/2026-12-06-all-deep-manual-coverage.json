@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-06",
+  "scope": "all",
+  "profile": "deep-manual-supplement",
+  "hostedRun": 47704642475,
+  "coverageComplete": false,
+  "scheduledCadence": "08:00 America/Los_Angeles",
+  "publication": {
+    "commit": "4cbe068d37bcbabb98791deca3efc2d3df1ac28d",
+    "deploy": "6b15d83e5a470dd58d127211",
+    "added": [
+      "ca-trinity-boulder-creek-26-6996",
+      "ca-igo-yolla-bolly-26-6856",
+      "mi-hesperia-rollaway-mud-26062446"
+    ],
+    "today": 3,
+    "week": 21,
+    "total": 59
+  },
+  "regionsReached": [
+    "OR",
+    "WA",
+    "CA",
+    "West",
+    "US",
+    "FR",
+    "ES",
+    "MX",
+    "PR",
+    "SX"
+  ],
+  "reviewedWithoutPublication": [
+    {
+      "region": "SX",
+      "source": "https://emeraldmaho.com/available-units/",
+      "disposition": "Resale inventory lists West studio 412 at USD 155,000 and 309 and 417 at USD 175,000. Original dates, exact-unit photos and title terms were not established."
+    },
+    {
+      "region": "SX",
+      "source": "https://myrealestatesxm.com/property/emerald-at-maho-cozy-studio-in-paradise-2/",
+      "disposition": "USD 175,000 ground-floor studio; broker reports an existing tenancy and USD 240 monthly association fee. Updated on October 21 is not an original date. Not established as the same unit as any development resale listing."
+    },
+    {
+      "region": "SX",
+      "source": "https://kwsintmaarten.com/listings/point-blanche-duplex-apartment",
+      "disposition": "Broker advertises USD 249,000, USD 374.10 monthly common charges. Portal first-seen date is not original listing history. Unit size and ownership terms unconfirmed."
+    },
+    {
+      "region": "SX",
+      "source": "https://www.century21-stmaarten.com/properties/point-blanche-apartment-for-sale/",
+      "disposition": "USD 180,000 and roughly 500 square feet; no documented original date or specific studio unit identity."
+    },
+    {
+      "region": "OR",
+      "source": "https://brantleychristianson.com/listings/760699294",
+      "disposition": "Existing Wolf Creek entry. More recent RMLS shows pending. Whether seller accepts backup offers was not established."
+    },
+    {
+      "region": "OR",
+      "source": "https://www.zillow.com/homedetails/21970-S-River-Lake-Rd-Estacada-OR-97023/98823992_zpid/",
+      "disposition": "First listed July 10, outside age window."
+    },
+    {
+      "region": "WA",
+      "source": "https://www.zillow.com/homedetails/22829-N-River-Dr-Granite-Falls-WA-98252/337083441_zpid/",
+      "disposition": "October listing has earlier January 2025 advertisement. Outside age window."
+    },
+    {
+      "region": "WA",
+      "source": "https://www.landsearch.com/properties/748-cedar-valley-rd-goldendale-wa-98620/5445515",
+      "disposition": "July 2026 original date predates August 6 cutoff."
+    },
+    {
+      "region": "CA",
+      "source": "https://www.landsearch.com/properties/114-rodeo-way-ruth-ca-95552/5683375",
+      "disposition": "Advertised land lease."
+    },
+    {
+      "region": "CA",
+      "source": "https://www.landsearch.com/properties/308-county-road-198a-adin-ca-96006/5662421",
+      "disposition": "Matched archived property by street address. Held for archive reconciliation."
+    },
+    {
+      "region": "US",
+      "source": "https://www.redfin.com/NY/East-Jewett/2229-Route-23C-12424/home/129608280",
+      "disposition": "November relist matches August 1 original MLS advertisement. Outside age window."
+    },
+    {
+      "region": "US",
+      "source": "https://www.shorewest.com/WI/Waushara/Dakota/N1403-S-White-River-Road-Dakota-WI-54982/50334305-RANW",
+      "disposition": "Earlier listing on October 2, 2025 and no direct river frontage."
+    },
+    {
+      "region": "US",
+      "source": "https://www.landsearch.com/properties/n9836-crystal-waters-ct-willard-wi-54493/5711603",
+      "disposition": "Sources disagree about acreage. Separate actual conveyed parcel acreage from access to surrounding advertised acreage before publication."
+    },
+    {
+      "region": "PR",
+      "source": "https://www.realtor.com/realestateandhomes-detail/2-Escalinata-Unit-415_Aguadilla_PR_00603_M90152-96557",
+      "disposition": "Broker explicitly states property is unregistered with property registry and cash only. Seller title could not be established."
+    },
+    {
+      "region": "PR",
+      "source": "https://www.realtor.com/realestateandhomes-detail/PR-4417-Sector-Plan-Bonito_Aguada_PR_00602_M99768-51773",
+      "disposition": "MLS price history shows October removal with no verified subsequent active listing."
+    },
+    {
+      "region": "MX",
+      "source": "https://www.pincali.com/en/home/single-story-house-with-new-furniture-for-sale-in-chelem-3svl7",
+      "disposition": "Broker labels photos illustrative and date shows update only."
+    },
+    {
+      "region": "ES",
+      "source": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-asturias/aldea-en-venta-con-finca-con-arboles-autoctonos-de-2-1-ha-y-7-casas-de-piedra-a-reformar-occindente-de-asturias-en-entorno-natural-y-con-encanto-28-500eur.html",
+      "disposition": "Advertised structures are ruins with only roofing remnants. No existing dwelling condition was confirmed."
+    }
+  ]
+}
