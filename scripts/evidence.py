@@ -16,6 +16,15 @@ from discover import ROOT, PRIVATE, fetch, read, save, today
 from publish import git
 
 
+def redact(value):
+    """Public source pages sometimes embed map keys; retain no such tokens."""
+    if isinstance(value,str):
+        return re.sub(r'AIza[0-9A-Za-z_-]{30,}', '[redacted-public-map-key]', value)
+    if isinstance(value,list):return [redact(v) for v in value]
+    if isinstance(value,dict):return {k:redact(v) for k,v in value.items()}
+    return value
+
+
 class Page(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -70,7 +79,7 @@ def snapshot(task):
                       structured=page.structured,text=plain[:80000])
     except Exception as exc:
         result.update(status='unverified',error=str(exc))
-    return result
+    return redact(result)
 
 
 def candidates(limit=40):
