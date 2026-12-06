@@ -5,11 +5,15 @@ import os
 from checkpoint import Checkpoints, push, restore_all
 from discover import ROOT, PRIVATE, read, save, today, inspect
 from verify import verify
+from publish import git
 
 def audit():
     restore_all("all")
+    git(ROOT,"fetch","origin","main")
+    expected=git(ROOT,"show","origin/main:listings.json").encode()+b"\n"
+    current=json.loads(expected)
     tasks=[dict(kind=kind,id=r["id"],url=r.get(field,""))
-           for r in read(ROOT/"listings.json") for kind,field in
+           for r in current for kind,field in
            (("listing","url"),("photo","image"))]
     def check(task):
         try:
@@ -19,7 +23,7 @@ def audit():
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
         checks=list(pool.map(check,tasks))
     report=dict(date=str(today()),scope="all",checks=checks,
-                automaticDecisions=False,live=verify((ROOT/"listings.json").read_bytes()))
+                automaticDecisions=False,live=verify(expected))
     path=PRIVATE/f"{today()}-all-hosted-audit.json"
     save(path,report)
     journal=Checkpoints("all",True)
@@ -47,3 +51,4 @@ def audit():
         checks=len(checks),unverified=sum(r["status"]=="unverified" for r in checks))))
 if __name__=="__main__":
     audit()
+
