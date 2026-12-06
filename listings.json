@@ -1932,5 +1932,71 @@
     "updated": "2026-12-05",
     "originalListed": "2026-08-27",
     "originalDateSource": "https://www.immo-reseau.com/achats/annonce-46404/"
+  },
+  {
+    "id": "me-second-chain-lake-1687418",
+    "name": "Second Chain Lake off-grid camp",
+    "address": "Lot 3L Upton Road",
+    "parcel": "WA003 LOT 3L",
+    "mls": "MREIS 1687418",
+    "location": "T26 ED BPP near Wesley, Washington County, Maine",
+    "state": "ME",
+    "price": 170000,
+    "acres": 1.1,
+    "water": "MLS reports 167 feet of owned frontage on Second Chain Lake. Swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "One-bedroom, 320-square-foot camp with a metal roof and separate privy.",
+    "utilities": "Off-grid. Wood stove. The listing reports no water source or sewer.",
+    "why": "A small existing camp with owned lake frontage in Downeast Maine.",
+    "risks": "MLS reports a $250 annual association fee. Confirm road maintenance, winter access and shoreland rules.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.nexthome.com/listing/ME/T26-Ed-Bpp/Lot-3L-Upton-Road/304134/",
+    "image": "https://data.nexthome.com/Listing/Image/304134/1.jpg",
+    "source": "NextHome Experience / Maine Listings",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-11-10",
+    "originalDateSource": "https://www.compass.com/homedetails/Lot-3-Upton-Rd-Dennysville-ME-04628/2KU7TD_pid/"
+  },
+  {
+    "id": "me-lower-macwahoc-lake-1675807",
+    "name": "Lower Macwahoc Lake camp",
+    "address": "AR013 01 3.2",
+    "parcel": "MAP AR013 LOT 3.2 T2 R4 WELS",
+    "mls": "MREIS 1675807",
+    "location": "T2 R4 WELS, Aroostook County, Maine",
+    "state": "ME",
+    "price": 159000,
+    "acres": 0.92,
+    "water": "Broker reports about 201 feet of owned frontage on Lower Macwahoc Lake and an adjacent boat launch. Swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "Two-bedroom, 600-square-foot camp with a loft, enclosed porch and woodshed.",
+    "utilities": "Off-grid. Propane lights and cook stove, wood heat and an outhouse. No well.",
+    "why": "An existing furnished camp on owned lakefront, with a boat launch nearby.",
+    "risks": "The gravel road is seasonal and unplowed in winter. Confirm legal access and shoreland rules.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "score": 8,
+    "url": "https://www.crownlakesrealty.com/property-search/detail/295/1675807/ar013-01-32-t2-r4-wels-me-04497/",
+    "image": "https://cdn.listingphotos.sierrastatic.com/large/v1795018117/295/295_1675807_01.jpg",
+    "source": "Crown Lakes Realty / Maine Listings",
+    "added": "2026-12-06",
+    "updated": "2026-12-06",
+    "originalListed": "2026-08-11",
+    "originalDateSource": "https://www.redfin.com/ME/Haynesville/AR013-01-3-2-04497/home/204544699"
   }
 ]
