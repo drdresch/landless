@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-06",
+  "engine": "source-native-v1",
+  "observations": 0,
+  "dispositions": [
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://castlerealtyhumboldt.com/homes-for-sale/57-Acres-Ridge-Road-Mad-River-CA-95526-438710520",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.byowner.com/homes/moclips/51-fifth-street-wa-98562-nwm2591250",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+      "result": "active; no material change"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Mapleton/Bernhardt-Creek-Rd-97453/home/62219465",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+      "result": "unverified",
+      "reason": "pending acceptance of offers is unverified"
+    },
+    {
+      "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+      "result": "unverified",
+      "reason": "address or MLS identity needs review"
+    },
+    {
+      "url": "https://www.idealista.com/en/inmueble/110464608/",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4890544&Sec=1",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4903263&Sec=1",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4895443&Sec=1",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/old-montgomery-creek-rd-montgomery-creek-ca-96065/5654666",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/cameron-rd-tehachapi-ca-93561/5521344",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.redfin.com/WA/Forks/153-Hammer-Way-98331/home/69021916",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/veneta-or-97487/5560084",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/6250-mad9-rd-mad-river-ca-95552/5683385",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://seattlehouses.com/listings/44458-quill-drive-davenport-wa-99122",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.immobilier-noteo.com/annonces-immobilieres/annonces/vente-maison-t4-67m2-mostuejouls-12720-105977.htm",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.habitaclia.com/comprar/vivienda/penamellera-baja/1f973eb4-8135-4dbf-a317-89f27fe0a766/d",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997?from=https%3A%2F%2Fbskimmobilier.com%2Fbien%2Fflottemanville%2Fmaison-ancienne-de-139-m%2F339443",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.rockwellrealestate.com/property/615387373/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "result": "active; no material change"
+    },
+    {
+      "url": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21363148-apartment-for-sale-playa-flamenca",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4466244",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://tropicalcoastproperties.com/properties/listings/details/prc22ca3-prc22ca3-turn-key-luxury-multi-unit-steps-from-the-beach",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/homes-for-sale-st-maarten-ocen-view-point-blancha",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://circaoldhouses.com/property/linsay-tatum-wyatt-house-on-18-acres-with-1600-of-riverfront/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/golden-colorado-campground/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21540706-apartment-for-sale-hacienda-riquelme-golf-resort",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4465880",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/condos-apartments-for-sale-st-maarten-cupecoy-aqua-resort",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/confidential-luxury-motorcoach-resort/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4452608",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/st-maarten-homes-for-sale-cupecoy-ocean-view",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21619146-apartment-for-sale-cabo-roig",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4439503",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/luxury-studio-for-sale-at-t-residence-in-the-heart-of-maho-gated-community",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/colorado-rockies-campground-closed/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/20783885-town-house-for-sale-san-miguel-de-salinas",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://casalerta.com/listings/4439436",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/sint-maarten-condo-for-sale-cupecoy-jordan-village-1bedroom",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21037367-apartment-for-sale-la-duquesa",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4439365",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/sxm-properties-pelican-key-condos-for-sale",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://casalerta.com/listings/4426342",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/st-maarten-real-estate-cupecoy-sapphire-studio",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21442771-apartment-for-sale-la-mata",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4426196",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/st-maarten-condo-for-sale-cupecoy-sapphire-hotel-waterfront",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21252714-apartment-for-sale-torrevieja",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4413141",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/condos-for-sale-in-st-maarten-cupecoy-sapphire",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21660553-villa-for-sale-vinaros",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4413045",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21515589-villa-for-sale-estepona",
+      "result": "unverified",
+      "reason": "this adapter does not yet verify foreign conversion changes"
+    },
+    {
+      "url": "https://casalerta.com/listings/4412946",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    }
+  ],
+  "sourceCoverageComplete": false,
+  "publication": {
+    "added": [],
+    "expired": [],
+    "unavailable": [],
+    "prices": [],
+    "duplicates": [],
+    "needsReview": [],
+    "live": {
+      "commit": "4cbe068d37bcbabb98791deca3efc2d3df1ac28d",
+      "deploy": "6b15d83e5a470dd58d127211",
+      "catalogSHA256": "edd2e0cfd87fcc7585d1b03dc7a9f45fb46c6beeb7ee77cc3effeeb5b4bab900",
+      "properties": 59,
+      "today": 3,
+      "week": 21
+    }
+  }
+}
