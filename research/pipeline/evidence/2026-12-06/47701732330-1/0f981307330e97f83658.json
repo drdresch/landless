@@ -1,0 +1,275 @@
+{
+  "lanes": [
+    "kyero.com"
+  ],
+  "region": "ES",
+  "regions": [
+    "ES"
+  ],
+  "source": "kyero.com",
+  "title": "Remote viewing available Near beach Finca in Gea Y Truyols, Murcia province € 449,000 3 3 bedrooms 2 2 bathrooms 150 m² 150 m² build size Pool Garden Parking Magnificent One-of-a-kind Estate in the Sierra de Columbares Natural Park, Gea y TruyolsNestled in the heart of nature, this property enjoys an id... Your Dream Home Contact",
+  "url": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+  "kind": "discovery",
+  "checkedAt": "2026-12-06T21:06:17.800968+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+  "canonical": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+  "sha256": "3aaab47e15242ca807320f0000f274a20ccf8e4f28007ad9c24fe8c742508a33",
+  "meta": {
+    "viewport": "width=device-width,initial-scale=1",
+    "description": "3 bedroom country house for sale in Gea Y Truyols, Murcia province - € 449,000 | MLSC586862",
+    "robots": "index, follow",
+    "owner": "Kyero.com",
+    "copyright": "Portal47 Ltd. 2026",
+    "google": "notranslate",
+    "og:site_name": "Kyero.com",
+    "og:locale": "en_GB",
+    "article:author": "https://www.facebook.com/KyeroProperty",
+    "article:publisher": "https://www.facebook.com/KyeroProperty",
+    "fb:app_id": "1715127658749705",
+    "og:title": "Country house for sale in Gea Y Truyols, Murcia province - € 449,000 | Ref: MLSC586862",
+    "og:description": "3 bedroom country house for sale in Gea Y Truyols, Murcia province - € 449,000 | MLSC586862",
+    "og:image": "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656477.jpg",
+    "og:image:url": "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656477.jpg",
+    "og:image:secure_url": "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656477.jpg",
+    "og:image:type": "image/jpeg",
+    "og:image:width": "1200",
+    "og:type": "article",
+    "og:url": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+    "twitter:site": "@kyero",
+    "twitter:domain": "kyero.com",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Country house for sale in Gea Y Truyols, Murcia province - € 449,000 | Ref: MLSC586862",
+    "twitter:description": "3 bedroom country house for sale in Gea Y Truyols, Murcia province - € 449,000 | MLSC586862",
+    "twitter:image": "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656477.jpg",
+    "twitter:url": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+    "apple-mobile-web-app-title": "Kyero",
+    "application-name": "Kyero",
+    "msapplication-config": "https://assets.kyero.com/frontend/favicon/browserconfig.xml",
+    "theme-color": "#1F4DEF",
+    "sentry-trace": "a5d545d67a554e588cd9c270837235ef-b873eb8277e2372f-0",
+    "baggage": "sentry-environment=production,sentry-release=89555fa4a6be8abd438354abfc8562776d3273a8,sentry-public_key=6155dd0f2e1e4dd19d5d7ca025d3250f,sentry-trace_id=a5d545d67a554e588cd9c270837235ef,sentry-org_id=45470,sentry-transaction=GET%20%2F%3Alocale%2Fproperty%2F%3ApropertySlug,sentry-sampled=false,sentry-sample_rand=0.7931373808755415,sentry-sample_rate=0",
+    "sentry-release": "89555fa4a6be8abd438354abfc8562776d3273a8"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols#listing",
+      "url": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+      "name": "Finca in Gea Y Truyols, Murcia province",
+      "description": "3 bedroom country house for sale in Gea Y Truyols, Murcia province - € 449,000 | MLSC586862",
+      "datePosted": "2026-09-22T00:51:05.000Z",
+      "mainEntity": {
+        "@type": "House",
+        "@id": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols#property",
+        "url": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+        "mainEntityOfPage": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+        "name": "Finca in Gea Y Truyols, Murcia province",
+        "description": "Magnificent One-of-a-kind Estate in the Sierra de Columbares Natural Park, Gea y TruyolsNestled in the heart of nature, this property enjoys an idyllic setting with spectacular views of the valley and surrounding mountains.The estate comprises 23,400 m² of land, located just 25 km from the beach, 17 km from the center of Murcia, 25 km from the new Corvera Airport, and close to several golf courses.The 150 m² built area includes the main house and an annex, featuring:2 bedrooms (with the possibility of a third in the annex), 2 bathrooms, Kitchen, living room, heating, air conditioningSolar-powered water system, five water shares and reverse osmosis filtrationOutdoor: Large 9x12 m swimming pool, bar area, sauna, spa, and outdoor kitchen with barbecueFully fenced property with a private road monitored by security camerasSome renovation work is required.Don't hesitate to contact us to get videos of the property or schedule a visit!",
+        "image": [
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656477.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656478.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656479.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656480.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656481.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656482.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656483.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656484.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656485.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656486.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656487.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656488.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656489.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/428479378.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656490.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656491.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656492.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656493.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656494.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656495.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656496.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656497.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656498.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656499.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/428479379.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/428479380.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656500.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21362/21362893/429656501.jpg"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Gea Y Truyols",
+          "addressRegion": "Murcia province",
+          "addressCountry": "ES"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.858591,
+          "longitude": -1.042671
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Pool",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Private pool",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Barbecue",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Garden",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Terrace",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Parking",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Sauna",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Jacuzzi",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Air conditioning",
+            "value": true
+          }
+        ],
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "propertySubType",
+            "value": "Finca"
+          }
+        ],
+        "numberOfBedrooms": 3,
+        "numberOfBathroomsTotal": 2,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 150,
+          "unitCode": "MTK"
+        }
+      },
+      "offers": {
+        "@type": "OfferForPurchase",
+        "@id": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols#offer",
+        "url": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols",
+        "price": 449000,
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@id": "https://www.kyero.com/en/property/21362893-country-house-for-sale-gea-y-truyols#property"
+        },
+        "seller": {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.kyero.com/en/spain/estate-agents/profile/your-dream-home-a4296#agent",
+          "name": "Your Dream Home",
+          "url": "https://www.kyero.com/en/spain/estate-agents/profile/your-dream-home-a4296",
+          "image": "https://img.kyero.com/fit/125x125/agents/logos/4/4296.jpg?checksum=460b9ab5170ecf7d7358c85c682c35bb"
+        }
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Kyero",
+        "url": "https://www.kyero.com"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the nearest airports to Gea Y Truyols?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The nearest airports to the centre of Gea Y Truyols are Murcia airport (22 km), Alicante airport (63 km), and Albacete airport (140 km)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the nearest international schools to Gea Y Truyols?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "International schools near Gea Y Truyols include King's College The British School of Murcia (5 km, ages 3-18, English), Brewster Murcia (13 km, ages 3-12, English), and El Limonar International School Murcia (14 km, ages 3-18, English)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many expats live in Gea Y Truyols?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are 264,166 foreign residents in Murcia province out of 1,605,838 total residents (16.45%). The largest expat communities: Morocco (37.31%) and Colombia (7.81%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the climate like in Gea Y Truyols?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gea Y Truyols is warmest in August at around 28°C and coolest in December at around 13°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the additional costs of buying this property in Gea Y Truyols?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Additional purchase costs for a resale property in Gea Y Truyols are around 11% of the price, including ITP, notary, land registry and lawyer fees. For a € 449,000 property, estimated additional costs are approximately €47,145."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.kyero.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spain",
+          "item": "https://www.kyero.com/en/spain"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Murcia province",
+          "item": "https://www.kyero.com/en/murcia-province-property-for-sale-0l30"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Gea Y Truyols",
+          "item": "https://www.kyero.com/en/gea-y-truyols-property-for-sale-0l32584"
+        }
+      ]
+    }
+  ],
+  "text": "Country house for sale in Gea Y Truyols, Murcia province - € 449,000 | Ref: MLSC586862 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nMurcia province\nGea Y Truyols\nFinca for sale\nImages counter1/28\n+ 23 more\n€ 449,000Convert price€2,993 per m²\nFinca in Gea Y Truyols, Murcia province\nAdded 3 months ago\nBedrooms\n3\nBathrooms\n2\nBuild size\n150 m²\n3 Bedrooms\n2 Bathrooms\n150 m² Build size\nGea Y Truyols, Murcia province, Murcia region, Spain\nMarketed by Your Dream Home\nEnglish spoken\nAbout this finca for sale\nMagnificent One-of-a-kind Estate in the Sierra de Columbares Natural Park, Gea y TruyolsNestled in the heart of nature, this property enjoys an idyllic setting with spectacular views of the valley and surrounding mountains.The estate comprises 23,400 m² of land, located just 25 km from the beach, 17 km from the center of Murcia, 25 km from the new Corvera Airport, and close to several golf courses.The 150 m² built area includes the main house and an annex, featuring:2 bedrooms (with the possibility of a third in the annex), 2 bathrooms, Kitchen, living room, heating, air conditioningSolar-powered water system, five water shares and reverse osmosis filtrationOutdoor: Large 9x12 m swimming pool, bar area, sauna, spa, and outdoor kitchen with barbecueFully fenced property with a private road monitored by security camerasSome renovation work is required.Don't hesitate to contact us to get videos of the property or schedule a visit!Show more\nOverview\nInside\nLocation\nCosts\nAgent\nKey features\n15 features\nPool\nPrivate pool\nViews\nMountain views\nLocation\nClose to golf • Near beach\nOutside\nBarbecue • Garden • Terrace\nParking\nInterior features\nSauna • Jacuzzi • Furnished • Utility room\nEnergy & utilities\nAir conditioning • WaterShow more\nLiving in Gea Y Truyols\nApproximate location\nPlease ask Your Dream Home for more information about the location - request details\nAirports\nMurcia airport, 22 km\nAlicante airport, 63 km\nAlbacete airport, 140 km* Distance from the centre of Gea Y Truyols\nInternational schools\nKing's College The British School of Murcia, 5 km\nDistance*\n5 kilometers\nAges\n3 to 18 years old\nLanguages\nEnglish\nLearn more\nwww.murcia.kingscollegeschools.org\nBrewster Murcia, 13 km\nDistance*\n13 kilometers\nAges\n3 to 12 years old\nLanguages\nEnglish\nLearn more\nbrewstermurcia.com\nEl Limonar International School Murcia, 14 km\nDistance*\n14 kilometers\nAges\n3 to 18 years old\nLanguages\nEnglish\nLearn more\nelismurcia.com* Distance from the centre of Gea Y Truyols\nExpats and climate\nExpats16.45% foreign residents in Murcia province\nThere are 1,605,838 total residents in Murcia province including 264,166 foreign residents (16.45%)\nCountry of originResidents% of expats\nMorocco98,55437.31%\nColombia20,6367.81%\nUnited Kingdom16,7476.34%\nEcuador14,5895.52%\nRomania9,7643.70%\nUkraine9,0233.42%\nVenezuela7,5012.84%\nBolivia4,7281.79%\nAlgeria4,7061.78%\nHonduras4,6711.77%Shown, top ten nationalities.Source: Ministerio de Trabajo y Economía Social*Expat population data covers the broader Murcia province, in which Gea Y Truyols is located. Specific figures for Gea Y Truyols are not currently available.\nClimateAverage 19°C, warmest in August at 28°C\nMonthly average temperaturesTemperature (°C)\n30°\n25°\n20°\n15°\n10°\n5°\n0°\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDry daysRainfallAvgMinMax\nJan220.5mm13.4°C5.1°C25.6°C\nFeb230.2mm14.4°C5.9°C24.9°C\nMar180.8mm15.5°C5.4°C29.4°C\nApr220.6mm17.3°C8.2°C31.1°C\nMay250.4mm20.1°C7.4°C32.2°C\nJun201.6mm23.5°C16.3°C32.1°C\nJul290mm27.7°C19°C39.2°C\nAug230.4mm27.8°C20.9°C37°C\nSep170.6mm23.6°C15°C32.4°C\nOct164.3mm20.7°C10°C31.6°C\nNov180.8mm16.6°C9.4°C23.4°C\nDec210.5mm12.5°C4.4°C23.1°CSource: Open-Meteo.com\nWhat it costs\nPurchase costs\nProperty price\n€\nConvert price\nGBP British PoundUSD US DollarCHF Swiss FrancSEK Swedish KronaNOK Norwegian KroneDKK Danish KronePLN Polish ZlotyCZK Czech KorunaHUF Hungarian ForintCAD Canadian DollarAUD Australian DollarAED United Arab Emirates Dirham\nTransfer tax\nITP: 7.75%,€34,798€34,798\nNotary fees\n0.2%-0.5% of the purchase price€2,245\nLand registry\n0.1%-0.25% of the purchase price€1,123\nLawyer fees\nTypically 1%-2% of the purchase price€8,980\nThis is based on market information for Gea Y Truyols. Other potential costs include hiring an agent, surveyor fees, obtaining suitable identity documents and translation fees.\nTotal additional costs\n€47,145*\nFinal cost of purchase\n€496,145* These cost of purchase details are to be used for the purposes of illustration only. It is not intended to be a substitute for professional advice which we always encourage you to obtain.:\nMortgage\nCalculate your monthly repaymentsAbout €1,659 a month with a 30% deposit\nLoading...\nAbout the agent\nYour Dream Home\nOffice in Fuengirola, on Kyero since 2010\n2,984 homes for sale\nSpeaks English, Danish and 5 more\nHelps withTax numberBank accountResidency and visas+18 more\nRequest more informationMore about this agent\nRemote viewings are available for this property\nArrange a time for a live video from the agent, and see the property from the comfort of your living room.Book a viewing\nAd\nRequest more information\nMarketed by Your Dream Home\nEnglish spoken\nName *\nEmail *\nPhone number (optional)\nAfghanistan +93Albania +355Algeria +213Andorra +376Angola +244Antigua and Barbuda +1268Argentina +54Armenia +374Aruba +297Australia +61Austria +43Azerbaijan +994Bahamas +1242Bahrain +973Bangladesh +880Barbados +1246Belarus +375Belgium +32Belize +501Benin +229Bhutan +975Bolivia +591Bosnia and Herzegovina +387Botswana +267Brazil +55British Indian Ocean Territory +246Brunei +673Bulgaria +359Burkina Faso +226Burundi +257Cambodia +855Cameroon +237Canada +1Cape Verde +238Caribbean Netherlands +599Cayman Islands +1Central African Republic +236Chad +235Chile +56China +86Colombia +57Comoros +269Congo +243Congo +242Costa Rica +506Côte d'Ivoire +225Croatia +385Cuba +53Curaçao +599Cyprus +357Czech Republic +420Denmark +45Djibouti +253Dominica +1767Dominican Republic +1Ecuador +593Egypt +20El Salvador +503Equatorial Guinea +240Eritrea +291Estonia +372Ethiopia +251Faroe Islands +298Fiji +679Finland +358France +33French Guiana +594French Polynesia +689Gabon +241Gambia +220Georgia +995Germany +49Ghana +233Gibraltar +350Greece +30Greenland +299Grenada +1473Guadeloupe +590Guam +1671Guatemala +502Guinea +224Guinea-Bissau +245Guyana +592Haiti +509Honduras +504Hong Kong +852Hungary +36Iceland +354India +91Indonesia +62Iran +98Iraq +964Ireland +353Israel +972Italy +39Jamaica +1876Japan +81Jordan +962Kazakhstan +7Kenya +254Kiribati +686Kosovo +383Kuwait +965Kyrgyzstan +996Laos +856Latvia +371Lebanon +961Lesotho +266Liberia +231Libya +218Liechtenstein +423Lithuania +370Luxembourg +352Macau +853Macedonia +389Madagascar +261Malawi +265Malaysia +60Maldives +960Mali +223Malta +356Marshall Islands +692Martinique +596Mauritania +222Mauritius +230Mayotte +262Mexico +52Micronesia +691Moldova +373Monaco +377Mongolia +976Montenegro +382Morocco +212Mozambique +258Myanmar +95Namibia +264Nauru +674Nepal +977Netherlands +31New Caledonia +687New Zealand +64Nicaragua +505Niger +227Nigeria +234North Korea +850Norway +47Oman +968Pakistan +92Palau +680Palestine +970Panama +507Papua New Guinea +675Paraguay +595Peru +51Philippines +63Poland +48Portugal +351Puerto Rico +1Qatar +974Réunion +262Romania +40Russia +7Rwanda +250Saint Kitts and Nevis +1869Saint Lucia +1758Saint Pierre & Miquelon +508Saint Vincent and the Grenadines +1784Samoa +685San Marino +378São Tomé and Príncipe +239Saudi Arabia +966Senegal +221Serbia +381Seychelles +248Sierra Leone +232Singapore +65Slovakia +421Slovenia +386Solomon Islands +677Somalia +252South Africa +27South Korea +82South Sudan +211Spain +34Sri Lanka +94Sudan +249Suriname +597Swaziland +268Sweden +46Switzerland +41Syria +963Taiwan +886Tajikistan +992Tanzania +255Thailand +66Timor-Leste +670Togo +228Tonga +676Trinidad and Tobago +1868Tunisia +216Turkey +90Turkmenistan +993Tuvalu +688Uganda +256Ukraine +380United Arab Emirates +971United Kingdom +44United States +1Uruguay +598Uzbekistan +998Vanuatu +678Vatican City +39Venezuela +58Vietnam +84Wallis & Futuna +681Yemen +967Zambia +260Zimbabwe +263\nMessage (optional)\nSend me top properties and inspiration\nSee how Wise can save you money when buying this propertySend\nNo obligation. Your Dream Home replies to you directly. We never sell your details. View our terms and privacy policy.\nOr contact directly\nWhatsAppsee numberCall agent\nIs there anything wrong with this listing?Let us know here\nProperty reference: MLSC586862\nNumber of images28\n€ 449,000\nFinca in Gea Y Truyols, Murcia province\nBedrooms\n3\nBathrooms\n2\nBuild size\n150 m²Request more information\nWhatsAppsee numberCall agent\nBuying from abroad? See rates and fees →\nMore properties like this\nRequest more information\nAd\nFind property\nProperty for sale in Spain\nProperty for sale in Portugal\nProperty for sale in France\nProperty for sale in Italy\nHoliday homes for sale in Spain\nCave houses for sale in Spain\nBuying property in Marbella\nInspiration\nAll locations\nResources\nEstate agents in Spain\nEstate agents in France\nEstate agents in Italy\nEstate agents in Portugal\nBuyer Advice\nBuyer's Guide\nProperty Podcasts\nMortgage Calculator\nLocation Guides\nKyero\nAbout us\nContact us\nVisitor FAQs\nWork with us\nKyero Logos\nSign in or create an account\nProfessionals\nAdvertise on Kyero\nAgent contact\nEstate agent FAQs\nMarket Data\nMarket Insight\n© Portal47 Ltd\nTerms\nPrivacy\nCookies\nCookie preferences\nSitemap\nStay up to date\nReceive property recommendations, inspiration and tips on moving abroad.\nYour countrySpainInterested in other countries?\nYour emailSubscribe\nYour privacy is important to us. Read our privacy policy and terms"
+}

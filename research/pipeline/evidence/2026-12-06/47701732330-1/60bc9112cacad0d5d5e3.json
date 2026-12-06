@@ -1,0 +1,88 @@
+{
+  "kind": "existing",
+  "id": "es-lugo-pgaad10-21lugo250",
+  "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+  "checkedAt": "2026-12-06T21:06:10.852925+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+  "canonical": null,
+  "sha256": "1513fd405f12a727ca28c8e841624b2a7a4538f6432f738cb242d077a8baab00",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, shrink-to-fit=no",
+    "author": "Administrator",
+    "Content-Security-Policy": "frame-ancestors 'self';",
+    "description": "Ref PGAAD21-10lugo250\r\n\r\nVenta de conjunto rural con casa de aldea, a unos 35 minutos en coche de la ciudad de Lugo.\r\n\r\nCasa principal de planta baja toda la vivienda, compuesta de cocina de leña con fregadero de cantería de piedra del país,  cuarto destinado a armario / almacén ( + 10 m2  donde se guar",
+    "generator": "Helix Ultimate - The Most Popular Joomla! Template Framework.",
+    "": "es-ES"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.aldeasabandonadas.com/#/schema/Organization/base",
+          "name": "Aldeasabandonadas.com Real Estate",
+          "url": "https://www.aldeasabandonadas.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://www.aldeasabandonadas.com/#/schema/ImageObject/logo",
+            "url": "https://www.aldeasabandonadas.com/files/2026/06/29/logo_aldeas_2.png",
+            "contentUrl": "https://www.aldeasabandonadas.com/files/2026/06/29/logo_aldeas_2.png",
+            "width": 280,
+            "height": 140
+          },
+          "image": {
+            "@id": "https://www.aldeasabandonadas.com/#/schema/ImageObject/logo"
+          },
+          "sameAs": [
+            "https://es-es.facebook.com/people/AldeasAbandonadascom/100063145764712/",
+            "https://www.instagram.com/aldeas_abandonadas_real_estate/",
+            "https://www.youtube.com/@aldeasabandonadasrealestat1805",
+            "https://es.linkedin.com/company/aldeasabandonadas.com-real-estate"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.aldeasabandonadas.com/#/schema/WebSite/base",
+          "url": "https://www.aldeasabandonadas.com/",
+          "name": "aldeasabandonadas.com",
+          "publisher": {
+            "@id": "https://www.aldeasabandonadas.com/#/schema/Organization/base"
+          },
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": "https://www.aldeasabandonadas.com/busqueda.html?q={search_term_string}",
+            "query-input": "required name=search_term_string"
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.aldeasabandonadas.com/#/schema/WebPage/base",
+          "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+          "name": "En venta conjunto rural con casa señorial, de aldea, Lugo, con muy buena comunicaciones a la ciudad, hórreo, pajar, almacenes, bodega, horno de leña, finca de unos 7.000m2 opcional sobre 25-30 ha ,,y más de 1.000m2 construidos, pozo, etc..196.000€",
+          "description": "Ref PGAAD21-10lugo250\r\n\r\nVenta de conjunto rural con casa de aldea, a unos 35 minutos en coche de la ciudad de Lugo.\r\n\r\nCasa principal de planta baja toda la vivienda, compuesta de cocina de leña con fregadero de cantería de piedra del país,  cuarto destinado a armario / almacén ( + 10 m2  donde se guar",
+          "isPartOf": {
+            "@id": "https://www.aldeasabandonadas.com/#/schema/WebSite/base"
+          },
+          "about": {
+            "@id": "https://www.aldeasabandonadas.com/#/schema/Organization/base"
+          },
+          "inLanguage": "es-ES"
+        },
+        {
+          "@type": "Article",
+          "@id": "https://www.aldeasabandonadas.com/#/schema/com_content/article/4322",
+          "name": "En venta conjunto rural con casa señorial, de aldea, Lugo, con muy buena comunicaciones a la ciudad, hórreo, pajar, almacenes, bodega, horno de leña, finca de unos 7.000m2 opcional sobre 25-30 ha ,,y más de 1.000m2 construidos, pozo, etc..196.000€",
+          "headline": "En venta conjunto rural con casa señorial, de aldea, Lugo, con muy buena comunicaciones a la ciudad, hórreo, pajar, almacenes, bodega, horno de leña, finca de unos 7.000m2 opcional sobre 25-30 ha ,,y más de 1.000m2 construidos, pozo, etc..196.000€",
+          "inLanguage": "es-ES",
+          "articleSection": "Venta de Casas Rurales, Venta de Casas Rurales - Lugo",
+          "isPartOf": {
+            "@id": "https://www.aldeasabandonadas.com/#/schema/WebPage/base"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "En venta conjunto rural con casa señorial, de aldea, Lugo, con muy buena comunicaciones a la ciudad, hórreo, pajar, almacenes, bodega, horno de leña, finca de unos 7.000m2 opcional sobre 25-30 ha ,,y más de 1.000m2 construidos, pozo, etc..196.000€\ninfo@sacapartido.com\n620 810 666\nBuscar\nInicio\nQuienes somos\nVenta\nVenta de Aldeas y pueblos\nVenta de Casas Rurales\nVenta de Pazos, palacios y Casas señoriales\nVenta Bodegas y viñedos\nVenta Fincas-parcelas-terrenos\nInversiones-Negocios\nNegocios-inversiones en general\nServicios\nServicio al comprador\nServicio al vendedor\nServicios generales\nSeguros – hipotecas\nAsesoria consultoria- legal\nArquitectura, reformas\nPeritajes y valoraciones\nGestion de patrimonios\nPremium – personal Shopper\nVarios\nNoticias-Prensa\nCanal abierto\nComprar propiedad, consejos, guías\nVender propiedad, consejos, guías\nLegislación, fiscalidad, normas inmobiliarias\nNoticias inmobiliarias\nInternational Real Estate Newsletter Aldeasabandonadas.com\nDiccionario inmobiliario\nMercado inmobiliario y financiero\nArquitectura inmobiliaria\nCalendario inmobiliario\nBook Today - Hoy hablan\nEscudería Aldeas Abandonadas\nLuxe magazine\nPara los que no tienen tiempo libre\nEn venta conjunto rural con casa señorial, de aldea, Lugo, con muy buena comunicaciones a la ciudad, hórreo, pajar, almacenes, bodega, horno de leña, finca de unos 7.000m2 opcional sobre 25-30 ha ,,y más de 1.000m2 construidos, pozo, etc..196.000€\nVenta de Casas Rurales - Lugo\nReferencia: PGAAD10-21lugo250\nPrecio: 196,000.00€\nSuperficie construida en m2: 1000\nUso: Residencial y negocio\nEstado de la propiedad: Mixto\nSuperficie Terreno en Ha: 0.7\nPosibilidad de hipoteca: No\nProvincia : Lugo\nRef PGAAD10-21lugo250\nVenta de conjunto rural con casa con encanto señorial exclusiva, de aldea, a unos 35 minutos en coche de la ciudad de Lugo.\nCasa principal de planta baja toda la vivienda, compuesta de cocina de leña con fregadero de cantería de piedra del país, cuarto destinado a armario / almacén ( + 10 m2 donde se guardaban la loza, alimento , nevera .... ) y zona de comedor en la misma cocina ( la cocina es muy grande ) 4 dormitorios y un salon grande con zona de comedor y de estar, 1 baño completo en la casa.\nAdemás desde la casa se accede a una bodega en planta semisótano a la que también se accede desde el exterior , por la parte posterior de la casa.\nEs una casa construida en piedra gallega que data de antes de 1900, y conserva la construcción original..Dispone de agua corriente ademas de un pozo.\nDesde la parte posterior de la casa hay acceso directo, por el exterior, a la bodega y una finca que se se destina a huerta y el gallinero.\nAdemás en la propiedad existen 2 pajares uno cerrado y otro abierto, más un patio o antiguo curro con acceso desde la casa y tambien desde el exterior por la calle principal del pueblo, donde estaban las antiguas cuadras del ganado con un horno de leña donde se cocía el pan.\nLa propiedad dispone de un hórreo que como podréis ver en las fotos está en perfecto estado, (piedra y madera de 4 pies).\nLa finca de la casa tiene zona de prado, una gran zona de árboles frutales (manzanos, perales....) y otra zona hacia la parte posterior detrás de la casa de invernadero y más pradera.\nCon más de 1.000m2 construidos y casi 7000m2 de finca.Opcional sobre 25 -30 ha más\nCerca del camino de Santiago, para destinarlo a alojamento o turismo rural, es una zona super tranquila .\nCE G\nPrecio: 250.000€. Rebajado 196.000€\nOtras edificaciones y casas:\n:\nArtículo anterior: Encantadora casa de piedra con encanto y gran finca en entorno natural ¡Lista para disfrutar! en venta Lugo, reformada en aldea tranquila , 125m2 , 1800m2 de finca, 139.000€ Anterior\nArtículo siguiente: Casa de piedra en venta, Ribeira Sacra, Lugo, 400 m², en entorno privilegiado, cerca de playa fluvial , río Miño. Propiedad con carácter, amplitud , ideal uso residencial, turístico, finca 1.000 m², alpendre 50m2, local insonorizado 70 m², 399.000€ Siguiente\nTodo en un click\nEncuentre, consulte y gestione su propiedad.\nValoraciones y tasaciones inmobiliarias\nObtenga una valoración y tasación precisa de su propiedad , sin complicaciones. Prueba\nÚnete a nuestra red agencial\nConecta con la Inmobiliaria líder y más especializada en su sector, potencia tu negocio con facilidad.\nMejor inmobiliaria y Consultoría Internacional 2020\nReconocidos como la mejor inmobiliaria del sector por nuestro compromiso y profesionalidad.\nEn defensa del coche clásico\nProtegemos y valoramos el patrimonio del automóvil clásico con pasión y compromiso.\nMejor foto seleccionada\nEnvíanos tu mejor fotografía y compártela con toda nuestra comunidad.\nFormulario contacto venta propiedadesFormulario contacto compradores\nTlf: 902 07 04 11\n+34 620 81 06 66\nCorreo:\ninfo@sacapartido.com\n¿Quién está en línea?\nHay 10011 invitados y ningún miembro en línea\nVenta\nVenta de Aldeas y pueblos\nVenta de Casas Rurales\nVenta de Pazos y Casas señoriales\nVenta Bodegas y viñedos\nVenta Fincas-parcelas-terrenos\nInformación\nPara propietarios\nOfertas / Oportunidades\nPersonal Shopper Real Estate\nAlquiler de propiedades\nConsejos y guías de compra\nInversiones\nNegocios / Inversiones\nRecursos\nDe interés\nEnlaces\nVenta Casa\nCopyright © 2026 aldeasabandonadas.com. Todos los derechos reservados.\nMapa web\nPolítica de Privacidad-Cookies\nAviso Legal - Anuncios\nAldeas abandonadas ® . API Nº 1279, 2581, Agentes Gestores inmobiliarios de España . EIC nº 2161. Peritos Judiciales inmobiliarios Nº 1540 - 2528, AICAT nº 5331. Gestores de Patrimonio desde 1983 . API Adaptada a la LOPD. Coaching inmobiliarios.\nInicio\nQuienes somos\nVenta\nVenta de Aldeas y pueblos\nVenta de Casas Rurales\nVenta de Pazos, palacios y Casas señoriales\nVenta Bodegas y viñedos\nVenta Fincas-parcelas-terrenos\nInversiones-Negocios\nNegocios-inversiones en general\nServicios\nServicio al comprador\nServicio al vendedor\nServicios generales\nSeguros – hipotecas\nAsesoria consultoria- legal\nArquitectura, reformas\nPeritajes y valoraciones\nGestion de patrimonios\nPremium – personal Shopper\nVarios\nNoticias-Prensa\nCanal abierto\nComprar propiedad, consejos, guías\nVender propiedad, consejos, guías\nLegislación, fiscalidad, normas inmobiliarias\nNoticias inmobiliarias\nInternational Real Estate Newsletter Aldeasabandonadas.com\nDiccionario inmobiliario\nMercado inmobiliario y financiero\nArquitectura inmobiliaria\nCalendario inmobiliario\nBook Today - Hoy hablan\nEscudería Aldeas Abandonadas\nLuxe magazine\nPara los que no tienen tiempo libre\nValoramos su privacidad\nUtilizamos cookies para mejorar tu experiencia y para analizar el tráfico. Al continuar visitando este sitio, aceptas el uso de cookies.\nRechazarAceptar"
+}

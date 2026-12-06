@@ -1,0 +1,108 @@
+{
+  "kind": "existing",
+  "id": "tbd-buckman-chama-nm",
+  "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+  "checkedAt": "2026-12-06T21:06:08.841136+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+  "canonical": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+  "sha256": "6c2a352e6ea8f3babd4dfb9bfe4108b299f00780ae1c6df457d164a2ab08dfa8",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0",
+    "google-site-verification": "Zzj61IfUL6HU1pe9p40OXD5AeZCzcoDFwTCFtGjNMqQ",
+    "description": "Nestled amid the breathtaking landscapes of Chama, New Mexico, this 6.46-acre parcel offers an exceptional opportunity to own a piece of pristine moun",
+    "og:image": "https://media.unitedcountry.com/uc-media/listings/pictures/1148538/57fecf22-cdab-4699-b818-0389b24f4428.jpg?w=1200&h=600",
+    "twitter:card": "summary",
+    "twitter:description": "Nestled amid the breathtaking landscapes of Chama, New Mexico, this 6.46-acre parcel offers an exceptional opportunity to own a piece of pristine moun",
+    "twitter:title": "United Country Real Estate - United Country Real Estate Land for sale with great views with power and shared well and pad",
+    "twitter:image": "https://media.unitedcountry.com/uc-media/listings/pictures/1148538/57fecf22-cdab-4699-b818-0389b24f4428.jpg",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Land for sale with great views with power and shared well and pad",
+    "og:description": "Nestled amid the breathtaking landscapes of Chama, New Mexico, this 6.46-acre parcel offers an exceptional opportunity to own a piece of pristine moun",
+    "og:url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+    "og:site_name": "United Country Real Estate",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Facebook",
+    "og:image:type": "image/jpeg"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+      "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+      "name": "Land for sale with great views with power and shared well and pad",
+      "description": "Nestled amid the breathtaking landscapes of Chama, New Mexico, this 6.46-acre parcel offers an exceptional opportunity to own a piece of pristine moun",
+      "image": "https://media.unitedcountry.com/uc-media/listings/pictures/1148538/57fecf22-cdab-4699-b818-0389b24f4428.jpg",
+      "datePosted": "2026-12-06",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Chama",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "TBD Buckman",
+          "addressLocality": "Chama",
+          "addressRegion": "New Mexico",
+          "postalCode": "87520",
+          "addressCountry": "United States"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "36.80846",
+          "longitude": "-106.53562"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "139000.00",
+        "priceCurrency": "USD",
+        "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+        "availability": "https://schema.org/InStock",
+        "priceValidUntil": "2027-12-06",
+        "seller": {
+          "@type": "Organization",
+          "name": "United Country Real Estate"
+        }
+      },
+      "about": {
+        "@type": "Residence",
+        "name": "Land for sale with great views with power and shared well and pad",
+        "description": "Nestled amid the breathtaking landscapes of Chama, New Mexico, this 6.46-acre parcel offers an exceptional opportunity to own a piece of pristine moun",
+        "numberOfRooms": 0,
+        "numberOfBedrooms": 0,
+        "numberOfBathroomsTotal": 0,
+        "yearBuilt": 0,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": "",
+          "unitCode": "FTK"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "TBD Buckman",
+          "addressLocality": "Chama",
+          "addressRegion": "New Mexico",
+          "postalCode": "87520",
+          "addressCountry": "United States"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": "36.80846",
+          "longitude": "-106.53562"
+        }
+      },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "@id": "https://media.unitedcountry.com/uc-media/listings/pictures/1148538/57fecf22-cdab-4699-b818-0389b24f4428.jpg?w=320&h=180",
+        "url": "https://media.unitedcountry.com/uc-media/listings/pictures/1148538/57fecf22-cdab-4699-b818-0389b24f4428.jpg?w=320&h=180",
+        "contentUrl": "https://media.unitedcountry.com/uc-media/listings/pictures/1148538/57fecf22-cdab-4699-b818-0389b24f4428.jpg?w=320&h=180",
+        "caption": "Land for sale with great views with power and shared well and pad",
+        "width": 320,
+        "height": 180
+      }
+    }
+  ],
+  "text": "Land for sale with great views with power and shared well and pad\n800-999-1020\nContact\n|\nSearch\nAll Properties\nAll Auctions\nUC Ranch Properties\nRealtree UC Hunting Properties\nUC Commercial Properties\nProperty Types\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial Properties\nBusinesses For Sale\nHospitality\nBed & Breakfast\nHotel & Motel\nResort Property\nRestaurants & Bars\nPoultry Farms\nInvestment Properties\nAuctions\nReal Estate\nPersonal Property\nEquipment\nInternational\nCanada\nColombia\nCosta Rica\nPanama\nContact United Country\nBuyers & Sellers\nAbout\nAbout United Country\nAbout UC Auction Services\nFind an Office\nUnited Country News\nReal Estate News\nJoin United Country\nRequest a Free UC Catalog\nOffice Locations\nJoin Our Team\nOwn a Franchise\nAgents\nAuctioneers\nSIGN IN\n800-999-1020\nContact\n|\nX\nSearch\nAll Properties\nAll Auctions\nUC Ranch Properties\nRealtree UC\nUC Commercial Properties\nProperty Types\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial Properties\nBusinesses For Sale\nHospitality\nBed & Breakfast\nHotel & Motel\nResort Property\nRestaurants & Bars\nPoultry Farms\nInvestment Properties\nAuctions\nAuctions\nReal Estate\nPersonal Property\nEquipment\nInternational\nInternational\nCanada\nColombia\nCosta Rica\nPanama\nContact United Country\nBuyers & Sellers\nAbout\nAbout United Country\nAbout UC Auction Services\nFind an Office\nUnited Country News\nReal Estate News\nJoin United Country\nRequest a Free UC Catalog\nOffice Locations\nJoin Our Team\nOwn a Franchise\nAgents\nAuctioneers\nSIGN IN\nFOR SALE\n$139,000\n6.46 Acres\nLand for sale with great views with power and shared well and pad\nTBD Buckman, Chama, New Mexico 87520 | Rio Arriba County\nPhotos\nMap\nSearch\nLand for sale with great views with power and shared well and pad\nAgent Information\nHunter Battle\n(434) 249-5050\nhunterbattle42@gmail.com\nOpen Profile\nI would like to inquire about the property located at TBD Buckman, Chama, NM, 87520 (#30014-445400)\nSubmit\nHunter Battle\nNorthern New Mexico Real Estate\nAssociate Broker\nHunter Battle has been a licensed New Mexico Real Estate Broker since September of 2017. He is employed as an associate broker with United Country Northern NM Real Estate located in beautiful Chama NM. Hunter previously worked as an orthopedic medical sales representative for Smith and Nephew and Stryker for nearly eighteen years covering Los Angeles, Washington DC and Austin TX.\nHunter, a native Texan, grew up visiting New Mexico with his family at their vacation home where he fished, hunted, skied and learned about the amazing New Mexico culture. He is now a full-time resident living in the Ponderosa subdivision located on the mountain just south of Chama NM and owns Chama River property, hear Heron Lake. Hunter has emersed himself working real estate across Northern NM representing horse properties, farmland, ranchland, river and lake properties, as well as vacant land and cabins. He is very familiar with the Chama area, including Tierra Amarilla, Ensenada, Los Ojos and both Heron and El Vado Lakes. The Ponderosa Subdivision is his backyard, so he is very knowledgeable about the ins and outs of water, power, access and much more. With the Brazos area being such a hot spot for vacation and retirement homes, Hunter has expanded his reach up highway 512 as well.\nHunter's primary focus is Northern New Mexico, but he is licensed in the entire state of New Mexico, and he is willing to serve buyers and sellers alike across the state, including Santa Fe, Taos, Red River and the Angel Fire areas.\nHunter's interests include fly fishing, hunting, hiking, skiing, and most outdoor mountain activities. He loves to cook and spend time with his beloved dogs: Leo, his bulldog and Reich, his rottweiler. His greatest passions are his family and friends and he enjoys planning activities for them all to enjoy together.\nProperty Details\nIdyllic Mountain Retreat in Chama\nNestled amid the breathtaking landscapes of Chama, New Mexico, this 6.46-acre parcel offers an exceptional opportunity to own a piece of pristine mountain property. Surrounded by towering pines and expansive skies, the land invites those seeking a serene escape or a recreational haven where nature’s beauty takes center stage. The gentle slopes and natural terrain provide the perfect canvas for creating a personalized mountain getaway or a base camp for outdoor adventures.\nUnmatched Outdoor Potential\nThis tract of land is a treasure for enthusiasts of the great outdoors. Whether you envision hiking through dense forests, wildlife watching, or simply enjoying the crisp mountain air, this property caters to all. Its location in the heart of New Mexico’s rugged wilderness ensures privacy and tranquility, making it an ideal spot for those looking to disconnect from the bustle of everyday life and immerse themselves in nature’s embrace.\nEndless Possibilities Await\nWhile the property does not currently include residential structures, its expansive acreage and versatile landscape offer limitless potential for development. From a rustic cabin retreat to a fully equipped recreational estate, this land provides a rare foundation to build a dream mountain sanctuary. With no immediate neighbors intruding on the peaceful surroundings, every sunrise and sunset here can be experienced in quiet solitude, framed by majestic mountain views.\nProperty Features\nMountain Property\nShared Well\nPower to the lot\nSpectacular views\nClose to Lakes and Rivers\nBuilding Pad in place\nPrivate\n8300 Feet Elevation\nLand for Sale\nMountain Property\nRecreational Property\nCall Hunter (575) 756-2196\nProperty Details\nStreet Address:\nTBD Buckman\nCity:\nChama\nState:\nNew Mexico\nPostal Code:\n87520\nCountry:\nUnited States\nCounty:\nRio Arriba\nListing ID:\n30014-445400\nCourtesy of:\nNorthern New Mexico Real Estate\nMap View\nDone\nListing added to Favorites\nDone\nListing removed from Favorites\nProperty For Sale by Type\nCountry Homes\nRanches\nFarms\nHunting Properties\nFishing Properties\nLand\nWaterfront Properties\nMountain Homes\nCommercial\nAuctions\nMore\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial\nBusinesses For Sale\nHospitality\nBed & Breakfast\nHotel & Motel\nResort Property\nRestaurants & Bars\nPoultry Farms\nInvestment Properties\nAuctions\nReal Estate\nPersonal Property\nEquipment\nInternational\nCanada\nCosta Rica\nPanama\nReal Estate For Sale by State\nTexas\nMissouri\nKansas\nMontana\nColorado\nFlorida\nCalifornia\nTennessee\nMississippi\nWisconsin\nMore\nAlabama\nAlaska\nArizona\nArkansas\nCalifornia\nColorado\nConnecticut\nDelaware\nFlorida\nGeorgia\nHawaii\nIdaho\nIllinois\nIndiana\nIowa\nKansas\nKentucky\nLouisiana\nMaine\nMaryland\nMassachusetts\nMichigan\nMinnesota\nMississippi\nMissouri\nMontana\nNebraska\nNevada\nNew Hampshire\nNew Jersey\nNew Mexico\nNew York\nNorth Carolina\nNorth Dakota\nOhio\nOklahoma\nOregon\nPennsylvania\nRhode Island\nSouth Carolina\nSouth Dakota\nTennessee\nTexas\nUtah\nVermont\nVirginia\nWashington\nWest Virginia\nWisconsin\nWyoming\nAbout Us\nAbout United Country\nContact Us\nJoin Our Team\nNews\nSign In\nSite Map\nPrivacy Policy\nTerms of Use\nEach Office Independently Owned And Operated.\nThe information provided herein is deemed accurate,\nbut subject to errors, omissions, price changes,\nprior sale or withdrawal. United Country does not guarantee\nor is anyway responsible for the accuracy or completeness of information,\nand provides said information without warranties of any kind.\nPlease verify all facts with the affiliate.\n\"TREC Consumer Protection Notice\"\n800.999.1020\nContact\nV 4.8.7.7\nThe Digital Millennium Copyright Act of 1998, 17 U.S.C. § 512 (the “DMCA”) provides recourse for copyright owners who believe that material appearing on the Internet infringes their rights under U.S. copyright law. If you believe in good faith that any content or material made available in connection with our website or services infringes your copyright, you (or your agent) may send us a notice requesting that the content or material be removed, or access to it blocked. Notices must be sent in writing by email to: Legal@UnitedRealEstate.com\nThe DMCA requires that your notice of alleged copyright infringement include the following information: (1) description of the copyrighted work that is the subject of claimed infringement; (2) description of the alleged infringing content and information sufficient to permit us to locate the content; (3) contact information for you, including your address, telephone number and email address; (4) a statement by you that you have a good faith belief that the content in the manner complained of is not authorized by the copyright owner, or its agent, or by the operation of any law; (5) a statement by you, signed under penalty of perjury, that the information in the notification is accurate and that you have the authority to enforce the copyrights that are claimed to be infringed; and (6) a physical or electronic signature of the copyright owner or a person authorized to act on the copyright owner’s behalf. Failure to include all of the above information may result in the delay of the processing of your complaint.\nWe use cookies and similar technologies to improve your experience, analyze site traffic, and personalize content.\nYou can choose which categories to allow. For more details, see our\nPrivacy Policy.\nAccept All\nReject All\nManage Preferences\nEssential Cookies\nRequired for the website to function. Cannot be disabled.\nFunctional Cookies\nRemember your preferences and enable enhanced features.\nAnalytics Cookies\nHelp us understand how visitors use our site (Google Analytics, Hotjar).\nMarketing Cookies\nUsed for advertising and remarketing (Google Ads, social media pixels).\nSave Preferences"
+}

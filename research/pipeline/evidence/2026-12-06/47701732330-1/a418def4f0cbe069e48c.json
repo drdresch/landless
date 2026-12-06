@@ -1,0 +1,42 @@
+{
+  "lanes": [
+    "parkmarketplace.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "parkmarketplace.com",
+  "title": "26-Acre Arkansas Lakefront Resort",
+  "url": "https://parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-06T21:06:15.715338+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+  "canonical": "https://www.parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+  "sha256": "44cb6bc16898bff874d7f97209c6fc7e16f9e7357dd632b028f59b5c99677df9",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Glamping & RV resort — closed.",
+    "og:type": "website",
+    "og:title": "26-Acre Arkansas Lakefront Resort — Sold | Park Marketplace",
+    "og:description": "Glamping & RV resort — closed.",
+    "og:url": "https://www.parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+    "og:image": "https://www.parkmarketplace.com/images/aerial-rv-park.jpg"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "26-Acre Arkansas Lakefront Resort",
+      "description": "Glamping & RV resort — closed.",
+      "url": "https://www.parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+      "image": "https://www.parkmarketplace.com/images/aerial-rv-park.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Arkansas"
+      }
+    }
+  ],
+  "text": "26-Acre Arkansas Lakefront Resort — Sold | Park Marketplace\nPark Marketplace\nOutdoor Hospitality\n☰\nListings\nResources\nInsights\nSell / Valuation\nAbout\nContact\nHome / Listings / 26-Acre Arkansas Lakefront Resort\nSoldGlamping & RV Resort\n26-Acre Arkansas Lakefront Resort\nArkansas\nPrice$3,100,000\nLocationArkansas\nWhat’s my park worth? Talk to a broker\nAbout this property\nGlamping & RV resort — closed.\nThis property has sold. Browse our current listings or get a free valuation if you’re thinking of selling.\nMore listings\nMoab RV Park — Moab, Utah\nWhitewater RV Park — Mountain View, Arkansas\nGolden Colorado Campground — Golden, Colorado\nPark Marketplace\nMarketplace for RV Parks, Campgrounds, Tiny Home Villages & Glamping Resorts\nPark Marketplace LLC · Licensed Real Estate Brokerage · Serving buyers and sellers across all 50 states.\nExplore\nCurrent listings\nLuxury division\nFree valuation\nAbout the team\nContact\nResources\nOwner resources\nMarket insights\nCourses & mastermind\nDeal alerts\nFree valuation\nContact\n[email protected]\n(720) 248-7175\n© 2026 Park Marketplace LLC. All rights reserved.\nSite admin"
+}

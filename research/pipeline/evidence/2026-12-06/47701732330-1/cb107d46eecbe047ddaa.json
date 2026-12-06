@@ -1,0 +1,157 @@
+{
+  "kind": "existing",
+  "id": "fr-saint-hilaire-sur-benaize-island-mill-3011445137",
+  "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+  "checkedAt": "2026-12-06T21:06:13.553839+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immo-reseau.com/achats/annonce-46404/",
+  "canonical": "https://www.immo-reseau.com/achats/annonce-46404/",
+  "sha256": "c09a96416da9cf0e380d518895f46513596723894eb188fedba9d2d1b972a589",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "description": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) à vendre. Prix et détails disponibles. Contactez-nous dès maintenant pour organiser une visite.",
+    "og:locale": "fr_FR",
+    "og:type": "article",
+    "og:title": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) - immo reseau",
+    "og:description": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) à vendre. Prix et détails disponibles. Contactez-nous dès maintenant pour organiser une visite.",
+    "og:url": "https://www.immo-reseau.com/achats/annonce-46404/",
+    "og:site_name": "immo reseau",
+    "article:publisher": "https://www.facebook.com/immoreseaufrance/",
+    "article:modified_time": "2026-12-06T01:42:17+00:00",
+    "og:image": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+    "og:image:width": "1920",
+    "og:image:height": "1080",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Durée de lecture estimée",
+    "twitter:data1": "2 minutes",
+    "msapplication-TileImage": "https://www.immo-reseau.com/wp-content/uploads/2022/10/cropped-cropped-cropped-logo-immo-reseau-vectoriel-maison-270x270.png",
+    "": "Immo Réseau"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.immo-reseau.com/achats/annonce-46404/",
+          "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+          "name": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) - immo reseau",
+          "isPartOf": {
+            "@id": "https://www.immo-reseau.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://www.immo-reseau.com/achats/annonce-46404/#primaryimage"
+          },
+          "image": {
+            "@id": "https://www.immo-reseau.com/achats/annonce-46404/#primaryimage"
+          },
+          "thumbnailUrl": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+          "datePublished": "2026-08-27T11:43:18+00:00",
+          "dateModified": "2026-12-06T01:42:17+00:00",
+          "description": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) à vendre. Prix et détails disponibles. Contactez-nous dès maintenant pour organiser une visite.",
+          "breadcrumb": {
+            "@id": "https://www.immo-reseau.com/achats/annonce-46404/#breadcrumb"
+          },
+          "inLanguage": "fr-FR",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://www.immo-reseau.com/achats/annonce-46404/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "fr-FR",
+          "@id": "https://www.immo-reseau.com/achats/annonce-46404/#primaryimage",
+          "url": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+          "contentUrl": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.immo-reseau.com/achats/annonce-46404/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://www.immo-reseau.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Achats",
+              "item": "https://www.immo-reseau.com/achats/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "MAUVIERES",
+              "item": "https://www.immo-reseau.com/achats/ville/mauvieres/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Propriété pieds dans l&rsquo;eau à SAINT HILAIRE SUR BENAIZE (36370)"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.immo-reseau.com/#website",
+          "url": "https://www.immo-reseau.com/",
+          "name": "immo reseau",
+          "description": "Immobilier",
+          "publisher": {
+            "@id": "https://www.immo-reseau.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://www.immo-reseau.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "fr-FR"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.immo-reseau.com/#organization",
+          "name": "Immo Reseau",
+          "url": "https://www.immo-reseau.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "fr-FR",
+            "@id": "https://www.immo-reseau.com/#/schema/logo/image/",
+            "url": "https://www.immo-reseau.com/wp-content/uploads/2023/01/logo-immoreseau-2023.svg",
+            "contentUrl": "https://www.immo-reseau.com/wp-content/uploads/2023/01/logo-immoreseau-2023.svg",
+            "width": 1,
+            "height": 1,
+            "caption": "Immo Reseau"
+          },
+          "image": {
+            "@id": "https://www.immo-reseau.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/immoreseaufrance/",
+            "https://www.linkedin.com/company/immo-reseau/"
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) - immo reseau\nMon compte\nMes favoris\nAcheter\nLouer\nEstimer\nVendre\nNos conseillers\nA propos\nBlog\nNous rejoindre\nContactez-nous\nAcheter\nLouer\nEstimer\nVendre\nNos conseillers\nA propos\nBlog\nNous rejoindre\nContactez-nous\nAccueil > Achats > MAUVIERES > Propriété pieds dans l’eau à SAINT HILAIRE SUR BENAIZE (36370)\nRetour aux annnonces\nPropriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370)\n125 000 €\nRef : 40377\nCe bien vous intéresse ?\nContactez votre conseiller\nCeline IWANKOW\n+ d'infos\nAppelez-moi\nContactez-moi\nTous les biens de ce conseiller\nPartager\n|\nImprimer\nNombre de pièce(s) : 3\nSurface terrain : 1828 m²\nCeline IWANKOW\nTél : 06 80 55 79 02\nEmail : c.iwankow@immo-reseau.com\nPhotos\nSimuler mon emprunt\nDescription\nRARE ET ATYPIQUE ! Découvrez ce magnifique moulin situé en bord de rivière, avec son île et son écluse à seulement 10mn de la ville de LE BLANC.\nUn véritable havre de paix, où règnent nature, calme et sérénité.\nUn lieu magique pour les amoureux de pêche et de nature, offrant de nombreuses possibilités :\nRésidence principale, maison secondaire, location saisonnière ou gîte de pêche.\nUn bien plein de charme et de potentiel, idéal pour un projet unique et hors du commun.\nUn endoit que l’on ne trouve pas tous les jours !\nA visiter rapidement !\nPour visiter et vous accompagner dans votre projet, contactez Céline IWANKOW 06 80 55 79 02\nHonoraires à la charge du vendeur Prix de vente 125 000 \nSelon l’article L.561.5 du Code Monétaire et Financier, pour l’organisation de la visite, la présentation d’une pièce d’identité vous sera demandée.\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr\nCette présente annonce a été rédigée sous la responsabilité éditoriale de Céline IWANKOW agissant sous le statut d’agent commercial immatriculé au Ville du greffe : PARIS sous le numéro RSAC N° 512 862 731 auprès de la SAS IMMO RESEAU au capital de 10 000 – Réseau national immobilier sur internet, 44 Allée des Cinq Continents – 44120 VERTOU – RNE NANTES 519 718 886. Carte professionnelle T et G n° CPI 3002 2018 000 024 971 CCI de Nantes-Saint-Nazaire (44)\nGarantie par GALIAN  89 rue de la Boétie – 75008 Paris N°171379G pour 120 000 pour T. Assurance responsabilité civile professionnelle par GALIAN n° de police 120 137 405\n(réf. 40377) – Le professionnel garantit et sécurise votre projet immobilier\nPrix de vente 125 000  Honoraires à la charge du vendeur Pour visiter et vous accompagner dans votre projet, contactez Céline IWANKOW 06 80 55 79 02\nHonoraires à la charge du vendeur Prix de vente 125 000 \nSelon l’article L.561.5 du Code Monétaire et Financier, pour l’organisation de la visite, la présentation d’une pièce d’identité vous sera demandée.\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr\nCette présente annonce a été rédigée sous la responsabilité éditoriale de Céline IWANKOW agissant sous le statut d’agent commercial immatriculé au Ville du greffe : PARIS sous le numéro RSAC N° 512 862 731 auprès de la SAS IMMO RESEAU au capital de 10 000 – Réseau national immobilier sur internet, 44 Allée des Cinq Continents – 44120 VERTOU – RNE NANTES 519 718 886. Carte professionnelle T et G n° CPI 3002 2018 000 024 971 CCI de Nantes-Saint-Nazaire (44)\nGarantie par GALIAN  89 rue de la Boétie – 75008 Paris N°171379G pour 120 000 pour T. Assurance responsabilité civile professionnelle par GALIAN n° de police 120 137 405\n(réf. 40377) – Le professionnel garantit et sécurise votre projet immobilier\nPrix de vente 125 000  Honoraires à la charge du vendeur\nCaractéristiques\nSuperficie\n80 m²\nNbre de pièces\n3\nPrix\n125 000 €\nRéf annonce\n40377\nSurface du terrain\n1828 m²\nde critères\nDiagnostics\nLocalisation du bien\nAccueil > Achats > MAUVIERES > Propriété pieds dans l’eau à SAINT HILAIRE SUR BENAIZE (36370)\nCe bien vous intéresse ?\nContactez votre conseiller\nCeline IWANKOW\nAppelez-moi\nContactez-moi\n+ d'infos sur le conseiller\nLes autres biens de ce conseiller\n15\nAjouter au favoris\nMaison à PAULNAY (36290)\n149 000 € (1 568€/m²)\nMaison à vendre\n95 m²\n4800 m²\n3\nClasse énergétique :\nD\nDécouvrir ce bien\n16\nAjouter au favoris\nMaison à JOUE LES TOURS (37300)\n629 500 € (2 105€/m²)\nMaison à vendre\n299 m²\n10470 m²\n5\nClasse énergétique :\nD\nDécouvrir ce bien\n15\nAjouter au favoris\nMaison à BELABRE (36370)\n139 500 € (1 246€/m²)\nMaison à vendre\n112 m²\n2943 m²\n4\nClasse énergétique :\nE\nDécouvrir ce bien\n14\nAjouter au favoris\nMaison à POULIGNY SAINT PIERRE (36300)\n99 800 € (1 426€/m²)\nMaison à vendre\n70 m²\n3334 m²\n2\nClasse énergétique :\nF\nDécouvrir ce bien\n23\nAjouter au favoris\nMaison à BELABRE (36370)\n166 000 € (922€/m²)\nMaison à vendre\n180 m²\n27232 m²\n6\nClasse énergétique :\nE\nDécouvrir ce bien\nsous compromis\n31\nAjouter au favoris\nEnsemble Immobilier à ANGLES SUR L'ANGLIN (86260)\n794 000 € (1 203€/m²)\nMaison à vendre\n660 m²\n9500 m²\n19\nClasse énergétique :\nD\nDécouvrir ce bien\nexclusivité\n13\nAjouter au favoris\nMaison à BOSSAY SUR CLAISE (37290)\n199 000 € (1 555€/m²)\nMaison à vendre\n128 m²\n11379 m²\n3\nClasse énergétique :\nC\nDécouvrir ce bien\n13\nAjouter au favoris\nMaison à TOURNON SAINT MARTIN (36220)\n162 000 € (1 464€/m²)\nMaison à vendre\n110.66 m²\n2159 m²\n3\nClasse énergétique :\nB\nDécouvrir ce bien\n14\nAjouter au favoris\nMaison à CLERE DU BOIS (36700)\n86 240 € (713€/m²)\nMaison à vendre\n121 m²\n624 m²\n3\nClasse énergétique :\nD\nDécouvrir ce bien\n34\nAjouter au favoris\nMaison à LA TRANCHE SUR MER (85360)\n529 900 € (5 353€/m²)\nMaison à vendre\n99 m²\n966 m²\n3\nClasse énergétique :\nD\nDécouvrir ce bien\nLes engagements Immo Reseau\nDes conseillers immobiliers se tiennent à l’écoute de vos besoins partout en France pour concrétiser votre projet immobilier. Vous avez un projet de vente immobilière ? Nos conseillers immobiliers vous accompagnent de A à Z pour vous aider à bien estimer votre bien et à le valoriser, mais également lors de la signature de l’acte définitif de vente.\nVotre projet concerne l’acquisition d’un bien ? N’hésitez pas à prendre contact avec un conseiller immobilier de votre secteur pour le lui confier et lui faire part de vos critères. En fonction de ces critères, votre négociateur pourra vous proposer des biens correspondant à votre recherche.\nVotre conseiller\nVoir tous les biens\nCeline IWANKOW\n« * » indique les champs nécessaires\nNom*\nPrénom*\nE-mail*\nTéléphone*\nMessage\nBonjour,\nJe suis intéressé par ce bien \"Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) - 40377\".\nMerci de me recontacter pour plus d'informations.\nCordialement.\nCAPTCHA\nRGPD*\nJ'accepte la politique de confidentialité*\nEnvoyer au consultant\nimmo reseau, est un réseau national de conseillers immobiliers indépendants. Spécialisé en transactions immobilières, fonds de commerce et entreprise, immo reseau est un réseau professionnel à taille humaine qui accompagne ses clients depuis 2010.\nContactez-nous\n44, Allée des cinq continents\nBâtiment C\n44120 VERTOU\ncontact@immo-reseau.com\nEspace pro\nimmoreseau\nQui sommes-nous\nContactez-nous\nMon compte\nNous rejoindre\nVendre\nAcheter\nLouer\nNos conseillers\n© 2026\nPlan du site\nMentions légales\nPolitique de confidentialité\nCréation du site : web-ia.com\nRCS NANTES 519 718 886. Carte professionnelle T et G n° CPI 3002 2018 000 024 971 CCI de Nantes-Saint-Nazaire (44)\nHaut de page\nConnectez-vous\nPseudo ou Email\nMot de passe\nSe souvenir de moi\nMot de passe perdu?\nOu créé un compte :\nCréer un compte"
+}
