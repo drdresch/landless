@@ -1,0 +1,173 @@
+{
+  "kind": "existing",
+  "id": "me-penobscot-1686811",
+  "url": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+  "checkedAt": "2026-12-06T21:17:01.338999+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+  "canonical": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+  "sha256": "3a72bc8d37ba4c3c9920a2f44d524b258179a6e266e60afb33be4fced7f39ffe",
+  "meta": {
+    "description": "Learn more about this real estate listing in Mattamiscontis Twp Maine with Meservier & Associates | MLS# 1686811",
+    "author": "The Maine Real Estate Network | Meservier & Associates",
+    "og:title": "984 Mattamiscontis Road, Mattamiscontis Twp, ME 04457 | 1686811 | Meservier & Associates",
+    "og:description": "Learn more about this real estate listing in Mattamiscontis Twp Maine with Meservier & Associates | MLS# 1686811",
+    "og:url": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+    "og:type": "website",
+    "og:site_name": "Meservier and Associates",
+    "twitter:card": "summary",
+    "twitter:title": "984 Mattamiscontis Road, Mattamiscontis Twp, ME 04457 | 1686811 | Meservier & Associates",
+    "twitter:description": "Learn more about this real estate listing in Mattamiscontis Twp Maine with Meservier & Associates | MLS# 1686811",
+    "og:image": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498",
+    "og:image:url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498",
+    "twitter:image": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498",
+    "og:image:secure_url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498",
+    "og:image:type": "image/webp",
+    "og:image:width": "1024",
+    "og:image:height": "768",
+    "google-site-verification": "uOJE8bb5lrilHZMXReCHuk0LbUXNbJDNPSPyHujsTIE",
+    "msvalidate.01": "7AFB407F61E561ABD1320A24E73E1F9A",
+    "ahrefs-site-verification": "3cf94a22fa98ea487b2d4bd69050cd88271628c486a027a1ef2226e2476c04dc",
+    "facebook-domain-verification": "4b2efq0otp5omv6lr90g9bkw4d1gem",
+    "": "984 Mattamiscontis Road Mattamiscontis Twp ME 04457",
+    "viewport": "width=device-width, initial-scale=1"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+      "name": "984 Mattamiscontis Road Mattamiscontis Twp ME 04457",
+      "url": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+      "description": "If youve been looking for a larger riverfront parcel with substantial waterfront and room to enjoythe outdoors, this approximately 3.5-acre property in Mattamiscontis Township deserves acloser look. Offering an impressive 700 feet of frontage on the Penobscot River, this parcelprovides an opportunity to own a significant stretch of one of Maines most historic andrecreationally appealing waterways. The land features relatively level, usable terrain withmature, older-growth trees, creating a naturally attractive setting for a private camp, recreationalretreat, or potential future homesite. A former county road runs along the river, providingconvenient access to the shoreline and making it easier to enjoy the extensive waterfront. Anadditional feature that distinguishes this parcel is a small stream that also runs through theproperty, adding character and another element to its natural setting.The Penobscot River offers an outstanding recreational experience, especially for anglers. Thissection of the river is known for its smallmouth bass fishing, and there are more than five milesof water to explore between Mohawk Rapids and the dam in Enfield. Whether you enjoy castingfor smallmouth bass, boating along the river, or simply spending time beside the water, having700 feet of private frontage provides plenty of opportunity to enjoy it all. For those with a jetboat, the potential to access another 23 miles of navigable water makes this an especiallyinteresting location for exploring the river system. The property also benefits from ATV trailaccess, allowing you to enjoy Maines extensive recreational trail network right from the area.Situated on Mattamiscontis Road in northern Penobscot County, this property offers the privacyof an unorganized township while remaining within easy reach of nearby communities.",
+      "datePosted": "2026-12-06T16:17:02-05:00",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "984 Mattamiscontis Road",
+        "addressLocality": "Mattamiscontis Twp",
+        "addressRegion": "ME",
+        "postalCode": "04457",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 45.363265,
+        "longitude": -68.565057
+      },
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/2/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/3/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/4/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/5/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/6/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/7/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/8/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/9/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/10/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/11/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/12/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/13/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/14/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/15/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/16/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/17/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/18/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/1024/19/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498"
+        }
+      ],
+      "numberOfRooms": null,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": null,
+        "unitCode": "FTK"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": 70000,
+        "availability": "https://schema.org/InStock",
+        "url": "https://meservier.com/property/984-mattamiscontis-road-mattamiscontis-twp-me-04457/111681149/",
+        "seller": {
+          "@type": "RealEstateAgent",
+          "name": "United Country Lifestyle Properties of Maine",
+          "telephone": "207-794-6164",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "113 West Broadway",
+            "addressLocality": "Lincoln",
+            "addressRegion": "ME",
+            "postalCode": "04457",
+            "addressCountry": "US"
+          }
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      "name": "Virtual Tour of 984 Mattamiscontis Road Mattamiscontis Twp ME 04457",
+      "description": "If youve been looking for a larger riverfront parcel with substantial waterfront and room to enjoythe outdoors, this approximately 3.5-acre property in Mattamiscontis Township deserves acloser look. Offering an impressive 700 feet of frontage on the Penobscot River, this parcelprovides an opportunity to own a significant stretch of one of Maines most historic andrecreationally appealing waterways. The land features relatively level, usable terrain withmature, older-growth trees, creating a naturally attractive setting for a private camp, recreationalretreat, or potential future homesite. A former county road runs along the river, providingconvenient access to the shoreline and making it easier to enjoy the extensive waterfront. Anadditional feature that distinguishes this parcel is a small stream that also runs through theproperty, adding character and another element to its natural setting.The Penobscot River offers an outstanding recreational experience, especially for anglers. Thissection of the river is known for its smallmouth bass fishing, and there are more than five milesof water to explore between Mohawk Rapids and the dam in Enfield. Whether you enjoy castingfor smallmouth bass, boating along the river, or simply spending time beside the water, having700 feet of private frontage provides plenty of opportunity to enjoy it all. For those with a jetboat, the potential to access another 23 miles of navigable water makes this an especiallyinteresting location for exploring the river system. The property also benefits from ATV trailaccess, allowing you to enjoy Maines extensive recreational trail network right from the area.Situated on Mattamiscontis Road in northern Penobscot County, this property offers the privacyof an unorganized township while remaining within easy reach of nearby communities.",
+      "embedUrl": "https://www.propertypanorama.com/instaview/mreis/1686811",
+      "thumbnailUrl": "https://d1u39ah4l74ffy.cloudfront.net/img/ODYSMigkLyIaMiU6Ym5_dXd_dGI/476/1/984-mattamiscontis-road-mattamiscontis-twp-me-04457.webp?t=1795095498",
+      "uploadDate": "2026-11-04T00:00:00-05:00"
+    }
+  ],
+  "text": "984 Mattamiscontis Road, Mattamiscontis Twp, ME 04457 | 1686811 | Meservier & Associates\nHeader Menu (Left)\nProperties\nMap Search\nSold Search\nOur Listings\nGet Listing Updates\nNew Listings\nCommunities\nAuburn\nBrunswick\nFarmington\nLisbon\nLivermore Falls\nNorway\nFreeport\nSabattus\nSebago\nAll Communities\nBuyers\nBuyers\nFind Your Perfect Home\nFirst Time Home Buyers\nPre-Qualify For Your Maine Mortgage\nRelocation Assistance\nCommunity Information\nHeader Menu (Right)\nSellers\nSell With Us\nFree Home Evaluation\nRequest an In-Home Listing Presentation\nWhat Did That Home Sell For?\nThinking Of Selling Your Home in Maine By Yourself?\nAbout\nAbout Us\nOur Agents\nCareers\nTestimonials\nOur Blog\nLeading RE\nContact Us\nContact\nCentral Navigation (Mobile)\nProperties\nMap Search\nSold Search\nOur Listings\nGet Listing Updates\nNew Listings\nOur Services\nBuy With Us\nSell With Us\nFree Home Evaluation\nResources\nContact Us\nCommunities\nAuburn\nBrunswick\nFarmington\nLisbon\nLivermore Falls\nNorway\nFreeport\nSabattus\nSebago\nSanford\nAll Communities\nAbout Us\nAbout Us\nOur Agents\nCareers\nTestimonials\nOur Blog\nLeading RE\nContact Us\nAccount\nLog In\nSign Up\nHamburger Menu\nProperties\nMap Search\nSold Search\nOur Listings\nGet Listing Updates\nNew Listings\nCommunities\nAuburn\nBrunswick\nFarmington\nLisbon\nLivermore Falls\nNorway\nFreeport\nSabattus\nSebago\nAll Communities\nBuyers\nBuy With Us\nFind Your Perfect Home\nFirst Time Home Buyers\nPre-Qualify For Your Maine Mortgage\nRelocation Assistance\nCommunity Information\nSellers\nSell With Us\nFree Home Evaluation\nRequest an In-Home Listing Presentation\nWhat Did That Home Sell For?\nThinking Of Selling Your Home By Yourself\nAbout\nAbout Us\nOur Agents\nCareers\nTestimonials\nOur Blog\nLeading RE\nContact Us\nContact\nMenu\nClose Button\nLog InSign UpMy Account\nProperties\nMap Search\nSold Search\nOur Listings\nGet Listing Updates\nNew Listings\nCommunities\nAuburn\nBrunswick\nFarmington\nLisbon\nLivermore Falls\nNorway\nFreeport\nSabattus\nSebago\nAll Communities\nBuyers\nBuy With Us\nFind Your Perfect Home\nFirst Time Home Buyers\nPre-Qualify For Your Maine Mortgage\nRelocation Assistance\nCommunity Information\nSellers\nSell With Us\nFree Home Evaluation\nRequest an In-Home Listing Presentation\nWhat Did That Home Sell For?\nThinking Of Selling Your Home By Yourself\nAbout\nAbout Us\nOur Agents\nCareers\nTestimonials\nOur Blog\nLeading RE\nContact Us\nContact\nSaved Searches\nFavorites\nSearch\n984 Mattamiscontis RoadMattamiscontis Twp, ME 04457Price: $70,000\nPrice: $70,000\nEst. Mortgage of $/month\n33 Days on Market\nPrintSave Favorite\nPrice\n$\nDown Payment\n$\nInterest Rate\n%\nYears$/month over payments\nCalculateUse Federal Interest RateFederal 30-year interest rate: 7.21% last updated on Dec 3, 2026\n* All Figures are estimates. Check with your bank or proposed mortgage company for actual interest rates.\nThis product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.\n$70,000List Price\n3.5Acreage\nListed by United Country Lifestyle Properties of Maine (207-794-6164)\nListing Tools\nFavorite\nShare\nContact\nPrint\nTour\nFacebook Twitter Pinterest LinkedIn\nSuccess!\nWhile you wait to hear back from us:\nSearch For Properties\nBrowse Search Categories\nExplore Your Account\nClose & Continue\nHi there! How can we help you?\nContact us using the form below or give us a call.\nMeservier & Associates - Auburn 207-784-2525\nSend Us A Message:\nFull Name\nEmail\nPhone\nQuestions or Comments?I would like to know more about 984 Mattamiscontis Road Mattamiscontis Twp ME 04457\nDo not fill in this field:\nOpt in\nI agree to be contacted by Meservier & Associates via call, email, and text for real estate services. To opt-out, you can reply 'stop' at any time or reply 'help' for assistance. You can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary. Privacy Policy.\nSend\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\nIf you've been looking for a larger riverfront parcel with substantial waterfront and room to enjoy\nthe outdoors, this approximately 3.5-acre property in Mattamiscontis Township deserves a\ncloser look. Offering an impressive 700 feet of frontage on the Penobscot River, this parcel\nprovides an opportunity to own a significant stretch of one of Maine's most historic and\nrecreationally appealing waterways. The land features relatively level, usable terrain with\nmature, older-growth trees, creating a naturally attractive setting for a private camp, recreational\nretreat, or potential future homesite. A former county road runs along the river, providing\nconvenient access to the shoreline and making it easier to enjoy the extensive waterfront. An\nadditional feature that distinguishes this parcel is a small stream that also runs through the\nproperty, adding character and another element to its natural setting.\nThe Penobscot River offers an outstanding recreational experience, especially for anglers. This\nsection of the river is known for its smallmouth bass fishing, and there are more than five miles\nof water to explore between Mohawk Rapids and the dam in Enfield. Whether you enjoy casting\nfor smallmouth bass, boating along the river, or simply spending time beside the water, having\n700 feet of private frontage provides plenty of opportunity to enjoy it all. For those with a jet\nboat, the potential to access another 23 miles of navigable water makes this an especially\ninteresting location for exploring the river system. The property also benefits from ATV trail\naccess, allowing you to enjoy Maine's extensive recreational trail network right from the area.\nSituated on Mattamiscontis Road in northern Penobscot County, this property offers the privacy\nof an unorganized township while remaining within easy reach of nearby communities.\nProperty Details of 984 Mattamiscontis Road\nProperty Details\nPrimary Information\nMLS Number: 1686811\nMls Status: Active\nMLS Status: Active\nExterior Features\nExterior Features\nAcreage: 3.5\nParking Features: No Driveway\nWater Access: Well Needed on Site\nWater View: Yes\nUtilities and Appliances\nUtilities and Appliances\nWaste Water Disposal: Septic Needed\nSewer: Septic Needed\nOther Details\nWater\nWater Access: Well Needed on Site\nWater Source: Well Needed on Site\nWater Body Type: River\nMap Location\nDriving Directions\nDriving DirectionsGet Directions\nListing data is derived in whole or in part from the Maine IDX and is for consumers' personal, noncommercial use only. Dimensions are approximate and not guaranteed. All data should be independently verified. ©2026 Maine Real Estate Information System, Inc. All Rights Reserved. Privacy Policy\nMeservier and Associates participates in ©2026 Maine Listings Internet Data Exchange program, allowing us to display other Maine IDX Participants' listings. This website does not display complete listings. Certain listings of other real estate brokerage firms have been excluded. Mortgage figures are estimates. Check with your bank or proposed mortgage company for actual interest rates. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.\nHome\nListings\nME\nPenobscot\nMattamiscontis Twp\n04457\n984 Mattamiscontis Road\nSuccess!\nWhile you wait to hear back from us:\nSearch For Properties\nBrowse Search Categories\nExplore Your Account\nClose & Continue\nHi there! How can we help you?\nContact us using the form below or give us a call.\nSend Us A Message:\nName\nYour Email Address\nPhone\nYour Questions & CommentsI would like to know more about 984 Mattamiscontis Road Mattamiscontis Twp ME 04457\nOpt in\nI agree to be contacted by Meservier & Associates via call, email, and text for real estate services. To opt-out, you can reply 'stop' at any time or reply 'help' for assistance. You can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary. Privacy Policy.\nDo not fill in this field:\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\nYour Local Office\nMeservier & Associates - Auburn\n207-784-2525\n220 Main Street,\nAuburn, ME 04210\nContact UsOur Agents\nNever Miss New Listings\nNever miss new listings between $63,000 - $77,000 in this neighborhood\nSuccessfully Subscribed!\nEnter Full NameEnter Your Email\nDo not fill in this field:\nOpt in\nI agree to be contacted by Meservier & Associates via call, email, and text for real estate services. To opt-out, you can reply 'stop' at any time or reply 'help' for assistance. You can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary. Privacy Policy.Subscribe\nWe will never spam you or sell your details. You can unsubscribe whenever you like.\nContact Us\nSchedule a Visit\nFull Name\nEmail\nPhone\nQuestions or Comments?I would like to know more about 984 Mattamiscontis Road Mattamiscontis Twp ME 04457\nDo not fill in this field:\nOpt in\nI agree to be contacted by Meservier & Associates via call, email, and text for real estate services. To opt-out, you can reply 'stop' at any time or reply 'help' for assistance. You can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary. Privacy Policy.\nSend\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\nSchedule A VisitSchedule a Visit\n*Date\n*TimeYour Questions & CommentsI would like to schedule a viewing for this property\nOpt in\nI agree to be contacted by Meservier & Associates via call, email, and text for real estate services. To opt-out, you can reply 'stop' at any time or reply 'help' for assistance. You can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary. Privacy Policy.\nThis site is protected by reCAPTCHA and the Google Privacy Policy and Terms of Service apply.\nMain Phone\n207-420-2352\nEmail Address\nclientservices@meservier.com\nConnect\nFacebook\nYoutube\nInstagram\nProperties\nMap Search\nSold Search\nOur Listings\nGet Listing Updates\nNew Listings\nAbout Us\nAbout Us\nOur Agents\nCareers\nTestimonials\nOur Blog\nLeading RE\nContact Us\nCommunities\nAuburn\nBrunswick\nFarmington\nLisbon\nLivermore Falls\nNorway\nFreeport\nSabattus\nSebago\nAll Communities\nServices\nSell With Us\nFree Home Evaluation\nRequest an In-Home Listing Presentation\nWhat Did That Home Sell For?\nThinking Of Selling Your Home in Maine By Yourself?\nListing data is derived in whole or in part from the Maine IDX & is for consumers' personal, non commercial use only. Dimensions are approximate and not guaranteed. All data should be independently verified. ©2026 Maine Real Estate Information System, Inc. All Rights Reserved. Privacy Policy\nMeservier and Associates participates in ©2026 Maine Listings Internet Data Exchange program, allowing us to display other Maine IDX Participants' listings. This website does not display complete listings. Certain listings of other real estate brokerage firms have been excluded. Mortgage figures are estimates. Check with your bank or proposed mortgage company for actual interest rates. This product uses the FRED® API but is not endorsed or certified by the Federal Reserve Bank of St. Louis.\nPrivacy Policy"
+}

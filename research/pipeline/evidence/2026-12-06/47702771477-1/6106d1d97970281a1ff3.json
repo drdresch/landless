@@ -1,0 +1,8 @@
+{
+  "kind": "existing",
+  "id": "redway",
+  "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+  "checkedAt": "2026-12-06T21:16:56.783113+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 403: Forbidden"
+}

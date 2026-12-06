@@ -1,0 +1,163 @@
+{
+  "lanes": [
+    "circaoldhouses.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "circaoldhouses.com",
+  "title": "Preserved Victorian Character with Modern Comfort on Millionaires’ Row",
+  "url": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-06T21:17:03.571359+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+  "canonical": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+  "sha256": "705bb7dd11e379b12f206d45023b110aa18bbadb50fd2ff8592873cd33ceddad",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0",
+    "format-detection": "telephone=no",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "Preserved Victorian Character with Modern Comfort on Millionaires’ Row",
+    "og:description": "Built for the Plass family in the late 1890s, 3248 Copelin Avenue stands along the Compton Heights street once known as “Millionaires’ Row.” The Victorian residence retains an exceptional collection of original details, including hardwood floors, pocket doors, etched-glass windows and transoms, restored brass hardware, six tile fireplaces, and much of its original lighting. The […]",
+    "og:url": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+    "og:site_name": "CIRCA Old Houses",
+    "article:publisher": "https://www.facebook.com/CircaHouses",
+    "article:modified_time": "2026-12-03T15:12:35+00:00",
+    "og:image": "https://circaoldhouses.com/wp-content/uploads/2026/09/50-c127aaf27817cf69a8f95ab9fc3c7ace-uncropped_scaled_within_1344_1008.jpg",
+    "og:image:width": "950",
+    "og:image:height": "633",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@circahouses",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "2 minutes",
+    "generator": "Powered by Slider Revolution 6.7.34 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface.",
+    "fo-verify": "8a1d886a-f49f-44fd-83c4-0758de8c2af3",
+    "msapplication-TileImage": "https://circaoldhouses.com/wp-content/uploads/2024/10/cropped-circafavicon-270x270.png"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+          "url": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+          "name": "Preserved Victorian Character with Modern Comfort on Millionaires’ Row - CIRCA Old Houses",
+          "isPartOf": {
+            "@id": "https://circaoldhouses.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/#primaryimage"
+          },
+          "image": {
+            "@id": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/#primaryimage"
+          },
+          "thumbnailUrl": "https://circaoldhouses.com/wp-content/uploads/2026/09/50-c127aaf27817cf69a8f95ab9fc3c7ace-uncropped_scaled_within_1344_1008.jpg",
+          "datePublished": "2026-12-03T13:54:20+00:00",
+          "dateModified": "2026-12-03T15:12:35+00:00",
+          "breadcrumb": {
+            "@id": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/#primaryimage",
+          "url": "https://circaoldhouses.com/wp-content/uploads/2026/09/50-c127aaf27817cf69a8f95ab9fc3c7ace-uncropped_scaled_within_1344_1008.jpg",
+          "contentUrl": "https://circaoldhouses.com/wp-content/uploads/2026/09/50-c127aaf27817cf69a8f95ab9fc3c7ace-uncropped_scaled_within_1344_1008.jpg",
+          "width": 950,
+          "height": 633
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://circaoldhouses.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Properties",
+              "item": "https://circaoldhouses.com/property/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Preserved Victorian Character with Modern Comfort on Millionaires’ Row"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://circaoldhouses.com/#website",
+          "url": "https://circaoldhouses.com/",
+          "name": "CIRCA Old Houses",
+          "description": "Old Houses For Sale and Historic Real Estate Listings",
+          "publisher": {
+            "@id": "https://circaoldhouses.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://circaoldhouses.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://circaoldhouses.com/#organization",
+          "name": "CIRCA Old Houses",
+          "url": "https://circaoldhouses.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://circaoldhouses.com/#/schema/logo/image/",
+            "url": "https://circaoldhouses.com/wp-content/uploads/2024/10/cropped-circafavicon.png",
+            "contentUrl": "https://circaoldhouses.com/wp-content/uploads/2024/10/cropped-circafavicon.png",
+            "width": 512,
+            "height": 512,
+            "caption": "CIRCA Old Houses"
+          },
+          "image": {
+            "@id": "https://circaoldhouses.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/CircaHouses",
+            "https://x.com/circahouses",
+            "http://instagram.com/circahouses",
+            "http://www.pinterest.com/circahouses",
+            "https://www.youtube.com/channel/UCckFIPWwiZhSc1cqrqPq7Bg"
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "Preserved Victorian Character with Modern Comfort on Millionaires’ Row - CIRCA Old Houses\nLogin\nRegister\nFavorites 0\nOLD HOUSES FOR SALE\nSearch for an Old House\nListings By State\nOld Houses For Sale Map\nNational Trust for Historic Preservation Houses\nLISTINGS WE LOVE\nSearch Old Houses for Sale by State\nInns and Bed + Breakfasts for Sale\nFarmhouses for Sale\nFixer-Uppers for Sale\nHouses For Sale By Famous Architects\nLuxury Historic Houses for Sale\nConverted Houses for Sale\nMid-Century Modern Houses for Sale\nHouses for Sale on the National Register of Historic Places\nBOOK\nTHE MAGAZINE\nTRUSTED PROS\nAgent & Broker Directory\nSUBMIT YOUR BUSINESS\nAntiques\nArchitectural Photography\nArchitectural Salvage\nDesign Professionals\nHardware & Metalwork\nLighting\nTile\nPaint & Plaster\nPreservation Consultants\nWallpaper\nWindows\nWoodwork\nLIST A HOUSE\nSubmit a Listing\nBenefits of Listing on CIRCA\nTestimonials + Press\nFrequently Asked Questions\nMenu\nOLD HOUSES FOR SALE\nSearch for an Old House\nListings By State\nOld Houses For Sale Map\nNational Trust for Historic Preservation Houses\nLISTINGS WE LOVE\nSearch Old Houses for Sale by State\nInns and Bed + Breakfasts for Sale\nFarmhouses for Sale\nFixer-Uppers for Sale\nHouses For Sale By Famous Architects\nLuxury Historic Houses for Sale\nConverted Houses for Sale\nMid-Century Modern Houses for Sale\nHouses for Sale on the National Register of Historic Places\nBOOK\nTHE MAGAZINE\nTRUSTED PROS\nAgent & Broker Directory\nSUBMIT YOUR BUSINESS\nAntiques\nArchitectural Photography\nArchitectural Salvage\nDesign Professionals\nHardware & Metalwork\nLighting\nTile\nPaint & Plaster\nPreservation Consultants\nWallpaper\nWindows\nWoodwork\nLIST A HOUSE\nSubmit a Listing\nBenefits of Listing on CIRCA\nTestimonials + Press\nFrequently Asked Questions\nAccount\nCreate a Listing\nLogin\nRegister\nFavorites\n0\nAll StatesArkansasAlabamaAlaskaArizonaCaliforniaColoradoConnecticutDelawareFloridaGeorgiaHawaiiIdahoIllinoisIndianaIowaKansasKentuckyLouisianaMaineMarylandMassachusettsMichiganMinnesotaMississippiMissouriMontanaNebraskaNevadaNew HampshireNew JerseyNew MexicoNew YorkNorth CarolinaNorth DakotaOhioOklahomaOregonPennsylvaniaRhode IslandSouth CarolinaSouth DakotaTennesseeTexasUtahVermontVirginiaWashingtonWest VirginiaWisconsinWyomingDistrict of ColumbiaAlbertaLabradorNew BrunswickNova ScotiaNorth West TerritoriesPrince Edward IslandSaskatchewanBritish ColumbiaManitobaNewfoundlandNunavutOntarioQuebecYukonYucatánPuerto RicoBavariaBerlinBrandenburgBremenHamburgHesseLower SaxonyMecklenburg-VorpommernNorth Rhine-WestphaliaRhineland-PalatinateSaarlandSaxonySaxony-AnhaltSchleswig-HolsteinThuringiaGersIstriaGaliciaTasmaniaQueenslandPorto District\nAll CountriesUnited StatesCanadaSwitzerlandUnited KingdomMexicoGermanyColombiaLuxembourgFranceCroatiaSpainAustraliaPortugalBulgaria\nClear\nSearch\nAny$1,000$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000\nMin. Price\nAny$500$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000\nAny$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000$20,000,000\nMax. Price\nAny$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000$150,000\nStyle\nAdobeArt Deco / ModerneArts & CraftsBarnCapeCarriage House / StableCharleston SingleChateauesqueChurchCoastal CottageColonialColonial RevivalContemporaryCreole CottageDutch ColonialEarly Classical RevivalEastlakeEclecticEnglish ManorFederalFolk VictorianFoursquareFrench NormandyFrench CountryGeorgianGothic RevivalGreek RevivalItalianateKit HouseLog CabinMediterraneanMid-Century ModernMillNeoclassicalOtherPrairieQueen AnneRomanesque RevivalRomantic RevivalSaltboxSecond EmpireShingle StyleShotgunSpanish ColonialSteamboat GothicStick StyleTudor\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nSearch\nAll StatesArkansasAlabamaAlaskaArizonaCaliforniaColoradoConnecticutDelawareFloridaGeorgiaHawaiiIdahoIllinoisIndianaIowaKansasKentuckyLouisianaMaineMarylandMassachusettsMichiganMinnesotaMississippiMissouriMontanaNebraskaNevadaNew HampshireNew JerseyNew MexicoNew YorkNorth CarolinaNorth DakotaOhioOklahomaOregonPennsylvaniaRhode IslandSouth CarolinaSouth DakotaTennesseeTexasUtahVermontVirginiaWashingtonWest VirginiaWisconsinWyomingDistrict of ColumbiaAlbertaLabradorNew BrunswickNova ScotiaNorth West TerritoriesPrince Edward IslandSaskatchewanBritish ColumbiaManitobaNewfoundlandNunavutOntarioQuebecYukonYucatánPuerto RicoBavariaBerlinBrandenburgBremenHamburgHesseLower SaxonyMecklenburg-VorpommernNorth Rhine-WestphaliaRhineland-PalatinateSaarlandSaxonySaxony-AnhaltSchleswig-HolsteinThuringiaGersIstriaGaliciaTasmaniaQueenslandPorto District\nAll CountriesUnited StatesCanadaSwitzerlandUnited KingdomMexicoGermanyColombiaLuxembourgFranceCroatiaSpainAustraliaPortugalBulgaria\nAny$1,000$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000\nMin. Price\nAny$500$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000\nAny$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000$20,000,000\nMax. Price\nAny$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000$150,000\nStyle\nAdobeArt Deco / ModerneArts & CraftsBarnCapeCarriage House / StableCharleston SingleChateauesqueChurchCoastal CottageColonialColonial RevivalContemporaryCreole CottageDutch ColonialEarly Classical RevivalEastlakeEclecticEnglish ManorFederalFolk VictorianFoursquareFrench NormandyFrench CountryGeorgianGothic RevivalGreek RevivalItalianateKit HouseLog CabinMediterraneanMid-Century ModernMillNeoclassicalOtherPrairieQueen AnneRomanesque RevivalRomantic RevivalSaltboxSecond EmpireShingle StyleShotgunSpanish ColonialSteamboat GothicStick StyleTudor\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nOther Features\nStone HouseNational Trust for Historic PreservationHas a Mansard RoofCraftsman BungalowMid-Century ModernGreek RevivalLuxury5+ Acres\"Painted Lady\" VictorianCastle or ChateauLocated in an Urban AreaBuilt by a Famous ArchitectBuilt Before 1830Rustic CabinFixer-UpperA House Converted From Something Else (a Church, Lighthouse, Mill, etc.)Inn / Bed + BreakfastLocated in New York's Hudson ValleyHas a Barn on the Premises\"Jewel Box\" (Under 1500 sqft)Has a Large Porch\nSearch\nSave Search\nClear\nHome\nFor Sale\nSingle-Family\nPreserved Victorian Character with Modern Comfort on Millionaires’ Row\nShare on:\nWhatsApp\nPinterest\nFacebook\nX\nLinkedIn\nEmail\nPreserved Victorian Character with Modern Comfort on Millionaires’ Row\n3248 Copelin Avenue, Compton Heights, Saint Louis, Missouri, 63104, United States\nFor Sale\n$599,000\nShare on:\nWhatsApp\nPinterest\nFacebook\nX\nLinkedIn\nEmail\nFor Sale\nPreserved Victorian Character with Modern Comfort on Millionaires’ Row\n3248 Copelin Avenue, Compton Heights, Saint Louis, Missouri, 63104, United States\n$599,000\nDescription\nBuilt for the Plass family in the late 1890s, 3248 Copelin Avenue stands along the Compton Heights street once known as “Millionaires’ Row.” The Victorian residence retains an exceptional collection of original details, including hardwood floors, pocket doors, etched-glass windows and transoms, restored brass hardware, six tile fireplaces, and much of its original lighting. The foyer features decorative hand-painted walls, a treatment that continues into the living room and along the stairwell. Original pocket doors connect the living and dining rooms, while the dining room has its own fireplace and a curved bay of windows. The freshly painted kitchen opens directly to the rear patio, and a marble-clad powder room completes the main level. A striking curved bay of original stained glass illuminates the grand staircase. Above, a ceiling mural by local artist Mark Sova draws on historic Bradbury & Bradbury designs. The second floor offers three bedrooms, a full bath, and a moody den decorated with hand-painted chinoiserie. Spanning the entire third floor, the spacious, light-filled primary suite includes an expansive walk-through closet and a bath with heated floors and a steam shower. Set on an impressive corner lot, the property also offers a fenced yard, an inviting garden sitting area, and an oversized two-car garage. This remarkable home pairs its preserved Victorian character with thoughtfully incorporated modern comforts.\nDetails\nProperty ID 892173\n4\nBedrooms\n3\nBathrooms\nSquare Footage 3507\nYear Built 1900\nStyleFoursquare\nProperty Website\nUpdated on December 3, 2026 at 3:12 pm\n+ 38\nAddress\nAddress: 3248 Copelin Avenue\nCity: Saint Louis\nState: Missouri\nZip/Postal Code: 63104\nCountry: United States\nContact Agent\nTed Wight\nDielmann Sotheby's International Realty\n[email protected](314) 607-5555\nSimilar Listings\nFor Sale\n$1,200,000\nDistinguished Residence in Parkview Place, One of St. Louis, MO’s Best Neighborhoods!\n6205 McPherson Avenue, Skinker DeBaliviere, Saint Louis, Saint Louis County, Missouri, 63130, United States\nBeds: 5\nBaths: 4\n4038\nSingle-Family\nLisa Strait-Hughes & Karleen Hoerr\n2 months ago\nFor Sale\n$3,500,000\nThe Henry Blosser Estate: Second Empire Mansion and Historic Swiss Horse Barn on 4.5 Acres\n20400 280th Trl. Malta Bend, Saline County, Missouri, United States\nBeds: 7\nBaths: 8.5\n7775\nSingle-Family\nStephanie McCullough\n2 months ago\nFor Sale\nNational Register of Historic Places\nInn / Bed + Breakfast\n$545,000\nHistoric Charm with Eclectic Appeal\n312 Bellevue Street, Cape Girardeau, Cape Girardeau County, Missouri, 63701, United States\nBeds: 5\nBaths: 6\n3607\nCommercial, Single-Family\nLindsay Cauble\n2 months ago\nFor Sale\n$3,100,000\nStunning Spanish Revival Estate in St. Louis, MO\n1601 South Warson Road, Ladue, Saint Louis County, Missouri, 63124, United States\nBeds: 7\nBaths: 5.1\n7352\nSingle-Family\nTed Wight\n2 months ago\nTed Wight\nContact me\nCIRCA is a curated historic house marketplace showcasing the most beautiful old homes for sale all across the country. Go ahead: Browse. Indulge. Find your dream home.\nSEARCH OLD HOUSES FOR SALE\nCHEAP OLD HOUSES\nHGTV\nSUBMIT A LISTING\n[email protected]\nCIRCA AVERAGES 2 MILLION PAGE VIEWS EACH MONTH.\nListing on CIRCA exposes your property to a large niche group of people who are specifically looking to purchase an old house. Your listing will be promoted to hundreds of thousands of old-house lovers.\nPRIVACY POLICY\nTERMS AND CONDITIONS\nCompare listings\nCompare\nClose\nLogin\nRegister\n×\nRemember me\nLost your password?\nLogin\nI agree with your Terms & Conditions\nRegister\nForgot Password\n×\nPlease enter your username or email address. You will receive a link to create a new password via email.\nSubmit\nHave the most beautiful old houses on the market\ndelivered to your inbox every single week!\nEnter your email below to receive our latest listings,\nfeatured favorites and more !\nSUBSCRIBE\nHave the most beautiful old houses on the market\ndelivered to your inbox every single week!\nEnter your email below to receive our latest listings,\nfeatured favorites and more !\nSUBSCRIBE"
+}
