@@ -1,0 +1,1006 @@
+{
+  "date": "2026-12-06",
+  "batch": "47704642475-1",
+  "properties": [
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/7dbd7b50ebc8ea6f6184.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/e86c95c6f14104602e2d.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://castlerealtyhumboldt.com/homes-for-sale/57-Acres-Ridge-Road-Mad-River-CA-95526-438710520",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/0b382dd0181c2e9bfd4c.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/6106d1d97970281a1ff3.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/45c5b816c836b7434598.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/9dc6caa9a7887f42c48a.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/10e468043b9209f3a994.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/1e83735bce4e447b9e78.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/5e16908ca7ac23f4bf96.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/91b6dad9a7630957bb52.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/685948fc58295e799460.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/a9eb4818615ade6e6af3.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/867e32ac3386e2388dc5.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/1a7f410147bfa177640f.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.byowner.com/homes/moclips/51-fifth-street-wa-98562-nwm2591250",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/7f1cd362dd5677f269be.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/dbc3b57a87cc81011fdb.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/2ce90af0bac7b2ba8a55.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Land for sale with great views with power and shared well and pad\n800-999-1020\nContact\n|\nSearch\nAll Properties\nAll Auctions\nUC Ranch Properties\nRealtree UC Hunting Properties\nUC Commercial Properties\nProperty Types\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial "
+    },
+    {
+      "url": "https://www.redfin.com/OR/Mapleton/Bernhardt-Creek-Rd-97453/home/62219465",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/005ad5f52fbb08813cda.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/af84b007aec3e5d97ee2.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/2cfb0f1bb07156f408b7.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/efca68078fd1a262f69a.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Eastern Oregon Commercial Redevelopment Opportunity in Burns\n800-999-1020\nContact\n|\nSearch\nAll Properties\nAll Auctions\nUC Ranch Properties\nRealtree UC Hunting Properties\nUC Commercial Properties\nProperty Types\nResidential\nCountry Homes\nHomes For Sale\nLuxury Homes\nMountain Homes\nLog Homes & Cabins\nSki Properties\nWaterfront Properties\nCoastal Homes\nLake Homes\nRiverfront Properties\nGolf Properties\nHistoric Properties\nForeclosure / REO\nRetirement Properties\nMilitary\nDesert Properties\nLand\nLand\nRanches\nRecreational\nHunting Properties\nFishing Properties\nEquine Properties\nFarms\nVineyards & Wineries\nTimberland\nOil & Gas\nAlternative Energy\nSurvival / Off-Grid / Sustainable\nCommercial\nCommercial Prope"
+    },
+    {
+      "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/659316863710d370adab.json",
+      "structuredTypes": [
+        "None",
+        "FAQPage"
+      ],
+      "preview": "1BR Home for Sale in El Sargento, La Paz | $225K\nSkip to main content\nSearch\nCommunities\nCabo San Lucas\nPedregal\nThe Saddles & Sunset Beach Road\nCabo San Lucas North-West\nUptown Cabo San Lucas\nCabo San Lucas North-East\nView all 10 →\nTourist Corridor – Cabo side\nEl Tezal\nCabo del Sol\nCabo Real / Las Ventanas\nChileno Bay / Montage\nCabo Bello\nView all 8 →\nTourist Corridor – San José side\nPalmilla\nQuerencia\nEl Tule\nCerro Colorado\nLadera San José\nView all 5 →\nSan José del Cabo\nClub Campestre\nPuerto Los Cabos\nSan José del Cabo Golf & Hills (Fonatur)\nSan José del Cabo North-West\nSan José del Cabo Beach\nView all 13 →\nEast Cape\nCosta Palmas\nLos Barriles & Buena Vista\nEl Cardonal & North of Los Barril"
+    },
+    {
+      "url": "https://www.idealista.com/en/inmueble/110464608/",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/42fc66a77bb9e541ccc3.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/45a3a3132775293bd87b.json",
+      "structuredTypes": [],
+      "preview": "Producto\n×\nMe interesa\n¿Esta disponible?\n✓\n¡Mensaje enviado con éxito!\nCancelar\nEnviar Mensaje\nContinuar\nVer Inbox\nNo envíe información personal, ni tarjetas de crédito, ni seguro social - Al enviar usted acepta los términos. Más consejos y términos de servicio\nBO. ALMACIGO ALTO, FINCA EN YAUCO,\nES\nEspañol\nEnglish\nLogin\nClásicaClassic\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCars\nMot"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4890544&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/7dc942e315b10483ea8a.json",
+      "structuredTypes": [],
+      "preview": "Producto\n×\nMe interesa\n¿Esta disponible?\n✓\n¡Mensaje enviado con éxito!\nCancelar\nEnviar Mensaje\nContinuar\nVer Inbox\nNo envíe información personal, ni tarjetas de crédito, ni seguro social - Al enviar usted acepta los términos. Más consejos y términos de servicio\nBO. LLANOS COSTA, CASA EN CABO ROJO,\nES\nEspañol\nEnglish\nLogin\nClásicaClassic\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCars\nM"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4903263&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/1c0acbaa6cc1259b58a9.json",
+      "structuredTypes": [],
+      "preview": "Producto\n×\nMe interesa\n¿Esta disponible?\n✓\n¡Mensaje enviado con éxito!\nCancelar\nEnviar Mensaje\nContinuar\nVer Inbox\nNo envíe información personal, ni tarjetas de crédito, ni seguro social - Al enviar usted acepta los términos. Más consejos y términos de servicio\nExcelente propiedad en zona turística ,\nES\nEspañol\nEnglish\nLogin\nClásicaClassic\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCar"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4895443&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/b664c4128c1f4ada03d7.json",
+      "structuredTypes": [],
+      "preview": "Producto\n×\nMe interesa\n¿Esta disponible?\n✓\n¡Mensaje enviado con éxito!\nCancelar\nEnviar Mensaje\nContinuar\nVer Inbox\nNo envíe información personal, ni tarjetas de crédito, ni seguro social - Al enviar usted acepta los términos. Más consejos y términos de servicio\n@j@ A PASOS DE LA CARRETERA # 2,\nES\nEspañol\nEnglish\nLogin\nClásicaClassic\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCars\nMotor"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/9c5566817f40812d44eb.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/old-montgomery-creek-rd-montgomery-creek-ca-96065/5654666",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/d0525dcf4632d5b58e16.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/cameron-rd-tehachapi-ca-93561/5521344",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/50b9a37f96b43e3fce96.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/24dd5b418f6104fa876e.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing"
+      ],
+      "preview": "1128 Dutch Creek Rd, Yreka, 96050\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n1128 Dutch Creek Rd, Yreka, CA 96050\n$179,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd "
+    },
+    {
+      "url": "https://www.redfin.com/WA/Forks/153-Hammer-Way-98331/home/69021916",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/c701753422f26d02ec70.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/veneta-or-97487/5560084",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/965d3c346b3d4da7c703.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/6250-mad9-rd-mad-river-ca-95552/5683385",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/832d3557f251542b1004.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/dbd50ff2539c116ad547.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://seattlehouses.com/listings/44458-quill-drive-davenport-wa-99122",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/7d7c962e95143e774a20.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.immobilier-noteo.com/annonces-immobilieres/annonces/vente-maison-t4-67m2-mostuejouls-12720-105977.htm",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/494efd482cdfb4ef669d.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Maison 67m² 4P + cave troglodyte + terrain à Mostuéjouls\nAnnonces immobilières\nRéseau des notaires\nEstimation\nActualités\nAccueilAccueilAccueil\nAnnonces immobilièresAnnonces immobilièresAnnonces immobilières\nRéseau des notairesRéseau des notairesRéseau des notaires\nEstimationEstimationEstimation\nActualitésActualitésActualités\nAcheterAcheterAcheter\nVendreVendreVendre\nTrouver un notaireTrouver un notaireTrouver un notaire\nSimulateur des frais d'acteSimulateur des frais d'acteSimulateur des frais d'acte\nNous contacterNous contacterNous contacter\nfacebook\nlinkedin\nAnnonces immobilières\nToutes les annonces\nRéseau des notaires\nDépartement\nTous les départements\n00 - AUTRE\n01 - AIN\n02 - AISNE\n03 - AL"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/10ebe23d63855afc83de.json",
+      "structuredTypes": [
+        "RealEstateAgent",
+        "WebSite",
+        "Product",
+        "Product",
+        "Product"
+      ],
+      "preview": "Maison à vendre en Aquitaine - Dordogne Les Eyzies Ancien moulin trois chambres, terrasse et extérieurs REF: A40888BD24 | [15274]\nInscrivez-vous à l'un de nos événements de recrutement - PLUS D'INFOS\nRecherche urgente de biens en raison d’une forte demande. CONTACTEZ-NOUS\nLa dernière édition du magazine Leggett est disponible en ligne ici\nDécouvrir Leggett\nQui sommes-nous ?\nPourquoi choisir LEGGETT\nPartenaire Hamptons International\nLa résidence secondaire\nApporteur d'affaires\nTémoignages\nLEGGETT et les médias\nLe Magazine Leggett\nLe Blog Leggett Immo\nBarêmes d'honoraires\nRGPD - confidentialité\nDevenir agent\nContacts\nFrançais\nAnglais\nAllemand\nNéerlandais\n9h/18h - 6j/7\n9h-18h - 6 jours / 7\n05 5"
+    },
+    {
+      "url": "https://www.habitaclia.com/comprar/vivienda/penamellera-baja/1f973eb4-8135-4dbf-a317-89f27fe0a766/d",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/b9cc56e3062da700fcd0.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/acf1c985293347ad537a.json",
+      "structuredTypes": [
+        "Corporation"
+      ],
+      "preview": "Maison / Pavillon Ecueille, 5 pièces à vendre\n02.14.00.06.96\nRSAC BOURGES - N° 398 932 293\n22 place du 8 ème cuirassier 36240 ECUEILLE\nAcheter\nLouer\nVendre\nVendu\nRejoignez-nous\nContact\nMaison / Pavillon 125m²\nMaison avec beaucoup de potentiel\nRéférence: 111009\n99 000 €\nNombre de chambre : 4\nNombre de Garage : 2\nSurface de Garage :\nAnnée de construction : AV 1900\nSurface Terrain : 616 m²\nChauffage : Fioul\nAssainissement : tout à l’égout\nHonoraires charge vendeur, hors frais de notaire\nTRANSAXIA ECUEILLE, DOUGDAG Mouna (EI) 06.23.50.11.03\nCe bien atypique est une ancienne école convertie en maison d'habitation, offrant un cadre de vie unique mêlant cachet de l’ancien et beaux volumes.\nSituée à"
+    },
+    {
+      "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/efcd537a68da7347ef7b.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "ancienne gare - PROMPTIMMO\nSe connecter\nSe souvenir de moi\nMot de passe oublié?\nEntrer dans mon espace\nForgot Password\nObtenir un nouveau mot de passe\nRéinitialiser mot de passe\nHint: Le mot de passe doit comporter au moins sept caractères. Pour le rendre plus fort, utilisez des lettres majuscules et minuscules, des chiffres et des symboles comme ! \" ? $ % ^ & ).\nRéinitialiser mot de passe\nMes recherches\nFermer\n×Close\nUn compte Agent est nécessaire!\nSupprimer votre bien\nËtes-vous sûre?\nNon\nOui\nSupprimer le bien\nËtes-vous sûre?\nNon\nOui\nPrix immobilier au m²\nVendre avec PROMPTIMMO\nAchat immobilier\nEstimer\nTrouver un conseiller\nEspace vendeur\nDevenir conseiller\nJean Yves Charby\nAgence\nPromptimm"
+    },
+    {
+      "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/93295d2187bae90524b8.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "À vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel\nSelection\nFacebook\nInstagram\nAccueil\nVentes\nLocations\nImmobilier neuf\nEstimation\nBiens Vendus\nMurs commerciaux\nNos agences\nContact\nVente Maison Sommery\nRéf. 87301069\n6 pièces\n3 chambres\n121 m²\n143 000 €\nAjouter à la sélection\nAccueil\nVente maison Sommery, 6 pièces, 3 chambres, 121 m², 143 000 €\nRésumé\nRéférence 87301069\nPièces 6 pièces\nSurface 121 m²\nType de chauffage Sans chauffage\nEaux usées Tout à l'égout\nÉtat À rénover\nVue Dégagée Campagne\nInformations complémentaires\nÀ vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel143 000 €\nChargée d’histoire et plein de potentiel, cet ancien café de la "
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/60bc9112cacad0d5d5e3.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "En venta conjunto rural con casa señorial, de aldea, Lugo, con muy buena comunicaciones a la ciudad, hórreo, pajar, almacenes, bodega, horno de leña, finca de unos 7.000m2 opcional sobre 25-30 ha ,,y más de 1.000m2 construidos, pozo, etc..196.000€\ninfo@sacapartido.com\n620 810 666\nBuscar\nInicio\nQuienes somos\nVenta\nVenta de Aldeas y pueblos\nVenta de Casas Rurales\nVenta de Pazos, palacios y Casas señoriales\nVenta Bodegas y viñedos\nVenta Fincas-parcelas-terrenos\nInversiones-Negocios\nNegocios-inversiones en general\nServicios\nServicio al comprador\nServicio al vendedor\nServicios generales\nSeguros – hipotecas\nAsesoria consultoria- legal\nArquitectura, reformas\nPeritajes y valoraciones\nGestion de patr"
+    },
+    {
+      "url": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/bcf9f84ff55a0eddc454.json",
+      "structuredTypes": [],
+      "preview": "Puerto Real (Barrio)\nHome\nProperties\nJoin Us\nContact\nBack To Search\nActive\nPrevious\nNext\n12 Photos\n12 Photos\n12 Photos\n12 Photos\nX\nPuerto Real (Barrio)\nCabo Rojo,\n5 Beds\n| 2\nBaths\n$ 149,000\nShare with:\nDescription\nSe vende esta propiedad multifamiliar de construcción mixta(cemento y madera). La casa de abajo está construida completamente el cemento y cuenta con dos habitaciones, un baño, sala, comedor, cocina, balcón, marquesina y terraza. La casa de arriba (altos), cuenta con tres habitaciones, un baño, sala y cocina. Esta propiedad tiene la capacidad de convertirse en una propiedad para una sola familia, ya que cuenta con una escalera que conecta la casa de arriba con la casa de abajo. Est"
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/7bd507df7ef6f89e64d9.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "En venta conjunto rural con edificaciones y molino, con caudal activo debajo y acequia, tejados nuevos, con finca de 1,6 ha, bien comunicado con la ciudad de Santiago de Compostela y su aeropuerto, 150.000€\ninfo@sacapartido.com\n620 810 666\nBuscar\nInicio\nQuienes somos\nVenta\nVenta de Aldeas y pueblos\nVenta de Casas Rurales\nVenta de Pazos, palacios y Casas señoriales\nVenta Bodegas y viñedos\nVenta Fincas-parcelas-terrenos\nInversiones-Negocios\nNegocios-inversiones en general\nServicios\nServicio al comprador\nServicio al vendedor\nServicios generales\nSeguros – hipotecas\nAsesoria consultoria- legal\nArquitectura, reformas\nPeritajes y valoraciones\nGestion de patrimonios\nPremium – personal Shopper\nVarios"
+    },
+    {
+      "url": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997?from=https%3A%2F%2Fbskimmobilier.com%2Fbien%2Fflottemanville%2Fmaison-ancienne-de-139-m%2F339443",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/7654bfcdc5e37f87138a.json",
+      "structuredTypes": [
+        "WebPage"
+      ],
+      "preview": "Moulin de 46 m² à Quineville | Réseau national BSK immobilier : Acheter, louer ou estimer votre bien immobilier partout en France\nVendre\nAcheter\nLouer\nEstimer\nNos conseillers\nAvis clients\nmareco by BSK\nDevenir mandataire\nAppeler\nEmail\nRetour\n1 / 12\n· Voir les 12 photos\n1 / 12\n×\nÀ saisir\nMoulin de 46 m² à Quineville\n121 000 €\n50310 Quineville\nRef. 343997\n2 pièces\n1 chambre\n46 m²\n3 100 m² de terrain\nVends cet ensemble immobilier sur la commune de Quinéville\nEnsemble immobilier – Ancien moulin\nAu cœur d'un écrin de verdure, bercé par le doux murmure de la rivière, découvrez ce véritable lieu chargé d'histoire. Cet ancien moulin séduira les amoureux de la nature et de l'authenticité en quête d'u"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/64df08b4583121e5e8de.json",
+      "structuredTypes": [
+        "RealEstateAgent",
+        "WebSite",
+        "Product",
+        "Product",
+        "Product"
+      ],
+      "preview": "Maison à vendre en Basse-Normandie - Manche Moulines Ancienne école de charme, 4 chambres et vaste salle de classe pour atelier ou activité pro REF: A48717EMM50 | [15428]\nInscrivez-vous à l'un de nos événements de recrutement - PLUS D'INFOS\nRecherche urgente de biens en raison d’une forte demande. CONTACTEZ-NOUS\nLa dernière édition du magazine Leggett est disponible en ligne ici\nDécouvrir Leggett\nQui sommes-nous ?\nPourquoi choisir LEGGETT\nPartenaire Hamptons International\nLa résidence secondaire\nApporteur d'affaires\nTémoignages\nLEGGETT et les médias\nLe Magazine Leggett\nLe Blog Leggett Immo\nBarêmes d'honoraires\nRGPD - confidentialité\nDevenir agent\nContacts\nFrançais\nAnglais\nAllemand\nNéerlandai"
+    },
+    {
+      "url": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/260a722fd8ad953940d4.json",
+      "structuredTypes": [
+        "Product",
+        "Organization"
+      ],
+      "preview": "Columbia Point RD 8Longview MLS# 406285088 | 98632 | Home for Sale\nSign in\nHome\nSearch\nSellers\nBuyers\nInvestors\nMortgage\nProperty Management\nInfo\nServices\nOwners\nContact\nAbout Us\nSign In\nCreate Account\nColumbia Point RD 8\nLongview, 98632\nBed\nBath\nSqFt\n11 DOM\nBuilt:\nStatus: Active\n$144,900\nX\nFavorite\nShare Listing\nGeneral\nResidence\nFeatures and Utilities\nFinancial\nComparable\nMap\nHistory\nColumbia Point RD 8\nLongview 98632\n$144900\nBed\nBath\nSqFt\n11 DOM\nBuilt:\nStatus: Active\nLove this home?\nRequest Tour,\nAsk a Question\nor\nStart an Offer\nKeith McCue\nManaging Principal Broker\n(503) 816-7074\nRequest Tour\nAsk a Question\nStart An Offer\nEnjoy acreage living with access to the Columbia River! Located in"
+    },
+    {
+      "url": "https://www.rockwellrealestate.com/property/615387373/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/5a9b89850263904931e9.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing",
+        "RealEstateAgent"
+      ],
+      "preview": "19 Two Rivers RD, Crescent Lake, 97733\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nContac"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/4717ffb52562588cb891.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/bbe68a1de1bdfbe01abf.json",
+      "structuredTypes": [
+        "Organization",
+        "WebSite",
+        "RealEstateListing",
+        "BreadcrumbList"
+      ],
+      "preview": "162, Playa Guayanes, Yabucoa - House for Sale | Findit\nHome\nProperties\nProfessionals directory\nBuying guide\nENPublish listing for free\nPublish\nFor sale\n/\nHomes\n/\nYabucoa\n/\n162, Playa Guayanes\n162, Playa Guayanes\nYabucoa, PR 00767\nSaveShareReportFeature\nFeature\n18 photos\n162, Playa Guayanes\nYabucoa, PR 00767\n$220,000\nHouse for sale\n6 bedrooms\n2 bathrooms\n1,645 ft2\nFindit ID: 66214\nPublished 24 days ago\n$220,000\nFindit ID: 66214\nPublished 24 days ago\nHouse for sale\n6 bedrooms\n2 bathrooms\n1,645 ft2\nLocationDirections on Google MapsStreet view\nGetting ready to buy a home? Check out our Guide to buying your home.\nDescription\nExcellent Investment Opportunity – Two Homes on One Lot, Just Steps from"
+    },
+    {
+      "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/e74b822b175ea8aabb66.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing",
+        "['Product', 'SingleFamilyResidence']"
+      ],
+      "preview": "4103 Munger Shaw Rd Cloquet, MN 55720 | MLS 6128085\nURL: https://www.krislindahl.com/\nText: Open market vs. Guaranteed Cash Offer — Which Is Smarter?\nButton: Get the Free Smart Seller Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash-offer/\nURL: https://www.krislindahl.com/\nTitle: Discover the Smarter Way to Sell\nSubtitle: Don’t Gamble with Your Home Sale\nText: Thinking about selling your home? Before you decide, get Kris Lindahl’s Smart Sellers Guide — a free resource that breaks down the Open Market vs. Guaranteed Cash Offer so you can choose what’s right for you.\nButton: Download the Free Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash"
+    },
+    {
+      "url": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/43c8c5229fd47033fae9.json",
+      "structuredTypes": [],
+      "preview": "Maison Melincourt (70210) 138.44 m² T-6 à vendre, 199 900 € | Orpi\nmenu\n1 250 agences partout en France\nNos agences\nMes favoris\nMon compte\n1 250 agences partout en France\nAccueil\nAcheter\nRetour\nAcheter\nVous recherchez\nAppartements et maisons\nMaisons\nAppartements\nTerrains\nImmobiliers neufs\nImmeubles\nCréer une alerte mail\n🏢\nImmobiliers professionnels\n⭐\nBiens en Avant-Première\nRéclamations\nVos outils & services\nCalendrier de votre achat\nCalculer votre capacité d'emprunt\nEstimer vos frais de notaire\nOutil de rénovation énergétique\nVoir tous les conseils\nVous souhaitez vendre votre bien ?\nEstimer en ligne votre bien\nVous souhaitez parrainer un proche ?\nParrainer dès maintenant\nLes villes les plus"
+    },
+    {
+      "url": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/1f6b5a338ebbda706f57.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/8762479392917caff165.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Maison à rénover avec droit d'eau et terrain à Ferrières-Sai – Mon @gence Immobilière\nContactez-nous\n21 boulevard du Dr Devins 43100 BRIOUDE\n7 rue des Etats-Unis 43250 SAINTE-FLORINE\n09 78 81 14 48\n04 58 28 44 26\nb.sabatier@mon-agenceimmobiliere.fr\nFacebook-f\nInstagram\nYoutube\nVente\nNos ventes\nLa mise en vente\nLocation\nNos locations\nGestion locative\nProfessionnel\nImmobilier professionnel\nLocation professionnelle\nEstimation\nL’agence\nQui sommes-nous ?\nNotre agence\nNos actualités\nNos honoraires\nContactez-nous\n09 78 81 14 48\nVente\nNos ventes\nLa mise en vente\nLocation\nNos locations\nGestion locative\nProfessionnel\nImmobilier professionnel\nLocation professionnelle\nEstimation\nL’agence\nQui sommes-nous"
+    },
+    {
+      "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/cb107d46eecbe047ddaa.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) - immo reseau\nMon compte\nMes favoris\nAcheter\nLouer\nEstimer\nVendre\nNos conseillers\nA propos\nBlog\nNous rejoindre\nContactez-nous\nAcheter\nLouer\nEstimer\nVendre\nNos conseillers\nA propos\nBlog\nNous rejoindre\nContactez-nous\nAccueil > Achats > MAUVIERES > Propriété pieds dans l’eau à SAINT HILAIRE SUR BENAIZE (36370)\nRetour aux annnonces\nPropriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370)\n125 000 €\nRef : 40377\nCe bien vous intéresse ?\nContactez votre conseiller\nCeline IWANKOW\n+ d'infos\nAppelez-moi\nContactez-moi\nTous les biens de ce conseiller\nPartager\n|\nImprimer\nNombre de pièce(s) : 3\nSurface terrain : 1828 m²\nCeline IWANKOW\nTél"
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/26-7100/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/720c9378652daac3f1e7.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing"
+      ],
+      "preview": "936 Tuberose Trail, Redding, 96003\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n936 Tuberose Trail, Redding, CA 96003\n$95,995\n3\nBD\n2\nBA\n1,560\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21363148-apartment-for-sale-playa-flamenca",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/d1ae957b908540e66663.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in Playa Flamenca, Alicante province - € 330,000 | Ref: R5461402 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nValencia reg"
+    },
+    {
+      "url": "https://casalerta.com/listings/4466244",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/33f99729f4202b1e3d72.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nGUANICA MONTALVA FINCA 6.8 CUERDAS\n$250,000\nGUANICA MONTALVA FINCA 6.8 CUERDAS\nDetectado hoy · 6 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en Guánica. $250,000.\nGuánica · Finca\nDescripción original\nVenta - Sale Finca, Barrio-Montalva - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en Guánica\n$79,000\nCASA EN GUANICA ( MONTALVA )\nGuánica — 1 hab · 1 baños · casa\nDetectado hace 19 días\n$499,000\nPlaya Santa, Multifamiliar con Piscin...\nGuánica — 5 hab · 3 baños · multifamiliar\nDetectado hace 22 días\n$700,000\nDetras de Valle Tania\nGuánica — 0 hab · 0 baños · solar"
+    },
+    {
+      "url": "https://tropicalcoastproperties.com/properties/listings/details/prc22ca3-prc22ca3-turn-key-luxury-multi-unit-steps-from-the-beach",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/ee0de54afd6dfa193b47.json",
+      "structuredTypes": [],
+      "preview": "TURN KEY LUXURY MULTI UNIT STEPS FROM THE BEACH - Tropical Coast Properties\nSelect your language\n787-823-5503\n787-360-7562\nMon - Fri: 8am - 4pm\nHome\nProperties\nOur Listings\nAll Listings\nOnly For Sale\nOnly for Rent\nOver $1M\nXposure MLS\nVacation Rentals\nCompare\nOur Agency\nAbout Us\nOur Agents\nSocial Media\nFacebook\nInstagram\nYouTube Channel\nTikTok\nAgent Login\nGoogle Reviews\nInformation\nSeller's Representation\nBuyer's Representation\nForms & Docs\nContact Us\nPRC22CA3, TURN KEY LUXURY MULTI UNIT STEPS FROM THE BEACH Featured\nFor sale\nBo Pueblo- Sea Beach Drive- Casa Loba, Rincón, Puerto Rico, 00677\n/\n5408\nMultifamily\nResidential\nFeatured\n01\n02\n03\n04\n05\n06\n07\n08\n09\n10\n11\n12\n13\n14\n15\n16\n17\n18\n19\n20\n21"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/homes-for-sale-st-maarten-ocen-view-point-blancha",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/5f1925924e98bcdb3878.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Romantic & Cozy condo FOR SALE St Maarten. Ocean views. Sunrises. Moonrises.\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nRomantic & Cozy condo FOR SALE St Maarten. Ocean views. Sunrises. Moonrises. Peaceful Point Blanche\nAll Photos (24)\nAll Photos (24)\nClick on images to enlarge\nprivately secluded terrace\n1 / 24\nPoint Blanche\n$182,000\nFor sale\nListing ID# 604\n1\nBedrooms\n1\nBathrooms\n$175\n/ Month\nHOA\nProperty highlights\nHillside\nGreat View\n"
+    },
+    {
+      "url": "https://circaoldhouses.com/property/linsay-tatum-wyatt-house-on-18-acres-with-1600-of-riverfront/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/0d3f37aa391e550e2672.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Linsay-Tatum-Wyatt House on 18 Acres with 1600' of Riverfront! - CIRCA Old Houses\nLogin\nRegister\nFavorites 0\nOLD HOUSES FOR SALE\nSearch for an Old House\nListings By State\nOld Houses For Sale Map\nNational Trust for Historic Preservation Houses\nLISTINGS WE LOVE\nSearch Old Houses for Sale by State\nInns and Bed + Breakfasts for Sale\nFarmhouses for Sale\nFixer-Uppers for Sale\nHouses For Sale By Famous Architects\nLuxury Historic Houses for Sale\nConverted Houses for Sale\nMid-Century Modern Houses for Sale\nHouses for Sale on the National Register of Historic Places\nBOOK\nTHE MAGAZINE\nTRUSTED PROS\nAgent & Broker Directory\nSUBMIT YOUR BUSINESS\nAntiques\nArchitectural Photography\nArchitectural Salvage\nDes"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/golden-colorado-campground/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/d93424c8215b08729db9.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Golden Colorado Campground — Golden, Colorado | Park Marketplace\nPark Marketplace\nOutdoor Hospitality\n☰\nListings\nResources\nInsights\nSell / Valuation\nAbout\nContact\nHome / Listings / Golden Colorado Campground\nFor saleFeaturedCampground\nGolden Colorado Campground\nGolden, Colorado\nPrice$3,000,000\nLocationGolden, Colorado\nAlso known asEstablished Mountain Campground & General Store\n3.5 acres\n11+% cap rate\nCampground + general store\nRequest details View on Crexi\nAbout this property\nThis confidential Colorado mountain campground and convenience store offers a rare opportunity to acquire a diversified outdoor hospitality asset in a high-traffic tourist corridor. Established RV and short-term campin"
+    },
+    {
+      "url": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/b9af18813e9e9f5af2c5.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Overgaard RV Resort - Park Brokerage\nSkip to content\nMH For Sale\nRV Parks For Sale\nRecent Sales\nServices\nOur Team\nContact\nSwitch theme\nSwitch theme\nSold\nRV Park\nOvergaard RV Resort\nOvergaard, AZ\nSites\n49\nProperty type\nRV Park\nClosed\nMay 26, 2026\nLocation\n2750 Yates Rd\nOvergaard, AZ 85933\nInquire About This Recent Sale\nInquire About This Recent Sale\nFacebook\nThis field is for validation purposes and should be left unchanged.\nFull Name(Required)\nEmail(Required)\nPhone(Required)\nMessage\nCAPTCHA\nSubmit\nΔ\nPrevious listingBear Paw RV Resort\nAll Recent Sales\nNext listingDesert Classic MHP\nPark Brokerage\nLinkedIn\nHome\nOur Team\nCurrent Listings\nRecent Sales\nServices\nContact\n© 2026 Park Brokerage |\nADA"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21540706-apartment-for-sale-hacienda-riquelme-golf-resort",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/2b6660c4506d2c6051ee.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 179,000 | Ref: QD-QPMS-PMG170BA-1-C | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n"
+    },
+    {
+      "url": "https://casalerta.com/listings/4465880",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/9b9c47bbdf2c27e965af.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\n57 CUERDAS | 55+ ACRES Total Privacy!\n$199,000\n57 CUERDAS | 55+ ACRES Total Privacy!\nDetectado hoy · 6 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en Ciales. $199,000.\nCiales · Finca\nDescripción original\nVenta - Sale Finca, Barrio-Pozas - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en Ciales\n$195,000\nBO. CORDILLERA, CARR 146 KM 21.3 (7)\nCiales — 3 hab · 2 baños · casa\nDetectado hace 11 días\n$420,000\nComercial, Esq. calle Muñoz Rivera y ...\nCiales — 0 hab · comercial\nDetectado hace 20 días\n$195,000\nCasa Bo. Cordillera Ciales PR\nCiales — 3 hab · 2 baños · casa\n"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/condos-apartments-for-sale-st-maarten-cupecoy-aqua-resort",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/7f175e5422a2e53bbfe9.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Studio apartments for sale in St Maarten, Cupecoy, Aqua Resort new development.\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nStudio apartments for sale in St Maarten, Cupecoy, Aqua Resort new development. Lagoon View\nSold\nAll Photos (7)\nAll Photos (7)\nClick on images to enlarge\n1 / 7\nCupecoy\n$255,000\nFor sale (Sold)\nListing ID# 440\n1\nBathrooms\n45\nsq.m.\nLiving area\nProperty highlights\nGreat View\nOcean/Water View\nAir Conditioned\nParking\nSwim"
+    },
+    {
+      "url": "https://circaoldhouses.com/property/preserved-victorian-character-with-modern-comfort-on-millionaires-row/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/4f442fe13b6e20942096.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Preserved Victorian Character with Modern Comfort on Millionaires’ Row - CIRCA Old Houses\nLogin\nRegister\nFavorites 0\nOLD HOUSES FOR SALE\nSearch for an Old House\nListings By State\nOld Houses For Sale Map\nNational Trust for Historic Preservation Houses\nLISTINGS WE LOVE\nSearch Old Houses for Sale by State\nInns and Bed + Breakfasts for Sale\nFarmhouses for Sale\nFixer-Uppers for Sale\nHouses For Sale By Famous Architects\nLuxury Historic Houses for Sale\nConverted Houses for Sale\nMid-Century Modern Houses for Sale\nHouses for Sale on the National Register of Historic Places\nBOOK\nTHE MAGAZINE\nTRUSTED PROS\nAgent & Broker Directory\nSUBMIT YOUR BUSINESS\nAntiques\nArchitectural Photography\nArchitectural Sal"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/confidential-luxury-motorcoach-resort/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/33c98095cc5c4493ae60.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Confidential Luxury Motorcoach Resort — Creede, Colorado | Park Marketplace\nPark Marketplace\nOutdoor Hospitality\n☰\nListings\nResources\nInsights\nSell / Valuation\nAbout\nContact\nHome / Listings / Confidential Luxury Motorcoach Resort\nConfidentialMotorcoach Resort\nConfidential Luxury Motorcoach Resort\nCreede, Colorado\nPricePrice on request\nLocationCreede, Colorado\nAddressDetails under NDA\n450 sites\n~100 acres on the Rio Grande\n8,800 ft elevation\nRequest details\nAbout this property\nA generational asset on the upper Rio Grande. This luxury motorcoach resort community in Creede, Colorado — in the San Juan Mountains near Wolf Creek — has been built and held by one family for more than thirty years, w"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21304107-apartment-for-sale-hacienda-riquelme-golf-resort",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/6801790e17e5d5c5b676.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in Hacienda Riquelme Golf Resort, Murcia province - € 165,000 | Ref: QD-QPMS-FJFG1841A-1-C | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu"
+    },
+    {
+      "url": "https://casalerta.com/listings/4452608",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/a6f4734a4d92bc908cad.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nHermoso Terreno en Adjuntas Vegas Aba...\n$87,500\nHermoso Terreno en Adjuntas Vegas Aba...\nDetectado hace 1 día · 5 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en Adjuntas. $87,500.\nAdjuntas · Finca\nDescripción original\nVenta - Sale Finca, Barrio-Vegas Abajo - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en Adjuntas\n$90,000\nADJUNTAS 1.1 CUERDAS\nAdjuntas — 0 hab · 0 baños · solar\nDetectado hace 1 día\n$130,000\nEn venta terreno en Barrio Yahuecas, ...\nAdjuntas — 0 hab · 0 baños · finca\nDetectado hace 2 días\n$20,000\nCasa, 2 cuartos, 1 baño y cocina en c...\nAdjuntas"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/st-maarten-homes-for-sale-cupecoy-ocean-view",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/88d47bcc501066f7bb5a.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "St Maarten Ocean View Home for sale in Cupecoy, Sapphire. Resort amenities.\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nSt Maarten Ocean View Home for sale in Cupecoy, Sapphire. Resort amenities. Sunsets. 211\nAll Photos (28)\nAll Photos (28)\nClick on images to enlarge\n1 / 28\nCupecoy · Sapphire Resort\n$278,000\nFor sale\nListing ID# 607\n1\nBathrooms\n61\nsq.m.\nLiving area\n$438\n/ Month\nHOA\nProperty highlights\nHillside\nGreat View\nOcean/Water View\n"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/a418def4f0cbe069e48c.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "26-Acre Arkansas Lakefront Resort — Sold | Park Marketplace\nPark Marketplace\nOutdoor Hospitality\n☰\nListings\nResources\nInsights\nSell / Valuation\nAbout\nContact\nHome / Listings / 26-Acre Arkansas Lakefront Resort\nSoldGlamping & RV Resort\n26-Acre Arkansas Lakefront Resort\nArkansas\nPrice$3,100,000\nLocationArkansas\nWhat’s my park worth? Talk to a broker\nAbout this property\nGlamping & RV resort — closed.\nThis property has sold. Browse our current listings or get a free valuation if you’re thinking of selling.\nMore listings\nMoab RV Park — Moab, Utah\nWhitewater RV Park — Mountain View, Arkansas\nGolden Colorado Campground — Golden, Colorado\nPark Marketplace\nMarketplace for RV Parks, Campgrounds, Tiny "
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21619146-apartment-for-sale-cabo-roig",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/da52764808e35781922e.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in Cabo Roig, Alicante province - € 149,999 | Ref: 800742 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nValencia region\nAli"
+    },
+    {
+      "url": "https://casalerta.com/listings/4439503",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/6e06024fe3fd05a4697b.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nVENTA DE TERRENO EN SAN GERMÁN\n$47,000\nVENTA DE TERRENO EN SAN GERMÁN\nDetectado hace 1 día · 5 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en San Germán. $47,000.\nSan Germán · Finca\nAnunciado por Real Home of America.\nDescripción original\nVenta - Sale Finca, Barrio-Sabana Eneas - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en San Germán\n$445,000\nAgricultural Land (Finca) 42 Acres fo...\nSan Germán — 0 hab · 0 baños · finca\nDetectado hace 2 días\n$230,000\nUrbanización Reparto Universidad\nSan Germán — 4 hab · 2 baños · casa\nDetectado hace 2 días\n$120,000\nTerreno "
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/luxury-studio-for-sale-at-t-residence-in-the-heart-of-maho-gated-community",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/560ea2b3c8df11e4f2f9.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Luxury studio FOR SALE at T-Residence in the heart of MAHO, Gated comm\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nLuxury studio FOR SALE at T-Residence in the heart of MAHO, Gated community\nAll Photos (9)\nAll Photos (9)\nClick on images to enlarge\n1 / 9\nMaho\n$280,000\nFor sale\nListing ID# 618\n1\nBathrooms\n46\nsq.m.\nLiving area\nProperty highlights\nAir Conditioned\nParking\nSwimming pool\nGym / Fitness\nGated Community\nLuxury Studios for Sale at T"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/colorado-rockies-campground-closed/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/b81701285359d662a988.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Colorado Rockies Campground — Sold | Park Marketplace\nPark Marketplace\nOutdoor Hospitality\n☰\nListings\nResources\nInsights\nSell / Valuation\nAbout\nContact\nHome / Listings / Colorado Rockies Campground\nSoldCampground\nColorado Rockies Campground\nColorado\nPrice$2,500,000\nLocationColorado\nWhat’s my park worth? Talk to a broker\nAbout this property\nCampground — closed.\nThis property has sold. Browse our current listings or get a free valuation if you’re thinking of selling.\nMore listings\nMoab RV Park — Moab, Utah\nWhitewater RV Park — Mountain View, Arkansas\nGolden Colorado Campground — Golden, Colorado\nPark Marketplace\nMarketplace for RV Parks, Campgrounds, Tiny Home Villages & Glamping Resorts\nPark "
+    },
+    {
+      "url": "https://www.kyero.com/en/property/20783885-town-house-for-sale-san-miguel-de-salinas",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/d2f738298817cc67b176.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Town house for sale in San Miguel De Salinas, Alicante province - € 189,249 | Ref: 777478 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nValenc"
+    },
+    {
+      "url": "https://casalerta.com/listings/4439436",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/f01d9c1c7bf1878ac4cd.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nBARRIO TEJAS 1 CUERDA FÁCIL ACCESO\n$65,000\nBARRIO TEJAS 1 CUERDA FÁCIL ACCESO\nDetectado hace 1 día · 5 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en Las Piedras. $65,000.\nLas Piedras · Finca\nAnunciado por Real Home of America.\nDescripción original\nVenta - Sale Finca, Barrio-Tejas - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en Las Piedras\n$98,500\nInversionista, Sector Lijas, Las Pied...\nLas Piedras — 3 hab · 2 baños · casa\nDetectado hace 1 día\n$495,000\nRENOVADA CON CASA DE HUESPEDES INDEPE...\nLas Piedras — 4 hab · 3 baños · casa\nDetectado hace 1 día\n$350,00"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/sint-maarten-condo-for-sale-cupecoy-jordan-village-1bedroom",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/f1d6d60e9a559adfaf14.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Sint Maarten condo for sale in Cupecoy, Jordan Village 1-bedroom. Caribbean\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nSint Maarten condo for sale in Cupecoy, Jordan Village 1-bedroom. Caribbean Sea view! AUC\nSold\nAll Photos (8)\nAll Photos (8)\nClick on images to enlarge\n1 / 8\nCupecoy · Jordan Village\n$285,000\nFor sale (Sold)\nListing ID# 449C\n1\nBedrooms\n1\nBathrooms\n$180\n/ Month\nHOA\nProperty highlights\nGreat View\nOcean/Water View\nAir Condi"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21037367-apartment-for-sale-la-duquesa",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/b053f7ebb94c3058693b.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in La Duquesa, Malaga - € 265,000 | Ref: R5431036 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nAndalucia\nMalaga\nCosta Del "
+    },
+    {
+      "url": "https://casalerta.com/listings/4439365",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/680954ece135029de138.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nFinca llevadera casi lindante al expr...\n$152,200\nFinca llevadera casi lindante al expr...\nDetectado hace 1 día · 5 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en San Sebastián. $152,200.\nSan Sebastián · Finca\nAnunciado por Jusino Realty.\nDescripción original\nVenta - Sale Finca, Barrio-Piedras Blancas - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en San Sebastián\n$275,000\nNUEVA EN EL MERCADO BO CIDRAL SAN SEB...\nSan Sebastián — 3 baños · casa\nDetectado hoy\n$400,000\nFinca agrícola “a minutos” expreso 1...\nSan Sebastián — 0 hab · 0 baños · finca\nDetectado hace "
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/sxm-properties-pelican-key-condos-for-sale",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/d17d4bb195b8e897883f.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "St Maarten Pelican Key condo For Sale. Relaxed Atmosphere and proximity\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nSt Maarten Pelican Key condo For Sale. Relaxed Atmosphere and proximity to the Beach, Restaurants\nSold\nAll Photos (20)\nAll Photos (20)\nClick on images to enlarge\n1 / 20\nPelican Key · Billy Folly Rd\n$295,000\nFor sale (Sold)\nListing ID# 592\n1\nBedrooms\n2\nBathrooms\n$3,845\n/ Year\nHOA\nProperty highlights\nGreat View\nAir Conditioned"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/8e13f70315a1df54fca9.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in Estepona, Malaga - € 296,000 | Ref: R5435041 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nAndalucia\nMalaga\nCosta Del So"
+    },
+    {
+      "url": "https://casalerta.com/listings/4426342",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/5045bc982eadea2f0125.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nSolar de 10 Cuerdas localizado en Faj...\n$150,000\nSolar de 10 Cuerdas localizado en Faj...\nDetectado hace 1 día · 5 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en Fajardo. $150,000.\nFajardo · Finca\nAnunciado por Lynnette Collazo Realty.\nDescripción original\nVenta - Sale Finca, Barrio-Paraiso - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en Fajardo\n$320,000\nSunbay Marina Villas, Garden, 3-2\nFajardo — 3 hab · 2 baños · apartamento\nDetectado hoy\n$750\nApt 1 Cuarto Monte Brisas incluye Agu...\nFajardo — 1 hab · 1 baños · apartamento\nDetectado hoy\n$750\nApt 1 Cuarto "
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/st-maarten-real-estate-cupecoy-sapphire-studio",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/b17e7375311d28b3ed3e.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "St. Maarten Real Estate FOR SALE studio Cupecoy Sapphire. Ocean & Sunset\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nSt. Maarten Real Estate FOR SALE studio Cupecoy Sapphire. Ocean & Sunset Views. 231\nAll Photos (30)\nAll Photos (30)\nClick on images to enlarge\n1 / 30\nCupecoy · Sapphire\n$296,000\nFor sale\nListing ID# 606\n1\nBathrooms\n61\nsq.m.\nLiving area\nProperty highlights\nGreat View\nOcean/Water View\nAir Conditioned\nParking\nSwimming pool\nGym"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21442771-apartment-for-sale-la-mata",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/aed8f1ccf97114e58d6a.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in La Mata, Alicante province - € 399,000 | Ref: MLSC6056714 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nValencia region\n"
+    },
+    {
+      "url": "https://casalerta.com/listings/4426196",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/0c33ba674dcb155e77cc.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\n• Sandy Hills • Beachfront • Luquillo...\n$215,000\n• Sandy Hills • Beachfront • Luquillo...\nDetectado hace 1 día · 5 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nApartamento en venta en Luquillo — 1 baño. $215,000.\nLuquillo · 1 baño · Apartamento\nAnunciado por ENTER Real Estate Network.\nDescripción original\nVenta - Sale Apartamento, Condominio-Sandy Hills - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 1Ver anuncio original\nPropiedades similares en Luquillo\n$845,000\nPaisaje del Lago\nLuquillo — 4 hab · 2 baños · casa\nDetectado hace 2 días\n$845,000\nPaisaje del Lago\nLuquillo — 4 hab · 2 baños · casa\nDetectado hace 3 días\n$5"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/st-maarten-condo-for-sale-cupecoy-sapphire-hotel-waterfront",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/3e5cddafd2faafd88ac9.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "St Maarten: 1 bedroom apartment for sale 8th floor Sapphire Hotel Cupecoy.\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nSt Maarten: 1 bedroom apartment for sale 8th floor Sapphire Hotel Cupecoy. Lagoon View. (386)\nAll Photos (26)\nAll Photos (26)\nClick on images to enlarge\n1 / 26\nCupecoy\n$325,000\nFor sale\nListing ID# 458\n1\nBedrooms\n2\nBathrooms\n61\nsq.m.\nLiving area\nProperty highlights\nGreat View\nOcean/Water View\nParking\nSwimming pool\nGym / F"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21252714-apartment-for-sale-torrevieja",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/eacc8a01843b7cd2d2d6.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in Torrevieja, Alicante province - € 125,000 | Ref: A200 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nValencia region\nAlic"
+    },
+    {
+      "url": "https://casalerta.com/listings/4413141",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/ca9209dc0e9bb0901461.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nEn venta terreno en Barrio Yahuecas, ...\n$130,000\nEn venta terreno en Barrio Yahuecas, ...\nDetectado hace 2 días · 4 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en Adjuntas. $130,000.\nAdjuntas · Finca\nAnunciado por HMP Properties.\nDescripción original\nVenta - Sale Finca, Barrio-Yahuecas - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en Adjuntas\n$87,500\nHermoso Terreno en Adjuntas Vegas Aba...\nAdjuntas — 0 hab · 0 baños · finca\nDetectado hace 1 día\n$90,000\nADJUNTAS 1.1 CUERDAS\nAdjuntas — 0 hab · 0 baños · solar\nDetectado hace 1 día\n$20,000\nCasa, 2 cuartos, 1 ba"
+    },
+    {
+      "url": "https://realestatesxm.com/property/for-sale/condos-for-sale-in-st-maarten-cupecoy-sapphire",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/247d88e4ee255897d90f.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "Large Condo for sale in St Maarten, 1BR Cupecoy, Sapphire Resort. Caribbean\noffice@realestatesxm.com\nSign up to Newsletter!\nHome\nFor sale\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nFor rent\nCondo / Apartment\nVilla / House\nPlots / Vacant Land\nCommercial space\nBuilding / Business\nAll properties\nSearch\nNews\nContact\n?>\nLarge Condo for sale in St Maarten, 1BR Cupecoy, Sapphire Resort. Caribbean Sea View Sunsets (135)\nSold\nAll Photos (31)\nAll Photos (31)\nClick on images to enlarge\n1 / 31\nCupecoy · Sapphire Resort\n$350,000\nFor sale (Sold)\nListing ID# 473\n1\nBedrooms\n1\nBathrooms\n91\nsq.m.\nLiving area\n$671\n/ Month\nHOA\nProperty highlights\nGrea"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21660553-villa-for-sale-vinaros",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/77eb82e668cf06d42fe8.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Villa for sale in Vinaros, Castellon - € 210,000 | Ref: C-1557/6911 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nValencia region\nCastellon\nCo"
+    },
+    {
+      "url": "https://casalerta.com/listings/4413045",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/1f553abc0421fffc1d44.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nTerreno Bo. Pájaro,Bayamón-1,082 m²\n$75,000\nTerreno Bo. Pájaro,Bayamón-1,082 m²\nDetectado hace 2 días · 4 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nFinca en venta en Bayamón. $75,000.\nBayamón · Finca\nDescripción original\nVenta - Sale Finca, Barrio-Pajaros - Bedrooms-Habitaciones 0 Baï¿½os-Bathrooms 0Ver anuncio original\nPropiedades similares en Bayamón\n$410,000\nAMPLIA PROPIEDAD EN ESTANCIA DE RÍO H...\nBayamón — 4 hab · 2 baños · casa\nDetectado hoy\n$260,000\nUrb. Sierra Bayamón / 4 cuartos 2 bañ...\nBayamón — 4 hab · 2 baños · casa\nDetectado hoy\n$450,000\nCAMPO EN LA CIUDAD - RIO BAYAMON GOLF...\nBayamón — 0 hab · 0 b"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/21515589-villa-for-sale-estepona",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/bb4dc94bcf0bd54c79fb.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Villa for sale in Estepona, Malaga - € 699,000 | Ref: R5517544 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nAndalucia\nMalaga\nCosta Del Sol\nEs"
+    },
+    {
+      "url": "https://casalerta.com/listings/4412946",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-06/47704642475-1/276d7500b6c7e3ac5dd8.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nBarrio piñas sector campilla ToaAlta\n$500\nBarrio piñas sector campilla ToaAlta\nDetectado hace 2 días · 4 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nApartamento en venta en Toa Alta — 1 habitación, 1 baño. $500.\nToa Alta · 1 hab · 1 baño · Apartamento\nDescripción original\nVenta - Sale Apartamento, Sector-La Campina - Bedrooms-Habitaciones 1 Baï¿½os-Bathrooms 1Ver anuncio original\nPropiedades similares en Toa Alta\n$130,000\nPropiedad Inversion\nToa Alta — 3 hab · 1 baños · casa\nDetectado hace 1 día\n$55,000\nTERRENO EN TOA ALTA 1616 METROS\nToa Alta — 0 hab · 0 baños · solar\nDetectado hace 1 día\n$75,000\nSOLAR 1.8 CUERDAS"
+    }
+  ],
+  "publicationDecisions": false
+}

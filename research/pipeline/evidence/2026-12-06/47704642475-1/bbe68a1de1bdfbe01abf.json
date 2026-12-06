@@ -1,0 +1,184 @@
+{
+  "kind": "existing",
+  "id": "pr-yabucoa-playa-guayanes-pr9125649",
+  "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+  "checkedAt": "2026-12-06T21:50:07.840112+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+  "canonical": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+  "sha256": "bce87373149a7e2c25d3dac1415a6de47f045cc090da5eae560dceb61195621c",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "Excellent Investment Opportunity – Two Homes on One Lot, Just Steps from the Beach!. Discover the incredible potential of this unique property featuring tw",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Yabucoa,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "220000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "220000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "162, Playa Guayanes, Yabucoa - House for Sale | Findit",
+    "og:description": "Excellent Investment Opportunity – Two Homes on One Lot, Just Steps from the Beach!. Discover the incredible potential of this unique property featuring tw",
+    "og:url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "en_US",
+    "og:image": "https://images.finditpr.com/stellar/PR9125649/4-5daad263914d53ca458c55d759a054df-m4-3be478cc8c.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "House in Yabucoa",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "162, Playa Guayanes, Yabucoa - House for Sale",
+    "twitter:description": "Excellent Investment Opportunity – Two Homes on One Lot, Just Steps from the Beach!. Discover the incredible potential of this unique property featuring tw",
+    "twitter:image": "https://images.finditpr.com/stellar/PR9125649/1-5daad263914d53ca458c55d759a054df-m1-b97edf5f9a.jpg",
+    "sentry-trace": "0f9e91667af745a89664e31d4e2ab945-87e090d139488a8b-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=0f9e91667af745a89664e31d4e2ab945,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.8257592819536052,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "162, Playa Guayanes, Yabucoa",
+      "description": "Excellent Investment Opportunity – Two Homes on One Lot, Just Steps from the Beach!. Discover the incredible potential of this unique property featuring two separate residences on a spacious 918-square-meter lot. The main residence offers 4 bedrooms and 2 bathrooms, while the second residence features 2 bedrooms and 1 bathroom. Both homes require significant repairs and renovations and are being sold strictly **\"AS IS.\"** Ideally located just steps from the beach, this property presents an excellent opportunity for investors looking to renovate, maximize rental income potential, or create a beachside retreat. With two homes on one lot and a desirable coastal location, this property offers exciting possibilities for the right buyer. **Bring your vision and transform this property into a valuable investment!**",
+      "url": "https://www.finditpr.com/propiedad/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "image": [
+        "https://images.finditpr.com/stellar/PR9125649/1-5daad263914d53ca458c55d759a054df-m1-b97edf5f9a.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/2-5daad263914d53ca458c55d759a054df-m2-02bcfa73be.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/3-5daad263914d53ca458c55d759a054df-m3-e6b17303e5.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/4-5daad263914d53ca458c55d759a054df-m4-3be478cc8c.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/5-5daad263914d53ca458c55d759a054df-m5-9863bc5b17.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/6-5daad263914d53ca458c55d759a054df-m6-ca95a3e546.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/7-5daad263914d53ca458c55d759a054df-m7-3ded91612b.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/8-5daad263914d53ca458c55d759a054df-m8-942662f275.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/9-5daad263914d53ca458c55d759a054df-m9-7e297b1d79.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/10-5daad263914d53ca458c55d759a054df-m10-7f726a291d.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/11-5daad263914d53ca458c55d759a054df-m11-c51a93f723.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/12-5daad263914d53ca458c55d759a054df-m12-14e12e9e03.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/13-5daad263914d53ca458c55d759a054df-m13-9448f5a9cf.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/14-5daad263914d53ca458c55d759a054df-m14-c1b3565143.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/15-5daad263914d53ca458c55d759a054df-m15-501ea4d280.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/16-5daad263914d53ca458c55d759a054df-m16-c30a40ee35.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/17-5daad263914d53ca458c55d759a054df-m17-0bc080d58c.jpg",
+        "https://images.finditpr.com/stellar/PR9125649/18-5daad263914d53ca458c55d759a054df-m18-5381d06257.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "162, Playa Guayanes",
+        "addressLocality": "Yabucoa",
+        "addressRegion": "PR",
+        "postalCode": "00767",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.06240172,
+        "longitude": -65.82456068
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "220000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 6,
+      "numberOfBathroomsTotal": 2,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 1645,
+        "unitCode": "FTK"
+      },
+      "additionalType": "https://schema.org/House",
+      "yearBuilt": 1980,
+      "provider": {
+        "@type": "Organization",
+        "name": "Stellar MLS"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Properties for sale in Puerto Rico",
+          "item": "https://www.finditpr.com/en/puerto-rico/for-sale"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Homes for sale in Puerto Rico",
+          "item": "https://www.finditpr.com/en/puerto-rico/homes-for-sale"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Homes for sale in Yabucoa",
+          "item": "https://www.finditpr.com/en/yabucoa/homes-for-sale"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "162, Playa Guayanes",
+          "item": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214"
+        }
+      ]
+    }
+  ],
+  "text": "162, Playa Guayanes, Yabucoa - House for Sale | Findit\nHome\nProperties\nProfessionals directory\nBuying guide\nENPublish listing for free\nPublish\nFor sale\n/\nHomes\n/\nYabucoa\n/\n162, Playa Guayanes\n162, Playa Guayanes\nYabucoa, PR 00767\nSaveShareReportFeature\nFeature\n18 photos\n162, Playa Guayanes\nYabucoa, PR 00767\n$220,000\nHouse for sale\n6 bedrooms\n2 bathrooms\n1,645 ft2\nFindit ID: 66214\nPublished 24 days ago\n$220,000\nFindit ID: 66214\nPublished 24 days ago\nHouse for sale\n6 bedrooms\n2 bathrooms\n1,645 ft2\nLocationDirections on Google MapsStreet view\nGetting ready to buy a home? Check out our Guide to buying your home.\nDescription\nExcellent Investment Opportunity – Two Homes on One Lot, Just Steps from the Beach!. Discover the incredible potential of this unique property featuring two separate residences on a spacious 918-square-meter lot. The main residence offers 4 bedrooms and 2 bathrooms, while the second residence features 2 bedrooms and 1 bathroom. Both homes require significant repairs and renovations and are being sold strictly **\"AS IS.\"** Ideally located just steps from the beach, this property presents an excellent opportunity for investors looking to renovate, maximize rental income potential, or create a beachside retreat. With two homes on one lot and a desirable coastal location, this property offers exciting possibilities for the right buyer. **Bring your vision and transform this property into a valuable investment!**\nDetails to consider\nProperty information\nYear built: 1980\nProperty type: House\nHOA: --\nProperty Tax: $1,495\nCoordinates: 18.06240, -65.82456\nInterior\nRooms: 6\nAir Conditioning: --\nFull Bathrooms: 2\nHalf Bathrooms: --\nParking spaces: 2\nParking type: Garage\nFlooring: --\nExterior\nExterior area: 917.975 m2\nAppliances\nNone\nContact\n* Full Name\n* Phone Number\n* Email\n* Message\nSign in to contact. That way the agent knows who you are and what stage you are at. It is quick with Google.\nContact\nBy clicking the contact button, you accept our terms of use and privacy policy. Additionally, you agree that the real estate professional or advertiser may contact you to discuss your information request. This request does not obligate you to buy or rent the property.\nAdditional information\nListing history\nListed by\nListed by Annette Y Cruz(787) •••-••••Show\nANNETTE Y. CRUZ CASTRO(787) •••-••••Show\nSource information\nMLS: Stellar MLSMLS ID: PR9125649\nLast update:Nov 12, 2026, 6:43 PM\nIDX information from Stellar MLS is provided exclusively for personal and non-commercial use, and may not be used for any purpose other than identifying potential properties that consumers may be interested in purchasing. The information is deemed reliable but not guaranteed.\nProperty information provided by local MLS agency: Bluepath Group LLC - contact@finditpr.com\nExplore more in Yabucoa\nHomes for sale in Yabucoa\nHomes for sale in 00767\nAffordable homes for sale in Yabucoa\nHomes for sale in Aguacate\nHomes for sale in Pueblo de Yabucoa\nHomes for sale in Calabazas\nHomes for sale in Tejas\nSimilar Properties\nKm 5.0, 906, Yabucoa\n$149,000\nKm 5.0, 906\nYabucoa 00767 PR\n3 bedrooms\n2 bathrooms\n800 ft2\nHouse for sale\nHELO CONSULTING GROUP\nPublished 1 day ago\n43, Port Road, Humacao\n$999,000\n43, Port Road\nHumacao 00791 PR\n4 bedrooms\n4 bathrooms\n3,318 ft2\nHouse for sale\nEXP REALTY PUERTO RICO\nPublished 1 day ago\n23, Harbour Lights Dr, Humacao\nUnder Contract\n$3.44M\n23, Harbour Lights Dr\nHumacao 00791 PR\n5 bedrooms\n6 bathrooms\n4,500 ft2\nHouse for sale\nEXP REALTY PUERTO RICO\nPublished 1 day ago\nNearby Cities\nHumacao\nMaunabo\nLas Piedras\nSan Lorenzo\nCallSend message\nMost searched\nHomes for sale in Puerto RicoCondos for sale in Puerto RicoLand for sale in Puerto RicoHomes for rent in Puerto RicoApartments for rent in Puerto RicoAffordable homes for sale in Puerto RicoAffordable apartments for sale in Puerto RicoAffordable land for sale in Puerto RicoHomes for sale by owner in Puerto RicoApartments for sale by owner in Puerto RicoLand for sale by owner in Puerto Rico\nReal Estate\nHomes for sale in AdjuntasHomes for sale in AguadaHomes for sale in AguadillaHomes for sale in AibonitoHomes for sale in AreciboShow more\nRental\nApartments for rent in AdjuntasApartments for rent in AguadaApartments for rent in AguadillaApartments for rent in AibonitoApartments for rent in AreciboShow more\nCompany\nContact UsTerms of UsePrivacy PolicySite Map\nExplore\nFindit BlogAbout Us\n© 2026 FinditPR. A Red Ventures company. All rights reserved."
+}

@@ -1,0 +1,288 @@
+{
+  "lanes": [
+    "kyero.com"
+  ],
+  "region": "ES",
+  "regions": [
+    "ES"
+  ],
+  "source": "kyero.com",
+  "title": "Remote viewing available Near beach Penthouse in Estepona, Malaga € 296,000 2 2 bedrooms 2 2 bathrooms 104 m² 104 m² build size 116 m² 116 m² plot size Pool Garden Parking Modern Mediterranean Living | Estepona\n\nDiscover a fresh take on coastal living in Estepona, an exclusive residential enclave just moments from Es... affinity Spain Contact",
+  "url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+  "kind": "discovery",
+  "checkedAt": "2026-12-06T21:50:12.168024+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+  "canonical": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+  "sha256": "8be11b4829a4150c8f367549518a710f68dc67e93d353b95529060c995cf277e",
+  "meta": {
+    "viewport": "width=device-width,initial-scale=1",
+    "description": "2 bedroom apartment for sale in Estepona, Malaga - € 296,000 | R5435041",
+    "robots": "index, follow",
+    "owner": "Kyero.com",
+    "copyright": "Portal47 Ltd. 2026",
+    "google": "notranslate",
+    "og:site_name": "Kyero.com",
+    "og:locale": "en_GB",
+    "article:author": "https://www.facebook.com/KyeroProperty",
+    "article:publisher": "https://www.facebook.com/KyeroProperty",
+    "fb:app_id": "1715127658749705",
+    "og:title": "Apartment for sale in Estepona, Malaga - € 296,000 | Ref: R5435041",
+    "og:description": "2 bedroom apartment for sale in Estepona, Malaga - € 296,000 | R5435041",
+    "og:image": "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402260.jpg",
+    "og:image:url": "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402260.jpg",
+    "og:image:secure_url": "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402260.jpg",
+    "og:image:type": "image/jpeg",
+    "og:image:width": "1200",
+    "og:type": "article",
+    "og:url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+    "twitter:site": "@kyero",
+    "twitter:domain": "kyero.com",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Apartment for sale in Estepona, Malaga - € 296,000 | Ref: R5435041",
+    "twitter:description": "2 bedroom apartment for sale in Estepona, Malaga - € 296,000 | R5435041",
+    "twitter:image": "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402260.jpg",
+    "twitter:url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+    "apple-mobile-web-app-title": "Kyero",
+    "application-name": "Kyero",
+    "msapplication-config": "https://assets.kyero.com/frontend/favicon/browserconfig.xml",
+    "theme-color": "#1F4DEF",
+    "sentry-trace": "4c139bfe25b04923bf3be9c7ca80b01c-a8a8962982623317-0",
+    "baggage": "sentry-environment=production,sentry-release=89555fa4a6be8abd438354abfc8562776d3273a8,sentry-public_key=6155dd0f2e1e4dd19d5d7ca025d3250f,sentry-trace_id=4c139bfe25b04923bf3be9c7ca80b01c,sentry-org_id=45470,sentry-transaction=GET%20%2F%3Alocale%2Fproperty%2F%3ApropertySlug,sentry-sampled=false,sentry-sample_rand=0.3728084295686558,sentry-sample_rate=0",
+    "sentry-release": "89555fa4a6be8abd438354abfc8562776d3273a8"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona#listing",
+      "url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+      "name": "Penthouse in Estepona, Malaga",
+      "description": "2 bedroom apartment for sale in Estepona, Malaga - € 296,000 | R5435041",
+      "datePosted": "2026-07-10T00:45:09.000Z",
+      "mainEntity": {
+        "@type": "Apartment",
+        "@id": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona#property",
+        "url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+        "mainEntityOfPage": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+        "name": "Penthouse in Estepona, Malaga",
+        "description": "Modern Mediterranean Living | Estepona\n\nDiscover a fresh take on coastal living in Estepona, an exclusive residential enclave just moments from Estepona Golf. This stylish development offers a collection of 72 well-designed 2 and 3-bedroom homes, including chic duplex penthouses and ground floor apartments with private gardens. Crafted for modern comfort and energy efficiency, each home is fitted with an individual aerothermal system for hot water and climate control, delivering seamless hot and cold air through sleek grille ducting. The kitchens are fully fitted and equipped with quality appliances, including an electric oven, induction hob, extractor fan, fridge, and dishwasher.\n\nWhether you're a golf enthusiast or simply enjoy a refined lifestyle, Aby Middle Estepona delivers. Residents benefit from private underground parking and buggy storage, along with a host of superb communal amenities – from the inviting pool and relaxed chill-out terrace to the welcoming social club. A place where everyday life feels effortlessly elevated.",
+        "image": [
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402260.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402261.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402262.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402263.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402264.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402265.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402266.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21040/21040415/436402267.jpg"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Estepona",
+          "addressRegion": "Malaga",
+          "addressCountry": "ES"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 36.42761,
+          "longitude": -5.15028
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Communal pool",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Pool",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Garden",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Covered terrace",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Community garden",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Underground parking",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Parking",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Lift",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Gated complex",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Air conditioning",
+            "value": true
+          }
+        ],
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "propertySubType",
+            "value": "Penthouse"
+          }
+        ],
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 2,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 104,
+          "unitCode": "MTK"
+        }
+      },
+      "offers": {
+        "@type": "OfferForPurchase",
+        "@id": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona#offer",
+        "url": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona",
+        "price": 296000,
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@id": "https://www.kyero.com/en/property/21040415-apartment-for-sale-estepona#property"
+        },
+        "seller": {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.kyero.com/en/spain/estate-agents/profile/affinity-spain-a4415#agent",
+          "name": "affinity Spain",
+          "url": "https://www.kyero.com/en/spain/estate-agents/profile/affinity-spain-a4415",
+          "image": "https://img.kyero.com/fit/125x125/agents/logos/4/4415.jpg?checksum=2e5248fd34d7c4ae24f10df733f38e43"
+        }
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Kyero",
+        "url": "https://www.kyero.com"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the nearest airports to Estepona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The nearest airports to the centre of Estepona are Gibraltar airport (35 km), Malaga airport (64 km), and Jerez airport (88 km)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the nearest international schools to Estepona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "International schools near Estepona include Atlas American School of Malaga (1 km, ages 3-18, English), Colegio San José (1 km, ages 3-18, English and Spanish), and Queens British Grammar School (5 km, ages 3-17, English)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the most common property types for sale in Estepona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The property market in Estepona is dominated by Apartments, with 76% of the properties available, followed by Villas (16%), Town houses (6%), Land (1%), and Other (1%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the average asking price of a 2 bedroom apartments in Estepona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The average asking price of a 2 bedroom apartments in Estepona on Kyero is € 567,745."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many expats live in Estepona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are 358,101 foreign residents in Malaga out of 1,814,538 total residents (19.74%). The largest expat communities: United Kingdom (13.68%) and Morocco (10.46%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the climate like in Estepona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Estepona is warmest in August at around 28°C and coolest in December at around 14°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the additional costs of buying this property in Estepona?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Additional purchase costs for a resale property in Estepona are around 10% of the price, including ITP, notary, land registry and lawyer fees. For a € 296,000 property, estimated additional costs are approximately €28,860."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.kyero.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spain",
+          "item": "https://www.kyero.com/en/spain"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Andalucia",
+          "item": "https://www.kyero.com/en/andalucia-property-for-sale-0l55531"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Malaga",
+          "item": "https://www.kyero.com/en/malaga-property-for-sale-0l29"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Costa Del Sol",
+          "item": "https://www.kyero.com/en/costa-del-sol-property-for-sale-0l55625"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Estepona",
+          "item": "https://www.kyero.com/en/estepona-property-for-sale-0l31466"
+        }
+      ]
+    }
+  ],
+  "text": "Apartment for sale in Estepona, Malaga - € 296,000 | Ref: R5435041 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nAndalucia\nMalaga\nCosta Del Sol\nEstepona\nPenthouse for sale\nImages counter1/8\n+ 3 more\n€ 296,000Convert price€2,846 per m²\nPenthouse in Estepona, Malaga\nAdded 5 months ago\nBedrooms\n2\nBathrooms\n2\nBuild size\n104 m²\nPlot size\n116 m²\n2 Bedrooms\n2 Bathrooms\n104 m² Build size\n116 m² Plot size\nEstepona, Costa Del Sol, Malaga, Andalucia, Spain\nMarketed by affinity Spain\nEnglish spoken\nAbout this penthouse for sale\nModern Mediterranean Living | Estepona\nDiscover a fresh take on coastal living in Estepona, an exclusive residential enclave just moments from Estepona Golf. This stylish development offers a collection of 72 well-designed 2 and 3-bedroom homes, including chic duplex penthouses and ground floor apartments with private gardens. Crafted for modern comfort and energy efficiency, each home is fitted with an individual aerothermal system for hot water and climate control, delivering seamless hot and cold air through sleek grille ducting. The kitchens are fully fitted and equipped with quality appliances, including an electric oven, induction hob, extractor fan, fridge, and dishwasher.\nWhether you're a golf enthusiast or simply enjoy a refined lifestyle, Aby Middle Estepona delivers. Residents benefit from private underground parking and buggy storage, along with a host of superb communal amenities – from the inviting pool and relaxed chill-out terrace to the welcoming social club. A place where everyday life feels effortlessly elevated.Show more\nOverview\nInside\nLocation\nCosts\nAgent\nKey features\n31 features\nPool\nCommunal pool\nViews\nSea views • Mountain views • Golf views • Countryside views • Garden & pool views\nLocation\nClose to port • Close to shops • Close to the sea • Close to town • Close to schools • Golf complex\nQuality\nImmaculate condition\nOutside\nGarden • Covered terrace • Community garden • Beautiful garden\nParking\nUnderground parking\nInterior features\nLift • Fitted wardrobes • Double glazing • Store room • En suite bathroom • Fitted kitchen+ 2 more\nEnergy & utilities\nAir conditioning • Electricity • TelephoneShow more\nLiving in Estepona\nApproximate location\nPlease ask affinity Spain for more information about the location - request details\nAirports\nGibraltar airport, 35 km\nMalaga airport, 64 km\nJerez airport, 88 km* Distance from the centre of Estepona\nInternational schools\nAtlas American School of Malaga, 1 km\nDistance*\n1 kilometer\nAges\n3 to 18 years old\nLanguages\nEnglish\nLearn more\natlas-asm.es\nColegio San José, 1 km\nDistance*\n1 kilometer\nAges\n3 to 18 years old\nLanguages\nEnglish and Spanish\nLearn more\ncolegiosanjose.net\nQueens British Grammar School, 5 km\nDistance*\n5 kilometers\nAges\n3 to 17 years old\nLanguages\nEnglish\nLearn more\nwww.qbgs.education* Distance from the centre of Estepona\nExpats and climate\nExpats19.74% foreign residents in Malaga\nThere are 1,814,538 total residents in Malaga including 358,101 foreign residents (19.74%)\nCountry of originResidents% of expats\nUnited Kingdom48,98413.68%\nMorocco37,45310.46%\nItaly22,7446.35%\nColombia21,5726.02%\nUkraine19,4655.44%\nArgentina14,6634.09%\nParaguay12,7723.57%\nGermany11,8153.30%\nVenezuela11,4783.21%\nRomania11,3053.16%Shown, top ten nationalities.Source: Ministerio de Trabajo y Economía Social*Expat population data covers the broader Malaga, in which Estepona is located. Specific figures for Estepona are not currently available.\nClimateAverage 20°C, warmest in August at 28°C\nMonthly average temperaturesTemperature (°C)\n30°\n25°\n20°\n15°\n10°\n5°\n0°\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDry daysRainfallAvgMinMax\nJan213.4mm14.6°C5.6°C21.9°C\nFeb193.3mm14.8°C7.2°C21.7°C\nMar157.9mm15.2°C6.8°C23.8°C\nApr230.5mm17.4°C8.3°C30.7°C\nMay300mm20.2°C9.3°C33.2°C\nJun210.7mm23.1°C16.8°C32.4°C\nJul300mm27.2°C19.4°C40.4°C\nAug260.2mm27.9°C22.7°C40.8°C\nSep220.7mm24.3°C16°C34.2°C\nOct137mm20.4°C10.7°C33.2°C\nNov132.9mm17.5°C11.8°C24.9°C\nDec200.4mm14.3°C6°C24.6°CSource: Open-Meteo.com\nProperty market in Estepona\nProperty types\nApartments76%\nVillas16%\nTown houses6%\nLand1%\nOther1%\nAverage asking priceBelow average for 2 bedroom apartments\nCurrently the average asking price of a 2 bedroom apartments in Estepona on Kyero.com is € 567,745\nFind other 2 bedroom apartments in Estepona\nWhat it costs\nPurchase costs\nProperty price\n€\nConvert price\nGBP British PoundUSD US DollarCHF Swiss FrancSEK Swedish KronaNOK Norwegian KroneDKK Danish KronePLN Polish ZlotyCZK Czech KorunaHUF Hungarian ForintCAD Canadian DollarAUD Australian DollarAED United Arab Emirates Dirham\nTransfer tax\nITP: 7%,€20,720€20,720\nNotary fees\n0.2%-0.5% of the purchase price€1,480\nLand registry\n0.1%-0.25% of the purchase price€740\nLawyer fees\nTypically 1%-2% of the purchase price€5,920\nThis is based on market information for Estepona. Other potential costs include hiring an agent, surveyor fees, obtaining suitable identity documents and translation fees.\nTotal additional costs\n€28,860*\nFinal cost of purchase\n€324,860* These cost of purchase details are to be used for the purposes of illustration only. It is not intended to be a substitute for professional advice which we always encourage you to obtain.:\nMortgage\nCalculate your monthly repaymentsAbout €1,094 a month with a 30% deposit\nLoading...\nAbout the agent\naffinity Spain\nOffice in Marbella, on Kyero since 2010\n897 homes for sale\nSpeaks English, Danish and 9 more\nRequest more informationMore about this agent\nRemote viewings are available for this property\nArrange a time for a live video from the agent, and see the property from the comfort of your living room.Book a viewing\nAd\nRequest more information\nMarketed by affinity Spain\nEnglish spoken\nName *\nEmail *\nPhone number (optional)\nAfghanistan +93Albania +355Algeria +213Andorra +376Angola +244Antigua and Barbuda +1268Argentina +54Armenia +374Aruba +297Australia +61Austria +43Azerbaijan +994Bahamas +1242Bahrain +973Bangladesh +880Barbados +1246Belarus +375Belgium +32Belize +501Benin +229Bhutan +975Bolivia +591Bosnia and Herzegovina +387Botswana +267Brazil +55British Indian Ocean Territory +246Brunei +673Bulgaria +359Burkina Faso +226Burundi +257Cambodia +855Cameroon +237Canada +1Cape Verde +238Caribbean Netherlands +599Cayman Islands +1Central African Republic +236Chad +235Chile +56China +86Colombia +57Comoros +269Congo +243Congo +242Costa Rica +506Côte d'Ivoire +225Croatia +385Cuba +53Curaçao +599Cyprus +357Czech Republic +420Denmark +45Djibouti +253Dominica +1767Dominican Republic +1Ecuador +593Egypt +20El Salvador +503Equatorial Guinea +240Eritrea +291Estonia +372Ethiopia +251Faroe Islands +298Fiji +679Finland +358France +33French Guiana +594French Polynesia +689Gabon +241Gambia +220Georgia +995Germany +49Ghana +233Gibraltar +350Greece +30Greenland +299Grenada +1473Guadeloupe +590Guam +1671Guatemala +502Guinea +224Guinea-Bissau +245Guyana +592Haiti +509Honduras +504Hong Kong +852Hungary +36Iceland +354India +91Indonesia +62Iran +98Iraq +964Ireland +353Israel +972Italy +39Jamaica +1876Japan +81Jordan +962Kazakhstan +7Kenya +254Kiribati +686Kosovo +383Kuwait +965Kyrgyzstan +996Laos +856Latvia +371Lebanon +961Lesotho +266Liberia +231Libya +218Liechtenstein +423Lithuania +370Luxembourg +352Macau +853Macedonia +389Madagascar +261Malawi +265Malaysia +60Maldives +960Mali +223Malta +356Marshall Islands +692Martinique +596Mauritania +222Mauritius +230Mayotte +262Mexico +52Micronesia +691Moldova +373Monaco +377Mongolia +976Montenegro +382Morocco +212Mozambique +258Myanmar +95Namibia +264Nauru +674Nepal +977Netherlands +31New Caledonia +687New Zealand +64Nicaragua +505Niger +227Nigeria +234North Korea +850Norway +47Oman +968Pakistan +92Palau +680Palestine +970Panama +507Papua New Guinea +675Paraguay +595Peru +51Philippines +63Poland +48Portugal +351Puerto Rico +1Qatar +974Réunion +262Romania +40Russia +7Rwanda +250Saint Kitts and Nevis +1869Saint Lucia +1758Saint Pierre & Miquelon +508Saint Vincent and the Grenadines +1784Samoa +685San Marino +378São Tomé and Príncipe +239Saudi Arabia +966Senegal +221Serbia +381Seychelles +248Sierra Leone +232Singapore +65Slovakia +421Slovenia +386Solomon Islands +677Somalia +252South Africa +27South Korea +82South Sudan +211Spain +34Sri Lanka +94Sudan +249Suriname +597Swaziland +268Sweden +46Switzerland +41Syria +963Taiwan +886Tajikistan +992Tanzania +255Thailand +66Timor-Leste +670Togo +228Tonga +676Trinidad and Tobago +1868Tunisia +216Turkey +90Turkmenistan +993Tuvalu +688Uganda +256Ukraine +380United Arab Emirates +971United Kingdom +44United States +1Uruguay +598Uzbekistan +998Vanuatu +678Vatican City +39Venezuela +58Vietnam +84Wallis & Futuna +681Yemen +967Zambia +260Zimbabwe +263\nMessage (optional)\nSend me top properties and inspiration\nSee how Wise can save you money when buying this propertySend\nNo obligation. affinity Spain replies to you directly. We never sell your details. View our terms and privacy policy.\nOr contact directly\nWhatsAppsee numberCall agent\nIs there anything wrong with this listing?Let us know here\nProperty reference: R5435041\nNumber of images8\n€ 296,000\nPenthouse in Estepona, Malaga\nBedrooms\n2\nBathrooms\n2\nBuild size\n104 m²\nPlot size\n116 m²Request more information\nWhatsAppsee numberCall agent\nBuying from abroad? See rates and fees →\nMore properties like this\nRequest more information\nAd\nFind property\nProperty for sale in Spain\nProperty for sale in Portugal\nProperty for sale in France\nProperty for sale in Italy\nHoliday homes for sale in Spain\nCave houses for sale in Spain\nBuying property in Marbella\nInspiration\nAll locations\nResources\nEstate agents in Spain\nEstate agents in France\nEstate agents in Italy\nEstate agents in Portugal\nBuyer Advice\nBuyer's Guide\nProperty Podcasts\nMortgage Calculator\nLocation Guides\nKyero\nAbout us\nContact us\nVisitor FAQs\nWork with us\nKyero Logos\nSign in or create an account\nProfessionals\nAdvertise on Kyero\nAgent contact\nEstate agent FAQs\nMarket Data\nMarket Insight\n© Portal47 Ltd\nTerms\nPrivacy\nCookies\nCookie preferences\nSitemap\nStay up to date\nReceive property recommendations, inspiration and tips on moving abroad.\nYour countrySpainInterested in other countries?\nYour emailSubscribe\nYour privacy is important to us. Read our privacy policy and terms"
+}

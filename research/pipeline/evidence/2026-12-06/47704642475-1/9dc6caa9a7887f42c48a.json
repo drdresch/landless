@@ -1,0 +1,8 @@
+{
+  "kind": "existing",
+  "id": "dayscreek",
+  "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+  "checkedAt": "2026-12-06T21:50:03.948977+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 403: Forbidden"
+}
