@@ -25,4 +25,5 @@ jobs:
           git config user.name "Landless discovery"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - run: python -m unittest discover -s tests
+      - run: python scripts/redact_evidence.py
       - run: python scripts/review.py --publish
