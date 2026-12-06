@@ -27,7 +27,7 @@ Favorites and private notes are stored only in the visitor's browser, not in Git
 
 ## Daily discovery automation
 
-The existing ChatGPT daily research task does not automatically publish to GitHub by itself. For zero-touch publishing, add an authorized scheduled action that updates `listings.json` via the GitHub connector or a permitted write API. Verify the new data and resulting Netlify deploy before calling a listing live.
+The single active daily workflow is `.github/workflows/landless-discovery.yml`, scheduled at 8 AM America/Los_Angeles. It collects privately, runs source-bound evidence review, publishes validated decisions with conflict retry, audits photos, and verifies the exact production catalog. Legacy ChatGPT Landless tasks remain paused. Unsupported evidence stays private and incomplete coverage is reported as incomplete. See `research/pipeline/RUN.md` for adapter limits and durable receipts.
 
 ## Cost
 
