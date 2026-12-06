@@ -77,14 +77,15 @@ This removes the need for a scheduled chat to discover or attach a Dot computer.
 No API key or paid search service is required. Repository visibility and billing
 settings are unchanged; existing GitHub account usage limits still apply.
 
-The rollout is NOT complete. The legacy ChatGPT automation
-`6b00ec14b85881919deb9eda4cde5162` could not be updated through the desktop
-automation endpoint, which reports that it does not exist in that app.
-Do not add a second daily schedule while its status is unresolved. The hosted
-workflow currently has only a manual trigger; pilot push triggers were removed after verification.
-After confirming the legacy task is paused, add
-one schedule entry: cron `0 8 * * *`, timezone `America/Los_Angeles`.
-Keep workflow_dispatch and concurrency. GitHub scheduling can be delayed.
+The execution schedule is migrated. On December 6, authenticated ChatGPT
+Scheduled Tasks showed both Landless Daily Finds (exact automation ID
+`6b00ec14b85881919deb9eda4cde5162`) and Landless Former Resorts as Paused.
+The hosted workflow is the single active daily discovery schedule: 8:00 AM
+in `America/Los_Angeles`, including daylight-saving changes. Manual dispatch
+remains available. There is no push trigger. GitHub scheduling can be delayed.
+
+This completes the runner and schedule handoff, not autonomous property review
+or publication. Those remain unresolved and must not be represented as fixed.
 
 Collector evidence is not publication evidence. The December 6 pilot surfaced
 irrelevant search links as well as property inventory links; its raw lead count
