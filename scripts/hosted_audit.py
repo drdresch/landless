@@ -1,7 +1,8 @@
 """Audit current catalog pages and photos without inferring property decisions."""
 import concurrent.futures
 import json
-from checkpoint import Checkpoints
+import os
+from checkpoint import Checkpoints, push
 from discover import ROOT, PRIVATE, read, save, today, inspect
 from verify import verify
 
@@ -25,6 +26,14 @@ def audit():
     journal.flush()
     if journal.errors:
         raise RuntimeError("; ".join(journal.errors))
+    # Immutable, readable receipt for connector-only evidence review.
+    run_id=os.environ.get("GITHUB_RUN_ID","manual")
+    attempt=os.environ.get("GITHUB_RUN_ATTEMPT","1")
+    receipt=dict(report,coverage=read(PRIVATE/f"{today()}-all-daily-coverage.json",{}),
+                 reviewQueue=read(PRIVATE/f"{today()}-all-review-queue.json",[]))
+    durable=PRIVATE/f"{today()}-all-hosted-{run_id}-{attempt}.json"
+    save(durable,receipt)
+    push(durable)
     print(json.dumps(dict(live=report["live"],photosDecoded=sum(
         r["kind"]=="photo" and r["status"]=="decoded" for r in checks),
         checks=len(checks),unverified=sum(r["status"]=="unverified" for r in checks))))
