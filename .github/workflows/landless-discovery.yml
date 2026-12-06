@@ -1,5 +1,8 @@
-name: Landless hosted discovery pilot
+name: Landless daily discovery
 on:
+  schedule:
+    - cron: '0 8 * * *'
+      timezone: America/Los_Angeles
   workflow_dispatch:
     inputs:
       collect:
