@@ -1,7 +1,5 @@
 name: Landless hosted discovery pilot
 on:
-  push:
-    paths: ['.github/workflows/landless-discovery.yml']
   workflow_dispatch:
     inputs:
       collect:
@@ -33,7 +31,7 @@ jobs:
       - name: Test existing pipeline
         run: python -m unittest discover -s tests
       - name: Collect fresh leads and persist private checkpoints
-        if: github.event_name != 'push' && inputs.collect != false
+        if: github.event_name != 'workflow_dispatch' || inputs.collect != false
         run: python scripts/collect.py --scope all --seconds 240 --sync
       - name: Audit current listing pages, decode photos, and verify production
         if: always()
