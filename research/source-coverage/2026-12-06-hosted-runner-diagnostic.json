@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-06",
+  "migrationComplete": false,
+  "legacyAutomation": "6b00ec14b85881919deb9eda4cde5162",
+  "legacyUpdateError": "Automation does not exist in the app and could not be updated.",
+  "scheduleChanged": false,
+  "hostedScheduleEnabled": false,
+  "discoveryRuns": [
+    47696601396,
+    47696798320
+  ],
+  "verifiedAuditRun": 47697671180,
+  "testsPassed": 23,
+  "receipt": "research/pipeline/2026-12-06-all-hosted-47697671180-1.json",
+  "rawLeads": 1195,
+  "coverageComplete": false,
+  "production": {
+    "commit": "da250176191039e98bd0eec3433c0a1595127936",
+    "deploy": "6b1469ff5512c67c9e9d3898",
+    "catalogSHA256": "73788c1bc5f998be7bb839beec44a6d6fcc81bb67a2bb27d360f1c93285c61e9",
+    "properties": 61,
+    "today": 0,
+    "week": 23
+  },
+  "photosDecoded": 59,
+  "photosUnverified": 2,
+  "listingPagesOpened": 26,
+  "newListingsPublished": 0,
+  "supportedExpiredCatalogRecords": 0,
+  "existingRecordsWithUnknownDateSource": 24,
+  "blockers": [
+    "Legacy ChatGPT schedule requires authenticated access before replacement can avoid duplicates.",
+    "Search rate limits, unparseable responses, unavailable source domains.",
+    "No autonomous evidence reviewer; raw leads cannot meet publication gates without review."
+  ]
+}
