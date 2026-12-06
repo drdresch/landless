@@ -93,6 +93,8 @@ class ReviewSafety(unittest.TestCase):
             self.assertEqual(result['record']['price'],70000)
             with self.assertRaisesRegex(ValueError,'photo failed'):
                 review.decide(item,[],[],photo_check=lambda _:dict(status='unverified',error='403'))
+            with self.assertRaisesRegex(ValueError,'photo failed'):
+                review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='unverified'))
             del node['originalListDate']
             with self.assertRaisesRegex(ValueError,'original'):
                 review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='photograph'))
