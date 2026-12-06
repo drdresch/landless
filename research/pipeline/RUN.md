@@ -86,7 +86,7 @@ Scheduled Tasks showed both Landless Daily Finds (exact automation ID
 `6b00ec14b85881919deb9eda4cde5162`) and Landless Former Resorts as Paused.
 The hosted workflow is the single active daily discovery schedule: 8:00 AM
 in `America/Los_Angeles`, including daylight-saving changes. Manual dispatch
-remains available. There is no push trigger. GitHub scheduling can be delayed.
+remains available. Enable the Deep input for the expanded search plan in a one-off run. There is no push trigger. GitHub scheduling can be delayed.
 
 The hosted workflow now runs source review and the conflict-safe publisher after
 collection, including when collection exits partial. It then fetches fresh main

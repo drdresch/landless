@@ -41,7 +41,8 @@ def audit():
     if queue is None:
         queue=[r for r in read(PRIVATE/f"{today()}-all-leads.json",[])
                if url_key(r["url"]) not in known]
-    receipt=dict(report,coverage=read(PRIVATE/f"{today()}-all-daily-coverage.json",{}),
+    profile=os.environ.get("LANDLESS_SEARCH_PROFILE","daily")
+    receipt=dict(report,coverage=read(PRIVATE/f"{today()}-all-{profile}-coverage.json",{}),
                  reviewQueue=queue)
     durable=PRIVATE/f"{today()}-all-hosted-{run_id}-{attempt}.json"
     save(durable,receipt)

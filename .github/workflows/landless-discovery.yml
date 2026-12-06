@@ -9,6 +9,10 @@ on:
         description: Run fresh discovery before review and publication
         type: boolean
         default: true
+      deep:
+        description: Use the expanded discovery plan for this run
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -18,6 +22,8 @@ jobs:
   discover-review-publish:
     runs-on: ubuntu-latest
     timeout-minutes: 35
+    env:
+      LANDLESS_SEARCH_PROFILE: ${{ inputs.deep && 'deep' || 'daily' }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -42,7 +48,12 @@ jobs:
         id: collect
         if: github.event_name != 'workflow_dispatch' || inputs.collect != false
         continue-on-error: true
-        run: python scripts/collect.py --scope all --seconds 900 --sync
+        run: |
+          args=(--scope all --seconds 900 --sync)
+          if [[ "$LANDLESS_SEARCH_PROFILE" == deep ]]; then
+            args+=(--deep)
+          fi
+          python scripts/collect.py "${args[@]}"
       - name: Review source evidence and publish validated decisions
         if: always() && steps.tests.outcome == 'success' && steps.photo_gate.outcome == 'success'
         run: python scripts/review.py --publish

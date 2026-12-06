@@ -7,7 +7,8 @@ from discover import PRIVATE,read,today
 def report():
     batch=f"{os.environ.get('GITHUB_RUN_ID','manual')}-{os.environ.get('GITHUB_RUN_ATTEMPT','1')}"
     review=read(PRIVATE/f'{today()}-all-review-{batch}.json',{})
-    coverage=read(PRIVATE/f'{today()}-all-daily-coverage.json',{})
+    profile=os.environ.get("LANDLESS_SEARCH_PROFILE","daily")
+    coverage=read(PRIVATE/f'{today()}-all-{profile}-coverage.json',{})
     audit=read(PRIVATE/f'{today()}-all-hosted-audit.json',{})
     decisions=review.get('dispositions',[])
     publication=review.get('publication') or {}
@@ -15,7 +16,7 @@ def report():
     checks=audit.get('checks',[])
     unresolved=sum(r['result']=='unverified' for r in decisions)
     complete=coverage.get('coverageComplete') is True and bool(review) and not unresolved and bool(live)
-    text=[f'# Landless daily report — {today()}',
+    text=[f'# Landless {profile} report — {today()}',
           'COMPLETE SEARCH' if complete else '**INCOMPLETE SEARCH**',
           f"Source pages assessed: {len(decisions)}; unverified: {unresolved}.",
           f"Validated observations: {review.get('observations','not reached')}.",
