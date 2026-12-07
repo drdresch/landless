@@ -531,7 +531,7 @@
     "name": "Wolf Creek cabin, creek and pond",
     "location": "425 Bill Ln, Wolf Creek, Josephine County",
     "state": "OR",
-    "price": 175000,
+    "price": 150000,
     "acres": 12.85,
     "water": "Seasonal creek and pond; well listed, condition unknown.",
     "waterfront": true,
@@ -539,7 +539,7 @@
     "buildings": "One-bedroom cabin and greenhouse; listing says sale includes 425 and 605 Bill Lane.",
     "utilities": "Well and septic listed, but seller does not know their condition.",
     "why": "Cabin and pond on almost 13 acres, with a seasonal creek and greenhouse.",
-    "risks": "Cleanup needed; verify utility condition, legal occupancy and exact parcels included. Do not disturb caretaker.",
+    "risks": "Cleanup needed; verify utility condition, legal occupancy and exact parcels included. Do not disturb caretaker. RMLS marked pending December 5, 2026, while Oregon Data Share still shows active at $150,000; confirm offer availability before visiting.",
     "categories": [
       "getaway",
       "homestead"
@@ -553,11 +553,19 @@
     "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
     "score": 9.1,
     "image": "https://cdn.landsearch.com/listings/4XWtq/large/wolf-creek-josephine-co-or-184253560.jpg",
-    "updated": "2026-11-22",
+    "updated": "2026-12-07",
     "added": "2026-11-22",
     "source": "LandSearch",
-    "originalListed": "2026-11-20",
-    "originalDateSource": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923"
+    "originalListed": "2026-10-24",
+    "originalDateSource": "https://www.redfin.com/OR/Wolf-Creek/425-Bill-Ln-97497/home/133169314",
+    "priceHistory": [
+      {
+        "from": 175000,
+        "to": 150000,
+        "date": "2026-12-07",
+        "source": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923"
+      }
+    ]
   },
   {
     "id": "lake-creek-mountain-deadwood-or",
@@ -1860,5 +1868,36 @@
     "updated": "2026-12-07",
     "originalListed": "2026-09-25",
     "originalDateSource": "https://www.zillow.com/homedetails/30-Carretera-157-Orocovis-PR-00720/465555016_zpid/"
+  },
+  {
+    "id": "wa-lilliwaup-rustic-ridge-2575547",
+    "name": "Hood Canal cabin with shared beach access",
+    "address": "181 N Rustic Ridge Dr, Lots 21 and 22",
+    "location": "Lilliwaup, Mason County, Washington",
+    "state": "WA",
+    "mls": "2575547",
+    "price": 149900,
+    "acres": 0.62,
+    "water": "Advertised shared community access to over 240 feet of Hood Canal shoreline; parcels themselves are not waterfront.",
+    "waterfront": false,
+    "waterType": "ocean nearby",
+    "buildings": "Existing 10 by 14 foot roughed-in cabin/bunkhouse with vinyl windows, propane heat and electrical panel.",
+    "utilities": "Community well and nearby hydrant advertised. MLS describes electrical service as connected/available; cabin power permitting reportedly not final. Septic unverified.",
+    "why": "Two wooded lots on the Olympic Peninsula with an existing small structure and documented advertised community shoreline access.",
+    "risks": "Not a verified legal dwelling. Confirm recorded access rights, HOA terms, lot boundaries, electrical permit, septic and buildability. Hood Canal is saltwater; swimming conditions and temperatures unverified.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://www.nwmls.com/home-details/181-n-rustic-ridge-dr-lilliwaup-wa-98555/3fDzVutmFnM",
+    "score": 7.8,
+    "image": "https://ssl.cdn-redfin.com/photo/1/bigphoto_hybrid/547/2575547_1.webp",
+    "updated": "2026-12-07",
+    "source": "Windermere Prof Partners / Northwest MLS",
+    "added": "2026-12-07",
+    "originalListed": "2026-08-28",
+    "originalDateSource": "https://www.nwmls.com/home-details/181-n-rustic-ridge-dr-lilliwaup-wa-98555/3fDzVutmFnM"
   }
 ]
