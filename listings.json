@@ -1597,7 +1597,7 @@
     "address": "4103 Munger Shaw Rd",
     "mls": "6128085",
     "state": "MN",
-    "price": 70000.0,
+    "price": 70000,
     "acres": 0.5,
     "water": "No waterfront or documented swimming access.",
     "waterfront": false,
@@ -1626,7 +1626,7 @@
     "priceHistory": [
       {
         "from": 72500,
-        "to": 70000.0,
+        "to": 70000,
         "date": "2026-12-06",
         "source": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/"
       }
@@ -1940,5 +1940,71 @@
     "updated": "2026-12-06",
     "originalListed": "2026-09-19",
     "originalDateSource": "https://fedeles.com/idx/250-Adventure-PR-St-Croix-00840-mls_26-1811?StandardStatus=Active&m=20000814162956310481000000"
+  },
+  {
+    "id": "pr-orocovis-bauta-abajo-66914",
+    "name": "10-acre mountain finca with concrete fixer",
+    "address": "30 Carretera 157",
+    "location": "Bauta Abajo, Orocovis, Puerto Rico",
+    "state": "PR",
+    "mls": "66914",
+    "price": 119000,
+    "acres": 10.68,
+    "water": "Mountain setting; no waterfront or swimming access advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing concrete-block four-bedroom, two-bath house, about 1,200 sq ft, balcony and carport; needs repairs.",
+    "utilities": "Water, electrical and wastewater systems not confirmed.",
+    "why": "A substantial mountain farm with an existing house for under $150,000.",
+    "risks": "Cash only, as-is; broker narrative retains older $129,900 while MLS price and reduction history show $119,000. Confirm title, survey, agricultural zoning, legal occupancy, steep terrain, hurricane/landslide exposure, roof and utility condition. No verified beach or swimming access.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://www.realtor.com/realestateandhomes-detail/30-Carretera-157_Orocovis_PR_00720_M94953-94535",
+    "score": 8.3,
+    "image": "https://ap.rdcpix.com/4bc7a2c29a46326529e93d4352aaebfel-m1151273028rd-w960_h720.webp",
+    "source": "Venta Casas PR LLC / Xposure MLS",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "originalListed": "2026-09-25",
+    "originalDateSource": "https://www.zillow.com/homedetails/30-Carretera-157-Orocovis-PR-00720/465555016_zpid/"
+  },
+  {
+    "id": "vi-st-croix-20-hope-26-2215",
+    "name": "Estate Hope concrete cottage with sea views",
+    "address": "20 Hope PR",
+    "location": "Estate Hope, Prince Quarter, St. Croix, U.S. Virgin Islands",
+    "state": "VI",
+    "island": "St. Croix",
+    "propertyType": "cottage",
+    "mls": "26-2215",
+    "price": 165000,
+    "acres": 0.5,
+    "water": "Advertised South Shore sea views; MLS explicitly says no waterfront. Beach access and swimming conditions unverified.",
+    "waterfront": false,
+    "waterType": "ocean view",
+    "buildings": "Existing one-bedroom, one-bath concrete cottage, about 440 sq ft, with kitchen; unfinished exterior and finishing work apparent.",
+    "utilities": "Large poured cistern advertised; electricity, septic and cistern operation not confirmed.",
+    "why": "A small existing detached cottage on half an acre on St. Croix, with fruit trees and room for potential expansion.",
+    "risks": "Broker describes it as livable but photo shows unfinished masonry. Verify structural and roof condition, permits, recorded restrictions, ownership, utility systems, association fees if any, hurricane and insurance exposure. Expansion is not guaranteed.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://www.seaglassproperties.com/search/homes-for-sale/20-hope-pr-st-croix-00840-26-2215-84506/",
+    "score": 7.8,
+    "image": "https://ap.rdcpix.com/2c061adfe7793cca38a1f598b452e228l-m743156490rd-w960_h720.webp",
+    "source": "Sea Glass Properties St Croix / USVI MLS",
+    "added": "2026-12-07",
+    "updated": "2026-12-07",
+    "originalListed": "2026-11-16",
+    "originalDateSource": "https://redsunsetrealty.com/idx/20-Hope-PR-St-Croix-00840-mls_26-2215?m=20000814162956310481000000"
   }
 ]

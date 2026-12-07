@@ -1,0 +1,82 @@
+[
+  {
+    "id": "pr-orocovis-bauta-abajo-66914",
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "residentialVerified": true,
+    "advertisedUSD": true,
+    "source": "https://www.zillow.com/homedetails/30-Carretera-157-Orocovis-PR-00720/465555016_zpid/",
+    "originalListed": "2026-09-25",
+    "evidence": "Realtor.com exact address and Xposure MLS 66914 advertises the house for sale at $119,000 USD on 10.68 acres, 4 beds/2 baths. Zillow shows MLS listed for sale September 25 at $129,900; Trulia MLS history confirms October 17 reduction to $119,000. Older $129,900 is still in the broker narrative; verify price before offer. Earlier-ad searches and reviewed private catalog/archive/watchlist/recent reports did not surface a previous identity. Exact exterior photo clicked from Realtor.com gallery rendered in web tool; production embedding not tested. Advertised cash sale of farm and existing house; deed not independently verified.",
+    "record": {
+      "id": "pr-orocovis-bauta-abajo-66914",
+      "name": "10-acre mountain finca with concrete fixer",
+      "address": "30 Carretera 157",
+      "location": "Bauta Abajo, Orocovis, Puerto Rico",
+      "state": "PR",
+      "mls": "66914",
+      "price": 119000,
+      "acres": 10.68,
+      "water": "Mountain setting; no waterfront or swimming access advertised.",
+      "waterfront": false,
+      "waterType": "none",
+      "buildings": "Existing concrete-block four-bedroom, two-bath house, about 1,200 sq ft, balcony and carport; needs repairs.",
+      "utilities": "Water, electrical and wastewater systems not confirmed.",
+      "why": "A substantial mountain farm with an existing house for under $150,000.",
+      "risks": "Cash only, as-is; broker narrative retains older $129,900 while MLS price and reduction history show $119,000. Confirm title, survey, agricultural zoning, legal occupancy, steep terrain, hurricane/landslide exposure, roof and utility condition. No verified beach or swimming access.",
+      "categories": [
+        "getaway",
+        "homestead"
+      ],
+      "features": [
+        "buildings"
+      ],
+      "url": "https://www.realtor.com/realestateandhomes-detail/30-Carretera-157_Orocovis_PR_00720_M94953-94535",
+      "score": 8.3,
+      "image": "https://ap.rdcpix.com/4bc7a2c29a46326529e93d4352aaebfel-m1151273028rd-w960_h720.webp",
+      "source": "Venta Casas PR LLC / Xposure MLS"
+    }
+  },
+  {
+    "id": "vi-st-croix-20-hope-26-2215",
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "residentialVerified": true,
+    "advertisedUSD": true,
+    "source": "https://redsunsetrealty.com/idx/20-Hope-PR-St-Croix-00840-mls_26-2215?m=20000814162956310481000000",
+    "originalListed": "2026-11-16",
+    "evidence": "Sea Glass Properties listing agency reports MLS 26-2215 active at $165,000, 0.50 acre, single-family dwelling. RedSunSet Realty and See St Croix Homes show matching active USVI MLS, explicit November 16 list date (Begin Date on See St Croix Homes), no waterfront and R-1 zoning. Realtor.com exact exterior photo clicked and rendered; production embedding untested. Earlier ad search and current catalog/archive/watchlist and reviewed recent reports showed no matching identity. Advertised residential sale; recorded restrictions and deed not independently verified.",
+    "record": {
+      "id": "vi-st-croix-20-hope-26-2215",
+      "name": "Estate Hope concrete cottage with sea views",
+      "address": "20 Hope PR",
+      "location": "Estate Hope, Prince Quarter, St. Croix, U.S. Virgin Islands",
+      "state": "VI",
+      "island": "St. Croix",
+      "propertyType": "cottage",
+      "mls": "26-2215",
+      "price": 165000,
+      "acres": 0.5,
+      "water": "Advertised South Shore sea views; MLS explicitly says no waterfront. Beach access and swimming conditions unverified.",
+      "waterfront": false,
+      "waterType": "ocean view",
+      "buildings": "Existing one-bedroom, one-bath concrete cottage, about 440 sq ft, with kitchen; unfinished exterior and finishing work apparent.",
+      "utilities": "Large poured cistern advertised; electricity, septic and cistern operation not confirmed.",
+      "why": "A small existing detached cottage on half an acre on St. Croix, with fruit trees and room for potential expansion.",
+      "risks": "Broker describes it as livable but photo shows unfinished masonry. Verify structural and roof condition, permits, recorded restrictions, ownership, utility systems, association fees if any, hurricane and insurance exposure. Expansion is not guaranteed.",
+      "categories": [
+        "getaway",
+        "homestead"
+      ],
+      "features": [
+        "buildings"
+      ],
+      "url": "https://www.seaglassproperties.com/search/homes-for-sale/20-hope-pr-st-croix-00840-26-2215-84506/",
+      "score": 7.8,
+      "image": "https://ap.rdcpix.com/2c061adfe7793cca38a1f598b452e228l-m743156490rd-w960_h720.webp",
+      "source": "Sea Glass Properties St Croix / USVI MLS"
+    }
+  }
+]
