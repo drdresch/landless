@@ -1,0 +1,517 @@
+{
+  "date": "2026-12-07",
+  "scope": "all",
+  "mode": "connected web fallback, not executable",
+  "coverageComplete": false,
+  "reason": "Dot environment_management list/attach and remote shell were not available; latest RUN.md records hosted migration. Today's collector coverage and review queue returned GitHub 404; scheduled Actions query returned no runs at check. No shell HTTPS probe performed. Public catalog and home page web opens failed.",
+  "regionQueries": [
+    {
+      "region": "OR",
+      "query": "Oregon former camp lodge schoolhouse motel for sale under 250000 Umpqua Oregon coast independent realty",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "WA",
+      "query": "Washington former fishing resort cabin camp schoolhouse sale under 250000 Columbia Pend Oreille realty",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "CA",
+      "query": "Northern California Trinity Shasta Mendocino former resort cabin riverfront 20 acres sale under 250000 broker",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "West",
+      "query": "New Mexico Colorado Arizona former lodge campground river cabin property under 250000 for sale broker",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "Other US",
+      "query": "Michigan Minnesota New York former camp school waterfront lodge for sale under 250000 real estate",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "PR",
+      "query": "Puerto Rico finca con casa cerca playa venta 150000 200000 agencia inmobiliaria",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "MX",
+      "query": "Mexico Yucatan Campeche casa playa venta USD 150000 terreno escritura broker",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "ES",
+      "query": "España Asturias Galicia aldea molino vivienda venta 150000 agencia inmobiliaria",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "FR",
+      "query": "France ancien moulin école gare avec habitation à vendre terrain 150000 agence",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "SX",
+      "query": "Dutch Sint Maarten detached cottage house sale under 250000 USD real estate",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    },
+    {
+      "region": "VI",
+      "query": "St Croix USVI detached house cottage near beach for sale under 250000 USD realty",
+      "status": "attempted in concurrent batch; no exhaustive region coverage"
+    }
+  ],
+  "domainQueries": [
+    {
+      "domain": "seaglassproperties.com",
+      "query": "site:seaglassproperties.com \"20 Hope\" St Croix 26-2215",
+      "results": [
+        "https://www.seaglassproperties.com/search/homes-for-sale/20-hope-pr-st-croix-00840-26-2215-84506/"
+      ],
+      "status": "direct listing opened"
+    },
+    {
+      "domain": "laforet.com",
+      "query": "site:laforet.com Moulins la Marche ancienne gare 5330 123000",
+      "results": [
+        "https://www.laforet.com/agence-immobiliere/l-aigle/acheter/moulins-la-marche/maison-3-pieces-52975449"
+      ],
+      "status": "direct listing opened"
+    },
+    {
+      "domain": "finditpr.com",
+      "query": "site:finditpr.com Orocovis 66914 30 carretera 157",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "unitedcountry.com",
+      "query": "site:unitedcountry.com Oregon former school campground lodge for sale under $250000",
+      "results": [],
+      "status": "no matching discovery result; existing Burns listing separately opened"
+    },
+    {
+      "domain": "rockwellrealestate.com",
+      "query": "site:rockwellrealestate.com Oregon riverfront 20 acres 100 acres under $250000",
+      "results": [
+        "https://www.rockwellrealestate.com/property/636798552/",
+        "https://www.rockwellrealestate.com/property/536665760/"
+      ],
+      "status": "search excerpts, no full direct open"
+    },
+    {
+      "domain": "keithmccuerealty.com",
+      "query": "site:keithmccuerealty.com Washington riverfront cabin acreage under $250000",
+      "results": [
+        "https://keithmccuerealty.com/Wallowa/OR/59654-river-canyon-rd-97842/203537648"
+      ],
+      "status": "indirect result Oregon not WA; original ad too old"
+    },
+    {
+      "domain": "westcoastrealestateandappraisal.com",
+      "query": "site:westcoastrealestateandappraisal.com Northern California river frontage acreage under 150000",
+      "results": [
+        "https://www.westcoastrealestateandappraisal.com/listings/zip/96050/",
+        "https://www.westcoastrealestateandappraisal.com/listings/city/Yreka/land-for-sale/"
+      ],
+      "status": "indirect inventory excerpts"
+    },
+    {
+      "domain": "crexi.com",
+      "query": "site:crexi.com Oregon Washington former motel camp school $250000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "loopnet.com",
+      "query": "site:loopnet.com Oregon Washington California motel school campground for sale $250000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "govdeals.com",
+      "query": "site:govdeals.com Oregon Washington surplus school property sale",
+      "results": [
+        "https://prod-seo.govdeals.com/transportation/washington",
+        "https://prod-seo.govdeals.com/construction-mining-farming/washington"
+      ],
+      "status": "irrelevant inventory results"
+    },
+    {
+      "domain": "publicsurplus.com",
+      "query": "site:publicsurplus.com Washington Oregon real estate school surplus sale",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "hotspringsforsale.com",
+      "query": "site:hotspringsforsale.com hot springs for sale under 250000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "landwatch.com",
+      "query": "site:landwatch.com Oregon Umpqua riverfront 100 acres 150000 active land price reduced",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "landandfarm.com",
+      "query": "site:landandfarm.com Washington river frontage 20 acres 250000 price reduced",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "landflip.com",
+      "query": "site:landflip.com Northern California creek frontage 100 acres 150000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "circaoldhouses.com",
+      "query": "site:circaoldhouses.com former school church New York Michigan Minnesota under 150000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "oldhousedreams.com",
+      "query": "site:oldhousedreams.com schoolhouse church Michigan Minnesota New York for sale 2026",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "bizbuysell.com",
+      "query": "site:bizbuysell.com Oregon Washington motel RV park real estate included under 250000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "rvparkstore.com",
+      "query": "site:rvparkstore.com Washington Oregon New Mexico RV park for sale under 250000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "des.wa.gov",
+      "query": "site:des.wa.gov surplus real property sale Washington school",
+      "results": [
+        "https://des.wa.gov/services/real-estate/properties-sale"
+      ],
+      "status": "search excerpt; no verified price"
+    },
+    {
+      "domain": "oregon.gov",
+      "query": "site:oregon.gov surplus real property sale former school",
+      "results": [
+        "https://www.oregon.gov/odot/row/pages/excess-property.aspx"
+      ],
+      "status": "search excerpt; no qualifying priced ad"
+    },
+    {
+      "domain": "immobilier.notaires.fr",
+      "query": "site:immobilier.notaires.fr ancien moulin gare maison éclusière à vendre terrain 150000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "aldeasabandonadas.com",
+      "query": "site:aldeasabandonadas.com aldea molino vivienda terreno venta menos 150000 Galicia",
+      "results": [
+        "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html"
+      ],
+      "status": "existing catalog duplicate; search excerpt"
+    },
+    {
+      "domain": "mexintl.com.mx",
+      "query": "site:mexintl.com.mx casa playa Yucatan venta USD 150000",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "finditpr.com",
+      "query": "site:finditpr.com finca casa cerca playa venta Puerto Rico 150000",
+      "results": [
+        "https://www.finditpr.com/propiedad/Punta-uveros-Loiza-villa-cristiana-Loiza-PR-00772/64593",
+        "https://www.finditpr.com/propiedad/Bahia-Jauca-Bo-Jauca-Santa-Isabel-PR-00757/64179",
+        "https://www.finditpr.com/salinas/casas-baratas-en-venta",
+        "https://www.finditpr.com/loiza/casas-baratas-en-venta"
+      ],
+      "status": "search excerpts; missing land area or indivisible co-ownership; no new verified property"
+    },
+    {
+      "domain": "kwsintmaarten.com",
+      "query": "site:kwsintmaarten.com house cottage for sale 250000 Sint Maarten",
+      "results": [],
+      "status": "no matching result surfaced"
+    },
+    {
+      "domain": "coldwellbankervi.com",
+      "query": "site:coldwellbankervi.com St Croix single family house 165000 Hope",
+      "results": [
+        "https://coldwellbankervi.com/properties/20-hope-pr-st-croix-00840/"
+      ],
+      "status": "cross-list search excerpt"
+    },
+    {
+      "domain": "realtor.com",
+      "query": "site:realtor.com \"City Center Motel\" Burns 160000 pending accepting backup",
+      "results": [
+        "https://www.realtor.com/realestateandhomes-detail/73-W-Monroe-St_Burns_OR_97720_M90485-70588"
+      ],
+      "status": "pending; backup acceptance unverified"
+    },
+    {
+      "domain": "realtor.com",
+      "query": "site:realtor.com \"20 Hope\" \"St Croix\" property history",
+      "results": [
+        "https://www.realtor.com/realestateandhomes-detail/20-Hope-Pr_Saint-Croix_VI_00840_M92915-73289"
+      ],
+      "status": "direct listing opened"
+    }
+  ],
+  "additionalQueries": [
+    "\"20 Hope\" \"26-2215\" \"list date\" St Croix",
+    "\"30 Carretera\" \"66914\" Orocovis listed price history",
+    "\"Moulins la Marche\" \"ancienne gare\" \"123 000\" date",
+    "\"20 Hope\" \"St Croix\" property for sale before November 2026",
+    "\"30 Carretera 157\" Orocovis house sale before September 2026",
+    "\"110464608\" Nijar calle mayor casa venta"
+  ],
+  "notReachedManifestDomains": [
+    "land.com",
+    "landsamerica.com",
+    "redfin.com",
+    "landsearch.com",
+    "bizquest.com",
+    "mobilehomeparkstore.com",
+    "thecampgroundconnection.com",
+    "campgroundmarketplace.com",
+    "parkbrokerage.com",
+    "parkmarketplace.com",
+    "historicproperties.com",
+    "preservationdirectory.com",
+    "realestatesales.gov",
+    "disposal.gsa.gov",
+    "bid4assets.com",
+    "auction.com",
+    "dgs.ca.gov",
+    "siskiyoucounty.gov",
+    "fotocasa.es",
+    "pisos.com",
+    "habitaclia.com",
+    "kyero.com",
+    "thinkspain.com",
+    "spainhouses.net",
+    "galicianrustic.com",
+    "inmuebles24.com",
+    "propiedades.com",
+    "lamudi.com.mx",
+    "vivanuncios.com.mx",
+    "point2homes.com",
+    "puertoricorealtorsmls.com",
+    "clasificadosonline.com",
+    "compraymudate.com",
+    "casaalertapr.com",
+    "remax.com",
+    "tropicalcoastproperties.com",
+    "immonot.com",
+    "seloger.com",
+    "leggett-immo.com",
+    "optimhome.com",
+    "espaces-atypiques.com",
+    "gsa.gov",
+    "casalerta.com",
+    "landsofamerica.com",
+    "oregonsheriffs.org",
+    "campgroundbrokers.com",
+    "remax-realrealtypr.com",
+    "grupocountryhomes.com",
+    "thecampgroundmarketplace.com",
+    "www.campshermancabin.com",
+    "nwhotelinvestor.com",
+    "yucatanbeachandcityproperties.com",
+    "nat-immobilier.fr",
+    "pincali.com",
+    "aquimicasa.net",
+    "rvproperty.com",
+    "firstcommercialoregon.com",
+    "realspeicher.com",
+    "myrealestatesxm.com",
+    "realestatesxm.com",
+    "4u-realestate.org",
+    "caribbeanlifeproperties.com"
+  ],
+  "candidates": [
+    {
+      "region": "VI",
+      "url": "https://www.seaglassproperties.com/search/homes-for-sale/20-hope-pr-st-croix-00840-26-2215-84506/",
+      "status": "reviewed candidate",
+      "price": 165000,
+      "acres": 0.5,
+      "originalListed": "2026-11-16",
+      "originalDateSource": "https://seestcroixhomes.com/idx/20-Hope-PR-St-Croix-00840-mls_26-2215?OrderBy=-ModificationTimestamp&SavedSearch=20230728203825449211000000&m=20000814162956310481000000&pg=1&search_referral_url=https%3A%2F%2Fseestcroixhomes.com",
+      "photo": "https://ap.rdcpix.com/2c061adfe7793cca38a1f598b452e228l-m743156490rd-w960_h720.webp",
+      "photoResult": "rendered actual exterior in web; embed untested"
+    },
+    {
+      "region": "PR",
+      "url": "https://www.realtor.com/realestateandhomes-detail/30-Carretera-157_Orocovis_PR_00720_M94953-94535",
+      "status": "reviewed candidate",
+      "price": 119000,
+      "acres": 10.68,
+      "originalListed": "2026-09-25",
+      "originalDateSource": "https://www.zillow.com/homedetails/30-Carretera-157-Orocovis-PR-00720/465555016_zpid/",
+      "priceCorroboration": "https://www.trulia.com/home/30-carretera-157-orocovis-pr-00720-465555016",
+      "photo": "https://ap.rdcpix.com/4bc7a2c29a46326529e93d4352aaebfel-m1151273028rd-w960_h720.webp",
+      "photoResult": "rendered exact subject exterior; embed untested"
+    },
+    {
+      "region": "FR",
+      "url": "https://www.laforet.com/agence-immobiliere/l-aigle/acheter/moulins-la-marche/maison-3-pieces-52975449",
+      "status": "hold; original date not verified, euro conversion not done",
+      "originalPrice": 123000,
+      "originalCurrency": "EUR",
+      "photo": "https://www.laforet.com/glide/office9/laforet_laigle_kna/catalog/images/pr_p/5/2/9/7/5/4/4/9/52975449a.jpg?fit=crop&fm=webp&h=600&q=75&s=2e301484f75f414e5b9e2524b19c351b&v=1792243828&w=700",
+      "photoResult": "rendered interior; embed untested"
+    },
+    {
+      "region": "West",
+      "url": "https://brokersofcolorado.com/listing/9585522/10795-county-road-197a-nathrop-co-81236/",
+      "status": "lead only; deeded tiny RV lot with trailer and shared river beaches, original date/photo not verified"
+    },
+    {
+      "region": "OR",
+      "url": "https://www.rockwellrealestate.com/property/536665760/",
+      "status": "lead only; 174.22 acres, creek borders corner; original date/photo not checked"
+    },
+    {
+      "region": "OR",
+      "url": "https://www.rockwellrealestate.com/property/636798552/",
+      "status": "lead only; 26.87 acres, waterfront field vague; original date/photo not checked"
+    },
+    {
+      "region": "OR",
+      "url": "https://keithmccuerealty.com/Wallowa/OR/59654-river-canyon-rd-97842/203537648",
+      "status": "excluded; advertised 457 DOM"
+    },
+    {
+      "region": "ES",
+      "url": "https://www.idealista.com/inmueble/110934329/",
+      "status": "excluded or hold; update July 16, original date not checked, beach 6.4 km away"
+    },
+    {
+      "region": "ES",
+      "url": "https://www.idealista.com/inmueble/104788688/",
+      "status": "lead only; original date/FX/photo not checked"
+    },
+    {
+      "region": "ES",
+      "url": "https://www.buscainmobiliarias.com/viviendas/venta-casa-pravia-f14208457",
+      "status": "lead only; reduction from EUR 160000 to 150000, original date and photo unverified"
+    },
+    {
+      "region": "MX",
+      "url": "https://duparcrealty.easybroker.com/property/lotes-frente-al-mar",
+      "status": "excluded vacant land"
+    },
+    {
+      "region": "MX",
+      "url": "https://campecherealty.com/",
+      "status": "land and build separate; no qualifying existing home established"
+    }
+  ],
+  "existingAudit": {
+    "catalogSize": 61,
+    "sourceChecks": [
+      {
+        "id": "hayforkcabin",
+        "status": "active",
+        "price": 165000,
+        "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221"
+      },
+      {
+        "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+        "status": "active",
+        "price": 70000,
+        "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/"
+      },
+      {
+        "id": "vi-st-croix-adventure-pr-26-1811",
+        "status": "active",
+        "price": 215000,
+        "url": "https://www.seaglassvi.com/agents/briannanelthropp/search/homes-for-sale/250-adventure-pr-st-croix-00840-26-1811-84067/"
+      },
+      {
+        "id": "vi-st-croix-williams-delight-26-679",
+        "status": "active",
+        "price": null,
+        "url": "https://stthomasusvirginislandsrealestate.com/idx/177-William-s-De-WE-St-Croix-00840-mls_26-679/"
+      },
+      {
+        "id": "mx-el-sargento-casa-bonita-26-4753",
+        "status": "active",
+        "price": 225000,
+        "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/"
+      },
+      {
+        "id": "city-center-motel-burns-or",
+        "status": "pending; acceptance of backup offers unknown",
+        "price": 160000,
+        "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/"
+      },
+      {
+        "id": "es-nijar-calle-mayor-110464608",
+        "status": "unverified; direct URL inaccessible, exact ID search irrelevant",
+        "price": null,
+        "url": "https://www.idealista.com/en/inmueble/110464608/"
+      },
+      {
+        "id": "es-a-coruna-mill-compound-11-21",
+        "status": "indirect current offer excerpt; no full direct audit",
+        "price": 150000,
+        "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html"
+      }
+    ],
+    "remainingUnverified": 54,
+    "removed": [],
+    "photoFields": 60,
+    "missing": [
+      "es-nijar-calle-mayor-110464608"
+    ],
+    "photoTests": [
+      {
+        "id": "hayforkcabin",
+        "status": "rendered",
+        "url": "https://ap.rdcpix.com/9e98905d7947476716ae7b2721ae92fdl-m423043520rd-w960_h720.webp"
+      },
+      {
+        "id": "tbd-buckman-chama-nm",
+        "status": "inaccessible",
+        "url": "https://images.homes.com/listings/102/9447340105-129742422/0-buckman-rd-chama-nm-unit-20263078-primaryphoto.jpg"
+      },
+      {
+        "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+        "status": "inaccessible",
+        "url": "https://ssl.cdn-redfin.com/photo/114/bigphoto/160/7148160_0.jpg"
+      },
+      {
+        "id": "vi-st-croix-williams-delight-26-679",
+        "status": "inaccessible",
+        "url": "https://cdn.photos.sparkplatform.com/vir/20260407173808794375000000-o.jpg"
+      },
+      {
+        "id": "vi-st-croix-adventure-pr-26-1811",
+        "status": "inaccessible",
+        "url": "https://cdn.resize.sparkplatform.com/vir/640x480/true/20260920105407451446000000-o.jpg"
+      }
+    ],
+    "embedTests": 0,
+    "otherImagesUntested": 55,
+    "age": "No dated non-exempt expired record found in current catalog. Existing explicitly requested Williams Delight age exception retained per current script and December 6 observation."
+  },
+  "priorReview": "Checked catalog, archive, watchlist, GitHub code search for both MLS IDs, Dec 4/5 source logs and Dec 6 manual coverage and review files. No matches for the two candidates in those checks; older full journal not exhaustively checked.",
+  "production": {
+    "status": "previous production deploy ready, commit 0e3db2c4c43c07c8941ca4c68de70660e0cf501b; actual public JSON and UI inaccessible via web"
+  },
+  "nextWork": "Finish source inventory checks in unreached domains, resume all pending candidate original dates, title, photo checks, complete catalog age/status and image audit, confirm live IDs and tabs. No schedule edits."
+}
