@@ -1,0 +1,378 @@
+{
+  "date": "2026-12-07",
+  "scope": "all",
+  "mode": "manual connected web fallback",
+  "coverageComplete": false,
+  "reason": "No Dot attach tools exposed; local shell DNS probe failed for landless.netlify.app and realtor.com, landwatch.com DNS timed out. Collector not executed.",
+  "regionQueries": [
+    [
+      "OR",
+      "western Oregon coast range riverfront cabin private swimming hole for sale under $250000 December 2026 Oregon broker"
+    ],
+    [
+      "WA",
+      "western Washington Olympic Peninsula riverfront cabin recreational property for sale under $250000 November December 2026"
+    ],
+    [
+      "OR/WA",
+      "Oregon Washington former campground school camp motel for sale under $250000 Crexi Loopnet old house dreams"
+    ],
+    [
+      "CA",
+      "Northern California Trinity Humboldt riverfront cabin acreage for sale November December 2026 under 250000 broker"
+    ],
+    [
+      "West",
+      "New Mexico Colorado Nevada riverfront cabin former camp for sale under $250000 November 2026"
+    ],
+    [
+      "US",
+      "Michigan New York Vermont old school camp waterfront cabin for sale under $250000 December 2026"
+    ],
+    [
+      "PR",
+      "Puerto Rico finca casa cerca playa rio venta 150000 diciembre 2026 FinditPR"
+    ],
+    [
+      "MX",
+      "Mexico casa cerca playa venta USD 150000 diciembre 2026 broker Yucatan"
+    ],
+    [
+      "ES",
+      "España molino vivienda aldea venta 150000 diciembre 2026 Galicia Asturias"
+    ],
+    [
+      "FR",
+      "France ancien moulin gare maison éclusière vente 150000 décembre 2026 notaire"
+    ]
+  ],
+  "sourceSpecificQueries": [
+    {
+      "domain": "windermere.com",
+      "query": "site:windermere.com river cabin Washington recreational property 2026 under 200000 Olympic peninsula",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "countrybroker.com",
+      "query": "site:countrybroker.com Washington Oregon riverfront cabin acreage for sale 2026",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "martinoutdoorproperties.com",
+      "query": "site:martinoutdoorproperties.com Oregon creek river cabin property under 250000",
+      "status": "indirect indexed listing evidence"
+    },
+    {
+      "domain": "landandfarm.com",
+      "query": "site:landandfarm.com Oregon Coast Range creek frontage cabin 2026",
+      "status": "indirect indexed listing evidence"
+    },
+    {
+      "domain": "landwatch.com",
+      "query": "site:landwatch.com western Washington riverfront acreage cabin 2026 November; Oregon riverfront November 2026 acreage Oregon coast river frontage under 150000",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "crexi.com",
+      "query": "site:crexi.com Oregon Washington campground motel school property for sale under $250000",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "loopnet.com",
+      "query": "site:loopnet.com Oregon Washington former school motel campground sale $150000 $250000",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "oldhousedreams.com",
+      "query": "site:oldhousedreams.com Oregon Washington church school 2026 sale",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "govdeals.com",
+      "query": "site:govdeals.com Oregon Washington real estate land school surplus sale",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "landflip.com",
+      "query": "site:landflip.com Oregon creek river frontage 2026 under 150000",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "trinitycountyproperties.com",
+      "query": "site:trinitycountyproperties.com cabin creek land Trinity county November 2026 under 250000",
+      "status": "indirect indexed listing evidence"
+    },
+    {
+      "domain": "realtor.com",
+      "query": "site:realtor.com 181 N Rustic Ridge Lilliwaup 2575547",
+      "status": "indirect indexed listing evidence"
+    },
+    {
+      "domain": "unitedcountry.com",
+      "query": "site:unitedcountry.com Oregon Washington riverfront cabin property for sale 2026",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "rvparkstore.com",
+      "query": "site:rvparkstore.com Oregon Washington campground for sale under 250000",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "bizbuysell.com",
+      "query": "site:bizbuysell.com Oregon Washington campground motel property sale under 250000",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "circaoldhouses.com",
+      "query": "site:circaoldhouses.com Oregon Washington school church for sale 2026",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "publicsurplus.com",
+      "query": "site:publicsurplus.com Oregon Washington real property school surplus auction",
+      "status": "attempted; no matching result reviewed"
+    },
+    {
+      "domain": "landsearch.com",
+      "query": "site:landsearch.com western Oregon riverfront December 2026 cabin creek acreage; western Washington riverfront December 2026 recreational acreage",
+      "status": "indirect indexed listing evidence"
+    }
+  ],
+  "additionalQueries": [
+    "425 Bill 150000 Wolf Creek 220231313 December 2026",
+    "181 N Rustic Ridge 2575547 listing history August 2026",
+    "western Oregon riverfront cabin for sale December 2026 listed Oregon coast creek cabin acreage 150000",
+    "western Washington riverfront recreational cabin December 2026 listed Lewis county Cowlitz Grays Harbor",
+    "Oregon coast riverfront land cabin acreage Dec 2026 Siletz Alsea Siuslaw Umpqua under 250000",
+    "Washington southwest riverfront cabin acreage 2026 Lewis Cowlitz Grays Harbor under 200000",
+    "Oregon Washington former church school for sale under 250000 December 2026",
+    "46760 Highway 242 Myrtle Point listing history listed 2026 Redfin Zillow",
+    "46760 Highway 242 Myrtle Point jpg listing photos",
+    "181 N Rustic Ridge Lilliwaup jpg photo listing",
+    "46760 HIGHWAY 242 Pacific Coast real estate",
+    "181 N Rustic Ridge Lilliwaup earlier listing 2025 2024 cabin",
+    "0 Richardson Upriver Walton Oregon 508748443 listing history",
+    "226 Antoine Creek Tonasket 2603292 history listed 2026"
+  ],
+  "reviewedPages": [
+    {
+      "url": "https://www.nwmls.com/home-details/181-n-rustic-ridge-dr-lilliwaup-wa-98555/3fDzVutmFnM",
+      "outcome": "published; explicit original date Aug 28, active, community waterfront only; direct open returned iframe but indexed MLS content and Redfin detailed history reviewed"
+    },
+    {
+      "url": "https://www.redfin.com/WA/Lilliwaup/181-N-Rustic-Ridge-Dr-98555/home/161238342",
+      "outcome": "full source page and photo links opened; active"
+    },
+    {
+      "url": "https://ssl.cdn-redfin.com/photo/1/bigphoto_hybrid/547/2575547_1.webp",
+      "outcome": "actual image visually retrieved; matching cabin, embedding untested"
+    },
+    {
+      "url": "https://ssl.cdn-redfin.com/photo/1/bigphoto_hybrid/547/2575547_9_1.webp",
+      "outcome": "matching aerial confirms community access separate from subject parcels"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+      "outcome": "existing; price reduction 175000 to 150000"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Wolf-Creek/425-Bill-Ln-97497/home/133169314",
+      "outcome": "RMLS pending Dec 5, ODS active; earlier Oct 24 listing history"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/425-Bill-Ln_Wolf-Creek_OR_97497_M11351-30868",
+      "outcome": "pending; price corroborated"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/or/wolf-creek/425-bill-ln/pid_74848202/",
+      "outcome": "ODS active; price corroborated"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20310236-15147-Ca-3-Hayfork-CA-96041",
+      "outcome": "existing active"
+    },
+    {
+      "url": "https://www.brantleychristianson.com/listings/325195403",
+      "outcome": "existing Mapleton active"
+    },
+    {
+      "url": "https://martinoutdoorproperties.com/idx/261-Fay-Lane-Wolf-Creek-OR-97497-mls_220202869/",
+      "outcome": "excluded: original May 2025"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/46760-Highway-242_Myrtle-Point_OR_97458_M22570-95651?from=srp_next",
+      "outcome": "excluded: original June 2025/2026 relisting"
+    },
+    {
+      "url": "https://www.movoto.com/walton-or/0-richardson-upriver-rd-walton-or-97490-491_23089617/",
+      "outcome": "excluded: prior Dec 2023 listing"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/226-antoine-creek-road-tonasket-wa-98855/cRSjpNM9L1o",
+      "outcome": "pending; east side"
+    },
+    {
+      "url": "https://www.wicklundre.com/listing/nwmls-2583484/960-Duckabush-Rd-Brinnon-WA-98320",
+      "outcome": "pending"
+    },
+    {
+      "url": "https://www.trulia.com/home/9860-siletz-hwy-lincoln-city-or-97367-2058034393",
+      "outcome": "pending"
+    },
+    {
+      "url": "https://www.landandfarm.com/property/residential-wolf-creek-or-43519802/",
+      "outcome": "archive match; original too old"
+    },
+    {
+      "url": "https://rexmont.com/homes-for-sale/NWM164149452",
+      "outcome": "over budget"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/or/westlake/siltcoos-lk-float-hm/pid_74399071/",
+      "outcome": "land ownership/acreage not verified"
+    },
+    {
+      "url": "https://www.coldwellbanker.com/ny/west-leyden/615-witzigman-rd/lid-P00800000HLOnXCCqiWKsTMjgXyOnaXIXoTRbatw",
+      "outcome": "unreviewed original history and image"
+    },
+    {
+      "url": "https://www.finditpr.com/puerto-rico/casas-en-venta",
+      "outcome": "inventory leads only"
+    },
+    {
+      "url": "https://www.tierra-maya.com/listings/es/6/0",
+      "outcome": "inventory leads only"
+    },
+    {
+      "url": "https://www.fotocasa.es/es/comprar/casas-rurales/lugo-provincia/a-marina-central/l?sortOrderDesc=false&sortType=price",
+      "outcome": "inventory leads only"
+    },
+    {
+      "url": "https://www.paruvendu.fr/immobilier/vente/moulin/",
+      "outcome": "inventory leads only"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/140-Sherry-Ln-Antonito-CO-81120/455192541_zpid/",
+      "outcome": "appears too old; needs title and original age review"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/detail-12_10095775-38550-State-Hwy-299-Junction-City-CA-96048",
+      "outcome": "unreviewed history"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-12_10050960-6269-Dutch-Creek-Rd-Junction-City-CA-96048",
+      "outcome": "BLM separates parcel from river; age unverified"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-12_10124497-41-Viola-Ln-Lewiston-CA-96052",
+      "outcome": "history and photos unverified"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Waldport/2277-SE-Nelson-Wayside-Dr-97394/home/206869902",
+      "outcome": "ordinary vacant parcel, water nearby"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Siletz/386-SW-Siletz-River-Dr-97380/home/134145991",
+      "outcome": "older than four months per reported 241 days"
+    },
+    {
+      "url": "https://www.northwestfirstrealtors.com/mls/2126-spencer-road-salkum-wa-98582-2495772",
+      "outcome": "river view; original age not verified"
+    },
+    {
+      "url": "https://www.brantleychristianson.com/listings/405875347",
+      "outcome": "river corridor land; access and age history unverified"
+    }
+  ],
+  "manifestSourcesNotSpecificallyReached": [
+    "land.com",
+    "landsamerica.com",
+    "bizquest.com",
+    "mobilehomeparkstore.com",
+    "thecampgroundconnection.com",
+    "campgroundmarketplace.com",
+    "parkbrokerage.com",
+    "parkmarketplace.com",
+    "hotspringsforsale.com",
+    "historicproperties.com",
+    "preservationdirectory.com",
+    "realestatesales.gov",
+    "disposal.gsa.gov",
+    "bid4assets.com",
+    "auction.com",
+    "oregon.gov",
+    "des.wa.gov",
+    "dgs.ca.gov",
+    "siskiyoucounty.gov",
+    "idealista.com",
+    "pisos.com",
+    "habitaclia.com",
+    "kyero.com",
+    "thinkspain.com",
+    "spainhouses.net",
+    "aldeasabandonadas.com",
+    "galicianrustic.com",
+    "inmuebles24.com",
+    "propiedades.com",
+    "lamudi.com.mx",
+    "easybroker.com",
+    "vivanuncios.com.mx",
+    "point2homes.com",
+    "mexintl.com.mx",
+    "puertoricorealtorsmls.com",
+    "clasificadosonline.com",
+    "compraymudate.com",
+    "casaalertapr.com",
+    "remax.com",
+    "tropicalcoastproperties.com",
+    "immobilier.notaires.fr",
+    "immonot.com",
+    "seloger.com",
+    "leggett-immo.com",
+    "optimhome.com",
+    "espaces-atypiques.com",
+    "gsa.gov",
+    "casalerta.com",
+    "landsofamerica.com",
+    "oregonsheriffs.org",
+    "campgroundbrokers.com",
+    "remax-realrealtypr.com",
+    "grupocountryhomes.com",
+    "thecampgroundmarketplace.com",
+    "www.campshermancabin.com",
+    "nwhotelinvestor.com",
+    "yucatanbeachandcityproperties.com",
+    "nat-immobilier.fr",
+    "keithmccuerealty.com",
+    "pincali.com",
+    "aquimicasa.net",
+    "rvproperty.com",
+    "rockwellrealestate.com",
+    "firstcommercialoregon.com",
+    "realspeicher.com",
+    "westcoastrealestateandappraisal.com"
+  ],
+  "unresolved": "Most named sources and most existing listing URLs not audited; no complete existing-photo or embed audit. Prior scheduled receipt checked for duplicate of new MLS; earlier journal not fully reviewed.",
+  "publication": {
+    "commit": "17435c4b2ab11516bf5fe33bf258e5c988a7fd6a",
+    "added": [
+      "wa-lilliwaup-rustic-ridge-2575547"
+    ],
+    "priceUpdates": [
+      "425-bill-lane-wolf-creek-or"
+    ],
+    "count": 60,
+    "archiveUnchanged": 73
+  },
+  "photoHealth": {
+    "existing": 59,
+    "existingWithImage": 58,
+    "existingMissing": [
+      "es-nijar-calle-mayor-110464608"
+    ],
+    "existingImagesUntested": 58,
+    "newImageRetrieved": 1,
+    "embedTests": 0
+  },
+  "next": "Continue source-specific inventories and earlier journal review; audit current catalog original status and image responses; verify deployment."
+}
