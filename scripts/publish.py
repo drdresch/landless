@@ -9,7 +9,7 @@ from pathlib import Path
 
 from catalog import apply
 from verify import verify
-from discover import PRIVATE, ROOT, read, save, today
+from discover import PRIVATE, ROOT, is_excluded_island_apartment, read, save, today
 
 
 def git(folder,*args):
@@ -20,7 +20,7 @@ def update_watchlist(watch, observations, day):
     by_url={r["url"]:r for r in watch}
     for obs in observations:
         w=obs.get("watch")
-        if not w:
+        if not w or is_excluded_island_apartment(w):
             continue
         if not obs.get("evidence") or not obs.get("source","").startswith("https://") or w["askingUSD"]<=250000:
             raise ValueError("invalid above-budget observation")

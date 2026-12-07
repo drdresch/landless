@@ -13,12 +13,10 @@ from datetime import datetime, timezone
 from discover import PRIVATE, ROOT, fetch, is_maine_lead, is_excluded_island_apartment, read, save, today
 
 AREAS = {
-    "OR": ["Oregon"], "WA": ["Washington state"], "CA": ["Northern California"],
+    "OR": ["western Oregon", "Oregon coast", "Willamette Valley Oregon", "western Cascade foothills Oregon", "Oregon"], "WA": ["western Washington", "southwest Washington", "Olympic Peninsula Washington", "Puget Sound Washington", "Washington state"], "CA": ["Northern California"],
     "West": ["New Mexico", "Nevada", "Colorado", "Arizona"],
     "US": ["Vermont", "New York state", "Great Lakes", "warm inland southern USA"],
     "FR": ["France"], "ES": ["España"], "MX": ["México"], "PR": ["Puerto Rico"],
-    "SX": ["Sint Maarten", "St Maarten"],
-    "VI": ["St. Croix USVI"],
 }
 SUBAREAS = {"OR":["Oregon coast","Wallowa County Oregon","Rogue River Oregon","Umpqua Oregon"],
     "WA":["Olympic Peninsula Washington","Columbia Gorge Washington","eastern Washington"],
@@ -26,9 +24,7 @@ SUBAREAS = {"OR":["Oregon coast","Wallowa County Oregon","Rogue River Oregon","U
     "FR":["Bretagne","Normandie","Limousin","Centre-Val de Loire","Occitanie"],
     "ES":["Galicia","Asturias","Andalucía"],"MX":["Yucatán","Campeche","Jalisco","Nayarit"],
     "PR":["oeste de Puerto Rico","sur de Puerto Rico","norte de Puerto Rico","este de Puerto Rico"],
-    "SX":["Simpson Bay Sint Maarten","Cole Bay Sint Maarten","Maho Sint Maarten",
-          "Cupecoy Sint Maarten","Philipsburg Sint Maarten","Point Blanche Sint Maarten"],
-    "VI":["Frederiksted St. Croix","Christiansted St. Croix","Kingshill St. Croix"]}
+    }
 RESORTS = ["former campground", "former RV park", "former fishing resort",
            "former summer camp", "closed hot springs resort", "former mobile home park",
            "church camp", "scout camp", "cabin court", "campground liquidation"]
@@ -45,10 +41,6 @@ LOCAL = {
     "MX": ("se vende USD", ["casa frente al mar", "cabañas con terreno", "antiguo balneario con vivienda", "rancho con río", "casa cerca playa", "posada en venta"]),
     "ES": ("en venta", ["aldea con casa", "molino con vivienda", "balneario con alojamiento", "casa cerca playa", "casa rural junto al río", "subasta vivienda"]),
     "PR": ("en venta", ["antiguo parador", "finca con casa", "casa cerca playa", "campamento con cabañas", "antiguo motel"]),
-    "SX": ("for sale under $250,000 USD", ["small detached house", "cottage",
-                                          "standalone fixer-upper house", "separately deeded townhouse"]),
-    "VI": ("for sale under $250,000 USD", ["single-family house", "fixer-upper house",
-                                          "detached cottage", "small house near the beach"]),
 }
 GROUPS = {"Spain":"ES","France":"FR","Mexico":"MX","PR":"PR","casalerta.com":"PR",
           "remax-realrealtypr.com":"PR","grupocountryhomes.com":"ES",
@@ -68,7 +60,7 @@ def is_excluded_query(area, query):
 def plan(day, scope, region=None, category=None):
     areas = list(AREAS) if scope == "all" else ["OR","WA","CA"]
     sources = read(ROOT/"research/source-coverage/2026-11-30-manual.json")["sources"] + read(PRIVATE/"sources.json",[])
-    sources = [source for source in sources if not is_maine_lead(source)]
+    sources = [source for source in sources if not (is_maine_lead(source) or is_excluded_island_apartment(source))]
     for area in areas:
         if region and area != region:
             continue
@@ -77,11 +69,11 @@ def plan(day, scope, region=None, category=None):
             for term in terms:
                 if category is None or category==term:
                     yield area, f"{where} {term} {suffix}"
-            if area != "VI" and (category is None or category=="history"):
+            if category is None or category=="history":
                 yield area, f"{where} historical closure former resort name"
         if category in (None,"history"):
             for row in read(PRIVATE/"watchlist.json",[]):
-                if not is_maine_lead(row) and (row.get("region")==area or (not row.get("region") and AREAS[area][0].lower() in row.get("name","").lower())):
+                if not (is_maine_lead(row) or is_excluded_island_apartment(row)) and (row.get("region")==area or (not row.get("region") and AREAS[area][0].lower() in row.get("name","").lower())):
                     yield area, '"'+row["name"]+'" property price sale auction'
         if category not in (None,"sources"):
             continue
@@ -117,7 +109,7 @@ def focused_plan(day, scope, region=None, category=None):
                     yield area,f"{where} {term} {suffix}"
         if category in (None,"history"):
             for row in read(PRIVATE/"watchlist.json",[]):
-                if row.get("region")==area and row.get("name") and not is_maine_lead(row):
+                if row.get("region")==area and row.get("name") and not (is_maine_lead(row) or is_excluded_island_apartment(row)):
                     yield area,f'"{row["name"]}" property price sale auction'
         if category not in (None,"sources"):
             continue
@@ -236,7 +228,7 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
                 else:
                     for page in state["pages"]:
                         page.setdefault("date",prior.name)
-                yield from (row for row in state["results"].values() if not is_maine_lead(row))
+                yield from (row for row in state["results"].values() if not (is_maine_lead(row) or is_excluded_island_apartment(row)))
                 if not state["done"]:
                     resumed.append((current,state))
     for area,q in planned:

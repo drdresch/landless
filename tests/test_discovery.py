@@ -48,54 +48,34 @@ class DiscoveryTests(unittest.TestCase):
 
     def test_regional_and_historical_queries(self):
         all_jobs=list(plan(DAY,"all"))
-        self.assertEqual(len({area for area,_ in all_jobs}),11)
+        self.assertEqual(len({area for area,_ in all_jobs}),9)
         self.assertEqual({area for area,_ in plan(DAY,"resorts")},{"OR","CA","WA"})
         self.assertTrue(any("historical closure" in q for _,q in all_jobs))
         for planner in (plan, focused_plan):
             queries = list(planner(DAY, "all"))
             self.assertFalse(any("maine" in query.lower() for _, query in queries))
-            self.assertTrue(any(area == "SX" and "detached house" in query and "$250,000" in query
-                                for area, query in queries))
-            self.assertTrue(any(area == "VI" and "St. Croix" in query and "under $250,000" in query
-                                for area, query in queries))
+            self.assertFalse(any(area in {"SX", "VI"} for area, query in queries))
+            self.assertTrue(any(area == "OR" and "western Oregon" in query for area, query in queries))
+            self.assertTrue(any(area == "WA" and "western Washington" in query for area, query in queries))
 
-    def test_sint_maarten_apartment_queries_and_leads_are_excluded(self):
-        self.assertTrue(is_excluded_query("SX", "Sint Maarten studio condo for sale"))
-        self.assertTrue(is_excluded_island_apartment({"region": "SX", "title": "Studio apartment in Maho"}))
-        self.assertFalse(is_excluded_island_apartment({"region": "SX", "title": "House with a guest studio"}))
-        self.assertFalse(is_excluded_island_apartment({"region": "FR", "title": "Condo in France"}))
-
-    def test_publication_rejects_maine_and_only_admits_sint_maarten_houses(self):
-        record = dict(BASE, acres=.2, categories=["getaway"],
-                      features=["buildings"], image="https://example.org/unit.jpg")
-        observation = observe(status="active", identityChecked=True, photoChecked=True,
-                              originalListed="2026-11-10")
-        with self.assertRaisesRegex(ValueError, "Maine"):
-            apply([], [], [dict(observation, record=dict(record, state="ME", acres=2))], DAY)
-        house = dict(observation, record=dict(record, state="SX", propertyType="house"), residentialVerified=True,
-                     advertisedUSD=True)
-        self.assertEqual(apply([], [], [house], DAY)[2]["added"], ["test"])
-        with self.assertRaisesRegex(ValueError, "existing dwelling"):
-            apply([], [], [dict(house, residentialVerified=False)], DAY)
-        with self.assertRaisesRegex(ValueError, "must be houses"):
-            apply([], [], [dict(house, record=dict(house["record"], propertyType="condo"))], DAY)
-
-    def test_st_croix_price_type_and_requested_older_listing(self):
-        record = dict(BASE, state="VI", island="St. Croix", propertyType="house", acres=.23,
-                      price=57000, categories=["getaway"], features=["buildings"], image="https://example.org/house.jpg")
-        obs = observe(status="active", identityChecked=True, photoChecked=True,
-                      originalListed="2026-03-09", record=record, advertisedUSD=True, residentialVerified=True)
-        self.assertEqual(apply([], [], [obs], DAY)[2]["expired"], ["test"])
-        rows, archived, result = apply([], [], [dict(obs, keepWhileAvailable=True)], DAY)
-        self.assertEqual(result["added"], ["test"])
-        self.assertEqual(rows[0]["originalListed"], "2026-03-09")
-        self.assertEqual(apply(rows, archived, [], DAY)[0], rows)
-        self.assertEqual(apply(rows, archived, [observe(status="sold")], DAY)[0], [])
-        with self.assertRaisesRegex(ValueError, "below"):
-            apply([], [], [dict(obs, record=dict(record, price=250000))], DAY)
-        with self.assertRaisesRegex(ValueError, "houses"):
-            apply([], [], [dict(obs, record=dict(record, propertyType="condo"))], DAY)
-        self.assertTrue(is_excluded_island_apartment({"region": "VI", "title": "Studio in Christiansted"}))
+    def test_caribbean_geography_exclusion(self):
+        self.assertTrue(is_excluded_query("SX", "Sint Maarten house for sale"))
+        self.assertTrue(is_excluded_island_apartment({"region":"VI","title":"House"}))
+        self.assertTrue(is_excluded_island_apartment({"region":"US","title":"House in St. Croix"}))
+        self.assertFalse(is_excluded_island_apartment({"region":"PR","title":"House in Puerto Rico"}))
+        self.assertFalse(is_excluded_island_apartment({"region":"MX","title":"Caribbean coast house"}))
+        record = dict(BASE, acres=.2, categories=["getaway"], features=["buildings"], image="https://example.org/unit.jpg")
+        obs=observe(status="active",identityChecked=True,photoChecked=True,originalListed="2026-11-10",residentialVerified=True,advertisedUSD=True)
+        for state in ("SX","VI","JM"):
+            with self.assertRaisesRegex(ValueError,"Caribbean"):
+                apply([],[],[dict(obs,record=dict(record,state=state))],DAY)
+            public,archive,result=apply([dict(record,state=state)],[],[],DAY)
+            self.assertEqual(public,[])
+            self.assertEqual(archive[0]["added"],BASE["added"])
+            self.assertEqual(result["geographyExcluded"],["test"])
+        with self.assertRaisesRegex(ValueError,"Maine"):
+            apply([],[],[dict(obs,record=dict(record,state="ME"))],DAY)
+        self.assertEqual(apply([],[],[dict(obs,record=dict(record,state="PR"))],DAY)[2]["added"],["test"])
 
     def test_checkpoint(self):
         with tempfile.TemporaryDirectory() as d:

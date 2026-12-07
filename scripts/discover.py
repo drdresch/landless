@@ -18,8 +18,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PRIVATE = ROOT / "research" / "pipeline"
 REGIONS = {"OR": "Oregon", "WA": "Washington", "CA": "Northern California",
            "West": "New Mexico Nevada Colorado Arizona", "US": "Other eligible U.S. areas",
-           "PR": "Puerto Rico", "MX": "México", "ES": "España", "FR": "France",
-           "SX": "Sint Maarten", "VI": "St. Croix"}
+           "PR": "Puerto Rico", "MX": "México", "ES": "España", "FR": "France"}
 
 MAINE_SOURCES = {
     "realtyofmaine.com", "acres-away.com", "meservier.com", "maryroyportland.com",
@@ -32,14 +31,22 @@ def is_maine_state(value):
     return str(value or "").strip().upper() in {"ME", "MAINE"}
 
 
+CARIBBEAN_EXCLUDED = {"SX", "VI", "VG", "BQ", "CW", "AW", "BS", "JM", "DO", "DM", "AG", "BB", "GD", "KN", "LC", "VC", "TT", "TC", "KY", "HT", "CU", "MF", "BL", "GP", "MQ"}
+CARIBBEAN_SOURCES = {"kwsintmaarten.com", "myrealestatesxm.com", "realestatesxm.com", "4u-realestate.org", "coldwellbankervi.com", "seaglassproperties.com", "caribbeanlifeproperties.com", "seaglassvi.com", "stthomasusvirginislandsrealestate.com"}
+
+
 def is_excluded_island_apartment(row):
-    house_only_regions = {"SX", "VI"}
-    if row.get("region") not in house_only_regions and row.get("state") not in house_only_regions:
+    """Legacy helper name: exclude Caribbean jurisdictions other than Puerto Rico."""
+    if any(str(row.get(k) or "").upper() in CARIBBEAN_EXCLUDED for k in ("state", "region")):
+        return True
+    parts = urllib.parse.urlsplit(row.get("url") or "")
+    host = (parts.hostname or row.get("domain") or row.get("source") or "").lower()
+    if any(host == domain or host.endswith("." + domain) for domain in CARIBBEAN_SOURCES):
+        return True
+    if str(row.get("state") or row.get("region") or "").upper() in {"PR", "MX"}:
         return False
-    # A house with a separate studio still meets the search preference.
-    label = row.get("title") or row.get("name") or ""
-    match = re.search(r"\b(studios?|condominiums?|condos?|apartments?|houses?|townhouses?|cottages?|bungalows?|villas?|homes?)\b", label, re.I)
-    return bool(match and match.group(1).lower().startswith(("studio", "condo", "apartment")))
+    label = " ".join(str(row.get(k) or "") for k in ("title","name","location","address")) + " " + parts.path.replace("-", " ")
+    return bool(re.search(r"\b(?:St\.?\s*Croix|Sint Maarten|St\.?\s*Maarten|Saint Martin|(?:U\.?S\.? |British )?Virgin Islands|USVI|St\.?\s*Thomas|St\.?\s*John|Cayman Islands|Bahamas|Turks and Caicos|Dominican Republic|Jamaica|Barbados|Aruba|Curaçao|Curacao|Bonaire|Haiti|Cuba|Antigua and Barbuda|Saint Lucia|Saint Kitts|Saint Vincent|Trinidad and Tobago|Grenada|Guadeloupe|Martinique|Montserrat|Anguilla)\b", label, re.I))
 
 
 def is_maine_lead(row):

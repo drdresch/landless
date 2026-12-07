@@ -128,7 +128,7 @@ def configured_sources(scope):
     items=read(ROOT/"research/source-coverage/2026-11-30-manual.json")["sources"] + read(PRIVATE/"sources.json",[])
     sources={}
     for item in items:
-        if is_maine_lead(item):
+        if is_maine_lead(item) or is_excluded_island_apartment(item):
             continue
         domain=item["domain"]
         region=source_region(item)
