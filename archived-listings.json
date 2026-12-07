@@ -2407,5 +2407,49 @@
     "originalDateSource": "https://www.redfin.com/ME/Haynesville/AR013-01-3-2-04497/home/204544699",
     "archived": "2026-12-06",
     "removalReason": "Maine removed from Landless search area."
+  },
+  {
+    "id": "ellicottville",
+    "name": "Yurt retreat on Mansfield Creek",
+    "location": "Ellicottville, Cattaraugus County",
+    "state": "NY",
+    "price": 184900,
+    "acres": 13.23,
+    "water": "Mansfield Creek runs through the land.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Three yurts, cabin with loft, treehouse and walkways.",
+    "utilities": "Capped unused well; no installed septic; power at road.",
+    "why": "Existing glamping structures with creek and wooded acreage.",
+    "risks": "Outside preferred West; major wastewater and winterization work likely.",
+    "categories": [
+      "getaway",
+      "income",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "park",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
+    "score": 8,
+    "image": "https://ssl.cdn-redfin.com/photo/189/mbpaddedwide/422/genMid.S1723422_0.jpg",
+    "updated": "2026-12-01",
+    "source": "Public listing",
+    "added": "2026-11-20",
+    "originalListed": "2025-06-25",
+    "originalDateSource": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
+    "priceHistory": [
+      {
+        "from": 194900,
+        "to": 184900,
+        "date": "2026-12-01",
+        "source": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560"
+      }
+    ],
+    "archived": "2026-12-07",
+    "removalReason": "Verified original listing exceeds four calendar months: same yurt property listed June 25, 2025 (B1616796), removed Oct 9, 2026 and relisted Oct 19, 2026 (S1723422); corroborated by Realty.com and Zillow. Still advertised; not marked sold."
   }
 ]

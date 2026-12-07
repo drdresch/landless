@@ -267,6 +267,42 @@
         "https://www.realtor.com/realestateandhomes-detail/20-Hope-Pr_Saint-Croix_VI_00840_M92915-73289"
       ],
       "status": "direct listing opened"
+    },
+    {
+      "domain": "leggett-immo.com",
+      "query": "site:leggett-immo.com ancienne gare maison à vendre 150000 terrain",
+      "results": [],
+      "status": "search only, no verified match"
+    },
+    {
+      "domain": "casalerta.com",
+      "query": "site:casalerta.com Puerto Rico casa playa finca venta 150000",
+      "results": [
+        "https://casalerta.com/listings/3761628",
+        "https://www.casalerta.com/listings/2623884"
+      ],
+      "status": "indirect; no verified area/date"
+    },
+    {
+      "domain": "inmuebles24.com",
+      "query": "site:inmuebles24.com casa frente al mar USD 150000 casa Yucatán venta",
+      "results": [],
+      "status": "search only; no verified match"
+    },
+    {
+      "domain": "campgroundbrokers.com",
+      "query": "site:campgroundbrokers.com campground for sale Washington Oregon California",
+      "results": [
+        "https://www.campgroundbrokers.com/campgrounds",
+        "https://www.campgroundbrokers.com/campgrounds/starbuck-lyons-ferry-marina-koa"
+      ],
+      "status": "direct inventory opened; over budget"
+    },
+    {
+      "domain": "bid4assets.com",
+      "query": "site:bid4assets.com Oregon Washington school real property auction sale",
+      "results": [],
+      "status": "search only; no verified match"
     }
   ],
   "additionalQueries": [
@@ -275,7 +311,49 @@
     "\"Moulins la Marche\" \"ancienne gare\" \"123 000\" date",
     "\"20 Hope\" \"St Croix\" property for sale before November 2026",
     "\"30 Carretera 157\" Orocovis house sale before September 2026",
-    "\"110464608\" Nijar calle mayor casa venta"
+    "\"110464608\" Nijar calle mayor casa venta",
+    {
+      "query": "Washington state riverfront acreage under $150,000 \"acres\" \"river frontage\" land for sale 2026 Okanogan Stevens Pacific County"
+    },
+    {
+      "query": "Sint Maarten Dutch side house cottage for sale under $250000 standalone fixer upper St Peters Dutch Cul de Sac"
+    },
+    {
+      "query": "Yucatan beach house USD $150000 for sale Chuburna Chelem Progreso local broker existing house 2026"
+    },
+    {
+      "query": "Oregon former school church campground property sale $200000 former schoolhouse 2026 real estate"
+    },
+    {
+      "query": "Michigan Wisconsin Minnesota former summer camp retreat church school real estate for sale under $250000"
+    },
+    {
+      "query": "site:leggett-immo.com ancienne gare maison à vendre 150000 terrain"
+    },
+    {
+      "query": "site:casalerta.com Puerto Rico casa playa finca venta 150000"
+    },
+    {
+      "query": "site:inmuebles24.com casa frente al mar USD 150000 casa Yucatán venta"
+    },
+    {
+      "query": "site:campgroundbrokers.com campground for sale Washington Oregon California"
+    },
+    {
+      "query": "site:bid4assets.com Oregon Washington school real property auction sale"
+    },
+    {
+      "query": "\"2 XXX North River\" \"2605996\" Cosmopolis listing date Spivey"
+    },
+    {
+      "query": "\"2605996\" North River Spivey Realty"
+    },
+    {
+      "query": "\"2605996\" \"15071543018\" Cosmopolis earlier listing"
+    },
+    {
+      "query": "\"B1616796\" \"7756\" Ellicottville yurts Mansfield Creek listing June 2025"
+    }
   ],
   "notReachedManifestDomains": [
     "land.com",
@@ -292,7 +370,6 @@
     "preservationdirectory.com",
     "realestatesales.gov",
     "disposal.gsa.gov",
-    "bid4assets.com",
     "auction.com",
     "dgs.ca.gov",
     "siskiyoucounty.gov",
@@ -303,7 +380,6 @@
     "thinkspain.com",
     "spainhouses.net",
     "galicianrustic.com",
-    "inmuebles24.com",
     "propiedades.com",
     "lamudi.com.mx",
     "vivanuncios.com.mx",
@@ -316,14 +392,11 @@
     "tropicalcoastproperties.com",
     "immonot.com",
     "seloger.com",
-    "leggett-immo.com",
     "optimhome.com",
     "espaces-atypiques.com",
     "gsa.gov",
-    "casalerta.com",
     "landsofamerica.com",
     "oregonsheriffs.org",
-    "campgroundbrokers.com",
     "remax-realrealtypr.com",
     "grupocountryhomes.com",
     "thecampgroundmarketplace.com",
@@ -511,7 +584,154 @@
   },
   "priorReview": "Checked catalog, archive, watchlist, GitHub code search for both MLS IDs, Dec 4/5 source logs and Dec 6 manual coverage and review files. No matches for the two candidates in those checks; older full journal not exhaustively checked.",
   "production": {
-    "status": "previous production deploy ready, commit 0e3db2c4c43c07c8941ca4c68de70660e0cf501b; actual public JSON and UI inaccessible via web"
+    "status": "previous production deploy ready, commit 0e3db2c4c43c07c8941ca4c68de70660e0cf501b; actual public JSON and UI inaccessible via web",
+    "additionsCommit": "a003023d0825044d0b30590ae39ed17c60e66b1e",
+    "additionsDeploy": "6b16d96a89cbbf76fa912cf1",
+    "additionsDeployState": "ready",
+    "additionsPublishedAt": "2026-12-07T16:06:17.886Z",
+    "finalAgeArchiveDeployment": "pending verification at commit time",
+    "publicCatalogDirectRead": "unavailable",
+    "tabs": "unverified"
   },
-  "nextWork": "Finish source inventory checks in unreached domains, resume all pending candidate original dates, title, photo checks, complete catalog age/status and image audit, confirm live IDs and tabs. No schedule edits."
+  "nextWork": "Finish source inventory checks in unreached domains, resume all pending candidate original dates, title, photo checks, complete catalog age/status and image audit, confirm live IDs and tabs. No schedule edits.",
+  "finalAdditionalLeads": [
+    {
+      "url": "https://www.redfin.com/WA/Cosmopolis/2-XXX-N-River-Rd-98537/home/207121640",
+      "status": "held; 5 acres $115000, Nov 24 MLS listing, photo not verified, flood exposure and county conflict; NWMLS and Realtor direct access failed"
+    },
+    {
+      "url": "https://www.realestateone.com/MI/Kalamazoo/Vicksburg/540-Grove-Street-Vicksburg-MI-49097/26036336-MISWMRIC",
+      "status": "held; conflicting pending and active evidence",
+      "cross": "https://www.landsearch.com/properties/600-grove-st-vicksburg-mi-49097/5412176"
+    },
+    {
+      "url": "https://www.realestateone.com/MI/Ogemaw/Prescott/329-N-Washington-Street-Prescott-MI-48756/1948870-MITAAR",
+      "status": "excluded; Aug 4 original date too old"
+    },
+    {
+      "url": "https://www.landandfarm.com/property/commercialsale-marcola-or-43057687/",
+      "status": "over budget"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Gilchrist/138140-Manzanita-Dr-97737/home/182047291",
+      "status": "over budget"
+    },
+    {
+      "url": "https://kwsintmaarten.com/listings/st-peters-fixer-upper-home",
+      "status": "over budget; indirect"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/Highway-96-Lots-71-30_Horse-Creek_CA_96050_M90399-64682",
+      "status": "older than cutoff per listing history"
+    }
+  ],
+  "finalExistingPageChecks": [
+    {
+      "id": "ridge",
+      "url": "https://castlerealtyhumboldt.com/homes-for-sale/57-Acres-Ridge-Road-Mad-River-CA-95526-438710520",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "redway",
+      "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "dayscreek",
+      "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "alpine",
+      "url": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "saltcreek",
+      "url": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "clearlake",
+      "url": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "norwich",
+      "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "clatskanie-rutters-shepard-5694421",
+      "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "chiloquin-eagle-meadows-5470326",
+      "url": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "51-fifth-st-moclips-wa",
+      "url": "https://www.byowner.com/homes/moclips/51-fifth-street-wa-98562-nwm2591250",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "1-private-dr-1752-chama-nm",
+      "url": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+      "status": "advertised for sale on exact page"
+    },
+    {
+      "id": "scotten",
+      "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+      "status": "opened; status evidence not fully resolved"
+    },
+    {
+      "id": "england",
+      "url": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+      "status": "opened; status evidence not fully resolved"
+    },
+    {
+      "id": "timber",
+      "url": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+      "status": "opened; status evidence not fully resolved"
+    },
+    {
+      "id": "ellicottville",
+      "url": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
+      "status": "advertised active, archived due to original date 2025-06-25",
+      "corroboration": [
+        "https://www.realty.com/land-listings/1047340922/7756-Route-219-Ellicottville-NY-14731",
+        "https://www.zillow.com/homedetails/7756-Route-219-N-21-Ellicottville-NY-14731/2058715369_zpid/"
+      ]
+    }
+  ],
+  "finalAudit": {
+    "existingBefore": 61,
+    "directListingAttempts": 22,
+    "activeVerified": 16,
+    "activeArchivedForAge": 1,
+    "pendingRetained": 1,
+    "unverified": 43,
+    "images": {
+      "catalogAfter": 62,
+      "withURL": 61,
+      "missing": 1,
+      "newRendered": 2,
+      "existingRendered": 1,
+      "existingInaccessible": 4,
+      "untestedURLBearing": 54,
+      "embedTests": 0,
+      "missingIDs": [
+        "es-nijar-calle-mayor-110464608"
+      ]
+    },
+    "archivedIDs": [
+      "ellicottville"
+    ],
+    "addedIDs": [
+      "pr-orocovis-bauta-abajo-66914",
+      "vi-st-croix-20-hope-26-2215"
+    ]
+  }
 }

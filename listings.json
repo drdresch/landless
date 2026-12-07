@@ -309,48 +309,6 @@
     "originalDateSource": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740"
   },
   {
-    "id": "ellicottville",
-    "name": "Yurt retreat on Mansfield Creek",
-    "location": "Ellicottville, Cattaraugus County",
-    "state": "NY",
-    "price": 184900,
-    "acres": 13.23,
-    "water": "Mansfield Creek runs through the land.",
-    "waterfront": true,
-    "waterType": "creek",
-    "buildings": "Three yurts, cabin with loft, treehouse and walkways.",
-    "utilities": "Capped unused well; no installed septic; power at road.",
-    "why": "Existing glamping structures with creek and wooded acreage.",
-    "risks": "Outside preferred West; major wastewater and winterization work likely.",
-    "categories": [
-      "getaway",
-      "income",
-      "retirement"
-    ],
-    "features": [
-      "waterfront",
-      "park",
-      "buildings",
-      "oddity"
-    ],
-    "url": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
-    "score": 8,
-    "image": "https://ssl.cdn-redfin.com/photo/189/mbpaddedwide/422/genMid.S1723422_0.jpg",
-    "updated": "2026-12-01",
-    "source": "Public listing",
-    "added": "2026-11-20",
-    "originalListed": "2026-10-19",
-    "originalDateSource": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560",
-    "priceHistory": [
-      {
-        "from": 194900,
-        "to": 184900,
-        "date": "2026-12-01",
-        "source": "https://www.redfin.com/NY/Ellicottville/7756-US-219-14731/home/170272560"
-      }
-    ]
-  },
-  {
     "id": "norwich",
     "name": "Chenango River family campground",
     "location": "Norwich, Chenango County",
