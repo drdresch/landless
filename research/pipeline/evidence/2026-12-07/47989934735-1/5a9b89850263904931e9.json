@@ -1,0 +1,125 @@
+{
+  "kind": "existing",
+  "id": "or-two-rivers-lot19-615387373",
+  "url": "https://www.rockwellrealestate.com/property/615387373/",
+  "checkedAt": "2026-12-08T05:02:38.611402+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.rockwellrealestate.com/property/615387373/",
+  "canonical": "https://www.rockwellrealestate.com/property/615387373/",
+  "sha256": "2d905f3db680a7e1a4e4b6f311663db94d2e3ddadba40245f032be827710ba73",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 19 Two Rivers RD, Crescent Lake, 97733 has  bedrooms,  bathrooms with  square feet.",
+    "keywords": "19 Two Rivers RD, Crescent Lake, 97733, MLS Number 615387373",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.rockwellrealestate.com/property/615387373/",
+    "og:type": "website",
+    "og:title": "19 Two Rivers RD, Crescent Lake, 97733",
+    "og:image": "https://property-images.realgeeks.com/orreg/b5c6068b5c49915ddae11f3acdd4c044.jpg",
+    "og:description": "Property 19 Two Rivers RD, Crescent Lake, 97733 has  bedrooms,  bathrooms with  square feet.",
+    "og:site_name": "Rockwell Real Estate LLC",
+    "og:street-address": "19 Two Rivers RD",
+    "og:locality": "Crescent Lake",
+    "og:postal-code": "97733",
+    "og:latitude": "43.343064",
+    "og:longitude": "-121.839435",
+    "google-site-verification": "f1h-XqR9x2fJCrZwvZ6ikDJ9UMrZQzUfK2Zt1ue6jh8",
+    "facebook-domain-verification": "5m1rvvamx2ylcy3wrhoc0e204woh6s",
+    "data-property-id": "6ad7bdbbe93bdd116406b7b6"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.rockwellrealestate.com/#organization",
+          "name": "Rockwell Real Estate LLC",
+          "url": "https://www.rockwellrealestate.com/",
+          "telephone": "541.292.4444",
+          "logo": "https://u.realgeeks.media/rockwellrealestate/logo-full-wht.png"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.rockwellrealestate.com/#website",
+          "url": "https://www.rockwellrealestate.com/",
+          "name": "Rockwell Real Estate LLC",
+          "publisher": {
+            "@id": "https://www.rockwellrealestate.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.rockwellrealestate.com/property/615387373/",
+      "url": "https://www.rockwellrealestate.com/property/615387373/",
+      "name": "19 Two Rivers RD, Crescent Lake",
+      "description": "Escape to 1.40 acres along the Little Deschutes River with views of the Cascade Mountain Range! A new well is installed; power is needed. A cleared area offers space for motor-homes or camping. Breathe in the crisp mountain air scented with pine, relax to the sound of wind through the trees, and enjoy star-filled night skies. Wildlife meanders through the subdivision, adding to the peaceful setting. Access to forestland from all four sides of the subdivision makes this a wonderful base for outdoor adventures. Enjoy paved roads maintained year-round, plus the convenience of a nearby store, gas, mailboxes, and storage units. Close to Odell, Crescent, and numerous other mountain lakes, with Willamette Pass Ski Area and a Pacific Crest Trail trailhead within approximately 20 minutes. Your mountain getaway awaits!  Possible Owner Terms available.",
+      "image": [
+        "https://property-images.realgeeks.com/orreg/b5c6068b5c49915ddae11f3acdd4c044.jpg",
+        "https://property-images.realgeeks.com/orreg/c6cc7f98fb7aee1a1ae3a262840c75ab.jpg",
+        "https://property-images.realgeeks.com/orreg/13f59702490b18f1abdc54b4d426b27f.jpg",
+        "https://property-images.realgeeks.com/orreg/086a9089444e17515a417915fd7a8141.jpg",
+        "https://property-images.realgeeks.com/orreg/6917293b8415809b64ea25381cf9afed.jpg"
+      ],
+      "datePosted": "2026-10-20",
+      "mainEntity": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "19 Two Rivers RD",
+          "addressLocality": "Crescent Lake",
+          "addressRegion": "OR",
+          "postalCode": "97733"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 43.343064,
+          "longitude": -121.839435
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 229000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.rockwellrealestate.com/#organization"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "Jake Rockwell",
+      "image": "https://u.realgeeks.media/rockwellrealestate/Rockwell_Long_NO_Contact_all_white.png",
+      "@id": "https://www.rockwellrealestate.com/#",
+      "url": "https://www.rockwellrealestate.com/",
+      "telephone": "541 292 4444",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ï»¿ï»¿839 E Jackson St Suite B",
+        "addressLocality": "Medford",
+        "addressRegion": "OR",
+        "postalCode": "97504",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 42.33132,
+        "longitude": -122.862586
+      },
+      "sameAs": [
+        "https://www.facebook.com/RockwellGroupSouthernOregon",
+        "https://www.instagram.com/rockwell_real_estate/",
+        "https://twitter.com/4rockwell",
+        "https://www.linkedin.com/company/rockwell-real-estate/",
+        "https://www.pinterest.ca/jaker0241/"
+      ]
+    }
+  ],
+  "text": "19 Two Rivers RD, Crescent Lake, 97733\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nContact Us\nSign up / Sign in\nShare\n541.292.4444\nShare this with your friends\nCopy\nClose\n541.292.4444\nRockwell Real Estate LLC\nCall\nClose\n19 Two Rivers RD, Crescent Lake, OR 97733\nCourtesy of Crescent Lake Realty, Inc .\n$229,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nSchedule Virtual Tour\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nSchedule Virtual Tour\nList Price\n$229,000\nStatus\nACTIVE\nMLS#\n615387373\nLot Size (Acres)\n1.4\nContact Us\nCall Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nCall Now\n541.292.4444\nProperty Description\nEscape to 1.40 acres along the Little Deschutes River with views of the Cascade Mountain Range! A new well is installed; power is needed. A cleared area offers space for motor-homes or camping. Breathe in the crisp mountain air scented with pine, relax to the sound of wind through the trees, and enjoy star-filled night skies. Wildlife meanders through the subdivision, adding to the peaceful setting. Access to forestland from all four sides of the subdivision makes this a wonderful base for outdoor adventures. Enjoy paved roads maintained year-round, plus the convenience of a nearby store, gas, mailboxes, and storage units. Close to Odell, Crescent, and numerous other mountain lakes, with Willamette Pass Ski Area and a Pacific Crest Trail trailhead within approximately 20 minutes. Your mountain getaway awaits! Possible Owner Terms available.\n541.292.4444\nContact Us\nSchedule Virtual Tour\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nArea\nKlamath County\nWaterfront Description\nYes\nRequest Info\nSchedule Showing\nSchedule Virtual Tour\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nThe content relating to real estate for sale on this site comes in part from the IDX program of the RMLS of Portland, Oregon. Real Estate listings held by brokerage firms other than this firm are marked with the RMLS logo, and detailed information about these properties include the name of the listing's broker. Listing content is copyright © 2026 RMLS of Portland, Oregon. All information provided is deemed reliable but is not guaranteed and should be independently verified. This content last updated on . Some properties which appear for sale on this web site may subsequently have sold or may no longer be available.\nOpen footer navigation menu\nHome\nAdvanced Search\nSell\nBuy\nFeatured Properties\nLuxury Homes\nResources\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nGet in Touch\nArizona: 480.500.7973 Oregon: 541.292.4444\nArizona Address\n6991 E Camelback Rd. D-300, Scottsdale, AZ 85251 Southern Oregon\n839 E Jackson St. Medford, OR, 97504 Willamette Valley\n425 SW 2nd Suite 101B, Albany, OR 97321\nAll Rights Reserved | Privacy Policy\nCondo Search\nMLS # Search\nForeclosure Search\nZip Code Search\nAddress Search\nSold Search\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nRockwell Real Estate Group | eXp Realty, LLC\nhttps://t3.realgeeks.media/thumbnail/4M7ZouL2Kjtb8jPdc6oljyy6dDU=/fit-in/200x43/filters:format(png)/u.realgeeks.media/rockwellrealestate/header.png\nhttps://t3.realgeeks.media/thumbnail/ARD8d3Uc8jp97-PqM8XT-BxJYEA=/fit-in/400x86/filters:format(png)/u.realgeeks.media/rockwellrealestate/header.png"
+}
