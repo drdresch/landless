@@ -2561,5 +2561,40 @@
     "originalDateSource": "https://redsunsetrealty.com/idx/20-Hope-PR-St-Croix-00840-mls_26-2215?m=20000814162956310481000000",
     "archived": "2026-12-07",
     "removalReason": "User geography preference: Caribbean islands other than Puerto Rico excluded. Not a sale-status determination."
+  },
+  {
+    "id": "chiloquin-eagle-meadows-5470326",
+    "name": "Eagle Meadows container camping cabin",
+    "location": "Chiloquin, Klamath County",
+    "state": "OR",
+    "price": 120000,
+    "acres": 20,
+    "water": "Sand-point well advertised; Williamson River visible in distance, NOT on-parcel river frontage.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Customized 20-foot shipping container used as camping cabin, outhouse, gravel camping area and firepit.",
+    "utilities": "Sand-point well claimed; off-grid. No approved septic, residential dwelling permit or grid power confirmed.",
+    "why": "A 20-acre camping setup with a container cabin, meadow, well and an $80K advertised price reduction.",
+    "risks": "EFU-G zoning, container legal use, well reliability, fire restrictions and forest-road access require verification.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "well",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326",
+    "score": 8.1,
+    "image": "https://cdn.landsearch.com/listings/4VTyt/large/chiloquin-or-176944675.jpg",
+    "updated": "2026-11-21",
+    "source": "LandSearch / Oregon MLS",
+    "added": "2026-11-21",
+    "originalListed": "2026-08-07",
+    "originalDateSource": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326",
+    "archived": "2026-12-08",
+    "removalReason": "Original listing exceeds four calendar months.",
+    "statusSource": "https://www.landsearch.com/properties/nfd-440-rd-chiloquin-or-97624/5470326"
   }
 ]
