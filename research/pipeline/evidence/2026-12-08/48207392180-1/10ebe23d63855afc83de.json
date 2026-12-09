@@ -1,0 +1,137 @@
+{
+  "kind": "existing",
+  "id": "fr-les-eyzies-a40888bd24",
+  "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+  "checkedAt": "2026-12-09T01:53:41.316106+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+  "canonical": null,
+  "sha256": "041e4491695cfa5aeb362bb8663cab542203f47a6c819cc3891dbc07183f28db",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "format-detection": "telephone=no",
+    "description": "Leggett : Maison à vendre en Aquitaine - Dordogne  Les Eyzies Ancien moulin trois chambres, terrasse et extérieurs REF: A40888BD24 |  [15274]",
+    "og:title": "Maison à vendre en Aquitaine - Dordogne  Les Eyzies Ancien moulin trois chambres, terrasse et extérieurs REF: A40888BD24 |  [15274]",
+    "og:type": "website",
+    "og:url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+    "og:image": "https://image.hestia.immo/PKci8XYAgEA6tD6mKwoq1xBBDuNuDhThRJgVbMn7tao/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNS0xMS9ET0MyU0FTM0RHMjguanBn.jpg",
+    "og:description": "Ancien moulin du XVIᵉ siècle, plein de charme, niché en bord d'eau dans la vallée de la Vézère, à proximité des Eyzies, capitale mondiale de la pré..."
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "@id": "https://www.leggett-immo.com/#agence",
+      "name": "Leggett Immobilier",
+      "alternateName": "Leggett Immobilier International",
+      "url": "https://www.leggett-immo.com/",
+      "logo": "https://www.leggett-immo.com/img/logo/logo-leggett-immobilier.svg",
+      "image": "https://www.leggett-immo.com/img/logo/logo-leggett-immobilier.svg",
+      "telephone": "+33553608488",
+      "priceRange": "$$$",
+      "sameAs": [
+        "https://www.facebook.com/LeggettImmobilier",
+        "https://www.youtube.com/channel/UCByN0et6ra-m6XmEcj-7YdQ",
+        "https://www.linkedin.com/company/leggett-immobilier",
+        "https://www.instagram.com/leggettimmobilier",
+        "https://www.pinterest.fr/leggettimmobilier/",
+        "https://www.frenchestateagents.com/#agency"
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "contactType": "service client",
+          "telephone": "+33553608488",
+          "email": "info@leggett.fr",
+          "availableLanguage": [
+            "fr",
+            "en"
+          ]
+        }
+      ],
+      "foundingDate": "1998",
+      "inLanguage": [
+        "fr",
+        "en"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "42 rue de Ribérac",
+        "addressLocality": "La Rochebeaucourt et Argentine",
+        "postalCode": "24340",
+        "addressCountry": "FR"
+      },
+      "knowsAbout": [
+        "Immobilier en France",
+        "Maisons à vendre en France",
+        "Achat de bien immobilier en France"
+      ],
+      "areaServed": {
+        "@type": "Country",
+        "name": "France"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "@id": "https://www.leggett-immo.com/#siteweb",
+      "url": "https://www.leggett-immo.com/",
+      "name": "Leggett Immobilier",
+      "publisher": {
+        "@id": "https://www.leggett-immo.com/#agence"
+      },
+      "inLanguage": "fr",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.leggett-immo.com/acheter-vendre-une-maison-en-france/recherche/prix-min:{min_price}/prix-max:{max_price}",
+        "query-input": [
+          "required name=min_price",
+          "required name=max_price"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "Maison à vendre en Aquitaine - Dordogne  Les Eyzies Ancien moulin trois chambres, terrasse et extérieurs REF: A40888BD24 |  [15274]",
+      "description": "Maison en pierres du 19iéme s. un peu à l'écart du centre du village sur une petite place au calme, comprenant 3 chambres, 2 salles de bains, une grande cuisine équipée, un salon, une salle à manger. Une mezzanine. Un balcon offrant une belle vue, un grand garage, une cave. Chauffage électrique, DPE D. Quartier historique. Pays de Belvès, en Dordogne, un des plus beaux village de France. A quelques mns à pieds de toutes commodités. ",
+      "image": [
+        "https://image.hestia.immo/s-qqe5FDOY5k2DDQRkfECc6rm5uEgd0NGEefqVQmjtU/w:400/h:300/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMC9ET0MyR1FISFJUMTYuSlBH.jpg",
+        "https://image.hestia.immo/k3HMSsbCOCSQ3Rpxmv3iL6WmrDUT5da22x4-NKh_jfI/w:400/h:300/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMC9ET0NZR0RNSjIzMVouSlBH.jpg",
+        "https://image.hestia.immo/AK44cPfr1sKjneJ1DNp8D0p4yDohQT0NJhoa2o-cHvo/w:400/h:300/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMC9ET0MzRkE1TUREMk0uSlBH.jpg"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "Leggett Immobilier"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "price": "160500",
+        "priceCurrency": "EUR"
+      }
+    },
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "Maison à vendre en Aquitaine - Dordogne  Les Eyzies Ancien moulin trois chambres, terrasse et extérieurs REF: A40888BD24 |  [15274]",
+      "description": "Cette jolie et ancienne ferme a été simplement mais confortablement restaurée avec des caractéristiques authentiques en pierre et des poutres d'origine partout. Extérieurement, la propriété a peu changé depuis le cadastre Napoléonien de 1841, mais la propriété est plus ancienne. Les dépendances en pierre sont en mauvais état. Une jolie maison qui nécessite des travaux.",
+      "image": [
+        "https://image.hestia.immo/popnlKtdTS2s0eMx8Ju-GNOGXtwov_VEGzQMlSlAhCw/w:400/h:300/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyMy0wNi9ET0MyWDRIQVhLMzcuanBn.jpg",
+        "https://image.hestia.immo/xzggdAMuS_4JSAuoOo_KRqloEEApKuvJhvr9d4jhNDs/w:400/h:300/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyMy0wMi9ET0MxMzdTUTIzMlMuSlBH.jpg",
+        "https://image.hestia.immo/HK3qT7YuyVX2GMwc7Czhn26D-i2ps5NbAlgbzhwQ65I/w:400/h:300/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyMy0wMi9ET0MzUktWNlNNMUsuanBn.jpg"
+      ],
+      "brand": {
+        "@type": "Brand",
+        "name": "Leggett Immobilier"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "price": "149999",
+        "priceCurrency": "EUR"
+      }
+    }
+  ],
+  "text": "Maison à vendre en Aquitaine - Dordogne Les Eyzies Ancien moulin trois chambres, terrasse et extérieurs REF: A40888BD24 | [15274]\nInscrivez-vous à l'un de nos événements de recrutement - PLUS D'INFOS\nRecherche urgente de biens en raison d’une forte demande. CONTACTEZ-NOUS\nLa dernière édition du magazine Leggett est disponible en ligne ici\nDécouvrir Leggett\nQui sommes-nous ?\nPourquoi choisir LEGGETT\nPartenaire Hamptons International\nLa résidence secondaire\nApporteur d'affaires\nTémoignages\nLEGGETT et les médias\nLe Magazine Leggett\nLe Blog Leggett Immo\nBarêmes d'honoraires\nRGPD - confidentialité\nDevenir agent\nContacts\nFrançais\nAnglais\nAllemand\nNéerlandais\n9h/18h - 6j/7\n9h-18h - 6 jours / 7\n05 53 56 62 54\nRecherche\n& Inspirations\nOù ?\nQuoi ?\nTous les types\nMaison\nAppartement\n──────────\nTerrain\nChalet\nChâteau\nCommerce\nLac\nMoulin\nImmeuble\nGrange\nPéniche\nParking\nCombien ?\nmaximum en €\n25 000 €\n50 000 €\n75 000 €\n100 000 €\n125 000 €\n150 000 €\n175 000 €\n200 000 €\n250 000 €\n300 000 €\n350 000 €\n400 000 €\n450 000 €\n500 000 €\n600 000 €\n700 000 €\n800 000 €\n900 000 €\n1 000 000 €\n1 250 000 €\n1 500 000 €\n1 750 000 €\n2 000 000 €\n3 000 000 €\n5 000 000 €\n10 000 000 €\n20 000 000 €\n30 000 000 €\nplus de critères\nRechercher\n(0)\nUne référence ou un agent ?\nInspirations\nMaisons de campagne\nMaisons en pierre\nRésidences secondaires\nA rénover\nPropriétés rurales\nAdaptés aux chevaux\nMaisons à petits prix\nMaisons de plain-pied\nTerrains constructibles\nNeuf\nsur plan\nBois et terrains\nLacs et étangs\nBord de mer\nProvence\nChalets\nAppartements\nNeuf et sur plan\nExclusivités Leggett\nVisites virtuelles\nPar département\nPar région\nAppartements\nPrestige\nSélection de châteaux\nVivre à Paris\nVillas - Côte d'Azur\nVignobles\nSki\nInternational avec Hamptons\nProfessionnel\nLeggett Hôtellerie & Loisirs\nCafés, Hôtels, Restaurants\nGîtes\nFermes, équestre\nAutres commerces\nRésidences\nsecondaires\nNouveautés911 sur 30 jours\nPrix en baisse334 sur 30 jours\nExclusivités2399 au total\nNeuf et sur plan477 au total\nAcheter\nGuide d’achat\nQu’il s’agisse de votre première acquisition ou pas, ce petit guide peut vous aider à franchir pas à pas les différentes étapes d’un achat immobilier.\nConsulter le guide d'achat\nFinancer un achat immobilier\nLes différents modes de financement, les étapes d’une demande de prêt, les conditions, le PTZ+, des conseils d’expert.\nVoir nos conseils\nFrais de notaire\nComprendre les frais de notaire avec des explications et exemples selon différents types de biens. Simulation de frais notariés.\nEstimer les frais\nInfos pratiques\nIdées Commerces\nSpécial résidence secondaire\nAcheter avec le soutien de nos partenaires\nTracfin : une obligation légale\nVendre & Estimer\nEstimation en ligne\nObtenez une première estimation en ligne de la valeur de votre bien, maintenant et gratuitement.\nEstimer en moins de 2 minutes\nVendre un bien\nVendez votre propriété avec Leggett Immobilier en touchant une clientèle nationale et internationale, avec nos partenaires tels que SeLoger,\nVendre un bien rapidement\nMise en vente étape par étape\nLes différents modes de financement, les étapes d’une demande de prêt, les conditions, le PTZ+ et les conseils d’un expert en gestion de patrimoine partenaire ...\nConsulter notre guide du vendeur\nDiagnostic\nVendre avec le soutien de nos partenaires\nVendre une résidence secondaire\nTracfin : une obligation légale\n10 conseils pour vendre\nOù ?\nQuoi ?\nTous les types\nMaison\nAppartement\n──────────\nTerrain\nChalet\nChâteau\nCommerce\nLac\nMoulin\nImmeuble\nGrange\nPéniche\nParking\nCombien ?\nmaximum en €\n25 000 €\n50 000 €\n75 000 €\n100 000 €\n125 000 €\n150 000 €\n175 000 €\n200 000 €\n250 000 €\n300 000 €\n350 000 €\n400 000 €\n450 000 €\n500 000 €\n600 000 €\n700 000 €\n800 000 €\n900 000 €\n1 000 000 €\n1 250 000 €\n1 500 000 €\n1 750 000 €\n2 000 000 €\n3 000 000 €\n5 000 000 €\n10 000 000 €\n20 000 000 €\n30 000 000 €\n+ de critères\nRechercher\n(0)\nUne référence ou un agent ?\nInspirations >\nNouveautés\nPrix en baisse\nExclusivités\nNeuf et sur plan\nAcheter >\nVendre >\nDécouvrir Leggett >\nDevenir agent\nContacts\nEnglish\n< Retour\nInspirations\nMaisons de campagne\nMaisons en pierre\nRésidences secondaires\nA rénover\nPropriétés rurales\nAdaptés aux chevaux\nMaisons à petits prix\nMaisons de plain-pied\nTerrains constructibles\nBois et terrains\nLacs et étangs\nBord de mer\nProvence\nChalets\nAppartements\nNeuf et sur plan\nExclusivités Leggett\nVisites virtuelles\nPar département\nPar région\nPrestige\nSélection de châteaux\nVivre à Paris\nVillas - Côte d'Azur\nVignobles\nSki\nInternational avec Hamptons\nProfessionnel\nLeggett Hôtellerie & Loisirs\nCafés, Hôtels, Restaurants\nGîtes\nFermes, équestre\nAutres commerces\nAcheter\nGuide d'achat\nFinancer un achat immobilier\nFrais de notaire\nInfos pratiques\nIdées Commerces\nSpécial résidence secondaire\nAcheter avec le soutien de nos partenaires\nTracfin : une obligation légale\nVendre\nEstimation en ligne\nVendre un bien\nMise en vente étape par étape\nDiagnostics\nVendre une résidence secondaire\n10 conseils pour vendre\nTracfin : une obligation légale\nDécouvrir Leggett\nQui sommes-nous ?\nPourquoi choisir LEGGETT\nPartenaire Hamptons International\nLa résidence secondaire\nApporteur d'affaires\nTémoignages\nLEGGETT et les médias\nLe Magazine Leggett\nLe Blog Leggett Immo\nBarêmes d'honoraires\nRGPD\n< Retour\nCe bien est actuellement SOUS OFFRE.\nSi cette notice disparaît, il est de retour sur le marché.\nMaison à vendre à Les Eyzies (24620) - Dordogne\n126 m²\n- 4 pièces\n- 3 chbres - ext. 2498 m²\n126 m²\n- 4 pièces\n- 3 chbres\n- ext. 2498 m²\n145 000 €\nExclusivité\n15\nRéférence : A40888BD24\nPartager\nImprimer\nBrochure à imprimer\nFavoris\nAjouter\nSupprimer\nListe\nView advert in English\nContactez-nous\n126 m2\n2498 m2\n4 pièces\n3 chambres\n1 salle de bains\n* les mesures en m² sont citées ici à titre\nindicatif\nAncien moulin trois chambres, terrasse et extérieurs\n126 m2\n2498 m2\n4 pièces\n3 chambres\n1 salle de bains\n* les mesures en m² sont citées ici à titre\nindicatif\nAncien moulin du XVIᵉ siècle, plein de charme, niché en bord d'eau dans la vallée de la Vézère, à proximité des Eyzies, capitale mondiale de la préhistoire.\nMurs en pierre de taille, grande cheminée, hauts plafonds : la bâtisse a des allures de maison noble. La pièce de vie avec coin cuisine ouvre sur une terrasse couverte. À l'étage, trois chambres dont une avec cheminée, une salle de bain et un dégagement avec placards.\nLe bief passe sous et autour de la maison ; deux ponts permettent de les franchir, ou d'y pêcher ! Pas de voisin direct. Abri de jardin et carport deux véhicules complètent l'ensemble.\nSitué en bord d'eau, le bien est en zone inondable et convient à un usage de résidence secondaire. Assainissement par fosse étanche.\nÀ 3 minutes seulement, le village des Eyzies offre commerces, restaurants, médecins, pharmacie et gare. Sarlat et Montignac-Lascaux à 30 minutes, aéroport de Bergerac à 1 h.\nAncien moulin du XVIᵉ siècle, plein de charme, niché en bord d'eau dans la vallée de la Vézère, à proximité des Eyzies, capitale mondiale de la préhistoire.\nMurs en pierre de taille, grande cheminée, hauts plafonds : la bâtisse a des allures de maison noble. La pièce de vie avec coin cuisine ouvre sur une terrasse couverte. À l'étage, trois chambres dont une avec cheminée, une salle de bain et un dégagement avec placards.\nLe bief passe sous et autour de la maison ; deux ponts permettent de les franchir, ou d'y pêcher ! Pas de voisin direct. Abri de jardin et carport deux véhicules complètent l'ensemble.\nSitué en bord d'eau, le bien est en zone inondable et convient à un usage de résidence secondaire. Assainissement par fosse étanche.\nÀ 3 minutes seulement, le village des Eyzies offre commerces, restaurants, médecins, pharmacie et gare. Sarlat et Montignac-Lascaux à 30 minutes, aéroport de Bergerac à 1 h.\nSurfaces des intérieurs :\nRDC\nPièce de vie avec cuisine - 70 m² (poêle à bois/cheminée)\nWC / lave mains - 4.5 m²\nÉTAGE\nDégagement - 5.5 m²\nSalle de bain - 7 m²\nWC - 3 m²\nChambre bleue - 12.5 m²\nChambre droite - 10.5 m² (avec cheminée)\nChambre gauche - 13.5 m²\nUn abri de jardin et un carport deux véhicules viennent compléter l'ensemble.\nNOTES\nChauffage via poêle à bois et radiateurs électriques\nDouble vitrage au rez-de-chaussée\n------\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr\nLire la description détaillée\nPoints forts de ce bien\nQualité architecturale\nCharme des intérieurs\nCadre au bord du bief\nGÉNÉRAL Exclusivité LEGGETT Immobilier\nRéférence\nA40888BD24\nEtat\nHabitable\nEn bon état\nTypes de bien\nMaison\nDescription\nAncien moulin du XVIᵉ siècle, plein de charme, niché en bord d'eau dans la vallée de la Vézère, à proximité des Eyzies, capitale mondiale de la préhistoire.\nMurs en pierre de taille, grande cheminée, hauts plafonds : la bâtisse a des allures de maison noble. La pièce de vie avec coin cuisine ouvre sur une terrasse couverte. À l'étage, trois chambres dont une avec cheminée, une salle de bain et un dégagement avec placards.\nLe bief passe sous et autour de la maison ; deux ponts permettent de les franchir, ou d'y pêcher ! Pas de voisin direct. Abri de jardin et carport deux véhicules complètent l'ensemble.\nSitué en bord d'eau, le bien est en zone inondable et convient à un usage de résidence secondaire. Assainissement par fosse étanche.\nÀ 3 minutes seulement, le village des Eyzies offre commerces, restaurants, médecins, pharmacie et gare. Sarlat et Montignac-Lascaux à 30 minutes, aéroport de Bergerac à 1 h.\nAncien moulin du XVIᵉ siècle, plein de charme, niché en bord d'eau dans la vallée de la Vézère, à proximité des Eyzies, capitale mondiale de la préhistoire.\nMurs en pierre de taille, grande cheminée, hauts plafonds : la bâtisse a des allures de maison noble. La pièce de vie avec coin cuisine ouvre sur une terrasse couverte. À l'étage, trois chambres dont une avec cheminée, une salle de bain et un dégagement avec placards.\nLe bief passe sous et autour de la maison ; deux ponts permettent de les franchir, ou d'y pêcher ! Pas de voisin direct. Abri de jardin et carport deux véhicules complètent l'ensemble.\nSitué en bord d'eau, le bien est en zone inondable et convient à un usage de résidence secondaire. Assainissement par fosse étanche.\nÀ 3 minutes seulement, le village des Eyzies offre commerces, restaurants, médecins, pharmacie et gare. Sarlat et Montignac-Lascaux à 30 minutes, aéroport de Bergerac à 1 h.\nSurfaces des intérieurs :\nRDC\nPièce de vie avec cuisine - 70 m² (poêle à bois/cheminée)\nWC / lave mains - 4.5 m²\nÉTAGE\nDégagement - 5.5 m²\nSalle de bain - 7 m²\nWC - 3 m²\nChambre bleue - 12.5 m²\nChambre droite - 10.5 m² (avec cheminée)\nChambre gauche - 13.5 m²\nUn abri de jardin et un carport deux véhicules viennent compléter l'ensemble.\nNOTES\nChauffage via poêle à bois et radiateurs électriques\nDouble vitrage au rez-de-chaussée\n------\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : https://www.georisques.gouv.fr\nLire la description détaillée\nLOCALISATION\nVille\nLes Eyzies\nDépartement\nDordogne\nRégion\nAquitaine\nEmplacement\nVillage\nA 0-2 km des commerces de proximité\nQuartier et environnement du bien\nCommerces, restaurants, écoles, services, loisirs, culture...\nCARACTÉRISTIQUES\nAssainissement individuel\nParking privé\nune source\nNon mitoyenne\nraccordé à l'eau courante\nRaccordé à l'électricité\nMaison de caractère\nParking couvert\nDouble vitrage\nCheminée ouverte\nPrès d'une rivière\nInsert - poêle à bois\nJardin\nTerrasse\nPRIX - FINANCES\nPrix de vente\n145 000 €\nHonoraires charge\nvendeur\nConsulter le barême des honoraires\nTaxe foncière\nenviron 1 118 €\nFinancement\nà partir de\n0 €/mois*\nDes questions ? une visite ?\nCréer une alerte ?\nRéférence : A40888BD24\nJe souhaite\nvisiter ce bien\nêtre alerté de la mise en vente de biens similaires\nj'ai un bien à vendre\nj’ai lu et j’accepte les conditions générales Leggett Immobilier ainsi que la politique de confidentialité\nEnvoyer ma demande\n×\nMerci pour votre demande d’information.\nNous vous contacterons dans les meilleurs délais.\n72% des acquéreurs ont un bien à vendre. Et vous ?\nCliquez ici si vous êtes vendeur.\nVous avez signalé avoir un bien à vendre.\nMerci de nous fournir quelques informations afin de vous aider.\nFormulaire de vente\nEn attendant, n'hésitez pas à explorer les propriétés sur notre site ou à découvrir\nnos évènements recrutement et nos\npublications.\nPartager\nImprimer\nBrochure à imprimer\nFavoris\nAjouter\nSupprimer\nListe\nView advert in English\nDes questions ? une visite ?\nCréer une alerte ?\nRéférence : A40888BD24\nJe souhaite\nvisiter ce bien\nêtre alerté de la mise en vente de biens similaires\nj'ai un bien à vendre\nj’ai lu et j’accepte les conditions générales Leggett Immobilier ainsi que la politique de confidentialité\nEnvoyer ma demande\n×\nMerci pour votre demande d’information.\nNous vous contacterons dans les meilleurs délais.\n72% des acquéreurs ont un bien à vendre. Et vous ?\nCliquez ici si vous êtes vendeur.\nVous avez signalé avoir un bien à vendre.\nMerci de nous fournir quelques informations afin de vous aider.\nFormulaire de vente\nEn attendant, n'hésitez pas à explorer les propriétés sur notre site ou à découvrir\nnos évènements recrutement et nos\npublications.\nBenjamin Daures\nConseiller Leggett\nsiren\n: 484 222 435\nBenjamin Daures sera votre agent sur place pour ce bien\nVoir les autres biens suivis par Benjamin Daures\nPoints forts de ce bien\nQualité architecturale\nCharme des intérieurs\nCadre au bord du bief\nDiagnostic de Performance Energétique\nréalisé après le 1er juillet 2021\nLogement à consommation énergétique excessive\nCoûts annuels énergies estimés\nentre 3090 € et\n4230 € pour 2023\nDétail de la classe énergétique\nFacture d'énergie estimée\nEntre 3090 € et 4230 € /an.\nMontant estimé des dépenses annuelles d'énergie pour un usage standard.\nPrix moyens des énergies indexés au 1er Janvier 2021 (abonnement compris).\nDiagnostic de performance énérgetique (DPE)\nLogement à consommation énergétique excessive\nIndice d'émission de gaz à effet de serre (GES)\nMensualités de financement\n0 € / mois\nCette simulation est communiquée à titre informatif, en se basant sur les taux moyens du\nmarché\nVoir et modifier le calcul\n74%\ndes\nacquéreurs ont également un bien à vendre.\nEt vous ?\nFaire estimer gratuitement votre bien\n*source FNAIM\nBenjamin Daures\nConseiller Leggett\nsiren : 484 222 435\nBenjamin Daures sera votre agent sur place pour ce bien\nVoir les autres biens suivis par Benjamin Daures\nVisite virtuelle\nVidéo\nQuartier et environnement...\nChercher un bien dans les communes proches\nLe Bugue\nLes Eyzies\nLes Eyzies-de-Tayac-Sireuil\nMartel\nMontignac\nPeyzac-le-Moustier\nPlazac\nSaint-Céré\nTamniès\nTerrasson-Lavilledieu\nTursac\nVal de Louyre et Caudeau\nDes questions ?\nUne visite ?\nCréer une\nalerte ?\nCarolien, Sarah, Nancy, Déborah, Lee ... et tout le service client est à votre disposition depuis notre siège en Dordogne.\npar mail\npar téléphone\n0800 900 324\nDiagnostic de Performance Energétique\nréalisé après le 1er juillet 2021\nLogement à consommation énergétique excessive\nCoûts annuels énergies estimés\nentre 3090 € et\n4230 € pour 2023\nSuggestions de biens similaires\nExclusivité\nMaison à vendre - 160 500 € 165 850 €\nPays de Belvès - Dordogne\nExclusivité\nMaison à vendre - 149 999 €\nAjat - Dordogne\nNouveauté\nExclusivité\nMaison à vendre - 150 000 € 163 000 €\nSaint-Méard-de-Gurçon - Dordogne\nSimulation de financement\nCalcul de simulation\nde financement *\n145 000 €\nPrix de vente €\nApport initial\nTaux effectif global\nDurée de l’emprunt\n7 ans\n10 ans\n15 ans\n20 ans\n25 ans\nMensualités à partir de :\n5 201 € / mois *\n* Cette simulation est communiquée à titre informatif, en se basant sur les taux moyens du marché et une estimation des frais de notaire.\nDont estimation\nfrais de notaire\n104 800 €\nComprendre les frais de notaires Découvrir différentes\npossibilités de financement\nContactez-nous\nInscription à la newsletter\nMerci de votre confiance. Vous allez recevoir un e-mail afin de vérifier votre compte.\nLiens et autres sites\nRecherche et inspirations\nDécouvrir Leggett Immobilier\nLa Presse en parle\nLe Magazine Leggett\nConfidentialité - RGPD\nTracfin\nPersonnaliser vos préférences de cookies\nBarême des honoraires d'agence\nDevenir agent Leggett immobilier\nExtranet Agents\nLeggett Immobilier SKI\nLeggett Prestige\nFrenchestateagents.com\nInscription à la newsletter\nMerci de votre confiance. Vous allez recevoir un e-mail afin de vérifier votre compte.\nSiège et services France\n42 rue de Ribérac,\n24340 La Rochebeaucourt\n+33 (0)5 53 56 62 54\n[email protected]\nService clients : 05 53 56 62 54\nMandats : +33 (0) 5 53 56 63 15\nMarketing - Presse : +33 (0) 5 53 56 63 86\nRecrutement : +33 (0) 5 53 60 82 77\nLes agences Leggett\nAgence Angoulême Agence Avignon Agence Bordeaux Agence Carcassonne Agence Chalus Agence Eymet AGENCE IMMOBILIÈRE LEGGETT - Siège Social Agence Limoges Agence Mansle Agence Montcuq Agence Montignac Agence Nice Agence Paris Agence Périgueux Agence Rochechouart Agence Sainte-Foy-la-Grande Agence Verteillac\nLes médias en parlent\n© Copyright 2025 - 2026 Leggett Immobilier - Mentions légales\nTransactions sur Immeubles et Fonds de Commerce S.A.R.L au Capital Social de 250 000€ RCS Périgueux : 434 086 930. N° de TVA FR 09434086930 Selon la loi du 2 janvier 1970.\nCarte professionnelle CPI 2401 2018 000 027 208 délivrée par la CCI de la Dordogne. Adhérent N° 23 420 G à la Caisse de Garantie Galian : 89 rue de la Boétie 75008 Paris"
+}
