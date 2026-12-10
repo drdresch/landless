@@ -1,0 +1,8 @@
+{
+  "kind": "existing",
+  "id": "hayforkcabin",
+  "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
+  "checkedAt": "2026-12-10T06:19:23.653832+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 429: Too Many Requests"
+}
