@@ -906,7 +906,7 @@
     "name": "Sol Duc River furnished hideaway cabin",
     "location": "153 Hammer Way, Forks, Clallam County, Washington",
     "state": "WA",
-    "price": 160000,
+    "price": 115000,
     "acres": 0.7,
     "water": "Advertised Sol Duc River high-bank frontage, not gentle ground-level swimming access.",
     "waterfront": true,
@@ -922,14 +922,14 @@
       "waterfront",
       "buildings"
     ],
-    "url": "https://www.redfin.com/WA/Forks/153-Hammer-Way-98331/home/69021916",
+    "url": "https://www.northwestrealtors.com/property/21-2594571-153-hammer-way-forks-WA-98331",
     "score": 8.2,
     "image": "https://ssl.cdn-redfin.com/photo/1/mbphotov3/571/genMid.2594571_6_0.jpg",
-    "updated": "2026-11-23",
-    "source": "Redfin / Forks Avenue Real Estate / NWMLS 2594571",
+    "updated": "2026-12-11",
+    "source": "RE/MAX Northwest / NWMLS 2594571",
     "added": "2026-11-23",
     "originalListed": "2026-10-16",
-    "originalDateSource": "https://www.redfin.com/WA/Forks/153-Hammer-Way-98331/home/69021916"
+    "originalDateSource": "https://www.northwestrealtors.com/property/21-2594571-153-hammer-way-forks-WA-98331"
   },
   {
     "waterfront": true,
@@ -1867,5 +1867,36 @@
     "added": "2026-12-07",
     "originalListed": "2026-08-28",
     "originalDateSource": "https://www.nwmls.com/home-details/181-n-rustic-ridge-dr-lilliwaup-wa-98555/3fDzVutmFnM"
+  },
+  {
+    "id": "or-reedsport-ash-valley-550322877",
+    "name": "Ash Valley off-grid log cabin",
+    "location": "Carlson Road, Ash Valley near Reedsport, Douglas County, Oregon",
+    "state": "OR",
+    "price": 249000,
+    "acres": 5,
+    "water": "Listing reports year-round Holiday Creek through the property.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "1930 log cabin with two bedrooms, one bath and 1,222 sq ft, plus a barn and outbuildings.",
+    "utilities": "Off-grid; gravity-fed spring, septic and wood stove advertised.",
+    "why": "A real log cabin on five acres with pasture and a year-round creek.",
+    "risks": "As-is; rough 4WD-only access. Verify spring water quality and rights, septic condition, flood risk and road access.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+    "score": 8.8,
+    "image": "https://m.cbhomes.com/p/283/550322877/79fb0474F320420/pds23tp.webp",
+    "updated": "2026-12-11",
+    "source": "Coldwell Banker Homes / RMLS 550322877",
+    "added": "2026-12-11",
+    "originalListed": "2026-11-10",
+    "originalDateSource": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/"
   }
 ]
