@@ -1,0 +1,320 @@
+{
+  "lanes": [
+    "kyero.com"
+  ],
+  "region": "ES",
+  "regions": [
+    "ES"
+  ],
+  "source": "kyero.com",
+  "title": "Remote viewing available Near beach Villa in Javea, Alicante province € 750,000 4 4 bedrooms 4 4 bathrooms 932 m² 932 m² plot size Pool Garden Parking This charming Mediterranean villa in Jávea offers an exceptional blend of comfort, style, and relaxed coastal living, all set within a private, lo... Dimora Javea Real Estate Contact",
+  "url": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+  "kind": "discovery",
+  "checkedAt": "2026-12-11T08:08:30.466973+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+  "canonical": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+  "sha256": "de427cfb9c56bf43d5756459e9c8cc56790a7b22bde978129c905b0cf6f343d4",
+  "meta": {
+    "viewport": "width=device-width,initial-scale=1",
+    "description": "4 bedroom villa for sale in Javea, Alicante province - € 750,000 | V238D",
+    "robots": "index, follow",
+    "owner": "Kyero.com",
+    "copyright": "Portal47 Ltd. 2026",
+    "google": "notranslate",
+    "og:site_name": "Kyero.com",
+    "og:locale": "en_GB",
+    "article:author": "https://www.facebook.com/KyeroProperty",
+    "article:publisher": "https://www.facebook.com/KyeroProperty",
+    "fb:app_id": "1715127658749705",
+    "og:title": "Villa for sale in Javea, Alicante province - € 750,000 | Ref: V238D",
+    "og:description": "4 bedroom villa for sale in Javea, Alicante province - € 750,000 | V238D",
+    "og:image": "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668740.jpg",
+    "og:image:url": "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668740.jpg",
+    "og:image:secure_url": "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668740.jpg",
+    "og:image:type": "image/jpeg",
+    "og:image:width": "1200",
+    "og:type": "article",
+    "og:url": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+    "twitter:site": "@kyero",
+    "twitter:domain": "kyero.com",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Villa for sale in Javea, Alicante province - € 750,000 | Ref: V238D",
+    "twitter:description": "4 bedroom villa for sale in Javea, Alicante province - € 750,000 | V238D",
+    "twitter:image": "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668740.jpg",
+    "twitter:url": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+    "apple-mobile-web-app-title": "Kyero",
+    "application-name": "Kyero",
+    "msapplication-config": "https://assets.kyero.com/frontend/favicon/browserconfig.xml",
+    "theme-color": "#1F4DEF",
+    "sentry-trace": "b184e864a5d84207b81eb996763e3b47-b9f6d41e80bc2a94-0",
+    "baggage": "sentry-environment=production,sentry-release=65affcad314ce3bbbd67c480e198321192df2d13,sentry-public_key=6155dd0f2e1e4dd19d5d7ca025d3250f,sentry-trace_id=b184e864a5d84207b81eb996763e3b47,sentry-org_id=45470,sentry-transaction=GET%20%2F%3Alocale%2Fproperty%2F%3ApropertySlug,sentry-sampled=false,sentry-sample_rand=0.23225994473280087,sentry-sample_rate=0",
+    "sentry-release": "65affcad314ce3bbbd67c480e198321192df2d13"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea#listing",
+      "url": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+      "name": "Villa in Javea, Alicante province",
+      "description": "4 bedroom villa for sale in Javea, Alicante province - € 750,000 | V238D",
+      "datePosted": "2026-09-22T01:00:37.000Z",
+      "mainEntity": {
+        "@type": "House",
+        "@id": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea#property",
+        "url": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+        "mainEntityOfPage": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+        "name": "Villa in Javea, Alicante province",
+        "description": "This charming Mediterranean villa in Jávea offers an exceptional blend of comfort, style, and relaxed coastal living, all set within a private, low-maintenance plot. With its desirable south-facing orientation, the property enjoys abundant natural light throughout the day and boasts beautiful sea views from both terracesperfect for soaking in the tranquil surroundings.\n\nThe villa features four spacious bedrooms and four bathrooms, providing generous accommodation for both family living and guests. Two of the bedrooms are conveniently located on the ground floor, on the same level as the pool, ensuring ease of access and practical single-level living.\n\nDesigned for year-round comfort, the home is equipped with underfloor heating. Outdoors, the private garden is thoughtfully designed for minimal upkeep and complements the inviting pool area, ideal for relaxing or entertaining. A dedicated outdoor BBQ area further enhances the Mediterranean lifestyle experience.\n\nIn addition, the property benefits from private parking and an electric gate, offering both convenience and security.\n\nThis is a superb opportunity to own a stylish and easy-maintenance villa in one of Jáveas most sought-after areas, combining charm, functionality, and stunning sea views.",
+        "image": [
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668740.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668741.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668742.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668743.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668744.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668745.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668746.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668747.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668748.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668749.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668750.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668751.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668752.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668753.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668754.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668755.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668756.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668757.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668758.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668759.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668760.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668761.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668762.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668763.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668764.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668765.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668766.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668767.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668768.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668769.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668770.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668771.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668772.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668773.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668775.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668776.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668777.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668778.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668779.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668780.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668781.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668782.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668783.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668784.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/428668785.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/429637288.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/429637289.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/429637290.jpg",
+          "https://img.kyero.com/crop/480x320/properties/21365/21365787/429637291.jpg"
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Javea",
+          "addressRegion": "Alicante province",
+          "addressCountry": "ES"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 38.788613,
+          "longitude": 0.167885
+        },
+        "amenityFeature": [
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Pool",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Garden",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Terrace",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Barbecue",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Parking",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Floor heating",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Air conditioning",
+            "value": true
+          },
+          {
+            "@type": "LocationFeatureSpecification",
+            "name": "Fireplace",
+            "value": true
+          }
+        ],
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "propertySubType",
+            "value": "Villa"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "lotSize",
+            "value": 932,
+            "unitCode": "MTK"
+          }
+        ],
+        "numberOfBedrooms": 4,
+        "numberOfBathroomsTotal": 4
+      },
+      "offers": {
+        "@type": "OfferForPurchase",
+        "@id": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea#offer",
+        "url": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea",
+        "price": 750000,
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "itemOffered": {
+          "@id": "https://www.kyero.com/en/property/21365787-villa-for-sale-javea#property"
+        },
+        "seller": {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.kyero.com/en/spain/estate-agents/profile/dimora-javea-real-estate-a21296#agent",
+          "name": "Dimora Javea Real Estate",
+          "url": "https://www.kyero.com/en/spain/estate-agents/profile/dimora-javea-real-estate-a21296",
+          "image": "https://img.kyero.com/fit/125x125/agents/logos/21/21296.jpg?checksum=05cf0ab026438e6e06b7656c50f3ea0c"
+        }
+      },
+      "provider": {
+        "@type": "Organization",
+        "name": "Kyero",
+        "url": "https://www.kyero.com"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What are the nearest airports to Javea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The nearest airports to the centre of Javea are Alicante airport (84 km), Valencia airport (95 km), and Ibiza airport (104 km)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the nearest international schools to Javea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "International schools near Javea include Lady Elizabeth School (6 km, ages 2-18, English), Xábia International College (13 km, ages 2-18, English), and Global Minds International School (14 km, ages 3-14, English)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the most common property types for sale in Javea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The property market in Javea is dominated by Villas, with 62% of the properties available, followed by Apartments (26%), Land (7%), Town houses (3%), Commercial properties (1%), and Other (1%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the average asking price of a 4 bedroom villas in Javea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The average asking price of a 4 bedroom villas in Javea on Kyero is € 1,784,202."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How many expats live in Javea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "There are 535,076 foreign residents in Alicante province out of 2,080,991 total residents (25.71%). The largest expat communities: United Kingdom (12.75%) and Colombia (10.85%)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the climate like in Javea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Javea is warmest in August at around 28°C and coolest in December at around 14°C."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the additional costs of buying this property in Javea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Additional purchase costs for a resale property in Javea are around 12% of the price, including ITP, notary, land registry and lawyer fees. For a € 750,000 property, estimated additional costs are approximately €88,125."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.kyero.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Spain",
+          "item": "https://www.kyero.com/en/spain"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Valencia region",
+          "item": "https://www.kyero.com/en/valencia-region-property-for-sale-0l55540"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Alicante province",
+          "item": "https://www.kyero.com/en/alicante-province-property-for-sale-0l3"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Costa Blanca",
+          "item": "https://www.kyero.com/en/costa-blanca-property-for-sale-0l55613"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "Javea",
+          "item": "https://www.kyero.com/en/javea-property-for-sale-0l1895"
+        }
+      ]
+    }
+  ],
+  "text": "Villa for sale in Javea, Alicante province - € 750,000 | Ref: V238D | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nValencia region\nAlicante province\nCosta Blanca\nJavea\nVilla for sale\nImages counter1/49\n+ 44 more\n€ 750,000Convert price\nVilla in Javea, Alicante province\nAdded 3 months ago\nBedrooms\n4\nBathrooms\n4\nPlot size\n932 m²\n4 Bedrooms\n4 Bathrooms\n932 m² Plot size\nJavea, Costa Blanca, Alicante province, Valencia region, Spain\nMarketed by Dimora Javea Real Estate\nEnglish spoken\nAbout this villa for sale\nThis charming Mediterranean villa in Jávea offers an exceptional blend of comfort, style, and relaxed coastal living, all set within a private, low-maintenance plot. With its desirable south-facing orientation, the property enjoys abundant natural light throughout the day and boasts beautiful sea views from both terracesperfect for soaking in the tranquil surroundings.\nThe villa features four spacious bedrooms and four bathrooms, providing generous accommodation for both family living and guests. Two of the bedrooms are conveniently located on the ground floor, on the same level as the pool, ensuring ease of access and practical single-level living.\nDesigned for year-round comfort, the home is equipped with underfloor heating. Outdoors, the private garden is thoughtfully designed for minimal upkeep and complements the inviting pool area, ideal for relaxing or entertaining. A dedicated outdoor BBQ area further enhances the Mediterranean lifestyle experience.\nIn addition, the property benefits from private parking and an electric gate, offering both convenience and security.\nThis is a superb opportunity to own a stylish and easy-maintenance villa in one of Jáveas most sought-after areas, combining charm, functionality, and stunning sea views.Show more\nOverview\nInside\nLocation\nCosts\nAgent\nKey features\n22 features\nPool\nViews\nSea views • Mountain views\nLocation\nCoastal • Near beach • Close to golf • Close to shops • Quiet location • Close to restaurants\nOutside\nGarden • Terrace • Barbecue\nParking\nDriveway\nInterior features\nFitted wardrobes • Basement • Utility room • Fitted kitchen\nEnergy & utilities\nFloor heating • Air conditioning • Fireplace • WaterShow more\nEnergy rating\nA\nB\nC\nD\nEE\nF\nG\nEnergy use\nEGrade E\nA is the most efficient, G the least. A lower rating usually means higher heating and cooling bills.\nLiving in Javea\nApproximate location\nPlease ask Dimora Javea Real Estate for more information about the location - request details\nAirports\nAlicante airport, 84 km\nValencia airport, 95 km\nIbiza airport, 104 km* Distance from the centre of Javea\nInternational schools\nLady Elizabeth School, 6 km\nDistance*\n6 kilometers\nAges\n2 to 18 years old\nLanguages\nEnglish\nLearn more\nladyelizabethschool.com\nXábia International College, 13 km\nDistance*\n13 kilometers\nAges\n2 to 18 years old\nLanguages\nEnglish\nLearn more\nxic.college\nGlobal Minds International School, 14 km\nDistance*\n14 kilometers\nAges\n3 to 14 years old\nLanguages\nEnglish\nLearn more\nwww.globalminds.school* Distance from the centre of Javea\nExpats and climate\nExpats25.71% foreign residents in Alicante province\nThere are 2,080,991 total residents in Alicante province including 535,076 foreign residents (25.71%)\nCountry of originResidents% of expats\nUnited Kingdom68,24312.75%\nColombia58,03410.85%\nMorocco52,5539.82%\nUkraine36,7376.87%\nAlgeria28,5415.33%\nRomania24,3134.54%\nRussian Federation22,6424.23%\nNetherlands20,5303.84%\nItaly18,3053.42%\nVenezuela17,4383.26%Shown, top ten nationalities.Source: Ministerio de Trabajo y Economía Social*Expat population data covers the broader Alicante province, in which Javea is located. Specific figures for Javea are not currently available.\nClimateAverage 19°C, warmest in August at 28°C\nMonthly average temperaturesTemperature (°C)\n30°\n25°\n20°\n15°\n10°\n5°\n0°\nJan\nFeb\nMar\nApr\nMay\nJun\nJul\nAug\nSep\nOct\nNov\nDec\nDry daysRainfallAvgMinMax\nJan200.7mm13.7°C5°C24.6°C\nFeb220.5mm14.5°C6.5°C24.8°C\nMar181.7mm15.2°C6.5°C24.4°C\nApr231mm16.3°C6.3°C25.9°C\nMay210.5mm19.7°C11.1°C28.1°C\nJun190.6mm23.4°C15.6°C32.6°C\nJul270.1mm26.7°C19.5°C34.6°C\nAug260.3mm27.7°C22.4°C33.8°C\nSep150.9mm23.7°C15.5°C31.9°C\nOct202.8mm21.2°C12.2°C33.5°C\nNov160.9mm17.4°C11.7°C23.2°C\nDec240.6mm13.6°C7.4°C24.5°CSource: Open-Meteo.com\nProperty market in Javea\nProperty types\nVillas62%\nApartments26%\nLand7%\nTown houses3%\nCommercial properties1%\nOther1%\nAverage asking priceBelow average for 4 bedroom villas\nCurrently the average asking price of a 4 bedroom villas in Javea on Kyero.com is € 1,784,202\nFind other 4 bedroom villas in Javea\nWhat it costs\nPurchase costs\nProperty price\n€\nConvert price\nGBP British PoundUSD US DollarCHF Swiss FrancSEK Swedish KronaNOK Norwegian KroneDKK Danish KronePLN Polish ZlotyCZK Czech KorunaHUF Hungarian ForintCAD Canadian DollarAUD Australian DollarAED United Arab Emirates Dirham\nTransfer tax\nITP: 9%,€67,500€67,500\nNotary fees\n0.2%-0.5% of the purchase price€3,750\nLand registry\n0.1%-0.25% of the purchase price€1,875\nLawyer fees\nTypically 1%-2% of the purchase price€15,000\nThis is based on market information for Javea. Other potential costs include hiring an agent, surveyor fees, obtaining suitable identity documents and translation fees.\nTotal additional costs\n€88,125*\nFinal cost of purchase\n€838,125* These cost of purchase details are to be used for the purposes of illustration only. It is not intended to be a substitute for professional advice which we always encourage you to obtain.:\nMortgage\nCalculate your monthly repaymentsAbout €2,772 a month with a 30% deposit\nLoading...\nAbout the agent\nDimora Javea Real Estate\nOffice in Javea, on Kyero since 2022\n50 homes for sale\nSpeaks English, German and 3 more\nHelps withProperty valuationsViewings and viewing tripsNew builds and off-plan+3 more\nRequest more informationMore about this agent\nRemote viewings are available for this property\nArrange a time for a live video from the agent, and see the property from the comfort of your living room.Book a viewing\nAd\nRequest more information\nMarketed by Dimora Javea Real Estate\nEnglish spoken\nName *\nEmail *\nPhone number (optional)\nAfghanistan +93Albania +355Algeria +213Andorra +376Angola +244Antigua and Barbuda +1268Argentina +54Armenia +374Aruba +297Australia +61Austria +43Azerbaijan +994Bahamas +1242Bahrain +973Bangladesh +880Barbados +1246Belarus +375Belgium +32Belize +501Benin +229Bhutan +975Bolivia +591Bosnia and Herzegovina +387Botswana +267Brazil +55British Indian Ocean Territory +246Brunei +673Bulgaria +359Burkina Faso +226Burundi +257Cambodia +855Cameroon +237Canada +1Cape Verde +238Caribbean Netherlands +599Cayman Islands +1Central African Republic +236Chad +235Chile +56China +86Colombia +57Comoros +269Congo +243Congo +242Costa Rica +506Côte d'Ivoire +225Croatia +385Cuba +53Curaçao +599Cyprus +357Czech Republic +420Denmark +45Djibouti +253Dominica +1767Dominican Republic +1Ecuador +593Egypt +20El Salvador +503Equatorial Guinea +240Eritrea +291Estonia +372Ethiopia +251Faroe Islands +298Fiji +679Finland +358France +33French Guiana +594French Polynesia +689Gabon +241Gambia +220Georgia +995Germany +49Ghana +233Gibraltar +350Greece +30Greenland +299Grenada +1473Guadeloupe +590Guam +1671Guatemala +502Guinea +224Guinea-Bissau +245Guyana +592Haiti +509Honduras +504Hong Kong +852Hungary +36Iceland +354India +91Indonesia +62Iran +98Iraq +964Ireland +353Israel +972Italy +39Jamaica +1876Japan +81Jordan +962Kazakhstan +7Kenya +254Kiribati +686Kosovo +383Kuwait +965Kyrgyzstan +996Laos +856Latvia +371Lebanon +961Lesotho +266Liberia +231Libya +218Liechtenstein +423Lithuania +370Luxembourg +352Macau +853Macedonia +389Madagascar +261Malawi +265Malaysia +60Maldives +960Mali +223Malta +356Marshall Islands +692Martinique +596Mauritania +222Mauritius +230Mayotte +262Mexico +52Micronesia +691Moldova +373Monaco +377Mongolia +976Montenegro +382Morocco +212Mozambique +258Myanmar +95Namibia +264Nauru +674Nepal +977Netherlands +31New Caledonia +687New Zealand +64Nicaragua +505Niger +227Nigeria +234North Korea +850Norway +47Oman +968Pakistan +92Palau +680Palestine +970Panama +507Papua New Guinea +675Paraguay +595Peru +51Philippines +63Poland +48Portugal +351Puerto Rico +1Qatar +974Réunion +262Romania +40Russia +7Rwanda +250Saint Kitts and Nevis +1869Saint Lucia +1758Saint Pierre & Miquelon +508Saint Vincent and the Grenadines +1784Samoa +685San Marino +378São Tomé and Príncipe +239Saudi Arabia +966Senegal +221Serbia +381Seychelles +248Sierra Leone +232Singapore +65Slovakia +421Slovenia +386Solomon Islands +677Somalia +252South Africa +27South Korea +82South Sudan +211Spain +34Sri Lanka +94Sudan +249Suriname +597Swaziland +268Sweden +46Switzerland +41Syria +963Taiwan +886Tajikistan +992Tanzania +255Thailand +66Timor-Leste +670Togo +228Tonga +676Trinidad and Tobago +1868Tunisia +216Turkey +90Turkmenistan +993Tuvalu +688Uganda +256Ukraine +380United Arab Emirates +971United Kingdom +44United States +1Uruguay +598Uzbekistan +998Vanuatu +678Vatican City +39Venezuela +58Vietnam +84Wallis & Futuna +681Yemen +967Zambia +260Zimbabwe +263\nMessage (optional)\nSend me top properties and inspiration\nSee how Wise can save you money when buying this propertySend\nNo obligation. Dimora Javea Real Estate replies to you directly. We never sell your details. View our terms and privacy policy.\nOr contact directly\nWhatsAppsee numberCall agent\nIs there anything wrong with this listing?Let us know here\nProperty reference: V238D\nNumber of images49\n€ 750,000\nVilla in Javea, Alicante province\nBedrooms\n4\nBathrooms\n4\nPlot size\n932 m²Request more information\nWhatsAppsee numberCall agent\nBuying from abroad? See rates and fees →\nMore properties like this\nRequest more information\nAd\nFind property\nProperty for sale in Spain\nProperty for sale in Portugal\nProperty for sale in France\nProperty for sale in Italy\nHoliday homes for sale in Spain\nCave houses for sale in Spain\nBuying property in Marbella\nInspiration\nAll locations\nResources\nEstate agents in Spain\nEstate agents in France\nEstate agents in Italy\nEstate agents in Portugal\nBuyer Advice\nBuyer's Guide\nProperty Podcasts\nMortgage Calculator\nLocation Guides\nKyero\nAbout us\nContact us\nVisitor FAQs\nWork with us\nKyero Logos\nSign in or create an account\nProfessionals\nAdvertise on Kyero\nAgent contact\nEstate agent FAQs\nMarket Data\nMarket Insight\n© Portal47 Ltd\nTerms\nPrivacy\nCookies\nCookie preferences\nSitemap\nStay up to date\nReceive property recommendations, inspiration and tips on moving abroad.\nYour countrySpainInterested in other countries?\nYour emailSubscribe\nYour privacy is important to us. Read our privacy policy and terms"
+}

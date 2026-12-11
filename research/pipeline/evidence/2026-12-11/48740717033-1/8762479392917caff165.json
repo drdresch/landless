@@ -1,0 +1,144 @@
+{
+  "kind": "existing",
+  "id": "fr-ferrieres-saint-mary-mill-v30000582",
+  "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+  "checkedAt": "2026-12-11T08:08:24.304196+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+  "canonical": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+  "sha256": "315a12a78665b149f2c9a6d53682a9e337c1695324069538aa270ac685b2f8f0",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og:locale": "fr_FR",
+    "og:type": "article",
+    "og:title": "Maison à rénover avec droit d'eau et terrain à Ferrières-Sai – Mon @gence Immobilière",
+    "og:description": "Au coeur du bourg de Ferrières-Saint-Mary, cet ancien moulin dispose d’un terrain attenant de 3 023 m2 et bénéficie d’un […]",
+    "og:url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+    "og:site_name": "Mon @gence Immobilière",
+    "article:publisher": "https://www.facebook.com/immobilierbrioude",
+    "article:modified_time": "2026-12-11T07:46:36+00:00",
+    "og:image": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_7502760f191d7248876a9aea23bdb9f2-12673-2.jpg",
+    "og:image:width": "2048",
+    "og:image:height": "1152",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:label1": "Durée de lecture estimée",
+    "twitter:data1": "1 minute",
+    "generator": "Elementor 4.4.2; features: e_font_icon_svg, additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-swap",
+    "ti-site-data": "eyJyIjoiMTowITc6MCEzMDowIiwibyI6Imh0dHBzOlwvXC93d3cubW9uLWFnZW5jZWltbW9iaWxpZXJlLmZyP3RpLW9ubGluZS11c2Vycy1nb29nbGU9MSZhbXA7cD0lMkZwcm9wcmlldGUlMkZtYWlzb24tYS1yZW5vdmVyLWF2ZWMtZHJvaXQtZGVhdS1ldC10ZXJyYWluLWEtZmVycmllcmVzLXNhaSUyRiZhbXA7X3dwbm9uY2U9N2FjMTgwODJhMyJ9",
+    "msapplication-TileImage": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2025/02/favicon.png"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+          "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+          "name": "Maison à rénover avec droit d'eau et terrain à Ferrières-Sai &#8211; Mon @gence Immobilière",
+          "isPartOf": {
+            "@id": "https://www.mon-agenceimmobiliere.fr/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/#primaryimage"
+          },
+          "image": {
+            "@id": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/#primaryimage"
+          },
+          "thumbnailUrl": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_7502760f191d7248876a9aea23bdb9f2-12673-2.jpg",
+          "datePublished": "2026-09-04T11:49:30+00:00",
+          "dateModified": "2026-12-11T07:46:36+00:00",
+          "breadcrumb": {
+            "@id": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/#breadcrumb"
+          },
+          "inLanguage": "fr-FR",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "fr-FR",
+          "@id": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/#primaryimage",
+          "url": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_7502760f191d7248876a9aea23bdb9f2-12673-2.jpg",
+          "contentUrl": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_7502760f191d7248876a9aea23bdb9f2-12673-2.jpg",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://www.mon-agenceimmobiliere.fr/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Maison à rénover avec droit d&#8217;eau et terrain à Ferrières-Sai"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.mon-agenceimmobiliere.fr/#website",
+          "url": "https://www.mon-agenceimmobiliere.fr/",
+          "name": "Mon @gence immobilière",
+          "description": "",
+          "publisher": {
+            "@id": "https://www.mon-agenceimmobiliere.fr/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://www.mon-agenceimmobiliere.fr/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "fr-FR"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://www.mon-agenceimmobiliere.fr/#organization",
+          "name": "Mon @gence immobilière",
+          "url": "https://www.mon-agenceimmobiliere.fr/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "fr-FR",
+            "@id": "https://www.mon-agenceimmobiliere.fr/#/schema/logo/image/",
+            "url": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2025/02/logo-monagenceimmobiliere.png",
+            "contentUrl": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2025/02/logo-monagenceimmobiliere.png",
+            "width": 478,
+            "height": 247,
+            "caption": "Mon @gence immobilière"
+          },
+          "image": {
+            "@id": "https://www.mon-agenceimmobiliere.fr/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/immobilierbrioude",
+            "https://www.instagram.com/mon_agenceimmobiliere/"
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "Maison à rénover avec droit d'eau et terrain à Ferrières-Sai – Mon @gence Immobilière\nContactez-nous\n21 boulevard du Dr Devins 43100 BRIOUDE\n7 rue des Etats-Unis 43250 SAINTE-FLORINE\n09 78 81 14 48\n04 58 28 44 26\nb.sabatier@mon-agenceimmobiliere.fr\nFacebook-f\nInstagram\nYoutube\nVente\nNos ventes\nLa mise en vente\nLocation\nNos locations\nGestion locative\nProfessionnel\nImmobilier professionnel\nLocation professionnelle\nEstimation\nL’agence\nQui sommes-nous ?\nNotre agence\nNos actualités\nNos honoraires\nContactez-nous\n09 78 81 14 48\nVente\nNos ventes\nLa mise en vente\nLocation\nNos locations\nGestion locative\nProfessionnel\nImmobilier professionnel\nLocation professionnelle\nEstimation\nL’agence\nQui sommes-nous ?\nNotre agence\nNos actualités\nNos honoraires\nContactez-nous\n21 boulevard du Dr Devins 43100 BRIOUDE\n7 rue des Etats-Unis 43250 SAINTE-FLORINE\n09 78 81 14 48\n04 58 28 44 26\nb.sabatier@mon-agenceimmobiliere.fr\nFacebook-f\nInstagram\nYoutube\nX\nAbout Us\nContact Info\n21 boulevard du Docteur Devins 43100 BRIOUDE\n0978811448\nb.sabatier@mon-agenceimmobiliere.fr\nExclusivite\nMaison/villa\nVente\nMaison à rénover avec droit d’eau et terrain à Ferrières-Sai\nFerrières-Saint-Mary\n149 000€\n+25\nDescription\nAu coeur du bourg de Ferrières-Saint-Mary, cet ancien moulin dispose d’un terrain attenant de 3 023 m2 et bénéficie d’un droit d’eau. Avec ses trois chambres, son atelier et son garage, cette maison de caractère se prête à un projet de rénovation en résidence principale ou secondaire.\nAgencement de la maison\nRez-de-chaussée — Une entrée, une pièce de vie avec cuisine, une chambre et une salle d’eau avec WC.\nPremier étage — Deux chambres.\nSous-sol — Une cuisine d’été, un bureau, une salle de bains, deux caves et un atelier.\nUn garage à l’étage complète le bien. La propriété bénéficie d’une exposition nord-sud.\nÉquipements et travaux à prévoir\nLa maison est couverte en tuiles et les dépendances en plaques de fibrociment. Les fenêtres sont en bois simple vitrage, avec des volets manuels.\nL’assainissement individuel est à prévoir et une partie de l’installation électrique est à revoir. Une installation de chauffage au fioul est présente, mais la chaudière est absente.\nContactez-nous pour organiser une visite et découvrir cet ancien moulin à Ferrières-Saint-Mary.\nRésumé\nType\nMaison/villa\nChambres\n3\nSalle de bains\n1\nSurface\n68 m²\nTerrain\n3023 m²\nPrix\n149 000€\nVisite virtuelle\nDétails\nRéférence\nV30000582\nPrix\n149 000€\nLes honoraires d'agence seront à la charge du vendeur\nAnnée de construction\n1948\nNombre de pièces\n6\nNombre de salles d'eau\n1\nNombre de salles de bain\n1\nNombre d'étages\n3\nChauffage\nFuel\nCuisine\nCoin suisine\nLes plus\nBoxe\nGarage\nLocalisation\nDiagnostic énergétique du bien\n657\nKWh/m².an\n234*\nkg CO2/m².an\nLogement économe\nA\nB\nC\nD\nE\nF\nG\nLogement énergivore\nDPE non communiqué\nConsommations non exploitables\n* Dont émissions de gaz à effet de serre\nFaible émission de GES\nA\nB\nC\nD\nE\nF\nG\nForte émission de GES\n234\nKgéqCO2 / m².an\nGES non communiqué\nConsommations non exploitables\nLogement à consommation énergétique excessive : classe G\nFacture d’énergie estimée\nEntre 1170€ et 1620€ / an.\nMontant estimé des dépenses annuelles d'énergie pour un usage standard : entre 1170€ et 1620€ par an.\nPrix moyens des énergies indexés au 01/01/2000 (abonnement compris).\nGéorisques\nLes informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques https://www.georisques.gouv.fr\n21 boulevard du Dr Devins\n43100 BRIOUDE\nb.sabatier@mon-agenceimmobiliere.fr\n09 78 81 14 48\nIntéressé(e) par ce bien ?Contactez-nous\nAnnonces similaires\n150m²\n2\nMaison de caractère avec dépendance aménagée et jardin\nVieille-Brioude\n175 000€\nCet ensemble immobilère d'environ 150 m2, répartis entre une maison principale de 115 m2 et une dépendance aménagée de 35...\n114m²\n2\n2\nCorps de ferme rénové + dépendances\nBrioude\n160 000€\nSitué dans un petit hameau de la commune d'Agnat, à 10 km de Brioude, ce corps de ferme rénové séduira...\n100m²\n3\n1\nBrioude — Maison de plain-pied 100 m2 avec accès pour Person\nBrioude\n172 500€\nÀ deux pas du centre, des écoles et des commerces, cette maison de plain-pied offre un cadre de vie accessible,...\nSituée au cœur de Brioude, Mon @gence Immobilière est spécialisée dans la vente, le viager, la location, ainsi que la gestion locative.\nFacebook-f\nInstagram\nYoutube\nContact\n21 boulevard du Dr Devins\n43100 BRIOUDE\n09 78 81 14 48\n7 rue des Etats-Unis\n43250 SAINTE-FLORINE\n04 58 28 44 26\nb.sabatier@mon-agenceimmobiliere.fr\nContact\nMenu\nMenu\nNos ventes\nNos locations\nProfessionnel\nEstimation\nL’agence\nGestion locative\nCréez votre alerte e-mail\n© 2026 – Tous droits réservés – Développé par Internet Evolution\nMenu\nPlan du site\nMentions légales\nPolitique de confidentialité"
+}
