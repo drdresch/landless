@@ -1,0 +1,1183 @@
+{
+  "date": "2026-12-11",
+  "scope": "all",
+  "checks": [
+    {
+      "kind": "listing",
+      "id": "scotten",
+      "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "photo",
+      "id": "scotten",
+      "url": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0fb0a3014b1435f19e8d1258d66b2a37-full.jpg",
+      "final": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/0fb0a3014b1435f19e8d1258d66b2a37-full.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        768
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "england",
+      "url": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "kind": "photo",
+      "id": "england",
+      "url": "https://ssl.cdn-redfin.com/photo/84/bigphoto/973/646073973_0.jpg",
+      "final": "https://ssl.cdn-redfin.com/photo/84/bigphoto/973/646073973_0.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "ridge",
+      "url": "https://castlerealtyhumboldt.com/homes-for-sale/57-Acres-Ridge-Road-Mad-River-CA-95526-438710520",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "ridge",
+      "url": "https://photos.prod.cirrussystem.net/1010/33e01755e64ba5e028ba919e9b99678f/1765677171.jpeg?d=s",
+      "final": "https://photos.prod.cirrussystem.net/1010/33e01755e64ba5e028ba919e9b99678f/1765677171.jpeg?d=s",
+      "mime": "image/jpeg",
+      "pixels": [
+        480,
+        360
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "redway",
+      "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "redway",
+      "url": "https://photos.zillowstatic.com/fp/f022c4bfeecac5bff101aa8411ecb08b-cc_ft_960.jpg",
+      "final": "https://photos.zillowstatic.com/fp/f022c4bfeecac5bff101aa8411ecb08b-cc_ft_960.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        960,
+        667
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "hayforkcabin",
+      "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "photo",
+      "id": "hayforkcabin",
+      "url": "https://ap.rdcpix.com/9e98905d7947476716ae7b2721ae92fdl-m423043520rd-w960_h720.webp",
+      "final": "https://ap.rdcpix.com/9e98905d7947476716ae7b2721ae92fdl-m423043520rd-w960_h720.webp",
+      "mime": "image/webp",
+      "pixels": [
+        960,
+        720
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "dayscreek",
+      "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "dayscreek",
+      "url": "https://photos.zillowstatic.com/fp/c36d2a45aad681e32fb97b3e6d885f77-cc_ft_960.jpg",
+      "final": "https://photos.zillowstatic.com/fp/c36d2a45aad681e32fb97b3e6d885f77-cc_ft_960.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        960,
+        720
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "timber",
+      "url": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "kind": "photo",
+      "id": "timber",
+      "url": "https://ssl.cdn-redfin.com/photo/84/bigphoto_hybrid/453/541443453_0.webp",
+      "final": "https://ssl.cdn-redfin.com/photo/84/bigphoto_hybrid/453/541443453_0.webp",
+      "mime": "image/webp",
+      "pixels": [
+        641,
+        481
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "alpine",
+      "url": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "alpine",
+      "url": "https://cdn.landsearch.com/listings/4XBwR/large/shingletown-ca-183087921.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XBwR/large/shingletown-ca-183087921.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1680,
+        1260
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "saltcreek",
+      "url": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "saltcreek",
+      "url": "https://cdn.landsearch.com/listings/4XQ3k/large/hayfork-ca-183873711.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XQ3k/large/hayfork-ca-183873711.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1680,
+        1260
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "clearlake",
+      "url": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "clearlake",
+      "url": "https://cdn.landsearch.com/listings/4XsQg/large/clearlake-oaks-ca-182503740.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XsQg/large/clearlake-oaks-ca-182503740.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1500,
+        842
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "norwich",
+      "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "norwich",
+      "url": "https://cdn.landsearch.com/listings/4WX5Y/large/norwich-ny-180666769.jpg",
+      "final": "https://cdn.landsearch.com/listings/4WX5Y/large/norwich-ny-180666769.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        768
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "clatskanie-rutters-shepard-5694421",
+      "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "clatskanie-rutters-shepard-5694421",
+      "url": "https://cdn.landsearch.com/listings/4XVQ7/large/clatskanie-or-184204242.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XVQ7/large/clatskanie-or-184204242.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        684
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "51-fifth-st-moclips-wa",
+      "url": "https://www.byowner.com/homes/moclips/51-fifth-street-wa-98562-nwm2591250",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "51-fifth-st-moclips-wa",
+      "url": "https://ssl.cdn-redfin.com/photo/1/bigphoto/250/2591250_0.jpg",
+      "final": "https://ssl.cdn-redfin.com/photo/1/bigphoto/250/2591250_0.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1280,
+        719
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "1-private-dr-1752-chama-nm",
+      "url": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "1-private-dr-1752-chama-nm",
+      "url": "https://cdn.landsearch.com/listings/4WGnd/large/chama-nm-179724088.jpg",
+      "final": "https://cdn.landsearch.com/listings/4WGnd/large/chama-nm-179724088.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        945,
+        1260
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "tbd-buckman-chama-nm",
+      "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+      "final": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "tbd-buckman-chama-nm",
+      "url": "https://images.homes.com/listings/102/9447340105-129742422/0-buckman-rd-chama-nm-unit-20263078-primaryphoto.jpg",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "listing",
+      "id": "bernhardt-siuslaw-mapleton-or",
+      "url": "https://www.redfin.com/OR/Mapleton/Bernhardt-Creek-Rd-97453/home/62219465",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "kind": "photo",
+      "id": "bernhardt-siuslaw-mapleton-or",
+      "url": "https://ssl.cdn-redfin.com/photo/84/bigphoto/403/325195403_0.jpg",
+      "final": "https://ssl.cdn-redfin.com/photo/84/bigphoto/403/325195403_0.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "425-bill-lane-wolf-creek-or",
+      "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "425-bill-lane-wolf-creek-or",
+      "url": "https://cdn.landsearch.com/listings/4XWtq/large/wolf-creek-josephine-co-or-184253560.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XWtq/large/wolf-creek-josephine-co-or-184253560.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "lake-creek-mountain-deadwood-or",
+      "url": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "lake-creek-mountain-deadwood-or",
+      "url": "https://cdn.landsearch.com/listings/4XVvy/large/deadwood-or-184184346.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XVvy/large/deadwood-or-184184346.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1680,
+        1119
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "city-center-motel-burns-or",
+      "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+      "status": "unverified",
+      "error": "HTTP Error 404: Not Found"
+    },
+    {
+      "kind": "photo",
+      "id": "city-center-motel-burns-or",
+      "url": "https://photos.zillowstatic.com/fp/077d74e7b1950e443a46328a42b67ec9-cc_ft_960.jpg",
+      "final": "https://photos.zillowstatic.com/fp/077d74e7b1950e443a46328a42b67ec9-cc_ft_960.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        960,
+        720
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "mx-el-sargento-casa-bonita-26-4753",
+      "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+      "final": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": [
+        "ta Perfecta Zaragoza Status Active Sold Off market All statuses Days on site Any Last 7 days Last 30 days Last 90 d",
+        "y Owner Financing Garage Golf Community Price reduced Reset all filters Show 1 listing Reset Show 1 listing Browse all"
+      ]
+    },
+    {
+      "kind": "photo",
+      "id": "mx-el-sargento-casa-bonita-26-4753",
+      "url": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171652687628000000-o.jpg",
+      "final": "https://caboforsale.mx/wp-content/uploads/2026/11/20261109171652687628000000-o.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1509,
+        1024
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "es-nijar-calle-mayor-110464608",
+      "url": "https://www.idealista.com/en/inmueble/110464608/",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "es-nijar-calle-mayor-110464608",
+      "url": "",
+      "status": "unverified",
+      "error": "missing or unsupported URL"
+    },
+    {
+      "kind": "listing",
+      "id": "pr-yauco-almacigo-alto-4892101",
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+      "final": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "pr-yauco-almacigo-alto-4892101",
+      "url": "https://compraymudate.com/application/cym/views/themes/v2/images/p/6f76ccbcca9cac80eef5614912ec6705.webp",
+      "final": "https://compraymudate.com/application/cym/views/themes/v2/images/p/6f76ccbcca9cac80eef5614912ec6705.webp",
+      "mime": "image/webp",
+      "pixels": [
+        1600,
+        1180
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "pr-cabo-rojo-llanos-costa-4890544",
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4890544&Sec=1",
+      "final": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4890544&Sec=1",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "pr-cabo-rojo-llanos-costa-4890544",
+      "url": "https://images.finditpr.com/stellar/PR9120817/1-bd2e6f3d02e2c40e2fe5e56fa84ba76b-m1.jpg",
+      "final": "https://images.finditpr.com/stellar/PR9120817/1-bd2e6f3d02e2c40e2fe5e56fa84ba76b-m1.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        575
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "pr-arroyo-la-minima-4903263",
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4903263&Sec=1",
+      "final": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4903263&Sec=1",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "pr-arroyo-la-minima-4903263",
+      "url": "https://imgcache.clasificadosonline.com/PP/FS/2026/9/1/91202680603PMz4yqawtc.jpeg",
+      "final": "https://imgcache.clasificadosonline.com/PP/FS/2026/9/1/91202680603PMz4yqawtc.jpeg",
+      "mime": "image/jpeg",
+      "pixels": [
+        320,
+        240
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "pr-hatillo-santa-rosa-4895443",
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4895443&Sec=1",
+      "final": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4895443&Sec=1",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "pr-hatillo-santa-rosa-4895443",
+      "url": "https://imgcache.clasificadosonline.com/PP/FS/2026/9/21/921202682252PMufv13fm1.jpg",
+      "final": "https://imgcache.clasificadosonline.com/PP/FS/2026/9/21/921202682252PMufv13fm1.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        320,
+        240
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "50-fiddleneck-craig-co-5533954",
+      "url": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "50-fiddleneck-craig-co-5533954",
+      "url": "https://cdn.landsearch.com/listings/4Wtb4/large/craig-co-178936908.jpg",
+      "final": "https://cdn.landsearch.com/listings/4Wtb4/large/craig-co-178936908.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        768
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "old-montgomery-creek-rd-ca-5654666",
+      "url": "https://www.landsearch.com/properties/old-montgomery-creek-rd-montgomery-creek-ca-96065/5654666",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "old-montgomery-creek-rd-ca-5654666",
+      "url": "https://cdn.landsearch.com/listings/4XyyT/large/montgomery-creek-ca-182910178.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XyyT/large/montgomery-creek-ca-182910178.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1680,
+        945
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "cameron-rd-tehachapi-ca-5521344",
+      "url": "https://www.landsearch.com/properties/cameron-rd-tehachapi-ca-93561/5521344",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "cameron-rd-tehachapi-ca-5521344",
+      "url": "https://cdn.landsearch.com/listings/4WmHm/large/tehachapi-ca-178522790.jpg",
+      "final": "https://cdn.landsearch.com/listings/4WmHm/large/tehachapi-ca-178522790.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        640,
+        480
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "1128-dutch-creek-yreka-ca",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "final": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "1128-dutch-creek-yreka-ca",
+      "url": "https://property-images.realgeeks.com/casiskiyou/c89d807f487769dce91784d771eb92b5.jpg",
+      "final": "https://property-images.realgeeks.com/casiskiyou/c89d807f487769dce91784d771eb92b5.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        768
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "153-hammer-way-forks-wa",
+      "url": "https://www.redfin.com/WA/Forks/153-Hammer-Way-98331/home/69021916",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "kind": "photo",
+      "id": "153-hammer-way-forks-wa",
+      "url": "https://ssl.cdn-redfin.com/photo/1/mbphotov3/571/genMid.2594571_6_0.jpg",
+      "final": "https://ssl.cdn-redfin.com/photo/1/mbphotov3/571/genMid.2594571_6_0.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1080,
+        771
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "veneta-long-tom-5560084",
+      "url": "https://www.landsearch.com/properties/veneta-or-97487/5560084",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "veneta-long-tom-5560084",
+      "url": "https://cdn.landsearch.com/listings/4WHwr/large/veneta-or-179807600.jpg",
+      "final": "https://cdn.landsearch.com/listings/4WHwr/large/veneta-or-179807600.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1641,
+        1260
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "mad-river-mad9-5683385",
+      "url": "https://www.landsearch.com/properties/6250-mad9-rd-mad-river-ca-95552/5683385",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "mad-river-mad9-5683385",
+      "url": "https://cdn.landsearch.com/listings/4XQ3c/large/mad-river-ca-183873572.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XQ3c/large/mad-river-ca-183873572.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1679,
+        1260
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "34-wayland-paradise-ca",
+      "url": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "kind": "photo",
+      "id": "34-wayland-paradise-ca",
+      "url": "https://ssl.cdn-redfin.com/photo/45/bigphoto/978/OR26235978_4_0.jpg",
+      "final": "https://ssl.cdn-redfin.com/photo/45/bigphoto/978/OR26235978_4_0.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        670,
+        1171
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "davenport-quill-boat-in-cabin-2593390",
+      "url": "https://seattlehouses.com/listings/44458-quill-drive-davenport-wa-99122",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "davenport-quill-boat-in-cabin-2593390",
+      "url": "https://ap.rdcpix.com/20fdfe9a926296204bbfa1ef8cb71ba5l-m2261655967rd-w960_h720.webp",
+      "final": "https://ap.rdcpix.com/20fdfe9a926296204bbfa1ef8cb71ba5l-m2261655967rd-w960_h720.webp",
+      "mime": "image/webp",
+      "pixels": [
+        784,
+        536
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-mostuejouls-12037-18",
+      "url": "https://www.immobilier-noteo.com/annonces-immobilieres/annonces/vente-maison-t4-67m2-mostuejouls-12720-105977.htm",
+      "final": "https://www.immobilier-noteo.com/annonces-immobilieres/annonces/vente-maison-t4-67m2-mostuejouls-12720-105977.htm",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-mostuejouls-12037-18",
+      "url": "https://immobilier-noteo.com/medias/org-3768/shared/ann-noty-64cfdade-e898-45f1-a347-21cefbb9fdf6_b7b11764-d012-45fa-8526-7c3b92def0c6.jpeg",
+      "final": "https://immobilier-noteo.com/medias/org-3768/shared/ann-noty-64cfdade-e898-45f1-a347-21cefbb9fdf6_b7b11764-d012-45fa-8526-7c3b92def0c6.jpeg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1200,
+        900
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-les-eyzies-a40888bd24",
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+      "final": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-les-eyzies-a40888bd24",
+      "url": "https://image.hestia.immo/PKci8XYAgEA6tD6mKwoq1xBBDuNuDhThRJgVbMn7tao/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNS0xMS9ET0MyU0FTM0RHMjguanBn.jpg",
+      "final": "https://image.hestia.immo/PKci8XYAgEA6tD6mKwoq1xBBDuNuDhThRJgVbMn7tao/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNS0xMS9ET0MyU0FTM0RHMjguanBn.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        800,
+        600
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "es-merodio-molino-arriba-u100",
+      "url": "https://www.habitaclia.com/comprar/vivienda/penamellera-baja/1f973eb4-8135-4dbf-a317-89f27fe0a766/d",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "es-merodio-molino-arriba-u100",
+      "url": "https://static.fotocasa.es/images/ads/e97c8e62-30e0-4035-b194-bbfb93df1aad?rule=original",
+      "final": "https://static.fotocasa.es/images/ads/e97c8e62-30e0-4035-b194-bbfb93df1aad?rule=original",
+      "mime": "image/webp",
+      "pixels": [
+        1441,
+        1080
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-ecueille-111009",
+      "url": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+      "final": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-ecueille-111009",
+      "url": "https://transaxia.fr/admin/biens/image_name_910n?name=import%2F24560%2F1000010802.jpg",
+      "final": "https://transaxia.fr/admin/biens/image_name_910n?name=import%2F24560%2F1000010802.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        933,
+        700
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-charenton-du-cher-vm12531",
+      "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+      "final": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-charenton-du-cher-vm12531",
+      "url": "https://img.netty.immo/productcw/promptimmo/2/VM12531/1780928881_VM12531_1_original.jpg",
+      "final": "https://img.netty.immo/productcw/promptimmo/2/VM12531/1780928881_VM12531_1_original.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        2000,
+        1500
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-sommery-87301069",
+      "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+      "final": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-sommery-87301069",
+      "url": "https://media.apimo.pro/cache/b6eefe20ad75585437fcaf15298da960_b690109091_1195-original.jpg",
+      "final": "https://media.apimo.pro/cache/b6eefe20ad75585437fcaf15298da960_b690109091_1195-original.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1195,
+        896
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "es-lugo-pgaad10-21lugo250",
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+      "final": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "es-lugo-pgaad10-21lugo250",
+      "url": "https://lh3.googleusercontent.com/pw/AP1GczOdwrOCGZuidxROrdiR4T494qbSNSLSgZ3bgcQ1QIgLN1goMNtdBE0RsQPaR5RLZoGrS_4DOTlXQ_OJ0E4jQ5erZ9TEbA-Z2y1HIrWEL24eCDt2l6q9KIbMUt4p8GXyA_PTe0cq6PeeNhtycdqW58ttyQ=w1417-h638-s-no?authuser=0",
+      "final": "https://lh3.googleusercontent.com/pw/AP1GczOdwrOCGZuidxROrdiR4T494qbSNSLSgZ3bgcQ1QIgLN1goMNtdBE0RsQPaR5RLZoGrS_4DOTlXQ_OJ0E4jQ5erZ9TEbA-Z2y1HIrWEL24eCDt2l6q9KIbMUt4p8GXyA_PTe0cq6PeeNhtycdqW58ttyQ=w1417-h638-s-no?authuser=0",
+      "mime": "image/jpeg",
+      "pixels": [
+        1417,
+        638
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "pr-cabo-rojo-puerto-real-67264",
+      "url": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+      "final": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "pr-cabo-rojo-puerto-real-67264",
+      "url": "https://kwpr.nyc3.digitaloceanspaces.com/images/mls/xposure/67264-szysf7sp",
+      "final": "https://kwpr.nyc3.digitaloceanspaces.com/images/mls/xposure/67264-szysf7sp",
+      "mime": "image/png",
+      "pixels": [
+        1448,
+        1086
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "es-a-coruna-mill-compound-11-21",
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html",
+      "final": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "es-a-coruna-mill-compound-11-21",
+      "url": "https://lh3.googleusercontent.com/pw/AM-JKLW3Ok5kaiO2iQVECpIFAxs4uwGk7bC892loQI09W6cOfpCzvrn4Os9H2cfUtBPUTXicFESGcktNO5NOye-fzIU0aqdZfD-Ad7HU8LE6PJTi8UylkxAnYkgf8SvSM50kmlFRibGhIXv5p2LaVWFS6TKc2g=w567-h426-no?authuser=0",
+      "final": "https://lh3.googleusercontent.com/pw/AM-JKLW3Ok5kaiO2iQVECpIFAxs4uwGk7bC892loQI09W6cOfpCzvrn4Os9H2cfUtBPUTXicFESGcktNO5NOye-fzIU0aqdZfD-Ad7HU8LE6PJTi8UylkxAnYkgf8SvSM50kmlFRibGhIXv5p2LaVWFS6TKc2g=w567-h426-no?authuser=0",
+      "mime": "image/jpeg",
+      "pixels": [
+        567,
+        426
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-quineville-mill-343997",
+      "url": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997?from=https%3A%2F%2Fbskimmobilier.com%2Fbien%2Fflottemanville%2Fmaison-ancienne-de-139-m%2F339443",
+      "final": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997?from=https%3A%2F%2Fbskimmobilier.com%2Fbien%2Fflottemanville%2Fmaison-ancienne-de-139-m%2F339443",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-quineville-mill-343997",
+      "url": "https://d3co7sr323ligs.cloudfront.net/data/ads/b312cbe7-13cd-4e23-87b6-4bfc075b80ac/8fabd426-1231-4b8d-91f3-4a4e12470d8a/c/ULxBwunMYph3QYcm91qBshszbVNHCxfcYNfl0RVa-branded.jpg",
+      "final": "https://d3co7sr323ligs.cloudfront.net/data/ads/b312cbe7-13cd-4e23-87b6-4bfc075b80ac/8fabd426-1231-4b8d-91f3-4a4e12470d8a/c/ULxBwunMYph3QYcm91qBshszbVNHCxfcYNfl0RVa-branded.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        4032,
+        3024
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-moulines-school-a48717emm50",
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+      "final": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-moulines-school-a48717emm50",
+      "url": "https://image.hestia.immo/A4HEpHgHF43dQ0R6YEkAeny71t-JeePs58-8-9AjO8s/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMS9ET0NZQUZZOFAzNjYucG5n.jpg",
+      "final": "https://image.hestia.immo/A4HEpHgHF43dQ0R6YEkAeny71t-JeePs58-8-9AjO8s/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMS9ET0NZQUZZOFAzNjYucG5n.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        800,
+        600
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "wa-longview-columbia-point-406285088",
+      "url": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+      "final": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "wa-longview-columbia-point-406285088",
+      "url": "https://photos.rmlsweb.com/webphotos/40600000/20000/8000/406285088-1.jpg",
+      "final": "https://photos.rmlsweb.com/webphotos/40600000/20000/8000/406285088-1.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1920,
+        1440
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "or-two-rivers-lot19-615387373",
+      "url": "https://www.rockwellrealestate.com/property/615387373/",
+      "final": "https://www.rockwellrealestate.com/property/615387373/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "or-two-rivers-lot19-615387373",
+      "url": "https://property-images.realgeeks.com/orreg/b5c6068b5c49915ddae11f3acdd4c044.jpg",
+      "final": "https://property-images.realgeeks.com/orreg/b5c6068b5c49915ddae11f3acdd4c044.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        853,
+        640
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "wa-hunters-tract-c-2594698",
+      "url": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm",
+      "status": "unverified",
+      "error": "blocked or insufficient page content"
+    },
+    {
+      "kind": "photo",
+      "id": "wa-hunters-tract-c-2594698",
+      "url": "https://ap.rdcpix.com/d67bff8291d4554ab6754d4b68352d0bl-m3408910129od-w640_h480.jpg",
+      "final": "https://ap.rdcpix.com/d67bff8291d4554ab6754d4b68352d0bl-m3408910129od-w640_h480.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        640,
+        359
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "pr-yabucoa-playa-guayanes-pr9125649",
+      "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "final": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "pr-yabucoa-playa-guayanes-pr9125649",
+      "url": "https://images.finditpr.com/stellar/PR9125649/1-5daad263914d53ca458c55d759a054df-m1-b97edf5f9a.jpg",
+      "final": "https://images.finditpr.com/stellar/PR9125649/1-5daad263914d53ca458c55d759a054df-m1-b97edf5f9a.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        768
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+      "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "final": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+      "url": "https://ssl.cdn-redfin.com/photo/114/bigphoto/160/7148160_0.jpg",
+      "final": "https://ssl.cdn-redfin.com/photo/114/bigphoto/160/7148160_0.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1200,
+        675
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-melincourt-mill-orpi-704",
+      "url": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "final": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-melincourt-mill-orpi-704",
+      "url": "https://lh3.googleusercontent.com/Mb5j4KHWMtaoKkaEhRdCfTIx149pZOj78fv7NugR6OxrBcjIpBJyST1p6ghJUE6nN2SUUJ6ZBKopI85UeaBFIZT2wUxLrf-YEJqqir0=rw-w940-h605-l80",
+      "final": "https://lh3.googleusercontent.com/Mb5j4KHWMtaoKkaEhRdCfTIx149pZOj78fv7NugR6OxrBcjIpBJyST1p6ghJUE6nN2SUUJ6ZBKopI85UeaBFIZT2wUxLrf-YEJqqir0=rw-w940-h605-l80",
+      "mime": "image/webp",
+      "pixels": [
+        940,
+        529
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "ca-junction-city-hayfork-summit-26-6189",
+      "url": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "kind": "photo",
+      "id": "ca-junction-city-hayfork-summit-26-6189",
+      "url": "https://ssl.cdn-redfin.com/photo/334/bigphoto/189/26-6189_0.jpg",
+      "final": "https://ssl.cdn-redfin.com/photo/334/bigphoto/189/26-6189_0.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1280,
+        960
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-ferrieres-saint-mary-mill-v30000582",
+      "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+      "final": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-ferrieres-saint-mary-mill-v30000582",
+      "url": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_ea328807960e42f0165a2f823819089b-12673-4-1024x768.jpg",
+      "final": "https://www.mon-agenceimmobiliere.fr/wp-content/uploads/2026/09/photo_ea328807960e42f0165a2f823819089b-12673-4-1024x768.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1024,
+        768
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "fr-saint-hilaire-sur-benaize-island-mill-3011445137",
+      "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+      "final": "https://www.immo-reseau.com/achats/annonce-46404/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "fr-saint-hilaire-sur-benaize-island-mill-3011445137",
+      "url": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+      "final": "https://www.immo-reseau.com/wp-content/uploads/2026/12/0_3011445137_32.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1920,
+        1080
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "ca-trinity-boulder-creek-26-6996",
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20311241-151-Lion-Lake-Trail-Trinity-Center-CA-96091",
+      "final": "https://www.trinitycountyproperties.com/home/detail-76_20311241-151-Lion-Lake-Trail-Trinity-Center-CA-96091",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "ca-trinity-boulder-creek-26-6996",
+      "url": "https://cdn.landsearch.com/listings/4XZkb/large/trinity-center-ca-184450939.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XZkb/large/trinity-center-ca-184450939.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1680,
+        1260
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "ca-igo-yolla-bolly-26-6856",
+      "url": "https://www.landsearch.com/properties/259-yolla-bolly-rd-igo-ca-96047/5683403",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "kind": "photo",
+      "id": "ca-igo-yolla-bolly-26-6856",
+      "url": "https://cdn.landsearch.com/listings/4XQ3z/large/igo-ca-183873987.jpg",
+      "final": "https://cdn.landsearch.com/listings/4XQ3z/large/igo-ca-183873987.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        1680,
+        1120
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "mi-hesperia-rollaway-mud-26062446",
+      "url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+      "final": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+      "mime": "text/html",
+      "status": "page opened; requires evidence review",
+      "evidenceHints": []
+    },
+    {
+      "kind": "photo",
+      "id": "mi-hesperia-rollaway-mud-26062446",
+      "url": "https://cdn.landsearch.com/listings/4Y5VH/large/hesperia-mi-184850253.jpg",
+      "final": "https://cdn.landsearch.com/listings/4Y5VH/large/hesperia-mi-184850253.jpg",
+      "mime": "image/jpeg",
+      "pixels": [
+        640,
+        481
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "pr-orocovis-bauta-abajo-66914",
+      "url": "https://www.realtor.com/realestateandhomes-detail/30-Carretera-157_Orocovis_PR_00720_M94953-94535",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "kind": "photo",
+      "id": "pr-orocovis-bauta-abajo-66914",
+      "url": "https://ap.rdcpix.com/4bc7a2c29a46326529e93d4352aaebfel-m1151273028rd-w960_h720.webp",
+      "final": "https://ap.rdcpix.com/4bc7a2c29a46326529e93d4352aaebfel-m1151273028rd-w960_h720.webp",
+      "mime": "image/webp",
+      "pixels": [
+        960,
+        720
+      ],
+      "status": "decoded"
+    },
+    {
+      "kind": "listing",
+      "id": "wa-lilliwaup-rustic-ridge-2575547",
+      "url": "https://www.nwmls.com/home-details/181-n-rustic-ridge-dr-lilliwaup-wa-98555/3fDzVutmFnM",
+      "status": "unverified",
+      "error": "blocked or insufficient page content"
+    },
+    {
+      "kind": "photo",
+      "id": "wa-lilliwaup-rustic-ridge-2575547",
+      "url": "https://ssl.cdn-redfin.com/photo/1/bigphoto_hybrid/547/2575547_1.webp",
+      "final": "https://ssl.cdn-redfin.com/photo/1/bigphoto_hybrid/547/2575547_1.webp",
+      "mime": "image/webp",
+      "pixels": [
+        1041,
+        855
+      ],
+      "status": "decoded"
+    }
+  ],
+  "automaticDecisions": false,
+  "live": {
+    "commit": "2f270d56fa26f5497a09dabf3dbf1c2c3ca89ffe",
+    "deploy": "6b18b4b6bedf45c3160960bb",
+    "catalogSHA256": "6ceb7a0dba62fd87115fc2a7399ace33bafd1e14e3014cd660457e863cae3539",
+    "properties": 59,
+    "today": 0,
+    "week": 7
+  },
+  "coverage": {},
+  "reviewQueue": []
+}
