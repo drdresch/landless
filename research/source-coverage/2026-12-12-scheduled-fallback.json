@@ -277,5 +277,20 @@
     "Production catalog URL inaccessible via connected web; hosted receipt verifies previous deployment only.",
     "Prior logs beyond the available Dec 11/12 receipts not exhaustively checked."
   ],
-  "publication": "prepared; not yet committed"
+  "publication": {
+    "commit": "5ab97d84f2b43ebae7677242373f98ad879d9d19",
+    "catalogBlob": "1d1fea234a30164ef121dbfe527122a805487d82",
+    "catalogReadback": 64,
+    "added": [
+      "or-tidewater-reetz-26-2833",
+      "or-vida-mckenzie-355519718"
+    ],
+    "privateHold": "or-lakeside-tenmile-floating-cabin-713334167",
+    "netlifyDeploy": "6b1d70ed864c7d3f0c75690b",
+    "netlifyCurrent": true,
+    "netlifyCommitMatched": true,
+    "liveCatalogFetch": "blocked via connected web at both production and deploy permalink",
+    "tabsVerified": false,
+    "embedVerified": false
+  }
 }
