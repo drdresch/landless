@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-12",
+  "scope": "all",
+  "coverageComplete": false,
+  "hostedReceipt": "research/pipeline/2026-12-12-all-hosted-48950450595-1.json",
+  "reviewReceipt": "research/pipeline/2026-12-12-all-review-48950450595-1.json",
+  "priorReceipt": "research/pipeline/2026-12-11-all-hosted-48740717033-1.json",
+  "hosted": {
+    "queries": {
+      "searched": 12,
+      "unverified": 256
+    },
+    "sources": {
+      "searched": 16,
+      "blocked": 29,
+      "unverified": 39
+    },
+    "rawQueue": 727,
+    "reviewed": 103,
+    "observations": 0,
+    "photos": {
+      "decoded": 60,
+      "missing": 1,
+      "blocked": 1,
+      "notFound": 1,
+      "embeddingNotTested": 63
+    }
+  },
+  "independentSearch": {
+    "OR": {
+      "queries": [
+        "Oregon coast cabin riverfront acreage Reedsport Coos Bay Gold Beach under 250000",
+        "Willamette Valley creek cabin acreage Lane Douglas Linn",
+        "western Cascade foothills off grid cabin creek",
+        "Coquille Myrtle Point Siletz riverfront cabin",
+        "McKenzie river Oakridge Lowell Fall Creek under 250000",
+        "site:oregonlifehomes.com coastal acreage creek cabin",
+        "site:landwatch.com river runs through property 20 acres under 150000",
+        "site:landandfarm.com waterfront price reduced acreage cabin"
+      ],
+      "pages": [
+        "https://www.oregonrealestate.com/property-search/detail/53/512544959/46760-highway-242-myrtle-point-or-97458/",
+        "https://beachlooprealty.com/listing/rmls/512544959/MyrtlePoint/46760-HIGHWAY-242/",
+        "https://www.oregonlifehomes.com/homes-for-sale-details/1025-LAUREL-HILL-DR-DRAIN-OR-97435/329199524/54/",
+        "https://www.redfin.com/city/14015/OR/Oakridge/homes-for-sale-under-250000",
+        "https://www.zillow.com/vida-or-97488/land/",
+        "https://www.bhhs.com/commercial-for-sale/or/386-siletz-river-drive-sw-siletz-97380/pid-429189696",
+        "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+        "https://www.landandfarm.com/property/residential-tidewater-or-43332968/",
+        "https://www.redfin.com/OR/Tidewater/17751-E-Reetz-Dr-97390/home/134013301",
+        "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+        "https://www.rmlsweb.com/v2/public/report.asp?CRPT2=HQ0JHFVbDi5RCR0zBGwwZHFlXX2A0Pw0EETELB1E2dCklJSEqdgzDzDdgh",
+        "https://keithmccuerealty.com/Lane/OR/49570-mckenzie-hwy-97488/355519718"
+      ],
+      "verifiedEligible": 2
+    },
+    "WA": {
+      "queries": [
+        "Olympic Peninsula cabin creek acreage December 2026",
+        "southwest WA Cowlitz Lewis county riverfront cabin",
+        "Puget Sound foothills riverfront recreational cabin",
+        "site:windermere.com Olympic Peninsula riverfront cabin",
+        "site:johnlscott.com Lewis county riverfront cabin"
+      ],
+      "pages": [
+        "https://rexmont.com/homes-for-sale/NWM160742240",
+        "https://upsidepropertiesnw.com/home-search/listings/2110857718981953642-999-S-Bagley-Creek-Road",
+        "https://www.landwatch.com/douglas-county-washington-undeveloped-land-for-sale/pid/425408453"
+      ],
+      "verifiedEligible": 0
+    },
+    "CA": {
+      "queries": [
+        "Trinity Humboldt Siskiyou riverfront cabin under 250000",
+        "site:landandfarm.com Trinity County creek cabin",
+        "site:realspeicher.com Trinity County creek cabin",
+        "site:westcoastrealestateandappraisal.com Humboldt river land",
+        "site:landflip.com Northern California riverfront cabin",
+        "site:trinityoutdoorpremierproperties.com Trinity County creek cabin"
+      ],
+      "pages": [
+        "https://www.landandfarm.com/property/manufactured-traditional-1-story-above-ground-weaverville-ca-42828728/",
+        "https://www.landandfarm.com/property/cabin-1-story-above-ground-single-family-burnt-ranch-ca-39385093/",
+        "https://www.landandfarm.com/property/residential-hayfork-ca-43492420/"
+      ],
+      "verifiedEligible": 0
+    },
+    "West": {
+      "queries": [
+        "Colorado New Mexico Nevada riverfront cabin acreage under 250000",
+        "site:unitedcountry.com New Mexico riverfront cabin",
+        "site:landflip.com Colorado creek cabin"
+      ],
+      "pages": [
+        "https://www.unitedcountry.com/properties/nm/riverfront-property-in-chama-with-well-power-and-septic/1154153/",
+        "https://www.unitedcountry.com/log-homes-cabins-for-sale"
+      ],
+      "verifiedEligible": 0
+    },
+    "US": {
+      "queries": [
+        "Michigan Minnesota New York former school camp lodge under 250000",
+        "site:circaoldhouses.com schoolhouse Michigan Minnesota",
+        "site:crexi.com Oregon Washington former camp motel church school",
+        "site:rvparkstore.com Oregon Washington campground",
+        "site:oldhousedreams.com Oregon Washington former school church",
+        "site:publicsurplus.com Oregon Washington school surplus",
+        "site:hotspringsforsale.com Oregon Washington California"
+      ],
+      "pages": [
+        "https://hotspringsforsale.com/",
+        "https://hotspringsforsale.com/nevada/secret-springs-gerlach-nv/"
+      ],
+      "verifiedEligible": 0
+    },
+    "PR": {
+      "queries": [
+        "Puerto Rico finca con casa río playa 150000 diciembre 2026",
+        "site:finditpr.com finca casa río",
+        "Adjuntas Yahuecas 11.76 cuerdas FSA USDA"
+      ],
+      "pages": [
+        "https://klasificados.net/listings/real-estate/4913234/",
+        "https://klasificados.net/listings/real-estate/4911507/",
+        "https://www.finditpr.com/santurce/casas-baratas-en-venta"
+      ],
+      "verifiedEligible": 0
+    },
+    "MX": {
+      "queries": [
+        "Yucatán casa playa USD 150000 diciembre 2026",
+        "site:mexintl.com.mx/listing beach house USD",
+        "site:easybroker.com casa playa Yucatán USD"
+      ],
+      "pages": [
+        "https://mexintl.com.mx/property-category/beach-properties/",
+        "https://mexintl.com.mx/listing/",
+        "https://mexintl.com.mx/listing/006755/"
+      ],
+      "verifiedEligible": 0
+    },
+    "ES": {
+      "queries": [
+        "Galicia Asturias molino casa rural 150000 diciembre 2026",
+        "Tormaleo 11641 Sellmi fecha publicado",
+        "site:aldeasabandonadas.com molino Galicia 150000"
+      ],
+      "pages": [
+        "https://www.sellmi.es/propiedad/casa-rustica-en-venta-en-tormaleo-de-500m2-ref11641/",
+        "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-casas-rurales-a-marinalugo-norte.html"
+      ],
+      "verifiedEligible": 0
+    },
+    "FR": {
+      "queries": [
+        "ancien moulin gare maison rivière 150000 décembre 2026",
+        "Moulins la Marche ancienne gare 123000 Laforet 681",
+        "site:immobilier.notaires.fr ancien moulin maison rivière"
+      ],
+      "pages": [
+        "https://www.laforet.com/agence-immobiliere/l-aigle/acheter/moulins-la-marche/maison-3-pieces-52975449",
+        "https://www.leboncoin.fr/ad/ventes_immobilieres/3326447346",
+        "https://www.paruvendu.fr/immobilier/vente/moulin/",
+        "https://bienavecvue.com/achat/vue-fleuve/maison/france/grand-est/vitry-le-francois/3637961-ancien-moulin-riviere-grange-grande-porte-96m2/"
+      ],
+      "verifiedEligible": 0
+    }
+  },
+  "findings": [
+    {
+      "id": "or-tidewater-reetz-26-2833",
+      "status": "active",
+      "source": "https://www.landandfarm.com/property/residential-tidewater-or-43332968/",
+      "dateEvidence": "https://www.redfin.com/OR/Tidewater/17751-E-Reetz-Dr-97390/home/134013301",
+      "originalListed": "2026-10-30",
+      "url": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+      "photo": "https://photos.zillowstatic.com/fp/43c3cd684141715490c84074d66e2280-cc_ft_960.jpg",
+      "evidence": "MLS 26-2833; 0.75 ac, $249000 active Zillow and Dec 6 Land and Farm, relisted Nov 30 after Nov 11 pending, earliest current listing Oct 30 Redfin. Direct gallery image clicked and rendered; embed not tested. 175 ft Alsea frontage advertised, manufactured home with additions, well/septic/electric; flood factor 9/10 conflicts with seller flood claim."
+    },
+    {
+      "id": "or-vida-mckenzie-355519718",
+      "status": "active",
+      "source": "https://www.rmlsweb.com/v2/public/report.asp?CRPT2=HQ0JHFVbDi5RCR0zBGwwZHFlXX2A0Pw0EETELB1E2dCklJSEqdgzDzDdgh",
+      "dateEvidence": "https://keithmccuerealty.com/Lane/OR/49570-mckenzie-hwy-97488/355519718",
+      "originalListed": "2026-08-21",
+      "url": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+      "photo": "https://ssl.cdn-redfin.com/photo/84/bigphoto_hybrid/718/355519718_4.webp",
+      "evidence": "MLS 355519718; parcel 0553428; 1.51 acres $175000 active RMLS, Zillow and broker. Listed Aug 21, reduced Sept 14 from $199000, relisted Sep 25. Exact Redfin gallery image clicked and rendered; embed not tested. Advertised over 370 ft direct river frontage, steps, RV power hookups, well 15 gpm and sand septic approval, not installed septic, no dwelling verified. Extreme flood risk; address approximate. Swimming safety and permits unknown."
+    }
+  ],
+  "privateHold": {
+    "reason": "User specifically required unresolved land and mooring rights held privately, not public acreage. Active MLS ads state no land lease but do not establish conveyance or moorage rights. Not a sale-status determination.",
+    "source": "https://www.coastalsothebysrealty.com/properties-listings/listing/PortlandOR/713334167/Lakeside/3202-S-TENMILE-LK",
+    "record": {
+      "id": "or-lakeside-tenmile-floating-cabin-713334167",
+      "name": "Boat-only South Tenmile Lake float house",
+      "location": "3202 S Tenmile Lake, Lakeside, Coos County, Oregon",
+      "state": "OR",
+      "price": 225000,
+      "acres": 1.37,
+      "water": "Floating home and docks on South Tenmile Lake. The listing reports 1.37 acres; what land or mooring rights convey has not been independently verified.",
+      "waterfront": true,
+      "waterType": "lake",
+      "buildings": "464 sq ft, one-bedroom, one-bath floating cabin with dock space.",
+      "utilities": "Electric mini-split advertised; drinking water and wastewater systems not verified.",
+      "why": "A small floating cabin reached by boat from the county dock or marina.",
+      "risks": "Cash terms and boat-only access. Verify title, any lease or moorage authorization, acreage, dock condition and wastewater setup.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront",
+        "buildings",
+        "oddity"
+      ],
+      "url": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/",
+      "score": 8.1,
+      "image": "https://m.cbhomes.com/p/283/713334167/CbAFe0072e84427/pds23tp.webp",
+      "source": "Coldwell Banker Homes / RMLS 713334167",
+      "originalListed": "2026-10-19",
+      "originalDateSource": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/",
+      "updated": "2026-12-11",
+      "added": "2026-12-11"
+    }
+  },
+  "exclusions": [
+    [
+      "999 S Bagley Creek",
+      "Original June 26, too old"
+    ],
+    [
+      "46760 Highway 242",
+      "176 DOM, earlier than cutoff"
+    ],
+    [
+      "49053 Salt Creek",
+      "Forest Service lease and pending"
+    ],
+    [
+      "386 Siletz River Dr",
+      "March 6 original"
+    ],
+    [
+      "425 Bill Lane",
+      "Already cataloged at $150000"
+    ],
+    [
+      "PR Adjuntas USDA",
+      "sealed bids and acreage/house discrepancy; verify actual sale terms"
+    ],
+    [
+      "FR Moulins-la-Marche station",
+      "original date not established"
+    ],
+    [
+      "ES Tormaleo",
+      "original date not established"
+    ],
+    [
+      "CA 15147 CA-3",
+      "existing catalog"
+    ],
+    [
+      "ES A Coruña mill compound",
+      "existing catalog"
+    ],
+    [
+      "MX Chuburna 006371",
+      "archived for age"
+    ]
+  ],
+  "unresolved": [
+    "All hosted blocked/unverified source lanes and not fully paginated sources; independent search did not open all provider inventories.",
+    "CA Weaverville 648 Rush Creek and Chama Choke Cherry Lane need original-date, photo and prior-research checks.",
+    "FR and ES original-date and exact photo/FX checks.",
+    "Photo repair for tbd-buckman-chama-nm, old-montgomery-creek-rd-ca-5654666 and es-nijar-calle-mayor-110464608.",
+    "Production catalog URL inaccessible via connected web; hosted receipt verifies previous deployment only.",
+    "Prior logs beyond the available Dec 11/12 receipts not exhaustively checked."
+  ],
+  "publication": "prepared; not yet committed"
+}
