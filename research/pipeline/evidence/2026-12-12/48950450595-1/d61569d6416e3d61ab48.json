@@ -1,0 +1,439 @@
+{
+  "kind": "existing",
+  "id": "or-lakeside-tenmile-floating-cabin-713334167",
+  "url": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/",
+  "checkedAt": "2026-12-12T08:15:06.051222+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/",
+  "canonical": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/",
+  "sha256": "6af1332848cab296a1adff23e94b0213dc2ced8a29620512c5139e7a64fb4000",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "For Sale - 3202 S Tenmile Lk, Lakeside, OR - $225,000. View details, map and photos of this single family property with 1 bedrooms and 1 total baths. MLS# 713334167.",
+    "keywords": "3202 S Tenmile Lk, Lakeside, OR, 97449, single family, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "3202 S Tenmile Lk, Lakeside, OR 97449 - MLS 713334167 - Coldwell Banker",
+    "og:description": "For Sale - 3202 S Tenmile Lk, Lakeside, OR - $225,000. View details, map and photos of this single family property with 1 bedrooms and 1 total baths. MLS# 713334167.",
+    "og:image": "https://m.cbhomes.com/p/283/713334167/CbAFe0072e84427/original.webp",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/oregon-real-estate/",
+            "name": "Oregon Real Estate"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/coos-county/",
+            "name": "Coos County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/lakeside/",
+            "name": "Lakeside"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com",
+            "name": "97449"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "3202 S Tenmile Lk"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/",
+          "name": "3202 S Tenmile Lk, Lakeside, OR 97449",
+          "image": [
+            "https://m1.cbhomes.com/p/283/713334167/CbAFe0072e84427/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/3F189E0b7d3e405/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/45BF350852b944a/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/882D407Ebb4d4A7/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/bA8309954d6D435/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/D4dE9d8A307F4A7/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/3956C05babc5421/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/665DE8CDe5534Bb/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/9C8e3b5A65Af4f2/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/c650B6C70462480/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/2Bc54499CE034E5/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/b9566a467606446/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/4fAE0AB3C728494/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/287A6901487d480/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/2EEEEDE6b89147C/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/a8E4a7AAF90E4d6/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/915e260442a74cE/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/5E5b70958831412/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/cc4BA0cECd614cB/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/Bc4190EAcEcc4D5/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/a407b36B74cf4Fd/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/3363f17fDeD74aF/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/20e4ca593BB14c5/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/1b0CA75cbF9E4bA/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/445Be8106E9a45A/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/b2b591f803454E6/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/23dE3f5C82cB40E/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/D489631f2aA7460/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/75B15336b8B047B/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/2521349a82834AE/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/fb118313Da284e6/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/030d64fd4Ac54A4/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/47BCb87F8D61477/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/75d6ECD190e34f2/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/1064C5583eB144C/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/cA567b668ce0412/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/46723d6624bE49a/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/6701d650Aad74Cc/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/2C4dCd939E86435/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/FA988d9188Ae42B/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/5271df93E69d456/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/1d8551dc897b461/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/B41Ed51d59D84Cf/full.webp",
+            "https://m1.cbhomes.com/p/283/713334167/A0353289DdFB441/full.webp",
+            "https://m.cbhomes.com/p/283/713334167/C56dC9Ce5a114b7/full.webp"
+          ],
+          "description": "Discover the property 3202 S Tenmile Lk, Lakeside, OR 97449 for sale. Absolutely adorable floathouse on South Tenmile lake with 1.37 acres.  This boat access only floathouse is a short boat ride from the county dock or La Playa Marina. There are no close neighbors and pleanty of dock space to spread out and enjoy the lake life.  The interior of the float house features a vaulted ceiling, board-n-bat style walls, a built-in queen bed plus hide-a-bed couch.  There is a newer minisplit system for year round comfort and the bathroom features a high tech toilet.",
+          "datePosted": "2026-10-19T00:00:00-04:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 225000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.coldwellbankerhomes.com/or/lakeside/3202-s-tenmile-lk/pid_74344047/"
+          },
+          "mainEntity": {
+            "@type": "SingleFamilyResidence",
+            "numberOfBathroomsTotal": 1,
+            "numberOfFullBathrooms": 1,
+            "numberOfBedrooms": 1,
+            "yearBuilt": "1965",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": "464",
+              "unitCode": "FTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "3202 S Tenmile Lk",
+              "addressLocality": "Lakeside",
+              "addressRegion": "OR",
+              "postalCode": "97449",
+              "addressCountry": "US"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 43.56037139892578,
+              "longitude": -124.1466293334961
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Fireplace(s)",
+                "value": "Electric"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Appliances",
+                "value": "Free-Standing Range, Free-Standing Refrigerator"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Full Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Main - Full Baths",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bedrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Primary Bedroom",
+                "value": "Main"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Coos"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "Boat access only. Lakeside marina can provide Taxi service."
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Elementary School",
+                "value": "North Bay"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Middle School",
+                "value": "North Bend"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "High School",
+                "value": "North Bend"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Community Name",
+                "value": "260 - Coos County"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Air Conditioning",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Cooling Type",
+                "value": "Mini Split"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Type",
+                "value": "Mini Split"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Fuel",
+                "value": "Electricity"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Sewer",
+                "value": "Other"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water",
+                "value": "Other"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Detached",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Architectural Style",
+                "value": "Cabin"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Roof",
+                "value": "Metal"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Stories/Levels",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Square Feet",
+                "value": "464"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Year Built",
+                "value": "1965"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Condition",
+                "value": "Approximately"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "1.37"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "59, 677"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size",
+                "value": "1 to 2.99 Acres"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Features",
+                "value": "Hilly, Trees"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front Name",
+                "value": "South Tenmile Lake"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front Desc.",
+                "value": "Lake"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lake Front",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Amount",
+                "value": "$770.8"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Year",
+                "value": "2025"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Legal Description",
+                "value": "T23S, R12W, S20"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Disclosures/Reports",
+                "value": "Disclosure"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property ID",
+                "value": "4324600"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/283/713334167/CbAFe0072e84427/original.webp"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "3202 S Tenmile Lk, Lakeside, OR 97449 - MLS 713334167 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Lakeside\nHomes for Rent in Lakeside\nCondos & Townhomes in Lakeside\nOpen Houses in Lakeside\nRecent Sales in Lakeside\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Lakeside\nReal Estate Offices in Lakeside\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nOregon Real Estate\nCoos County\nLakeside\n97449\n3202 S Tenmile Lk\n3202 S Tenmile Lk Lakeside, OR 97449\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/45\nSee This Home\nSave This Listing\nShare This Link\nClose\nView All Photos\n$225,000\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nFor Sale\nActive\nSingle Family\n1 Bed\n1 Full Bath\n464 Sq. Ft.\nSave\nHide\nContact\nShare\n45 Photos\nMap & Location\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/45\nMap & Location\nView larger map and directions on Google Maps\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nAbsolutely adorable floathouse on South Tenmile lake with 1.37 acres. This boat access only floathouse is a short boat ride from the county dock or La Playa Marina. There are no close neighbors and pleanty of dock space to spread out and enjoy the lake life. The interior of the float house features a vaulted ceiling, board-n-bat style walls, a built-in queen bed plus hide-a-bed couch. There is a newer minisplit system for year round comfort and the bathroom features a high tech toilet.\nFull Property Details\nFull Property Details for 3202 S Tenmile Lk\nGeneral\nPrice: $225,000\nTaxes: $770 (2025)\nStatus: Active\nType: Single Family\nSource: RWMLS\nMLS ID: 713334167\nUpdated: 10/19/2026\nAdded to Site: 54 day(s) ago\nInterior\nFireplace(s): Electric\nAppliances: Free-Standing Range, Free-Standing Refrigerator\nRooms\nBathrooms\nTotal Bathrooms: 1\nFull Bathrooms: 1\nMain - Full Baths: 1\nBedrooms\nTotal Bedrooms: 1\nPrimary Bedroom: Main\nLocation\nCounty: Coos\nDriving Directions: Boat access only. Lakeside marina can provide Taxi service.\nSchool Information\nElementary School: North Bay\nMiddle School: North Bend\nHigh School: North Bend\nCommunity\nCommunity Name: 260 - Coos County\nHeating & Cooling\nAir Conditioning: Yes\nCooling Type: Mini Split\nHeating Type: Mini Split\nHeating Fuel: Electricity\nUtilities\nSewer: Other\nWater: Other\nStructural Information\nProperty Detached: Yes\nArchitectural Style: Cabin\nRoof: Metal\nStories/Levels: 1\nSquare Feet: 464\nYear Built: 1965\nProperty Condition: Approximately\nLot Features\nLot Size (Acres): 1.37\nLot Size (Sq. Ft.): 59,677\nLot Size: 1 to 2.99 Acres\nLot Features: Hilly, Trees\nWater Features\nWater Front: Yes\nWater Front Name: South Tenmile Lake\nWater Front Desc.: Lake\nLake Front: Yes\nFinancial Considerations\nTax Amount: $770.8\nTax Year: 2025\nTerms: Cash\nDisclosures and Reports\nLegal Description: T23S, R12W, S20\nDisclosures/Reports: Disclosure\nProperty ID: 4324600\nQuickly Find Out More\nListed by Karen Volk Realty (541) 672-4444, Emily Volk (541) 580-8549\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nSee This Home\nSee This HomeClose\nSee This Home\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nComment optional\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nListing agentMeet the Listing agent\n— 3202 S Tenmile Lk —\nEmily Volk\nKaren Volk Realty\n541-672-4444\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nSchools\nSchools serving 3202 S Tenmile Lk\nSchool District:North Bend School District 13\nNameGradesDistance\nNorth Bay Elementary School\n93670 Viking Lane, North Bend, OR 97459K-55.2 mi\nNorth Bend Middle School\n1500 16th Street, North Bend, OR 974596-812 mi\nNorth Bend Senior High School\n2323 Pacific Street, North Bend, OR 974599-1211.8 mi\nDisclaimer:\nSchool attendance boundaries provided by ATTOM Data Solutions and are for reference only. Contact the school directly to verify enrollment eligibility.\nPrice & Sales History\nPrice & Sales History for 3202 S Tenmile Lk\nGet Price Alerts and Save Property\nDate\nDetails\nPrice\nChange\nSource\n10/19/2026\nListed\n$225,000\n9.76%\nMLS\n8/19/2025\nSold\n$205,000\n—\nPublic Record\nGet Price Alerts and Save Property\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nTax History\nTax History for 3202 S Tenmile Lk\nYear\nProperty Taxes\nChange\nTax Assessment\nChange\n2026\n$795\n3%\n$87,010\n3%\n2025\n$771\n2%\n$84,480\n3%\n2024\n$755\n3%\n$82,020\n3%\n2023\n$735\n—\n$79,640\n3%\n2022\n$733\n-6%\n$77,330\n3%\n2021\n$780\n3%\n$75,080\n6%\n2020\n$759\n5%\n$70,780\n3%\n2019\n$725\n2%\n$68,720\n3%\n2018\n$709\n3%\n$66,720\n3%\n2017\n$690\n261%\n$64,780\n3%\n2013\n$191\n—\n$62,900\n—\nView All\nDisclaimer: Historical tax information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nEstimate the Cost\nEstimate the Cost for 3202 S Tenmile Lk\nPurchase Price\n$\nDown Payment\nPercentage\n%\n$ Amount\n$\nInterest Rate\n%\nLoan Type\n30 Year Fixed15 Year Fixed5/1 ARM\nInsurance (Yearly)\n$\nProperty Tax (Yearly)\n$\nUpdate\n*These costs are estimates, and the interest rates assume exceptional credit standing.\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nListed by Karen Volk Realty (541) 672-4444, Emily Volk (541) 580-8549\n3202 S Tenmile Lk, Lakeside, OR 97449 (MLS# 713334167) is a\nSingle Family property with 1 bedroom and 1 full bathroom.\n3202 S Tenmile Lk is currently listed for $225,000 and was received on October 19, 2026.\nWant to learn more about 3202 S Tenmile Lk?\nDo you have questions about finding other\nSingle Family\nreal estate for sale\nin Lakeside?\nYou can browse all Lakeside real estate or\ncontact a Coldwell Banker agent to request more information.\nTour this property\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nAll information provided is deemed reliable but is not guaranteed and should be independently verified. The content relating to real estate for sale on this web site comes in part from the IDX program of the RMLS of Portland Oregon. Real estate listings held by brokerage firms other than Coldwell Banker Bain are marked with the RMLS logo and detailed information about these properties includes the names of the listing brokers. Copyright © 2026 RMLS, Portland, Oregon. Last updated: Dec 10 2026 8:24AM\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Bain and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}
