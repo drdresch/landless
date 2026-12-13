@@ -1,0 +1,96 @@
+[
+  {
+    "id": "wa-aberdeen-riverfront-2607083",
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "originalListed": "2026-12-02",
+    "source": "https://www.nwmls.com/home-details/143-state-route-105-aberdeen-wa-98520/3YngLCgf7jn",
+    "evidence": [
+      "https://www.redfin.com/WA/Aberdeen/143-State-Route-105-98520/home/161915583",
+      "https://www.coldwellbankerhomes.com/wa/aberdeen/143-state-route-105/pid_74958130/",
+      "https://m1.cbhomes.com/p/277/2607083/c73239df394c4dD/pds23tp.webp"
+    ],
+    "record": {
+      "id": "wa-aberdeen-riverfront-2607083",
+      "name": "Riverfront acreage with two advertised rental homes",
+      "location": "143 State Route 105, Aberdeen, Grays Harbor County, Washington",
+      "state": "WA",
+      "price": 150000,
+      "acres": 1.5,
+      "water": "Approximately 440 feet of river frontage advertised; swimming suitability unknown.",
+      "waterfront": true,
+      "waterType": "river",
+      "buildings": "Seller advertises two mobile homes rented at $800/month each; ownership, leases and permits not independently verified.",
+      "utilities": "Separate septic systems and shared well advertised; electricity listed at street. Verify actual connections.",
+      "why": "Unusual low-priced waterfront parcel with advertised rental income and existing infrastructure.",
+      "risks": "MLS structure field is inconsistent with the advertised mobile homes; tax data describes vacant land. Verify included titles, tenancy, legal occupancy, septic, shared well agreement, income and flood exposure. No swimming or deeded access guarantee.",
+      "categories": [
+        "getaway",
+        "income"
+      ],
+      "features": [
+        "waterfront",
+        "buildings",
+        "well",
+        "septic",
+        "power-near"
+      ],
+      "url": "https://www.nwmls.com/home-details/143-state-route-105-aberdeen-wa-98520/3YngLCgf7jn",
+      "score": 8.1,
+      "image": "https://m1.cbhomes.com/p/277/2607083/c73239df394c4dD/pds23tp.webp",
+      "updated": "2026-12-13",
+      "source": "LPT Realty LLC / NWMLS 2607083",
+      "added": "2026-12-13",
+      "mls": "2607083",
+      "parcel": "170920230010",
+      "originalListed": "2026-12-02",
+      "originalDateSource": "https://www.redfin.com/WA/Aberdeen/143-State-Route-105-98520/home/161915583"
+    }
+  },
+  {
+    "id": "wa-onalaska-stub-rd-2607213",
+    "status": "active",
+    "identityChecked": true,
+    "photoChecked": true,
+    "originalListed": "2026-12-03",
+    "source": "https://www.nwmls.com/home-details/262-stub-rd-onalaska-wa-98570/i183DAU6H0G",
+    "evidence": [
+      "https://www.redfin.com/WA/Onalaska/262-Stub-Rd-98570/home/22992989",
+      "https://www.windermeremidtowncollective.com/listing/nwmls-2607213/262-Stub-Rd-Onalaska-WA-98570",
+      "https://listing-images.mainview.com/2607213/b050e952562ad588b70f66058069aca8-1600w.webp"
+    ],
+    "record": {
+      "id": "wa-onalaska-stub-rd-2607213",
+      "name": "Newaukum River acreage with small beach",
+      "location": "262 Stub Road, Onalaska, Lewis County, Washington",
+      "state": "WA",
+      "price": 90000,
+      "acres": 3,
+      "water": "Approximately 250 feet of river/stream frontage in MLS data; seller advertises small beach access. Swimming conditions unverified.",
+      "waterfront": true,
+      "waterType": "river",
+      "buildings": "Undeveloped land; no dwelling included.",
+      "utilities": "Electricity at street; well and septic needed.",
+      "why": "Affordable western Washington river getaway with advertised beach access.",
+      "risks": "Verify legal access, slope, floodplain, setbacks, septic feasibility, permitted camping and buildability. No water temperature or swimming safety verification.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront",
+        "power-near"
+      ],
+      "url": "https://www.nwmls.com/home-details/262-stub-rd-onalaska-wa-98570/i183DAU6H0G",
+      "score": 7.8,
+      "image": "https://listing-images.mainview.com/2607213/b050e952562ad588b70f66058069aca8-1600w.webp",
+      "updated": "2026-12-13",
+      "source": "4 U Real Estate / NWMLS 2607213",
+      "added": "2026-12-13",
+      "mls": "2607213",
+      "parcel": "032446016000",
+      "originalListed": "2026-12-03",
+      "originalDateSource": "https://www.redfin.com/WA/Onalaska/262-Stub-Rd-98570/home/22992989"
+    }
+  }
+]
