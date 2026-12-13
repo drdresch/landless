@@ -436,35 +436,6 @@
     "originalDateSource": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434"
   },
   {
-    "id": "tbd-buckman-chama-nm",
-    "name": "Chama mountain building pad with shared well",
-    "location": "TBD Buckman, Chama, Rio Arriba County",
-    "state": "NM",
-    "price": 139000,
-    "acres": 6.46,
-    "water": "Lakes and rivers nearby; no waterfront.",
-    "waterfront": false,
-    "waterType": "",
-    "buildings": "Vacant wooded parcel with prepared building pad.",
-    "utilities": "Shared well and power to lot advertised; septic not confirmed.",
-    "why": "High-elevation wooded getaway with some infrastructure already established.",
-    "risks": "Verify well-sharing agreement, legal access, buildability, winter conditions and septic feasibility.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "well",
-      "power-near"
-    ],
-    "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
-    "score": 7.8,
-    "image": "https://images.homes.com/listings/102/9447340105-129742422/0-buckman-rd-chama-nm-unit-20263078-primaryphoto.jpg",
-    "updated": "2026-11-21",
-    "source": "United Country / Northern New Mexico Real Estate",
-    "added": "2026-11-21"
-  },
-  {
     "id": "bernhardt-siuslaw-mapleton-or",
     "name": "Siuslaw River recreational retreat",
     "location": "0 Bernhardt Creek Rd, Mapleton, Lane County",
@@ -803,38 +774,6 @@
     "added": "2026-11-23",
     "originalListed": "2026-09-02",
     "originalDateSource": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954"
-  },
-  {
-    "id": "old-montgomery-creek-rd-ca-5654666",
-    "name": "Montgomery Creek swimming hole and trailers",
-    "location": "Old Montgomery Creek Road, Montgomery Creek, Shasta County",
-    "state": "CA",
-    "price": 165000,
-    "acres": 14.4,
-    "water": "Listing advertises about 420 ft of Montgomery Creek running through the property with a swimming hole; swimming suitability and seasonal water temperatures unverified.",
-    "waterfront": true,
-    "waterType": "creek",
-    "buildings": "Three trailers (two reportedly titled), shipping container and former tennis court; no verified permitted permanent home.",
-    "utilities": "Two water tanks of about 50 and 275 gallons; legal water rights, reliable drinking water, electrical service and septic not established.",
-    "why": "Unusual 14.4-acre creek compound with a swimming hole and three trailers already there.",
-    "risks": "Three prior houses were reportedly destroyed in the 1992 Fountain Fire. Verify wildfire/flood insurance, rebuilding/occupancy rights, legal ownership of trailers, water rights, water safety, zoning (Timberland District) and road access. Trailers are not confirmed legal dwellings.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "buildings",
-      "oddity",
-      "tank",
-      "burned"
-    ],
-    "url": "https://www.landsearch.com/properties/old-montgomery-creek-rd-montgomery-creek-ca-96065/5654666",
-    "score": 9.1,
-    "image": "https://cdn.landsearch.com/listings/4XyyT/large/montgomery-creek-ca-182910178.jpg",
-    "updated": "2026-11-23",
-    "source": "LandSearch / Shasta MLS / Mountain Valley Real Estate",
-    "added": "2026-11-23"
   },
   {
     "id": "cameron-rd-tehachapi-ca-5521344",

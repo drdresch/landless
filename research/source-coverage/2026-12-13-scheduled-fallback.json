@@ -1,0 +1,404 @@
+{
+  "date": "2026-12-13",
+  "scope": "all",
+  "coverageComplete": false,
+  "mode": "independent connected web review; no duplicate hosted collector",
+  "priorReceipt": "research/pipeline/2026-12-12-all-hosted-49075945557-1.json",
+  "priorReviewReceipt": "research/pipeline/2026-12-12-all-review-49075945557-1.json",
+  "priorCoverage": {
+    "queriesWithLeads": 22,
+    "unverifiedQueries": 246,
+    "sourcesWithLeads": 16,
+    "blockedSources": 29,
+    "unverifiedSources": 39
+  },
+  "sameDayHostedReceipt": "not found at start; current main latest receipts dated Dec 12 Pacific",
+  "sourceChecklist": {
+    "landwatch.com": "relevant page or inventory reached; not full inventory",
+    "landandfarm.com": "relevant page or inventory reached; not full inventory",
+    "land.com": "relevant page or inventory reached; not full inventory",
+    "landsamerica.com": "not reached independently today",
+    "landflip.com": "attempted search or access; inventory unverified",
+    "unitedcountry.com": "relevant page or inventory reached; not full inventory",
+    "zillow.com": "relevant page or inventory reached; not full inventory",
+    "realtor.com": "relevant page or inventory reached; not full inventory",
+    "redfin.com": "relevant page or inventory reached; not full inventory",
+    "landsearch.com": "relevant page or inventory reached; not full inventory",
+    "crexi.com": "attempted search or access; inventory unverified",
+    "loopnet.com": "attempted search or access; inventory unverified",
+    "bizbuysell.com": "not reached independently today",
+    "bizquest.com": "not reached independently today",
+    "rvparkstore.com": "relevant page or inventory reached; not full inventory",
+    "mobilehomeparkstore.com": "not reached independently today",
+    "thecampgroundconnection.com": "not reached independently today",
+    "campgroundmarketplace.com": "not reached independently today",
+    "parkbrokerage.com": "not reached independently today",
+    "parkmarketplace.com": "not reached independently today",
+    "hotspringsforsale.com": "attempted search or access; inventory unverified",
+    "circaoldhouses.com": "attempted search or access; inventory unverified",
+    "oldhousedreams.com": "attempted search or access; inventory unverified",
+    "historicproperties.com": "not reached independently today",
+    "preservationdirectory.com": "not reached independently today",
+    "realestatesales.gov": "not reached independently today",
+    "disposal.gsa.gov": "not reached independently today",
+    "govdeals.com": "attempted search or access; inventory unverified",
+    "publicsurplus.com": "attempted search or access; inventory unverified",
+    "bid4assets.com": "not reached independently today",
+    "auction.com": "not reached independently today",
+    "oregon.gov": "not reached independently today",
+    "des.wa.gov": "not reached independently today",
+    "dgs.ca.gov": "not reached independently today",
+    "siskiyoucounty.gov": "not reached independently today",
+    "idealista.com": "attempted search or access; inventory unverified",
+    "fotocasa.es": "not reached independently today",
+    "pisos.com": "not reached independently today",
+    "habitaclia.com": "relevant page or inventory reached; not full inventory",
+    "kyero.com": "attempted search or access; inventory unverified",
+    "thinkspain.com": "not reached independently today",
+    "spainhouses.net": "not reached independently today",
+    "aldeasabandonadas.com": "relevant page or inventory reached; not full inventory",
+    "galicianrustic.com": "not reached independently today",
+    "inmuebles24.com": "not reached independently today",
+    "propiedades.com": "not reached independently today",
+    "lamudi.com.mx": "not reached independently today",
+    "easybroker.com": "attempted search or access; inventory unverified",
+    "vivanuncios.com.mx": "not reached independently today",
+    "point2homes.com": "not reached independently today",
+    "mexintl.com.mx": "relevant page or inventory reached; not full inventory",
+    "finditpr.com": "relevant page or inventory reached; not full inventory",
+    "puertoricorealtorsmls.com": "not reached independently today",
+    "clasificadosonline.com": "relevant page or inventory reached; not full inventory",
+    "compraymudate.com": "not reached independently today",
+    "casaalertapr.com": "not reached independently today",
+    "remax.com": "not reached independently today",
+    "tropicalcoastproperties.com": "not reached independently today",
+    "immobilier.notaires.fr": "attempted search or access; inventory unverified",
+    "immonot.com": "not reached independently today",
+    "seloger.com": "not reached independently today",
+    "leggett-immo.com": "relevant page or inventory reached; not full inventory",
+    "optimhome.com": "not reached independently today",
+    "espaces-atypiques.com": "not reached independently today",
+    "gsa.gov": "not reached independently today",
+    "casalerta.com": "attempted search or access; inventory unverified",
+    "landsofamerica.com": "not reached independently today",
+    "oregonsheriffs.org": "not reached independently today",
+    "campgroundbrokers.com": "not reached independently today",
+    "remax-realrealtypr.com": "not reached independently today",
+    "grupocountryhomes.com": "not reached independently today",
+    "thecampgroundmarketplace.com": "not reached independently today",
+    "www.campshermancabin.com": "not reached independently today",
+    "nwhotelinvestor.com": "not reached independently today",
+    "yucatanbeachandcityproperties.com": "relevant page or inventory reached; not full inventory",
+    "nat-immobilier.fr": "not reached independently today",
+    "keithmccuerealty.com": "attempted search or access; inventory unverified",
+    "pincali.com": "not reached independently today",
+    "aquimicasa.net": "not reached independently today",
+    "rvproperty.com": "not reached independently today",
+    "rockwellrealestate.com": "relevant page or inventory reached; not full inventory",
+    "firstcommercialoregon.com": "not reached independently today",
+    "realspeicher.com": "not reached independently today",
+    "westcoastrealestateandappraisal.com": "relevant page or inventory reached; not full inventory"
+  },
+  "independentBrokerPages": [
+    "https://www.coldwellbankerhomes.com/wa/aberdeen/143-state-route-105/pid_74958130/",
+    "https://www.windermeremidtowncollective.com/listing/nwmls-2607213/262-Stub-Rd-Onalaska-WA-98570",
+    "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+    "https://www.brantleychristianson.com/listings/406285088",
+    "https://www.trinitycountyproperties.com/home/detail-76_20311241-151-Lion-Lake-Trail-Trinity-Center-CA-96091"
+  ],
+  "regions": {
+    "OR": {
+      "queries": [
+        "Oregon coast Coos Douglas Lincoln creek river cabin under 250000 December",
+        "Willamette Valley Linn Benton Lane creek waterfront",
+        "western Cascade foothills Molalla Estacada Sweet Home cabin",
+        "Harlan Toledo creek acreage",
+        "Florence Siltcoos lake property",
+        "riverfront 20 acres and 100 acres reduced Oregon"
+      ],
+      "sources": [
+        "Oregon Life Homes",
+        "Beach Loop Realty",
+        "Martin Outdoor Properties",
+        "LandWatch",
+        "Land and Farm",
+        "Redfin",
+        "Zillow"
+      ],
+      "verifiedNew": 0,
+      "next": "Continue original broker coastal and foothill inventory; specialist camps and older active listings within age limit."
+    },
+    "WA": {
+      "queries": [
+        "Olympic Peninsula Hood Canal creek cabin",
+        "Southwest Washington Lewis Cowlitz Pacific riverfront",
+        "Puget foothills Skagit Snohomish Pierce cabin",
+        "western WA riverfront new December and price reductions"
+      ],
+      "sources": [
+        "NWMLS",
+        "Windermere",
+        "John L Scott",
+        "Redfin",
+        "Zillow",
+        "Coldwell Banker",
+        "LandWatch"
+      ],
+      "verifiedNew": 2,
+      "next": "Olympic Peninsula, Puget foothills, independent commercial brokers; no full inventory claim."
+    },
+    "CA": {
+      "queries": [
+        "Trinity Mendocino Siskiyou creek cabins under 250000",
+        "site:land.com Trinity County creek cabin",
+        "site:landflip.com northern California river acreage",
+        "245 Kerlin Creek",
+        "3380 Dutch Creek",
+        "630 E Wildwood Lane"
+      ],
+      "sources": [
+        "Land.com",
+        "Land and Farm",
+        "West Coast Real Estate and Appraisal",
+        "Trinity County Properties",
+        "Zillow"
+      ],
+      "verifiedNew": 0,
+      "next": "Wildwood and Little Browns Creek original date and status; Kerlin pending."
+    },
+    "otherWest": {
+      "queries": [
+        "Colorado New Mexico Nevada cabin riverfront below 250000",
+        "United Country mountain cabin Chama Westcliffe"
+      ],
+      "sources": [
+        "United Country",
+        "Redfin"
+      ],
+      "verifiedNew": 0,
+      "next": "Chama 672 SR512, Capulin 406 Canyon original dates."
+    },
+    "otherUS": {
+      "queries": [
+        "Michigan Minnesota New York former school campground lodge 250000",
+        "former camp motel school auction Crexi LoopNet GovDeals PublicSurplus",
+        "hot springs for sale geothermal under 250000"
+      ],
+      "sources": [
+        "CIRCA Old Houses",
+        "Old House Dreams",
+        "Crexi",
+        "LoopNet",
+        "RV Park Store",
+        "GovDeals",
+        "PublicSurplus",
+        "Hot Springs For Sale"
+      ],
+      "verifiedNew": 0,
+      "next": "Specialist and government inventories incomplete; no verified geothermal match."
+    },
+    "PR": {
+      "queries": [
+        "Puerto Rico finca casa río playa 150000",
+        "site:finditpr.com finca Utuado Añasco",
+        "Casa Alerta finca"
+      ],
+      "sources": [
+        "FinditPR",
+        "ClasificadosOnline",
+        "Casa Alerta search"
+      ],
+      "verifiedNew": 0,
+      "next": "Utuado 1.58 cuerdas and Añasco home ownership, area, original dates; local MLS and local agencies."
+    },
+    "MX": {
+      "queries": [
+        "Yucatán Oaxaca casa playa USD 150000",
+        "site:mexintl.com.mx beach price reduced",
+        "site:easybroker.com casa playa USD"
+      ],
+      "sources": [
+        "Mexico International",
+        "Yucatan Beach and City Properties",
+        "EasyBroker search"
+      ],
+      "verifiedNew": 0,
+      "next": "Casa Risa original date and title; more portals."
+    },
+    "ES": {
+      "queries": [
+        "Galicia Asturias molino casa rural 150000",
+        "Tormaleo 11641",
+        "Pravia 6AA89",
+        "Villalba molino"
+      ],
+      "sources": [
+        "Aldeas Abandonadas",
+        "Kyero search",
+        "Habitaclia"
+      ],
+      "verifiedNew": 0,
+      "next": "Original date and housing/title gates remain unresolved."
+    },
+    "FR": {
+      "queries": [
+        "ancien moulin gare maison rivière 150000",
+        "site:immobilier.notaires.fr moulin maison",
+        "site:leggett-immo.com ancien moulin"
+      ],
+      "sources": [
+        "Notaires search",
+        "Leggett",
+        "Laforêt",
+        "Orpi"
+      ],
+      "verifiedNew": 0,
+      "next": "Moulins-la-Marche station and Vitry-le-François mill original date/area, direct notaire inventory."
+    }
+  },
+  "pendingLeads": [
+    {
+      "url": "https://yucatanbeachandcityproperties.com/casa-risa-walk-to-restaurants-chelem/",
+      "reason": "Original date and title unverified."
+    },
+    {
+      "url": "https://www.land.com/property/11-22-acres-in-trinity-county-california/29440509/",
+      "reason": "Original listing date unverified."
+    },
+    {
+      "url": "https://www.laforet.com/agence-immobiliere/l-aigle/acheter/moulins-la-marche/maison-3-pieces-52975449",
+      "reason": "Prior candidate, original date still missing."
+    }
+  ],
+  "verifiedNew": [
+    {
+      "id": "wa-aberdeen-riverfront-2607083",
+      "price": 150000,
+      "source": "https://www.nwmls.com/home-details/143-state-route-105-aberdeen-wa-98520/3YngLCgf7jn",
+      "originalDateSource": "https://www.redfin.com/WA/Aberdeen/143-State-Route-105-98520/home/161915583",
+      "photo": "https://m1.cbhomes.com/p/277/2607083/c73239df394c4dD/pds23tp.webp"
+    },
+    {
+      "id": "wa-onalaska-stub-rd-2607213",
+      "price": 90000,
+      "source": "https://www.nwmls.com/home-details/262-stub-rd-onalaska-wa-98570/i183DAU6H0G",
+      "originalDateSource": "https://www.redfin.com/WA/Onalaska/262-Stub-Rd-98570/home/22992989",
+      "photo": "https://listing-images.mainview.com/2607213/b050e952562ad588b70f66058069aca8-1600w.webp"
+    }
+  ],
+  "statusAudit": {
+    "existingAttempted": 64,
+    "advertisedForSaleOrActive": 34,
+    "activeIds": [
+      "ridge",
+      "redway",
+      "hayforkcabin",
+      "dayscreek",
+      "alpine",
+      "saltcreek",
+      "clearlake",
+      "norwich",
+      "clatskanie-rutters-shepard-5694421",
+      "51-fifth-st-moclips-wa",
+      "1-private-dr-1752-chama-nm",
+      "425-bill-lane-wolf-creek-or",
+      "lake-creek-mountain-deadwood-or",
+      "mx-el-sargento-casa-bonita-26-4753",
+      "50-fiddleneck-craig-co-5533954",
+      "cameron-rd-tehachapi-ca-5521344",
+      "veneta-long-tom-5560084",
+      "mad-river-mad9-5683385",
+      "fr-les-eyzies-a40888bd24",
+      "es-merodio-molino-arriba-u100",
+      "fr-ecueille-111009",
+      "fr-sommery-87301069",
+      "es-lugo-pgaad10-21lugo250",
+      "pr-cabo-rojo-puerto-real-67264",
+      "es-a-coruna-mill-compound-11-21",
+      "fr-moulines-school-a48717emm50",
+      "wa-longview-columbia-point-406285088",
+      "wa-hunters-tract-c-2594698",
+      "pr-yabucoa-playa-guayanes-pr9125649",
+      "fr-melincourt-mill-orpi-704",
+      "ca-igo-yolla-bolly-26-6856",
+      "wa-lilliwaup-rustic-ridge-2575547",
+      "or-tidewater-reetz-26-2833",
+      "or-vida-mckenzie-355519718"
+    ],
+    "archived": [
+      {
+        "id": "tbd-buckman-chama-nm",
+        "reason": "Original listing exceeds four calendar months.",
+        "statusSource": "https://www.redfin.com/NM/Chama/Buckman-Rd-87520/home/175324587"
+      },
+      {
+        "id": "old-montgomery-creek-rd-ca-5654666",
+        "reason": "Off market: MLS listing removed November 29, 2026; not confirmed sold.",
+        "statusSource": "https://www.trulia.com/home/address-not-disclosed-montgomery-creek-ca-96065-466326803"
+      }
+    ],
+    "remainingUnverified": 28,
+    "unverifiedIds": [
+      "scotten",
+      "england",
+      "timber",
+      "bernhardt-siuslaw-mapleton-or",
+      "city-center-motel-burns-or",
+      "es-nijar-calle-mayor-110464608",
+      "pr-yauco-almacigo-alto-4892101",
+      "pr-cabo-rojo-llanos-costa-4890544",
+      "pr-arroyo-la-minima-4903263",
+      "pr-hatillo-santa-rosa-4895443",
+      "1128-dutch-creek-yreka-ca",
+      "153-hammer-way-forks-wa",
+      "34-wayland-paradise-ca",
+      "davenport-quill-boat-in-cabin-2593390",
+      "fr-mostuejouls-12037-18",
+      "fr-charenton-du-cher-vm12531",
+      "fr-quineville-mill-343997",
+      "or-two-rivers-lot19-615387373",
+      "mn-cloquet-munger-shaw-schoolhouse-6128085",
+      "ca-junction-city-hayfork-summit-26-6189",
+      "fr-ferrieres-saint-mary-mill-v30000582",
+      "fr-saint-hilaire-sur-benaize-island-mill-3011445137",
+      "ca-trinity-boulder-creek-26-6996",
+      "mi-hesperia-rollaway-mud-26062446",
+      "pr-orocovis-bauta-abajo-66914",
+      "or-reedsport-ash-valley-550322877",
+      "wa-port-angeles-sol-duc-area-2605836",
+      "wa-amboy-cedar-creek-homesite-2595247"
+    ],
+    "note": "Exact URL opened or attempted for every existing entry; classification incomplete; active includes explicitly advertised for sale in page title; no guarantee of refreshed MLS status or price. No removals on mere access failure."
+  },
+  "photoAudit": {
+    "catalogBeforeRemovals": 66,
+    "withImageBeforeRemovals": 65,
+    "missingBeforeRemovals": 1,
+    "priorDec12Decoded": 61,
+    "priorDec12Unresolved": [
+      "tbd-buckman-chama-nm",
+      "old-montgomery-creek-rd-ca-5654666",
+      "es-nijar-calle-mayor-110464608"
+    ],
+    "newPhotosRetrieved": 2,
+    "afterRemovals": 64,
+    "withImage": 63,
+    "missing": [
+      "es-nijar-calle-mayor-110464608"
+    ],
+    "freshAllExistingHttpAudit": "not completed: container DNS resolution failed for landless.netlify.app; web tool could open individual images but no full batch; do not count prior tests as today's.",
+    "embedAudit": "not tested"
+  },
+  "publication": {
+    "firstCommit": "3e04c17cd8a1ffb7b7aa0a5ac35d264a6c86ee5c",
+    "firstDeploy": "6b1ec1849974bec76e1858aa",
+    "firstDeployVerifiedReady": true,
+    "firstLiveJsonIndependent": "web unavailable and local DNS failed",
+    "thisCommit": "includes two evidence-based archive removals; deployment verification separately"
+  },
+  "limitations": [
+    "Source-specific search queries summarized from actual passes; not exhaustive literal query transcript or full source inventory.",
+    "Did not reach 40 fully reviewed discovery pages or all named domains; no clean zero elsewhere.",
+    "No full same-day image or existing status verification; price change review incomplete."
+  ]
+}
