@@ -1,0 +1,96 @@
+{
+  "kind": "existing",
+  "id": "1128-dutch-creek-yreka-ca",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+  "checkedAt": "2026-12-13T06:26:31.763093+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+  "sha256": "75e1fc7b5dd854c3d49a85f7ff9ad850a9d229ffc673abf96d913a8268920c73",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 1128 Dutch Creek Rd, Yreka, 96050 has  bedrooms,  bathrooms with  square feet.",
+    "keywords": "1128 Dutch Creek Rd, Yreka, 96050, MLS® Number 20261016",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+    "og:type": "website",
+    "og:title": "1128 Dutch Creek Rd, Yreka, 96050",
+    "og:image": "https://property-images.realgeeks.com/casiskiyou/c89d807f487769dce91784d771eb92b5.jpg",
+    "og:description": "Property 1128 Dutch Creek Rd, Yreka, 96050 has  bedrooms,  bathrooms with  square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "1128 Dutch Creek Rd",
+    "og:locality": "Yreka",
+    "og:postal-code": "96050",
+    "og:latitude": "41.87621",
+    "og:longitude": "-122.71765",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6a7b6d76aa77d06f1fb237a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "name": "1128 Dutch Creek Rd, Yreka",
+      "description": "76 private acres in Northern California, surrounded on three sides by thousands of acres of National Forest. This beautiful off-grid property features two open meadows with Dutch Creek running through both, a 30-foot-diameter fall and winter spring, and a peaceful valley setting with spectacular seasonal color.  Much of the infrastructure is already in place, including an approved, unused septic system, well and professionally installed 2,500-gallon holding tank, pump house, and building pad. The adjacent property has electricity, offering the possibility of extending power to the property at the buyer’s expense.  Two small, unimproved 5x10 structures are also included. In the 1980s, the land operated as a working organic farm, giving it a unique history and strong appeal for buyers looking to homestead, farm, recreate, or create an off-grid retreat. Approximately 15 minutes to downtown Yreka and 25 minutes to downtown Ashland, Oregon.",
+      "image": [
+        "https://property-images.realgeeks.com/casiskiyou/c89d807f487769dce91784d771eb92b5.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/e191958b0d7e424b37e032ad9a15847e.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/212431a2299c77185d8f505f40adcf1c.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/d2d75d3a0a3b89434686cdacee73eb48.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/128b2a7c3f775b3f87b0bb4caf77e15b.jpg"
+      ],
+      "datePosted": "2026-08-11",
+      "mainEntity": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1128 Dutch Creek Rd",
+          "addressLocality": "Yreka",
+          "addressRegion": "CA",
+          "postalCode": "96050"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 41.87621,
+          "longitude": -122.71765
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 179000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "1128 Dutch Creek Rd, Yreka, 96050\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n1128 Dutch Creek Rd, Yreka, CA 96050\n$179,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$179,000\nStatus\nACTIVE\nDays on Market\n124\nMLS#\n20261016\nSubtype\nLand\nAcres\n76\nMLS Area Major\nKlamath River\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\n76 private acres in Northern California, surrounded on three sides by thousands of acres of National Forest. This beautiful off-grid property features two open meadows with Dutch Creek running through both, a 30-foot-diameter fall and winter spring, and a peaceful valley setting with spectacular seasonal color. Much of the infrastructure is already in place, including an approved, unused septic system, well and professionally installed 2,500-gallon holding tank, pump house, and building pad. The adjacent property has electricity, offering the possibility of extending power to the property at the buyer’s expense. Two small, unimproved 5x10 structures are also included. In the 1980s, the land operated as a working organic farm, giving it a unique history and strong appeal for buyers looking to homestead, farm, recreate, or create an off-grid retreat. Approximately 15 minutes to downtown Yreka and 25 minutes to downtown Ashland, Oregon.\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nExterior Features\nOutbuildings\nView\nMountain(s), Valley, Trees/Woods\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of Kindred SF Homes.\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

@@ -1,0 +1,114 @@
+{
+  "lanes": [
+    "parkbrokerage.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "parkbrokerage.com",
+  "title": "   Sold    Overgaard RV Resort   Overgaard, AZ  49 sites   ",
+  "url": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-13T06:26:36.549185+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+  "canonical": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+  "sha256": "f1ba80dd049ff9884143834771ecbfd578c764c9958c82884c260afe1a548bbb",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+    "og:type": "article",
+    "og:locale": "en_US",
+    "og:site_name": "Park Brokerage",
+    "og:title": "Overgaard RV Resort",
+    "og:url": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+    "og:image": "https://www.parkbrokerage.com/wp-content/uploads/2026/06/overgaard.webp",
+    "og:image:width": "1316",
+    "og:image:height": "640",
+    "article:published_time": "2026-06-18T12:13:19+00:00",
+    "article:modified_time": "2026-06-18T12:13:19+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Overgaard RV Resort",
+    "twitter:image": "https://www.parkbrokerage.com/wp-content/uploads/2026/06/overgaard.webp",
+    "google-site-verification": "NWv7xwMhxFesKinlaJ17j8okuOScGIG2MbIOz3uwxQ4",
+    "msapplication-TileImage": "https://www.parkbrokerage.com/wp-content/uploads/2022/11/Group-46-1.png",
+    "generator": "WP Rocket 3.24.3"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.parkbrokerage.com/#/schema/WebSite",
+          "url": "https://www.parkbrokerage.com/",
+          "name": "Park Brokerage",
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.parkbrokerage.com/search/{search_term_string}/"
+            },
+            "query-input": "required name=search_term_string"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://www.parkbrokerage.com/#/schema/Organization",
+            "name": "Park Brokerage",
+            "url": "https://www.parkbrokerage.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.parkbrokerage.com/wp-content/uploads/2022/11/Group-46-1.png",
+              "contentUrl": "https://www.parkbrokerage.com/wp-content/uploads/2022/11/Group-46-1.png",
+              "width": 56,
+              "height": 48,
+              "contentSize": "2045"
+            }
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+          "url": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/",
+          "name": "Overgaard RV Resort - Park Brokerage",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.parkbrokerage.com/#/schema/WebSite"
+          },
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.parkbrokerage.com/#/schema/BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": "https://www.parkbrokerage.com/",
+                "name": "Park Brokerage"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": "https://www.parkbrokerage.com/status/sold/",
+                "name": "Sold"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Overgaard RV Resort"
+              }
+            ]
+          },
+          "potentialAction": {
+            "@type": "ReadAction",
+            "target": "https://www.parkbrokerage.com/homes-for-sale/overgaard-rv-resort/"
+          },
+          "datePublished": "2026-06-18T12:13:19+00:00",
+          "dateModified": "2026-06-18T12:13:19+00:00"
+        }
+      ]
+    }
+  ],
+  "text": "Overgaard RV Resort - Park Brokerage\nSkip to content\nMH For Sale\nRV Parks For Sale\nRecent Sales\nServices\nOur Team\nContact\nSwitch theme\nSwitch theme\nSold\nRV Park\nOvergaard RV Resort\nOvergaard, AZ\nSites\n49\nProperty type\nRV Park\nClosed\nMay 26, 2026\nLocation\n2750 Yates Rd\nOvergaard, AZ 85933\nInquire About This Recent Sale\nInquire About This Recent Sale\nLinkedIn\nThis field is for validation purposes and should be left unchanged.\nFull Name(Required)\nEmail(Required)\nPhone(Required)\nMessage\nCAPTCHA\nSubmit\nΔ\nPrevious listingBear Paw RV Resort\nAll Recent Sales\nNext listingDesert Classic MHP\nPark Brokerage\nLinkedIn\nHome\nOur Team\nCurrent Listings\nRecent Sales\nServices\nContact\n© 2026 Park Brokerage |\nADA Compliance |\nPrivacy Policy"
+}

@@ -1,0 +1,385 @@
+{
+  "kind": "existing",
+  "id": "wa-amboy-cedar-creek-homesite-2595247",
+  "url": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/",
+  "checkedAt": "2026-12-13T06:26:35.441733+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/",
+  "canonical": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/",
+  "sha256": "355206c421675e342c7c0f3855dd4f65e93d8a5a71555b7dcce1ac8bcec69265",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "For Sale - 17808 NE Cedar Creek Rd, Amboy, WA - $249,000. View details, map and photos of this manufactured home property with 3 bedrooms and 2 total baths. MLS# 191850176.",
+    "keywords": "17808 NE Cedar Creek Rd, Amboy, WA, 98601, manufactured home, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "17808 NE Cedar Creek Rd, Amboy, WA 98601 - MLS 191850176 - Coldwell Banker",
+    "og:description": "For Sale - 17808 NE Cedar Creek Rd, Amboy, WA - $249,000. View details, map and photos of this manufactured home property with 3 bedrooms and 2 total baths. MLS# 191850176.",
+    "og:image": "https://m.cbhomes.com/p/283/191850176/521AafC0Ba1A4bc/original.webp",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/washington-real-estate/",
+            "name": "Washington Real Estate"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/clark-county/",
+            "name": "Clark County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/amboy/",
+            "name": "Amboy"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/98601/",
+            "name": "98601"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "17808 NE Cedar Creek Rd"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/",
+          "name": "17808 NE Cedar Creek Rd, Amboy, WA 98601",
+          "image": [
+            "https://m1.cbhomes.com/p/283/191850176/521AafC0Ba1A4bc/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/C9D8C106B184451/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/F27F753CaB7E4F7/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/c26F1E84E932493/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/e54cdb9DB2E54D5/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/67791faB927045e/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/3e6071e41d8840f/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/1217e9a6b8c34aF/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/2a84aA6AE4754bd/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/78cEcf5f0BD1450/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/8D2aA42EB768411/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/c8a87843395c4dd/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/bb5a49dFf7A842F/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/B3345CA56bba416/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/Ce2C96C7139B43C/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/78c6340e077844d/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/49FD6b3db8F242F/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/ABd9434227d84F9/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/9AD014b8730A4e0/full.webp",
+            "https://m1.cbhomes.com/p/283/191850176/e27C9359d702482/full.webp",
+            "https://m.cbhomes.com/p/283/191850176/565677F06F834AA/full.webp"
+          ],
+          "description": "Discover the property 17808 NE Cedar Creek Rd, Amboy, WA 98601 for sale. Five acres of improved Pacific Northwest acreage off Cedar Creek Road, offering multiple potential building sites, mature timber and the freedom to create something special. The existing manufactured home sits on an established homesite near the road and offers an opportunity for renovation or removal to make way for a custom home. Beyond the homesite, gently undulating terrain opens to several natural benches, with Douglas firs, alders and trails winding through the property. Selective clearing could reveal beautiful territorial views while preserving the privacy and character of the land. Well, septic and power are already in place, providing a significant head start for your plans. Conveniently located near Woodland and I-5, with access to Vancouver, Portland and PDX. The nearby Lewis River Recreation Area, Lake Merwin and Gifford Pinchot National Forest offer endless opportunities for boating, fishing, hiking and outdoor adventure. Whether you're envisioning a private homestead, custom acreage estate or weekend retreat, this property offers flexibility and opportunity at a price point where fully improved acreage is increasingly difficult to find.",
+          "datePosted": "2026-10-15T00:00:00-04:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 249000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/"
+          },
+          "mainEntity": {
+            "@type": "SingleFamilyResidence",
+            "numberOfBathroomsTotal": 2,
+            "numberOfFullBathrooms": 2,
+            "numberOfBedrooms": 3,
+            "yearBuilt": "1976",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": "980",
+              "unitCode": "FTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "17808 NE Cedar Creek Rd",
+              "addressLocality": "Amboy",
+              "addressRegion": "WA",
+              "postalCode": "98601",
+              "addressCountry": "US"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 45.930274963378906,
+              "longitude": -122.49156188964844
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bathrooms",
+                "value": "2"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Full Bathrooms",
+                "value": "2"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Main - Full Baths",
+                "value": "2"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bedrooms",
+                "value": "3"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Primary Bedroom",
+                "value": "Main"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Parking Features",
+                "value": "Carport"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Clark"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "cedar creek"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Elementary School",
+                "value": "Yacolt"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Middle School",
+                "value": "Amboy"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "High School",
+                "value": "Battle Ground"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Community Name",
+                "value": "71 - Clark Co: North Central"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Type",
+                "value": "Other"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Fuel",
+                "value": "Electricity"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Sewer",
+                "value": "Standard Septic"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water",
+                "value": "Well"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Well",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Detached",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Architectural Style",
+                "value": "Single Wide Manufactured"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Stories/Levels",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Square Feet",
+                "value": "980"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Year Built",
+                "value": "1976"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Condition",
+                "value": "Fixer"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "4.99"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "217, 364"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size",
+                "value": "3 to 4.99 Acres"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Frontage",
+                "value": "Gravel"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Features",
+                "value": "Bluff, Level, Sloped, Wooded"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Amount",
+                "value": "$2, 089.44"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Year",
+                "value": "2026"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash, Conventional, VA Loan"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Legal Description",
+                "value": "#25 SEC 7 T5N R3EWM 4.99 A FOR ASSESSOR USE ONLY PTN OF SW14 SEC"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Disclosures/Reports",
+                "value": "Disclosure"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property ID",
+                "value": "273295000"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/283/191850176/521AafC0Ba1A4bc/original.webp"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "17808 NE Cedar Creek Rd, Amboy, WA 98601 - MLS 191850176 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Amboy\nHomes for Rent in Amboy\nCondos & Townhomes in Amboy\nOpen Houses in Amboy\nRecent Sales in Amboy\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Amboy\nReal Estate Offices in Amboy\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nWashington Real Estate\nClark County\nAmboy\n98601\n17808 NE Cedar Creek Rd\n17808 NE Cedar Creek Rd Amboy, WA 98601\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/21\nSee This Home\nSave This Listing\nShare This Link\nClose\nView All Photos\n$249,000\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nFor Sale\nActive\nManufactured Home\n3 Beds\n2 Full Baths\n980 Sq. Ft.\nUpdated 9 days ago\nSave\nHide\nContact\nShare\n21 Photos\nMap & Location\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/21\nMap & Location\nView larger map and directions on Google Maps\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nFive acres of improved Pacific Northwest acreage off Cedar Creek Road, offering multiple potential building sites, mature timber and the freedom to create something special. The existing manufactured home sits on an established homesite near the road and offers an opportunity for renovation or removal to make way for a custom home. Beyond the homesite, gently undulating terrain opens to several natural benches, with Douglas firs, alders and trails winding through the property. Selective clearing could reveal beautiful territorial views while preserving the privacy and character of the land. Well, septic and power are already in place, providing a significant head start for your plans. Conveniently located near Woodland and I-5, with access to Vancouver, Portland and PDX. The nearby Lewis River Recreation Area, Lake Merwin and Gifford Pinchot National Forest offer endless opportunities for boating, fishing, hiking and outdoor adventure. Whether you're envisioning a private homestead, custom acreage estate or weekend retreat, this property offers flexibility and opportunity at a price point where fully improved acreage is increasingly difficult to find.\nFull Property Details\nFull Property Details for 17808 NE Cedar Creek Rd\nGeneral\nPrice: $249,000\nTaxes: $2,089 (2026)\nStatus: Active\nType: Manufactured Home\nSource: RWMLS\nMLS ID: 191850176\nUpdated: 12/3/2026\nAdded to Site: 59 day(s) ago\nRooms\nBathrooms\nTotal Bathrooms: 2\nFull Bathrooms: 2\nMain - Full Baths: 2\nBedrooms\nTotal Bedrooms: 3\nPrimary Bedroom: Main\nParking\nParking Features: Carport\nLocation\nCounty: Clark\nDriving Directions: cedar creek\nSchool Information\nElementary School: Yacolt\nMiddle School: Amboy\nHigh School: Battle Ground\nCommunity\nCommunity Name: 71 - Clark Co: North Central\nHeating & Cooling\nHeating Type: Other\nHeating Fuel: Electricity\nUtilities\nSewer: Standard Septic\nWater: Well\nWell: Yes\nStructural Information\nProperty Detached: Yes\nArchitectural Style: Single Wide Manufactured\nStories/Levels: 1\nSquare Feet: 980\nYear Built: 1976\nProperty Condition: Fixer\nLot Features\nLot Size (Acres): 4.99\nLot Size (Sq. Ft.): 217,364\nLot Size: 3 to 4.99 Acres\nFrontage: Gravel\nLot Features: Bluff, Level, Sloped, Wooded\nFinancial Considerations\nTax Amount: $2,089.44\nTax Year: 2026\nTerms: Cash, Conventional, VA Loan\nDisclosures and Reports\nLegal Description: #25 SEC 7 T5N R3EWM 4.99 A FOR ASSESSOR USE ONLY PTN OF SW14 SEC\nDisclosures/Reports: Disclosure\nProperty ID: 273295000\nQuickly Find Out More\nListed by Discover Northwest Realty Group United Country (360) 843-4032, Jared Ritz (360) 612-2079 and Discover Northwest Realty Group United Country (360) 843-4032, Tracy Balogh (503) 475-3242\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nSee This Home\nSee This HomeClose\nSee This Home\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nComment optional\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nListing agentsMeet the Listing agents\n— 17808 NE Cedar Creek Rd —\nJared Ritz\nDiscover Northwest Realty Group United Country\n360-843-4032\nTracy Balogh\nDiscover Northwest Realty Group United Country\n360-843-4032\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nSchools\nSchools serving 17808 NE Cedar Creek Rd\nSchool District:Battle Ground School District\nNameGradesDistance\nAmboy Middle School\n22115 Northeast Chelatchie Road, Amboy, WA 986015-82.6 mi\nYacolt Primary School\n406 West Yacolt Road, Yacolt, WA 98675PK-45.8 mi\nBattle Ground High School\n300 West Main Street, Battle Ground, WA 986049-1210.4 mi\nDisclaimer:\nSchool attendance boundaries provided by ATTOM Data Solutions and are for reference only. Contact the school directly to verify enrollment eligibility.\nPrice & Sales History\nPrice & Sales History for 17808 NE Cedar Creek Rd\nGet Price Alerts and Save Property\nDate\nDetails\nPrice\nChange\nSource\n12/03/2026\nPrice Reduced\n$249,000\n-9.45%\nMLS\n10/15/2026\nListed\n$275,000\n—\nMLS\nGet Price Alerts and Save Property\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nTax History\nTax History for 17808 NE Cedar Creek Rd\nYear\nProperty Taxes\nChange\nTax Assessment\nChange\n2026\n$2,089\n-26%\n$297,413\n8%\n2025\n$2,812\n—\n$276,092\n—\n2024\n$2,812\n38%\n$275,386\n10%\n2023\n$2,032\n-4%\n$250,692\n3%\n2023\n$2,117\n—\n$243,113\n29%\n2023\n$2,117\n11%\n$189,156\n1%\n2021\n$1,914\n2%\n$187,918\n5%\n2020\n$1,880\n24%\n$179,071\n8%\n2019\n$1,513\n-19%\n$165,314\n18%\n2018\n$1,876\n43%\n$140,473\n17%\n2017\n$1,315\n-3%\n$119,585\n6%\n2016\n$1,352\n-14%\n$112,777\n—\n2015\n$1,571\n3%\n$112,777\n-3%\n2014\n$1,530\n—\n$116,817\n—\nView All\nDisclaimer: Historical tax information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nEstimate the Cost\nEstimate the Cost for 17808 NE Cedar Creek Rd\nPurchase Price\n$\nDown Payment\nPercentage\n%\n$ Amount\n$\nInterest Rate\n%\nLoan Type\n30 Year Fixed15 Year Fixed5/1 ARM\nInsurance (Yearly)\n$\nProperty Tax (Yearly)\n$\nUpdate\n*These costs are estimates, and the interest rates assume exceptional credit standing.\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nListed by Discover Northwest Realty Group United Country (360) 843-4032, Jared Ritz (360) 612-2079 and Discover Northwest Realty Group United Country (360) 843-4032, Tracy Balogh (503) 475-3242\n17808 NE Cedar Creek Rd, Amboy, WA 98601 (MLS# 191850176) is a\nManufactured Home property with 3 bedrooms and 2 full bathrooms.\n17808 NE Cedar Creek Rd is currently listed for $249,000 and was received on October 15, 2026.\nWant to learn more about 17808 NE Cedar Creek Rd?\nDo you have questions about finding other\nManufactured Home\nreal estate for sale\nin Amboy?\nYou can browse all Amboy real estate or\ncontact a Coldwell Banker agent to request more information.\nTour this property\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nAll information provided is deemed reliable but is not guaranteed and should be independently verified. The content relating to real estate for sale on this web site comes in part from the IDX program of the RMLS of Portland Oregon. Real estate listings held by brokerage firms other than Coldwell Banker Bain are marked with the RMLS logo and detailed information about these properties includes the names of the listing brokers. Copyright © 2026 RMLS, Portland, Oregon. Last updated: Dec 12 2026 12:43PM\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Bain and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}
