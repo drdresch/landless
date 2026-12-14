@@ -2034,5 +2034,73 @@
     "parcel": "032446016000",
     "originalListed": "2026-12-03",
     "originalDateSource": "https://www.redfin.com/WA/Onalaska/262-Stub-Rd-98570/home/22992989"
+  },
+  {
+    "id": "or-days-creek-tiller-trail-303852569",
+    "name": "South Umpqua riverfront home and RV parking",
+    "location": "22210 Tiller Trail Highway, Days Creek, Douglas County, Oregon",
+    "state": "OR",
+    "price": 119900,
+    "acres": 1.03,
+    "water": "Advertised direct South Umpqua River frontage. Actual bank access, water temperature and swimming safety unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "1979 single-wide manufactured home, 924 sq ft, three bedrooms; one full bath in structured MLS data, 1.5 in remarks. Outbuilding and RV parking advertised.",
+    "utilities": "Shared well, septic tank, electric hot water and forced-air heat advertised.",
+    "why": "Existing inexpensive home on over an acre with river frontage and utilities; genuine new sale following a January 2026 completed sale.",
+    "risks": "Needs updates; verify manufactured-home title and financing, shared well agreement and water quality, septic condition, legal occupancy, river access and flood maps. Seller reports home site in FEMA Zone X, not entire parcel. Bath count conflicts. MLS date on market Dec 12; Zillow listing history Dec 13.",
+    "categories": [
+      "getaway",
+      "retirement",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well",
+      "septic"
+    ],
+    "url": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+    "score": 8.5,
+    "image": "https://photos.zillowstatic.com/fp/5545067e9f695f1adf6a2741c6c45488-cc_ft_960.jpg",
+    "updated": "2026-12-14",
+    "source": "Oregon Life Homes / RMLS 303852569",
+    "added": "2026-12-14",
+    "mls": "303852569",
+    "parcel": "R23846",
+    "originalListed": "2026-12-12",
+    "originalDateSource": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/"
+  },
+  {
+    "id": "or-siletz-logsden-tl702-26-2999",
+    "name": "Siletz River recreational parcel beside waterfall",
+    "location": "TL 702 E Logsden Road, Siletz, Lincoln County, Oregon",
+    "state": "OR",
+    "price": 15000,
+    "acres": 0.41,
+    "water": "Advertised direct Siletz River frontage beside a waterfall, with summer floating mentioned by broker; physical and legal water access unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "None. Advertised as unbuildable raw land.",
+    "utilities": "Electricity reported available; no installed utilities verified.",
+    "why": "Exceptionally low-priced riverfront recreational parcel near the coast; potential fishing or picnic site, not a homesite.",
+    "risks": "County reportedly classifies as excess land and unbuildable. Steep wooded slope, possible unsafe river entry, major flood rating on Realtor.com. Verify road access, parking, camping permissions, boundaries and actual water access before purchase. Cash terms advertised.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "power-near"
+    ],
+    "url": "https://www.redfin.com/OR/Siletz/702-E-Logsden-Rd-97380/home/207297561",
+    "score": 6.6,
+    "image": "https://ssl.cdn-redfin.com/photo/433/bigphoto_hybrid/999/26-2999_0.webp",
+    "updated": "2026-12-14",
+    "source": "Taylor & Taylor Realty Company / Oregon Coast MLS 26-2999",
+    "added": "2026-12-14",
+    "mls": "26-2999",
+    "parcel": "101009A00070200",
+    "originalListed": "2026-12-09",
+    "originalDateSource": "https://www.redfin.com/OR/Siletz/702-E-Logsden-Rd-97380/home/207297561"
   }
 ]
