@@ -1,0 +1,111 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $129,000      3 Beds ⋅    1 Baths ⋅    26-7171 MLS    SPACIOUS IN-TOWN HOME WITH RESIDENTIAL & BUSINESS POTENTIAL! Don't let the modest exterior fool you; this inviting home offers approximately 1,500 sq. ft. of comfortable living space on nearly a quarter acre. Inside, you'll find 3 bedrooms, 1 bathroom, a generous living room, dedicated dining area, kitchen, and separate utility room. Newer flooring and windows throughout complement the semi-open floor plan, creating a comfortable flow between the main living areas while maintaining defined spaces. The fully fenced property offers plenty of outdoor space to enjoy, whether you envision a garden, outdoor entertaining area, or simply a place to relax. Covered parking and a detached workshop/storage building provide additional space for hobbies, projects, and everyday storage needs. Conveniently located in town with city water, sewer, and power, you'll enjoy easy access to local shopping, dining, and community amenities. Adding to the property's appeal is its C-1 commercial retail zoning, opening the door to potential business opportunities, subject to county approval. Whether you're looking for a comfortable place to call home, an investment property, or a location for your next business venture, this property offers an appealing combination of space, convenience, and opportunity!   81 School Avenue, Hayfork                 Listing courtesy of North State Realty.     ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/26-7171/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-14T06:22:55.902344+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/26-7171/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/26-7171/",
+  "sha256": "30cd00bb8ba30f19bfbf4c323b00364465029856e0ab06beb6ec5c2198bce021",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 81 School Avenue, Hayfork, 96041 has 3 bedrooms, 1 bathrooms with 1500 square feet.",
+    "keywords": "81 School Avenue, Hayfork, 96041, MLS® Number 26-7171",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/26-7171/",
+    "og:type": "website",
+    "og:title": "81 School Avenue, Hayfork, 96041",
+    "og:image": "https://property-images.realgeeks.com/cashasta/b39812e2b5ff239501225a672b02caa2.jpg",
+    "og:description": "Property 81 School Avenue, Hayfork, 96041 has 3 bedrooms, 1 bathrooms with 1500 square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "81 School Avenue",
+    "og:locality": "Hayfork",
+    "og:postal-code": "96041",
+    "og:latitude": "40.55269",
+    "og:longitude": "-123.18542",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b1c89956769a7b15d5d26b9"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/26-7171/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/26-7171/",
+      "name": "81 School Avenue, Hayfork",
+      "description": "SPACIOUS IN-TOWN HOME WITH RESIDENTIAL & BUSINESS POTENTIAL! Don't let the modest exterior fool you; this inviting home offers approximately 1,500 sq. ft. of comfortable living space on nearly a quarter acre. Inside, you'll find 3 bedrooms, 1 bathroom, a generous living room, dedicated dining area, kitchen, and separate utility room. Newer flooring and windows throughout complement the semi-open floor plan, creating a comfortable flow between the main living areas while maintaining defined spaces. The fully fenced property offers plenty of outdoor space to enjoy, whether you envision a garden, outdoor entertaining area, or simply a place to relax. Covered parking and a detached workshop/storage building provide additional space for hobbies, projects, and everyday storage needs. Conveniently located in town with city water, sewer, and power, you'll enjoy easy access to local shopping, dining, and community amenities. Adding to the property's appeal is its C-1 commercial retail zoning, opening the door to potential business opportunities, subject to county approval. Whether you're looking for a comfortable place to call home, an investment property, or a location for your next business venture, this property offers an appealing combination of space, convenience, and opportunity!",
+      "image": [
+        "https://property-images.realgeeks.com/cashasta/b39812e2b5ff239501225a672b02caa2.jpg",
+        "https://property-images.realgeeks.com/cashasta/a16aa11e5839155312d2675864113227.jpg",
+        "https://property-images.realgeeks.com/cashasta/fdad1d0f78233498839c7db5932b53a9.jpg",
+        "https://property-images.realgeeks.com/cashasta/557314f5cc94949eeb597627ee7309ff.jpg",
+        "https://property-images.realgeeks.com/cashasta/47037e7f1e0154fd17b3aeb7a7191054.jpg"
+      ],
+      "datePosted": "2026-12-11",
+      "mainEntity": {
+        "@type": "SingleFamilyResidence",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "81 School Avenue",
+          "addressLocality": "Hayfork",
+          "addressRegion": "CA",
+          "postalCode": "96041"
+        },
+        "numberOfBedrooms": 3,
+        "numberOfBathroomsTotal": 1,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.55269,
+          "longitude": -123.18542
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 1500,
+          "unitText": "square feet"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 129000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "81 School Avenue, Hayfork, 96041\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n81 School Avenue, Hayfork, CA 96041\n$129,000\n3\nBD\n1\nBA\n1,500\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$129,000\nStatus\nACTIVE\nDays on Market\n3\nMLS#\n26-7171\nSubtype\nResidential\nBedrooms\n3\nBathrooms\n1\nFull Baths\n1\nLiving Area\n1,500\nLot Size\n10,018\nAcres\n0.23\nNeighborhood\nHayfork\nMLS Area Major\nHayfork\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nSPACIOUS IN-TOWN HOME WITH RESIDENTIAL & BUSINESS POTENTIAL! Don't let the modest exterior fool you; this inviting home offers approximately 1,500 sq. ft. of comfortable living space on nearly a quarter acre. Inside, you'll find 3 bedrooms, 1 bathroom, a generous living room, dedicated dining area, kitchen, and separate utility room. Newer flooring and windows throughout complement the semi-open floor plan, creating a comfortable flow between the main living areas while maintaining defined spaces. The fully fenced property offers plenty of outdoor space to enjoy, whether you envision a garden, outdoor entertaining area, or simply a place to relax. Covered parking and a detached workshop/storage building provide additional space for hobbies, projects, and everyday storage needs. Conveniently located in town with city water, sewer, and power, you'll enjoy easy access to local shopping, dining, and community amenities. Adding to the property's appeal is its C-1 commercial retail zoning, opening the door to potential business opportunities, subject to county approval. Whether you're looking for a comfortable place to call home, an investment property, or a location for your next business venture, this property offers an appealing combination of space, convenience, and opportunity!\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nFlooring\nLaminate\nRoof\nComposition\nFoundation\nConcrete Perimeter/Raised Foundation\nPool Type\nNone\nParking Features\nAttached Carport, Driveway\nView\nCity\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of North State Realty.\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}
