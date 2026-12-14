@@ -1,0 +1,289 @@
+{
+  "date": "2026-12-14",
+  "scope": "all",
+  "coverageComplete": false,
+  "mode": "Independent connected-web fallback; no duplicate hosted run",
+  "priorReceipt": "research/pipeline/2026-12-13-all-hosted-49225308653-1.json",
+  "priorReview": "research/pipeline/2026-12-13-all-review-49225308653-1.json",
+  "priorCoverageComplete": false,
+  "sameDayReceipt": "Not found at start; latest run-numbered hosted receipt dated Dec 13 Pacific",
+  "executionLimitations": [
+    "No Dot attachment tool exposed",
+    "Ordinary terminal HTTPS probes failed DNS/timeout; direct web access to live catalog failed",
+    "Not all named sources or 40 distinct candidate listing pages reached; no claim of full inventory coverage"
+  ],
+  "regions": {
+    "OR": {
+      "queries": [
+        "Oregon coast riverfront cabin creek property for sale December 2026 under $250000 Coos Lincoln Tillamook independent broker",
+        "western Oregon Willamette valley riverfront acreage cabin for sale December 2026 Lane Linn Douglas RMLS $150000",
+        "western Oregon cascade foothills creek cabin property for sale December 2026 $250000 Clackamas Marion",
+        "Oregon coast riverfront land cabin for sale December 2026 Oregon coast real estate Siletz Alsea Siuslaw new listing",
+        "Oregon creek property cabin for sale December 2026 Douglas county Umpqua river under $250000",
+        "Oregon coast riverfront property cabin land newly listed creek December 2026 site:windermere.com Oregon",
+        "Oregon riverfront cabin land for sale creek waterfront site:martinoutdoorproperties.com under 250000",
+        "western Oregon riverfront acreage site:landwatch.com Oregon creek cabin",
+        "site:rockwellrealestate.com Oregon riverfront acreage creek cabin under $250000",
+        "site:oregon.gov surplus real property Oregon sale"
+      ],
+      "verified": 2,
+      "excluded": [
+        "261 Fay Ln Wolf Creek original May 29 2025",
+        "386 Siletz River Dr original March 3 2026",
+        "8332 Siletz original February 16 2026",
+        "9860 Siletz pending/uncertain permits",
+        "27009 Cecil $675000"
+      ],
+      "pending": "Remaining Coast Range, valley and foothills broker inventories and full price-reduction pass"
+    },
+    "WA": {
+      "queries": [
+        "Washington Olympic Peninsula riverfront cabin land December 2026 under $250000 local broker",
+        "southwest Washington Cowlitz Lewis Clark riverfront land cabin for sale December 2026 $250000",
+        "Washington western cascade foothills riverfront acreage December 2026 Skagit Snohomish Whatcom $250000",
+        "Washington riverfront cabin site:windermere.com Lewis Grays Harbor Clallam under 250000",
+        "western Washington riverfront acreage land cabin site:keithmccuerealty.com",
+        "Washington riverfront property newly listed December 2026 Lewis county Cowlitz river land under $250000",
+        "site:des.wa.gov surplus real estate property sale Washington"
+      ],
+      "verified": 0,
+      "excluded": [
+        "999 S Bagley Creek original June 26 2026",
+        "130 Horseshoe Bend Kelso original March 19 2026",
+        "239 Junco $299900"
+      ],
+      "pending": [
+        "254 Estes Rd Castle Rock $230000: fresh active status",
+        "211 Columbia Point Rd Longview $189900: fresh status, wetlands and easement"
+      ]
+    },
+    "CA": {
+      "queries": [
+        "Northern California Trinity Siskiyou Humboldt creek cabin acreage new listing December 2026 $250000",
+        "Northern California Trinity Humboldt creek riverfront price reduced land 20 acres under 150000"
+      ],
+      "verified": 0,
+      "excluded": [
+        "167 Coon Creek Hawkins Bar $216500 original July 17 2026"
+      ],
+      "pending": "Independent broker and former resorts inventories incomplete"
+    },
+    "West": {
+      "queries": [
+        "New Mexico Colorado Nevada Arizona riverfront cabin acreage former resort for sale December 2026 under $250000",
+        "Colorado New Mexico riverfront cabin under 250000 site:unitedcountry.com",
+        "New Mexico riverfront cabin land for sale December 2026 under 250000"
+      ],
+      "verified": 0,
+      "pending": "Other western local brokers and public inventory"
+    },
+    "US": {
+      "queries": [
+        "Michigan Minnesota New York Vermont riverfront cabin former camp schoolhouse for sale December 2026 under $250000",
+        "Michigan Minnesota waterfront cabin former resort under 250000 site:landandfarm.com"
+      ],
+      "verified": 0,
+      "pending": "Gaylord former Texaco relocated cottage $189900: fresh broker availability; shared beach access only"
+    },
+    "PR": {
+      "queries": [
+        "Puerto Rico casa venta cerca playa finca río diciembre 2026 $150000 FinditPR",
+        "Utuado Caonillas Arriba Carr 140 casa 150000 finca 1.58 cuerdas"
+      ],
+      "verified": 0,
+      "pending": "Utuado FinditPR 67219 / Clasificados 4913868 original date, photo and ownership/access"
+    },
+    "MX": {
+      "queries": [
+        "Mexico Yucatan Oaxaca casa playa venta USD 150000 diciembre 2026 inmobiliaria",
+        "Mexico Yucatan beach houses USD under 150000 sale December 2026 local broker"
+      ],
+      "verified": 0,
+      "pending": "Direct local broker USD listings, original date and title; peso-only results excluded"
+    },
+    "ES": {
+      "queries": [
+        "España molino casa rural aldea venta diciembre 2026 150000 Asturias Galicia"
+      ],
+      "verified": 0,
+      "pending": "Tormaleo mill €119000 original date (previous lead); other named portals not reached"
+    },
+    "FR": {
+      "queries": [
+        "France moulin ancienne gare maison écluse vente décembre 2026 150000 euros"
+      ],
+      "verified": 0,
+      "pending": "Former station €123000 original date (previous lead); notaire and other independent inventories not reached"
+    }
+  },
+  "sourceChecklist": {
+    "landwatch.com": "domain query returned indexed listing results; inventory not directly verified",
+    "landandfarm.com": "domain query returned indexed results; inventory not directly verified",
+    "land.com": "indexed listing result; inventory unverified",
+    "landsamerica.com": "not independently reached",
+    "landflip.com": "not independently reached",
+    "unitedcountry.com": "domain search attempted; inventory unverified",
+    "zillow.com": "specific listing and photo opened",
+    "realtor.com": "specific listings opened",
+    "redfin.com": "specific listings and photo opened",
+    "landsearch.com": "specific listing pages opened",
+    "crexi.com": "domain search attempted; inventory unverified",
+    "loopnet.com": "indexed commercial listings; no qualifying match verified",
+    "bizbuysell.com": "not independently reached",
+    "bizquest.com": "not independently reached",
+    "rvparkstore.com": "indexed inventory pages; no qualifying whole park verified",
+    "mobilehomeparkstore.com": "not independently reached",
+    "thecampgroundconnection.com": "not independently reached",
+    "campgroundmarketplace.com": "not independently reached",
+    "parkbrokerage.com": "not independently reached",
+    "parkmarketplace.com": "not independently reached",
+    "hotspringsforsale.com": "domain search attempted; inventory unverified",
+    "circaoldhouses.com": "not independently reached",
+    "oldhousedreams.com": "not independently reached",
+    "historicproperties.com": "not independently reached",
+    "preservationdirectory.com": "not independently reached",
+    "realestatesales.gov": "not independently reached",
+    "disposal.gsa.gov": "not independently reached",
+    "govdeals.com": "domain search attempted; inventory unverified",
+    "publicsurplus.com": "domain search attempted; inventory unverified",
+    "bid4assets.com": "not independently reached",
+    "auction.com": "not independently reached",
+    "oregon.gov": "indexed ODOT and ODF surplus inventory; not full direct review",
+    "des.wa.gov": "indexed current surplus inventory; no qualifying asking price verified",
+    "dgs.ca.gov": "not independently reached",
+    "siskiyoucounty.gov": "not independently reached",
+    "idealista.com": "existing exact Nijar URL attempted; blocked/unverified",
+    "fotocasa.es": "not independently reached",
+    "pisos.com": "not independently reached",
+    "habitaclia.com": "not independently reached",
+    "kyero.com": "not independently reached",
+    "thinkspain.com": "not independently reached",
+    "spainhouses.net": "not independently reached",
+    "aldeasabandonadas.com": "indexed listing leads; original dates not established",
+    "galicianrustic.com": "not independently reached",
+    "inmuebles24.com": "not independently reached",
+    "propiedades.com": "not independently reached",
+    "lamudi.com.mx": "not independently reached",
+    "easybroker.com": "not independently reached",
+    "vivanuncios.com.mx": "not independently reached",
+    "point2homes.com": "not independently reached",
+    "mexintl.com.mx": "not independently reached",
+    "finditpr.com": "indexed Utuado listing; direct access not verified",
+    "puertoricorealtorsmls.com": "not independently reached",
+    "clasificadosonline.com": "indexed matching Utuado listing; original date not established",
+    "compraymudate.com": "not independently reached",
+    "casaalertapr.com": "not independently reached",
+    "remax.com": "not independently reached",
+    "tropicalcoastproperties.com": "not independently reached",
+    "immobilier.notaires.fr": "not independently reached",
+    "immonot.com": "not independently reached",
+    "seloger.com": "not independently reached",
+    "leggett-immo.com": "not independently reached",
+    "optimhome.com": "not independently reached",
+    "espaces-atypiques.com": "not independently reached",
+    "gsa.gov": "not independently reached",
+    "casalerta.com": "not independently reached",
+    "landsofamerica.com": "not independently reached",
+    "oregonsheriffs.org": "not independently reached",
+    "campgroundbrokers.com": "not independently reached",
+    "remax-realrealtypr.com": "not independently reached",
+    "grupocountryhomes.com": "not independently reached",
+    "thecampgroundmarketplace.com": "not independently reached",
+    "www.campshermancabin.com": "not independently reached",
+    "nwhotelinvestor.com": "not independently reached",
+    "yucatanbeachandcityproperties.com": "not independently reached",
+    "nat-immobilier.fr": "not independently reached",
+    "keithmccuerealty.com": "domain search attempted; inventory unverified",
+    "pincali.com": "not independently reached",
+    "aquimicasa.net": "not independently reached",
+    "rvproperty.com": "not independently reached",
+    "rockwellrealestate.com": "specific broker listings opened",
+    "firstcommercialoregon.com": "not independently reached",
+    "realspeicher.com": "not independently reached",
+    "westcoastrealestateandappraisal.com": "not independently reached"
+  },
+  "additionalSources": {
+    "martinoutdoorproperties.com": "broker page opened",
+    "chrisbacker.com": "broker page opened",
+    "windermere.com": "domain search attempted; inventory unverified",
+    "coldwellbankerhomes.com": "specific broker listings opened",
+    "coldwellbanker.com": "Siletz direct listing access unverified",
+    "rexmont.com": "indexed listing evidence",
+    "stumptownrealty.com": "indexed matching Days Creek listing",
+    "sellmi.es": "previous mill lead original date pending"
+  },
+  "specialistQueries": [
+    "Oregon Washington former campground motel school property sale under 250000 site:crexi.com",
+    "Oregon Washington motel campground sale under 250000 site:loopnet.com",
+    "Oregon Washington campground property sale site:rvparkstore.com",
+    "Oregon Washington school church surplus real property sale site:publicsurplus.com",
+    "Oregon Washington former camp property sale site:govdeals.com",
+    "Oregon Washington riverfront land price reduced 20 acres 100 acres $150000 property",
+    "site:crexi.com Oregon Washington motel campground school church for sale $150000 $200000",
+    "site:loopnet.com Oregon Washington former school church motel sale $250000",
+    "site:rvparkstore.com Oregon Washington RV park sale under $250000",
+    "site:hotspringsforsale.com property for sale Oregon Washington New Mexico",
+    "site:govdeals.com Oregon Washington surplus real estate school property",
+    "site:publicsurplus.com Oregon Washington real estate school surplus"
+  ],
+  "publicInventory": [
+    "https://www.oregon.gov/ODOT/ROW/Pages/Current-listings.aspx",
+    "https://www.oregon.gov/odf/pages/active-listings.aspx",
+    "https://des.wa.gov/services/real-estate/properties-sale"
+  ],
+  "verifiedNew": [
+    {
+      "id": "or-days-creek-tiller-trail-303852569",
+      "mls": "303852569",
+      "parcel": "R23846",
+      "price": 119900,
+      "originalListed": "2026-12-12",
+      "primary": "https://www.rockwellrealestate.com/property/303852569/",
+      "dateSource": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/5545067e9f695f1adf6a2741c6c45488-cc_ft_960.jpg",
+      "photoOpened": true,
+      "notes": "MLS date Dec 12, Zillow history Dec 13; previous completed sale Jan 2026; 1 vs 1.5 bathroom discrepancy."
+    },
+    {
+      "id": "or-siletz-logsden-tl702-26-2999",
+      "mls": "26-2999",
+      "parcel": "101009A00070200",
+      "price": 15000,
+      "originalListed": "2026-12-09",
+      "primary": "Taylor & Taylor Realty via Oregon Coast MLS",
+      "dateSource": "https://www.redfin.com/OR/Siletz/702-E-Logsden-Rd-97380/home/207297561",
+      "image": "https://ssl.cdn-redfin.com/photo/433/bigphoto_hybrid/999/26-2999_0.webp",
+      "photoOpened": true,
+      "notes": "Exact Zillow page not established; direct MLS feed display. Unbuildable advertised; no guaranteed camping or physical water access."
+    }
+  ],
+  "statusAudit": {
+    "before": 64,
+    "complete": false,
+    "existingExactURLsAttempted": 10,
+    "removed": 0,
+    "knownOriginalDateExpired": 0,
+    "notes": "Selected existing OR/WA direct pages and cross listings checked; remaining statuses not independently verified today. No removal on inaccessible evidence."
+  },
+  "photoAudit": {
+    "currentWithURL": 65,
+    "currentMissing": [
+      "es-nijar-calle-mayor-110464608"
+    ],
+    "newImagesOpened": 2,
+    "fullFreshExistingAudit": false,
+    "priorDec13HostedDecoded": 63,
+    "priorDec13Missing": 1,
+    "embeddedNotVerified": true
+  },
+  "publication": {
+    "catalogBefore": 64,
+    "catalogAfter": 66,
+    "oldEntriesUnchanged": true,
+    "commit": "37a44f846103ac2d72c399d6355532126bcb1b7f",
+    "deploy": "6b2012a41c0887c29393d97a",
+    "netlifyProductionReady": true,
+    "directLiveCatalogAndTabsUnverified": true
+  },
+  "next": "Complete named inventory retries, existing status and image audit, original date/status for pending leads; no schedule or search code changes."
+}
