@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-15",
+  "scope": "all",
+  "coverageComplete": false,
+  "hostedReceipt": "research/pipeline/2026-12-15-all-hosted-49540557094-1.json",
+  "hostedCoverage": {
+    "queries": {
+      "searched": 25,
+      "blocked": 0,
+      "notReached": 0,
+      "unverified": 243
+    },
+    "sources": {
+      "searched": 16,
+      "blocked": 29,
+      "notReached": 0,
+      "unverified": 39
+    }
+  },
+  "hostedRegionCounts": {
+    "OR": {
+      "queries": {
+        "unverified": 42,
+        "searched": 8
+      },
+      "sources": {
+        "unverified": 6
+      }
+    },
+    "WA": {
+      "queries": {
+        "unverified": 45
+      },
+      "sources": {
+        "unverified": 3
+      }
+    },
+    "CA": {
+      "queries": {
+        "unverified": 12
+      },
+      "sources": {
+        "unverified": 2,
+        "searched": 2
+      }
+    },
+    "West": {
+      "queries": {
+        "unverified": 23,
+        "searched": 9
+      },
+      "sources": {}
+    },
+    "US": {
+      "queries": {
+        "unverified": 64,
+        "searched": 3
+      },
+      "sources": {
+        "blocked": 13,
+        "searched": 10,
+        "unverified": 12
+      }
+    },
+    "FR": {
+      "queries": {
+        "unverified": 16
+      },
+      "sources": {
+        "unverified": 5,
+        "blocked": 1,
+        "searched": 1
+      }
+    },
+    "ES": {
+      "queries": {
+        "unverified": 17
+      },
+      "sources": {
+        "blocked": 5,
+        "unverified": 5,
+        "searched": 1
+      }
+    },
+    "MX": {
+      "queries": {
+        "unverified": 15
+      },
+      "sources": {
+        "blocked": 6,
+        "unverified": 3
+      }
+    },
+    "PR": {
+      "queries": {
+        "searched": 5,
+        "unverified": 9
+      },
+      "sources": {
+        "unverified": 3,
+        "blocked": 4,
+        "searched": 2
+      }
+    }
+  },
+  "queries": {
+    "OR": [
+      "Oregon coast riverfront cabin acreage for sale December 2026 under 250000 broker Coos Lincoln Tillamook",
+      "Willamette valley western Oregon creek cabin acreage for sale December 2026 under 250000",
+      "Western Oregon Cascade foothills riverfront cabin for sale December 2026 under 250000",
+      "Oregon riverfront land newly listed December 2026 acreage under $150000 river frontage Oregon December 15",
+      "site:rockwellrealestate.com Oregon river frontage acreage cabin December 2026 250000",
+      "Oregon coast riverfront creek acreage cabin newly listed December 2026 site:windermere.com",
+      "E Mapleton Rd unit 1100 Mapleton Oregon 104999 December 14 2026",
+      "49790 McKenzie Hwy Vida Oregon 514363571 Zillow broker December 2026"
+    ],
+    "WA": [
+      "Washington Olympic peninsula creek waterfront cabin land for sale December 2026 under 250000",
+      "Southwest Washington Lewis Cowlitz riverfront cabin land December 2026 under 250000",
+      "Washington riverfront land newly listed December 2026 acreage under $150000 river frontage Washington December 15",
+      "western Washington riverfront cabin for sale December 2026 under $250000 Lewis county Mason county Grays Harbor newly listed",
+      "site:keithmccuerealty.com Washington creek riverfront acreage December 2026 150000",
+      "2 XXX North River Road Cosmopolis WA 2605996 Zillow broker listed date",
+      "NE Beitzel Drive Belfair 2603072 Zillow active December 2026"
+    ],
+    "CA": [
+      "Northern California Trinity Humboldt Shasta creek cabin land for sale December 2026 under 250000",
+      "site:westcoastrealestateandappraisal.com creek cabin acreage northern California sale"
+    ],
+    "West": [
+      "New Mexico Colorado river cabin campground property for sale under 250000 December 2026"
+    ],
+    "US": [
+      "Michigan Minnesota New York former school camp resort property for sale under 250000 December 2026"
+    ],
+    "PR": [
+      "Puerto Rico finca casa rio cerca playa venta 150000 diciembre 2026",
+      "site:finditpr.com casa finca río playa Puerto Rico 150000"
+    ],
+    "MX": [
+      "Mexico Yucatan casa playa venta USD 150000 diciembre 2026",
+      "site:easybroker.com Yucatan casa playa USD 150000 venta"
+    ],
+    "ES": [
+      "España molino casa aldea venta 150000 diciembre 2026",
+      "site:aldeasabandonadas.com molino casa venta 150000"
+    ],
+    "FR": [
+      "France moulin ancienne gare maison vente 150000 décembre 2026",
+      "site:immobilier.notaires.fr moulin maison ancienne gare vente 150000"
+    ],
+    "specialist": [
+      "site:crexi.com Oregon Washington former church school motel campground sale 250000",
+      "site:loopnet.com Oregon Washington former school motel campground sale 250000",
+      "site:govdeals.com Oregon Washington surplus real estate school property",
+      "site:hotspringsforsale.com Oregon Washington geothermal property sale",
+      "Oregon Washington riverfront 20 acres 100 acres price reduced December 2026 river runs through property"
+    ]
+  },
+  "additionalDirectPages": [
+    "https://www.brantleychristianson.com/resources/oregon-waterfront-guide/daily/2026-12-14",
+    "https://www.finditpr.com/area-sur/casas-baratas-en-venta",
+    "https://www.finditpr.com/playa-anasco/casas-baratas-en-venta",
+    "https://www.zillow.com/mapleton-or/",
+    "https://www.zillow.com/cosmopolis-wa/",
+    "https://www.landsearch.com/properties/49790-mckenzie-hwy-vida-or-97488/5725866",
+    "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+    "https://www.coldwellbanker.com/or/mapleton/e-mapleton-rd--1100/lid-P00800000HM0qIdaHBQaJUg7CO6LfLeCITOCIX9m",
+    "https://www.redfin.com/OR/Mapleton/E-Mapleton-Rd-97453/unit-01100/home/62223146",
+    "https://ssl.cdn-redfin.com/photo/84/mbphotov3/983/genMid.258306983_1_0.jpg",
+    "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+    "https://www.nwmls.com/home-details/2-xxx-north-river-road-cosmopolis-wa-98537/fHpqnNFjPEw",
+    "https://www.coldwellbankerhomes.com/wa/cosmopolis/2-xxx-north-river-rd/pid_74895266/",
+    "https://photos.zillowstatic.com/fp/e796136b1dca8f0dc76037ad7250f341-d_d.jpg",
+    "https://www.rockwellrealestate.com/property/514363571/",
+    "https://www.rockwellrealestate.com/property/514363571/",
+    "https://www.redfin.com/OR/Vida/49790-McKenzie-Hwy-97488/home/26147811",
+    "https://cdn.landsearch.com/listings/4Yctd/large/vida-or-185177886.jpg"
+  ],
+  "additionalIndexedOnly": [
+    "Crexi, LoopNet, GovDeals, hot springs specialist, EasyBroker, notaires, West Coast Real Estate, Keith McCue: domain queries attempted but direct inventory not established"
+  ],
+  "unresolved": [
+    {
+      "url": "https://www.windermeremidtowncollective.com/listing/nwmls-2603072/NE-Beitzel-Dr-Belfair-WA-98528",
+      "reason": "photo/current status/prior review pending"
+    },
+    {
+      "url": "https://www.leboncoin.fr/ad/ventes_immobilieres/3319765488",
+      "reason": "prior France station lead, original date pending"
+    },
+    {
+      "url": "https://www.finditpr.com/playa-anasco/casas-baratas-en-venta",
+      "reason": "Añasco $120k house, specific page, acreage, ownership and photo pending"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://www.coldwellbankerhomes.com/wa/tonasket/226-antoine-creek-rd/pid_74757725/",
+      "reason": "sold Dec 10"
+    },
+    {
+      "url": "https://www.redfin.com/WA/Port-Angeles/999-S-Bagley-Creek-Rd-98362/home/191155084",
+      "reason": "listed June 26, October relist does not reset age"
+    },
+    {
+      "url": "https://www.brantleychristianson.com/listings/320906605",
+      "reason": "pending"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/54480-mckenzie-river-dr-blue-river-or-97413/5118441",
+      "reason": "March original list date"
+    }
+  ],
+  "verifiedNewCatalogRows": [
+    {
+      "id": "or-mapleton-siuslaw-258306983",
+      "mls": "258306983",
+      "parcel": "0532422",
+      "price": 104999,
+      "originalListed": "2026-12-14",
+      "primary": "https://www.coldwellbanker.com/or/mapleton/e-mapleton-rd--1100/lid-P00800000HM0qIdaHBQaJUg7CO6LfLeCITOCIX9m",
+      "dateSource": "https://www.redfin.com/OR/Mapleton/E-Mapleton-Rd-97453/unit-01100/home/62223146",
+      "display": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+      "image": "https://ssl.cdn-redfin.com/photo/84/mbphotov3/983/genMid.258306983_1_0.jpg",
+      "photoOpened": true
+    },
+    {
+      "id": "wa-cosmopolis-north-river-2605996",
+      "mls": "2605996",
+      "parcel": "15071543018",
+      "price": 115000,
+      "originalListed": "2026-11-24",
+      "primary": "https://www.nwmls.com/home-details/2-xxx-north-river-road-cosmopolis-wa-98537/fHpqnNFjPEw",
+      "dateSource": "https://www.coldwellbankerhomes.com/wa/cosmopolis/2-xxx-north-river-rd/pid_74895266/",
+      "display": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/e796136b1dca8f0dc76037ad7250f341-d_d.jpg",
+      "photoOpened": true
+    },
+    {
+      "id": "or-vida-mckenzie-burned-514363571",
+      "mls": "514363571",
+      "parcel": "0553147",
+      "price": 99000,
+      "originalListed": "2026-12-11",
+      "primary": "https://www.rockwellrealestate.com/property/514363571/",
+      "dateSource": "https://www.redfin.com/OR/Vida/49790-McKenzie-Hwy-97488/home/26147811",
+      "display": "https://www.rockwellrealestate.com/property/514363571/",
+      "image": "https://cdn.landsearch.com/listings/4Yctd/large/vida-or-185177886.jpg",
+      "photoOpened": true
+    }
+  ],
+  "repeatFilter": "Catalog 66, archive 76, watchlist 6, 13 recent receipts searched. Cosmopolis queries previously recorded Dec 7; newly validated catalog addition, not fresh discovery. Other deep journal batches not individually exhausted.",
+  "statusAudit": {
+    "existing": 66,
+    "hostedAttempted": 66,
+    "hostedActive": 3,
+    "hostedUnverified": 63,
+    "additionalActiveIds": [
+      "425-bill-lane-wolf-creek-or",
+      "bernhardt-siuslaw-mapleton-or",
+      "veneta-long-tom-5560084",
+      "wa-aberdeen-riverfront-2607083"
+    ],
+    "removed": 0,
+    "ageExpired": 0
+  },
+  "photoAudit": {
+    "existingDecoded": 65,
+    "missing": [
+      "es-nijar-calle-mayor-110464608"
+    ],
+    "newPhotosOpened": 3,
+    "embedNotVerified": true
+  },
+  "publication": {
+    "before": 66,
+    "expectedAfter": 69,
+    "liveBefore": {
+      "commit": "37a44f846103ac2d72c399d6355532126bcb1b7f",
+      "deploy": "6b2012a41c0887c29393d97a",
+      "catalogSHA256": "f10a194893e24d028384818b74787b12b8aa8ac4ffb5df7437458af20e523d53",
+      "properties": 66,
+      "today": 0,
+      "week": 9
+    },
+    "after": "pending independent deployment verification"
+  },
+  "next": "Remaining 243 unverified regional queries and 68 blocked/unverified source inventories; prioritize independent western OR/WA inventories, remaining regional and specialist pages, exact existing status checks and Nijar photo. No duplicate collector or schedule change."
+}

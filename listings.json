@@ -2102,5 +2102,108 @@
     "parcel": "101009A00070200",
     "originalListed": "2026-12-09",
     "originalDateSource": "https://www.redfin.com/OR/Siletz/702-E-Logsden-Rd-97380/home/207297561"
+  },
+  {
+    "id": "or-mapleton-siuslaw-258306983",
+    "name": "Siuslaw River frontage near Rain Rock",
+    "location": "E Mapleton Road #1100, Mapleton, Lane County, Oregon",
+    "state": "OR",
+    "price": 104999,
+    "acres": 2.9,
+    "water": "Advertised Siuslaw River frontage near Rain Rock fishing and swimming spots; actual safe entry and water temperature unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Unimproved land; no dwelling.",
+    "utilities": "Spring and electricity availability advertised; no installed septic or potable supply verified.",
+    "why": "Affordable riverfront flag lot near an advertised swimming and fishing area; distinct from Bernhardt Creek parcel.",
+    "risks": "Cash terms; RR5 zoning does not guarantee building approval. Verify floodplain, bank access, spring rights and quality, septic feasibility, permitted camping and road access. Previous sale completed June 2016.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "spring",
+      "power-near"
+    ],
+    "url": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+    "score": 7.9,
+    "image": "https://ssl.cdn-redfin.com/photo/84/mbphotov3/983/genMid.258306983_1_0.jpg",
+    "updated": "2026-12-15",
+    "source": "TR Hunter Real Estate / RMLS 258306983",
+    "added": "2026-12-15",
+    "mls": "258306983",
+    "parcel": "0532422",
+    "originalListed": "2026-12-14",
+    "originalDateSource": "https://www.redfin.com/OR/Mapleton/E-Mapleton-Rd-97453/unit-01100/home/62223146",
+    "primarySource": "https://www.coldwellbanker.com/or/mapleton/e-mapleton-rd--1100/lid-P00800000HM0qIdaHBQaJUg7CO6LfLeCITOCIX9m"
+  },
+  {
+    "id": "wa-cosmopolis-north-river-2605996",
+    "name": "Five wooded acres on North River",
+    "location": "2 XXX North River Road, Cosmopolis, Pacific County, Washington",
+    "state": "WA",
+    "price": 115000,
+    "acres": 5,
+    "water": "Over 200 feet of North River frontage advertised; practical entry and swimming conditions unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Undeveloped wooded land; no dwelling.",
+    "utilities": "Electricity at road; private well and septic needed.",
+    "why": "Affordable riverfront acreage with a level area and paved road access, previously researched lead now corroborated.",
+    "risks": "Designated Forest Land; verify conversion taxes, zoning, buildability, floodplain, wetlands, access and septic. Broker received Nov 24; MLS active date Nov 25. No swimming or camping permission established.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "power-near"
+    ],
+    "url": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+    "score": 7.7,
+    "image": "https://photos.zillowstatic.com/fp/e796136b1dca8f0dc76037ad7250f341-d_d.jpg",
+    "updated": "2026-12-15",
+    "source": "Spivey Realty Group / NWMLS 2605996",
+    "added": "2026-12-15",
+    "mls": "2605996",
+    "parcel": "15071543018",
+    "originalListed": "2026-11-24",
+    "originalDateSource": "https://www.coldwellbankerhomes.com/wa/cosmopolis/2-xxx-north-river-rd/pid_74895266/",
+    "primarySource": "https://www.nwmls.com/home-details/2-xxx-north-river-road-cosmopolis-wa-98537/fHpqnNFjPEw"
+  },
+  {
+    "id": "or-vida-mckenzie-burned-514363571",
+    "name": "McKenzie River former homesite",
+    "location": "49790 McKenzie Highway, Vida, Lane County, Oregon",
+    "state": "OR",
+    "price": 99000,
+    "acres": 0.51,
+    "water": "Advertised direct McKenzie River frontage; bank entry, water temperature and swimming safety unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Former dwelling destroyed in Holiday Farm Fire; vacant land.",
+    "utilities": "Well and septic status and condition unknown.",
+    "why": "Budget riverfront rebuild or getaway candidate; separate parcel from 49570 McKenzie Highway.",
+    "risks": "Verify wildfire cleanup, rebuilding rights, setbacks, highway access, flood risk, water and septic condition and camping restrictions. Aerial photo boundary is approximate. No confirmed usable utilities or building permit.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "burned"
+    ],
+    "url": "https://www.rockwellrealestate.com/property/514363571/",
+    "score": 7.3,
+    "image": "https://cdn.landsearch.com/listings/4Yctd/large/vida-or-185177886.jpg",
+    "updated": "2026-12-15",
+    "source": "Keller Williams Realty Eugene and Springfield / RMLS 514363571",
+    "added": "2026-12-15",
+    "mls": "514363571",
+    "parcel": "0553147",
+    "originalListed": "2026-12-11",
+    "originalDateSource": "https://www.redfin.com/OR/Vida/49790-McKenzie-Hwy-97488/home/26147811",
+    "primarySource": "https://www.rockwellrealestate.com/property/514363571/"
   }
 ]
