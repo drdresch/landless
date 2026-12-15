@@ -1,0 +1,104 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $98,000      26-7133 MLS    Find your place in the mountains on this almost 20-acre wooded parcel near Janesville, where trails wind through the trees and beautiful views of Thompson Peak set the scene for your next chapter. Whether you envision a primary residence surrounded by nature or a cozy cabin retreat, this property offers usable space to explore your plans and enjoy the peace of mountain living.\r\n\r\nLocated approximately two miles up Janesville Grade, with access via Bovee, the property is partially fenced and has power at the road. Nearby Antelope Lake and the surrounding mountains offer opportunities for fishing, hiking, hunting, and outdoor adventure. Spend your days exploring, then settle in beneath the trees and take in the views.\r\nBring your vision and discover the possibilities of your own mountain getaway.\r\n\r\nAPN: 129-400-011-000 | Zoning: A2-B19. No well or septic installed. Buyer to verify access, utilities, permitted uses and building requirements.   710100 Bovee Lane, Janesville                 Listing courtesy of eXp Realty of Northern California, Inc..     ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/26-7133/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-15T12:40:48.050246+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/26-7133/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/26-7133/",
+  "sha256": "6c34ab078f9db8ccb09d10b762b9c9ae725bc690945ccd97fb929691f8a3a317",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 710100 Bovee Lane, Janesville, 96114 has  bedrooms,  bathrooms with  square feet.",
+    "keywords": "710100 Bovee Lane, Janesville, 96114, MLS® Number 26-7133",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/26-7133/",
+    "og:type": "website",
+    "og:title": "710100 Bovee Lane, Janesville, 96114",
+    "og:image": "https://property-images.realgeeks.com/cashasta/2a995065c5d16111d2de7e5758399b88.jpg",
+    "og:description": "Property 710100 Bovee Lane, Janesville, 96114 has  bedrooms,  bathrooms with  square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "710100 Bovee Lane",
+    "og:locality": "Janesville",
+    "og:postal-code": "96114",
+    "og:latitude": "40.27517",
+    "og:longitude": "-120.52751",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b19ecbbd1956966075d26b9"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/26-7133/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/26-7133/",
+      "name": "710100 Bovee Lane, Janesville",
+      "description": "Find your place in the mountains on this almost 20-acre wooded parcel near Janesville, where trails wind through the trees and beautiful views of Thompson Peak set the scene for your next chapter. Whether you envision a primary residence surrounded by nature or a cozy cabin retreat, this property offers usable space to explore your plans and enjoy the peace of mountain living.\r\n\r\nLocated approximately two miles up Janesville Grade, with access via Bovee, the property is partially fenced and has power at the road. Nearby Antelope Lake and the surrounding mountains offer opportunities for fishing, hiking, hunting, and outdoor adventure. Spend your days exploring, then settle in beneath the trees and take in the views.\r\nBring your vision and discover the possibilities of your own mountain getaway.\r\n\r\nAPN: 129-400-011-000 | Zoning: A2-B19. No well or septic installed. Buyer to verify access, utilities, permitted uses and building requirements.",
+      "image": [
+        "https://property-images.realgeeks.com/cashasta/2a995065c5d16111d2de7e5758399b88.jpg",
+        "https://property-images.realgeeks.com/cashasta/93dd625efb4a7333e9f74362b41aa350.jpg",
+        "https://property-images.realgeeks.com/cashasta/1514c3919b94382c9e715b722cc0b4d7.jpg",
+        "https://property-images.realgeeks.com/cashasta/60f3e430c44849ee4c92c2259a2f05aa.jpg",
+        "https://property-images.realgeeks.com/cashasta/185ad527483aee40646fd7d6ac42b81c.jpg"
+      ],
+      "datePosted": "2026-12-09",
+      "mainEntity": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "710100 Bovee Lane",
+          "addressLocality": "Janesville",
+          "addressRegion": "CA",
+          "postalCode": "96114"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.27517,
+          "longitude": -120.52751
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 98000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "710100 Bovee Lane, Janesville, 96114\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n710100 Bovee Lane, Janesville, CA 96114\n$98,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$98,000\nStatus\nACTIVE\nDays on Market\n6\nMLS#\n26-7133\nSubtype\nLand\nLot Size\n869,022\nAcres\n19.95\nSubdivision\nN/A\nNeighborhood\nJanesville/Milf\nMLS Area Major\nJanesville/Milf\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nFind your place in the mountains on this almost 20-acre wooded parcel near Janesville, where trails wind through the trees and beautiful views of Thompson Peak set the scene for your next chapter. Whether you envision a primary residence surrounded by nature or a cozy cabin retreat, this property offers usable space to explore your plans and enjoy the peace of mountain living.\nLocated approximately two miles up Janesville Grade, with access via Bovee, the property is partially fenced and has power at the road. Nearby Antelope Lake and the surrounding mountains offer opportunities for fishing, hiking, hunting, and outdoor adventure. Spend your days exploring, then settle in beneath the trees and take in the views.\nBring your vision and discover the possibilities of your own mountain getaway.\nAPN: 129-400-011-000 | Zoning: A2-B19. No well or septic installed. Buyer to verify access, utilities, permitted uses and building requirements.\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nView\nMountain(s), Trees/Woods\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of eXp Realty of Northern California, Inc..\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

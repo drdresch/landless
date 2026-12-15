@@ -1,0 +1,108 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $230,000      3 Beds ⋅    2 Baths ⋅    220231872 MLS    Great Opportunity!  Enjoy the space and convenience of country living! This one-acre parcel features a nearly level lot with a 3-bedroom, 2-bath manufactured home built in 1996. The property offers the potential to split the land for an additional homesite (buyer to verify). Located on a quiet street just minutes from town, with public transportation available and a nearby store and gas station. A great opportunity for homeowners or investors!   5275 Mahan Avenue, Klamath Falls                 Listing courtesy of Action Realty.      ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/220231872/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-15T12:40:49.249328+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/220231872/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/220231872/",
+  "sha256": "bfa1bf8fb5285ff4554e160a490569c2e76575992ede5422fb340c4643c5b9a4",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 5275 Mahan Avenue, Klamath Falls, 97601 has 3 bedrooms, 2 bathrooms with 1188 square feet.",
+    "keywords": "5275 Mahan Avenue, Klamath Falls, 97601, MLS® Number 220231872",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/220231872/",
+    "og:type": "website",
+    "og:title": "5275 Mahan Avenue, Klamath Falls, 97601",
+    "og:image": "https://property-images.realgeeks.com/ordatashare2/3fe5640419f7857ab9899044e9bfdf95.jpg",
+    "og:description": "Property 5275 Mahan Avenue, Klamath Falls, 97601 has 3 bedrooms, 2 bathrooms with 1188 square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "5275 Mahan Avenue",
+    "og:locality": "Klamath Falls",
+    "og:postal-code": "97601",
+    "og:latitude": "42.17852",
+    "og:longitude": "-121.818667",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b1c860632026c369d3777a8"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/220231872/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/220231872/",
+      "name": "5275 Mahan Avenue, Klamath Falls",
+      "description": "Great Opportunity!  Enjoy the space and convenience of country living! This one-acre parcel features a nearly level lot with a 3-bedroom, 2-bath manufactured home built in 1996. The property offers the potential to split the land for an additional homesite (buyer to verify). Located on a quiet street just minutes from town, with public transportation available and a nearby store and gas station. A great opportunity for homeowners or investors!",
+      "image": [
+        "https://property-images.realgeeks.com/ordatashare2/3fe5640419f7857ab9899044e9bfdf95.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/420b9f0bcb245300e596742c26d1b3bf.jpg"
+      ],
+      "datePosted": "2026-12-10",
+      "mainEntity": {
+        "@type": "SingleFamilyResidence",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "5275 Mahan Avenue",
+          "addressLocality": "Klamath Falls",
+          "addressRegion": "OR",
+          "postalCode": "97601"
+        },
+        "numberOfBedrooms": 3,
+        "numberOfBathroomsTotal": 2,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 42.17852,
+          "longitude": -121.818667
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 1188,
+          "unitText": "square feet"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 230000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "5275 Mahan Avenue, Klamath Falls, 97601\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n5275 Mahan Avenue, Klamath Falls, OR 97601\n$230,000\n3\nBD\n2\nBA\n1,188\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$230,000\nStatus\nACTIVE\nDays on Market\n5\nMLS#\n220231872\nSubtype\nResidential\nStyle\nTraditional\nYear Built\n1996\nBedrooms\n3\nBathrooms\n2\nFull Baths\n2\nLiving Area\n1,188\nLot Size\n47,044\nAcres\n1.08\nSubdivision\nN/A\nNeighborhood\nN/A\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nGreat Opportunity! Enjoy the space and convenience of country living! This one-acre parcel features a nearly level lot with a 3-bedroom, 2-bath manufactured home built in 1996. The property offers the potential to split the land for an additional homesite (buyer to verify). Located on a quiet street just minutes from town, with public transportation available and a nearby store and gas station. A great opportunity for homeowners or investors!\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nTaxes\n$1,094\nProperty Description\nTraditional\nZoning\nRS\nFlooring\nCarpet, Vinyl\nAppliances\nOven, Range, Range Hood, Water Heater\nHeating\nForced Air\nAir Conditioning\nNone\nStories\nOne\nLevels\nOne\nRoof\nComposition\nFoundation\nPillar/Post/Pier\nParking Features\nDriveway\nElementary School\nCheck With District\nMiddle School\nPonderosa Middle\nHigh School\nKlamath Union High\nView\nTerritorial, Neighborhood\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of Action Realty.\nThe content relating to real estate for sale on this website comes in part form the MLS of Central Oregon. Real Estate listings held by Brokerages other than West Coast Real Estate are marked with the Reciprocity/IDX logo, and detailed information about these properties includes the name of the listing Brokerage. © MLS of Central Oregon (MLSCO). This content was last updated on . Some properties which appear for sale on this website may subsequently have sold or may no longer be available. All information provided is deemed reliable but is not guaranteed and should be independently verified. All content displayed on this website is restricted to personal, non-commercial use, and only for ascertaining information regarding real property for sale. The consumer will not copy, retransmit not redistribute any of the content from this website. The consumer is reminded that all listing content provided by automatic transmission by MLSCO is © MLS of Central Oregon (MLSCO).\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

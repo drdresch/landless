@@ -1,0 +1,104 @@
+{
+  "url": "https://www.westcoastrealestateandappraisal.com/property/26-7209/",
+  "title": "            $129,000         26-7209 MLS    Rare commercial property ideally situated near the corner of Lake California and River View Drive for maximum exposure.  Prime opportunity for business minded entrepreneur to start their own business and capitalize on the convenience for the local community when driving to Anderson or Red Bluff would be a major inconvenience.   19330 Lake California Drive, Cottonwood                 Listing courtesy of eXp Realty of California, Inc..     ",
+  "region": "CA",
+  "source": "westcoastrealestateandappraisal.com",
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "regions": [
+    "CA"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-15T12:40:49.686708+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/26-7209/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/26-7209/",
+  "sha256": "6427871a348d245bd66e470eeca9aae04a724d6594a7d91b92dcc6d43aa4c9f6",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 19330 Lake California Drive, Cottonwood, 96022 has  bedrooms,  bathrooms with  square feet.",
+    "keywords": "19330 Lake California Drive, Cottonwood, 96022, MLS® Number 26-7209",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/26-7209/",
+    "og:type": "website",
+    "og:title": "19330 Lake California Drive, Cottonwood, 96022",
+    "og:image": "https://property-images.realgeeks.com/cashasta/a3dfc8bdb0701fbc830d7f71c045f2d9.jpg",
+    "og:description": "Property 19330 Lake California Drive, Cottonwood, 96022 has  bedrooms,  bathrooms with  square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "19330 Lake California Drive",
+    "og:locality": "Cottonwood",
+    "og:postal-code": "96022",
+    "og:latitude": "40.370104",
+    "og:longitude": "-122.241361",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b21095ec3138f2d605d26b9"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/26-7209/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/26-7209/",
+      "name": "19330 Lake California Drive, Cottonwood",
+      "description": "Rare commercial property ideally situated near the corner of Lake California and River View Drive for maximum exposure.  Prime opportunity for business minded entrepreneur to start their own business and capitalize on the convenience for the local community when driving to Anderson or Red Bluff would be a major inconvenience.",
+      "image": [
+        "https://property-images.realgeeks.com/cashasta/a3dfc8bdb0701fbc830d7f71c045f2d9.jpg",
+        "https://property-images.realgeeks.com/cashasta/51e367edf7945da9b405022be02a01e2.jpg",
+        "https://property-images.realgeeks.com/cashasta/70dd0e20d332bd0200bc99d1149ad711.jpg",
+        "https://property-images.realgeeks.com/cashasta/2630e5c68428d78d7619c9e29028d43b.jpg",
+        "https://property-images.realgeeks.com/cashasta/035636cce1bb3962249ca47603ca472a.jpg"
+      ],
+      "datePosted": "2026-12-15",
+      "mainEntity": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "19330 Lake California Drive",
+          "addressLocality": "Cottonwood",
+          "addressRegion": "CA",
+          "postalCode": "96022"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 40.370104,
+          "longitude": -122.241361
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 129000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "19330 Lake California Drive, Cottonwood, 96022\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n19330 Lake California Drive, Cottonwood, CA 96022\n$129,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$129,000\nStatus\nACTIVE\nDays on Market\n0\nPrice Change\n▲ $4,000 1797349099\nMLS#\n26-7209\nSubtype\nLand\nLot Size\n25,700\nAcres\n0.59\nNeighborhood\nLake California\nMLS Area Major\nLake California\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nRare commercial property ideally situated near the corner of Lake California and River View Drive for maximum exposure. Prime opportunity for business minded entrepreneur to start their own business and capitalize on the convenience for the local community when driving to Anderson or Red Bluff would be a major inconvenience.\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nHOA Fee\n$1,180\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of eXp Realty of California, Inc..\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}
