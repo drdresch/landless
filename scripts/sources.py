@@ -36,7 +36,7 @@ def host(url):
     return (urlsplit(url).hostname or "").lower().removeprefix("www.")
 
 DETAIL = re.compile(
-    r"/(?:listing|listings|property|properties|inmueble|annonce|bien|homes-for-sale)/[^/]+|"
+    r"/(?:listing|listings|property|properties|propiedad|propiedades|inmueble|inmuebles|annonce|annonces|detail-annonce|bien|homes-for-sale)/[^/]+|/detail-[^/]+|"
     r"/(?:homedetails|realestateandhomes-detail|rv-parks|mobile-home-parks)/[^/]+|"
     r"/land/\d+|/home/\d+|/idx/[^/?]+-mls_[^/?]+", re.I)
 DIRECTORY = re.compile(

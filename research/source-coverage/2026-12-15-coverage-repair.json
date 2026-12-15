@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-15",
+  "purpose": "Regional coverage repair; limited targeted discovery smoke check, not a complete daily search",
+  "coverageComplete": false,
+  "queries": [
+    "Northern California Trinity county real estate cabin creek river homes under 250000 local broker listings Trinity county properties",
+    "New Mexico Chama cabin river homes for sale under 250000 local broker United Country",
+    "Michigan Minnesota New York former school church camp waterfront cabin for sale under 250000 old house dreams",
+    "Puerto Rico casa finca cerca playa venta menos 150000 finditpr",
+    "Yucatan Mexico real estate beach homes under 150000 USD local agency",
+    "Galicia Asturias casa rural molino venta 150000 inmobiliaria",
+    "France maison moulin ancienne gare à vendre 150000 immobilier notaires",
+    "site:finditpr.com Calle margarita Añasco",
+    "Orocovis 30 Carretera 157 119000 Venta Casas PR listed date Zillow",
+    "site:idealista.com Lugar Xabariz Monfero 150000",
+    "site:leggett-immo.com moulin",
+    "site:trinitycountyproperties.com listings homes"
+  ],
+  "directInventorySeeds": [
+    {
+      "domain": "finditpr.com",
+      "region": "PR",
+      "query": "Puerto Rico finca con casa cerca playa río casa recién publicada precio rebajado venta",
+      "inventoryUrls": [
+        "https://www.finditpr.com/area-sur/casas-baratas-en-venta",
+        "https://www.finditpr.com/puerto-rico/casas-baratas-en-venta?pagina=2",
+        "https://www.finditpr.com/anasco/casas-en-venta"
+      ]
+    },
+    {
+      "domain": "idealista.com",
+      "region": "ES",
+      "query": "Galicia Asturias casa rural molino vivienda aldea cerca playa venta precio rebajado",
+      "inventoryUrls": [
+        "https://www.idealista.com/geo/venta-viviendas/galicia/con-casas-de-pueblo%2Cprecio-hasta_150000/?ordenado-por=precios-desc"
+      ]
+    },
+    {
+      "domain": "leggett-immo.com",
+      "region": "FR",
+      "query": "France ancien moulin ancienne gare maison rivière à vendre prix réduit",
+      "inventoryUrls": [
+        "https://www.leggett-immo.com/moulin",
+        "https://www.leggett-immo.com/moulin/arrival%3Ayear/sort%3Aprice/"
+      ]
+    },
+    {
+      "domain": "trinitycountyproperties.com",
+      "region": "CA",
+      "query": "Trinity County California cabin home creek acreage price reduced for sale under 250000",
+      "inventoryUrls": [
+        "https://www.trinitycountyproperties.com/home",
+        "https://www.trinitycountyproperties.com/buy/search-advanced.htm"
+      ]
+    }
+  ],
+  "review": [
+    {
+      "url": "https://www.finditpr.com/propiedad/Calle-margarita-Barrio-playa--Anasco-PR-00660/67130",
+      "region": "PR",
+      "askingUSD": 120000,
+      "disposition": "specific owner listing, cash-only; acreage and ownership unresolved; do not publish"
+    },
+    {
+      "url": "https://www.idealista.com/inmueble/89395090/",
+      "region": "ES",
+      "askingEUR": 150000,
+      "disposition": "multi-house renovation property; original date, currency conversion, title, exact photo and repeat filter incomplete"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20310236-15147-Ca-3-Hayfork-CA-96041",
+      "region": "CA",
+      "askingUSD": 165000,
+      "disposition": "20 acres with cabin; original date, safety/geography screening, repeat filter and exact photo pending"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/30-Carretera-157-Orocovis-PR-00720/465555016_zpid/",
+      "region": "PR",
+      "disposition": "existing catalog id pr-orocovis-bauta-abajo-66914, skip duplicate"
+    },
+    {
+      "url": "https://www.unitedcountry.com/properties/nm/beautiful-mountain-property-with-easy-brazos-river-access/1129197/",
+      "region": "West",
+      "askingUSD": 229900,
+      "disposition": "prior lead; original date and repeat filter pending"
+    },
+    {
+      "url": "https://yucatancoastrealty.com/listings/perfect-beach-project/",
+      "region": "MX",
+      "askingUSD": 75000,
+      "disposition": "excluded; no existing dwelling"
+    }
+  ],
+  "publication": "No catalog changes in this diagnostic pass; broader catch-up and full status/photo audit incomplete."
+}

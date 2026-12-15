@@ -122,7 +122,12 @@ def focused_plan(day, scope, region=None, category=None):
             broad_resort=scope=="resorts" and area=="OR" and source["region"]=="US"
             if area!=source["region"] and not broad_resort:
                 continue
+            # Do not recycle the historical November Klamath-specific portal query.
+            # Shared rural portals need broad eligible-region terms; specialist
+            # and international domains retain their relevant property vocabulary.
             query=source.get("query") or f"{AREAS[area][0]} {terms[0]} {suffix}"
+            if "klamath river" in query.lower():
+                query="riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
             yield area,f"site:{domain} {query}"
 
 class SearchRows(list):

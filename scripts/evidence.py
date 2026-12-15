@@ -111,7 +111,7 @@ def candidates(limit=40):
     groups=defaultdict(list)
     for row in sorted(queue.values(), key=priority):
         host=urlsplit(row['url']).hostname or ''
-        if not re.search(r'/(?:listing|listings|property|properties|propriete|bien|annonce|annonces|detail-annonce|inmueble|inmuebles|propiedades|homes-for-sale|realestateandhomes-detail|homedetails)/|/(?:home|land)/\d+|/comprar/vivienda/|/ad/ventes_immobilieres/',urlsplit(row['url']).path,re.I):
+        if not re.search(r'/(?:listing|listings|property|properties|propriete|bien|annonce|annonces|detail-annonce|inmueble|inmuebles|propiedades|homes-for-sale|realestateandhomes-detail|homedetails)/|/(?:home|land)/\d+|/comprar/vivienda/|/ad/ventes_immobilieres/|/propiedad/|/detail-',urlsplit(row['url']).path,re.I):
             continue
         price=re.search(r'\$([\d,]+)',row.get('title',''))
         if price and float(price[1].replace(',',''))>250000:continue

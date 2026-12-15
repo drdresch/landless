@@ -251,6 +251,9 @@
     },
     "westcoastrealestateandappraisal.com": {
       "region": "CA"
+    },
+    "trinitycountyproperties.com": {
+      "region": "CA"
     }
   },
   "queries": [
@@ -840,43 +843,43 @@
     ],
     [
       "US",
-      "site:landwatch.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:landwatch.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:landandfarm.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:landandfarm.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:land.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:land.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:landsamerica.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:landsamerica.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:landflip.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:landflip.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:unitedcountry.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:unitedcountry.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:zillow.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:zillow.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:realtor.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:realtor.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:redfin.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:redfin.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
-      "site:landsearch.com Oregon Washington northern California riverfront acres for sale cabin campground under $250000 Klamath River reduced"
+      "site:landsearch.com riverfront cabin acreage former homesite for sale price reduced western US Oregon Washington Northern California Colorado New Mexico"
     ],
     [
       "US",
@@ -1028,7 +1031,7 @@
     ],
     [
       "FR",
-      "site:leggett-immo.com ancien moulin gare maison éclusière à vendre moins de 200000 terrain baisse de prix habitable"
+      "site:leggett-immo.com France ancien moulin ancienne gare maison rivière à vendre prix réduit"
     ],
     [
       "FR",
@@ -1068,7 +1071,7 @@
     ],
     [
       "ES",
-      "site:idealista.com aldea molino vivienda terreno en venta precio rebajado menos de 200000 Galicia Asturias"
+      "site:idealista.com Galicia Asturias casa rural molino vivienda aldea cerca playa venta precio rebajado"
     ],
     [
       "ES",
@@ -1192,7 +1195,7 @@
     ],
     [
       "PR",
-      "site:finditpr.com Puerto Rico casa campo río playa finca en venta hasta 200000 dólares"
+      "site:finditpr.com Puerto Rico finca con casa cerca playa río casa recién publicada precio rebajado venta"
     ],
     [
       "PR",
@@ -1225,6 +1228,10 @@
     [
       "PR",
       "site:remax-realrealtypr.com Puerto Rico casa finca playa terreno 150000"
+    ],
+    [
+      "CA",
+      "site:trinitycountyproperties.com Trinity County California cabin home creek acreage price reduced for sale under 250000"
     ]
   ]
 }

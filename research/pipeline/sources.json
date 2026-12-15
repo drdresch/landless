@@ -58,5 +58,41 @@
     "domain": "westcoastrealestateandappraisal.com",
     "region": "CA",
     "firstSeen": "2026-12-02"
+  },
+  {
+    "domain": "finditpr.com",
+    "region": "PR",
+    "query": "Puerto Rico finca con casa cerca playa río casa recién publicada precio rebajado venta",
+    "inventoryUrls": [
+      "https://www.finditpr.com/area-sur/casas-baratas-en-venta",
+      "https://www.finditpr.com/puerto-rico/casas-baratas-en-venta?pagina=2",
+      "https://www.finditpr.com/anasco/casas-en-venta"
+    ]
+  },
+  {
+    "domain": "idealista.com",
+    "region": "ES",
+    "query": "Galicia Asturias casa rural molino vivienda aldea cerca playa venta precio rebajado",
+    "inventoryUrls": [
+      "https://www.idealista.com/geo/venta-viviendas/galicia/con-casas-de-pueblo%2Cprecio-hasta_150000/?ordenado-por=precios-desc"
+    ]
+  },
+  {
+    "domain": "leggett-immo.com",
+    "region": "FR",
+    "query": "France ancien moulin ancienne gare maison rivière à vendre prix réduit",
+    "inventoryUrls": [
+      "https://www.leggett-immo.com/moulin",
+      "https://www.leggett-immo.com/moulin/arrival%3Ayear/sort%3Aprice/"
+    ]
+  },
+  {
+    "domain": "trinitycountyproperties.com",
+    "region": "CA",
+    "query": "Trinity County California cabin home creek acreage price reduced for sale under 250000",
+    "inventoryUrls": [
+      "https://www.trinitycountyproperties.com/home",
+      "https://www.trinitycountyproperties.com/buy/search-advanced.htm"
+    ]
   }
 ]
