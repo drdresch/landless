@@ -192,6 +192,11 @@
     {
       "url": "https://www.finditpr.com/playa-anasco/casas-baratas-en-venta",
       "reason": "Añasco $120k house, specific page, acreage, ownership and photo pending"
+    },
+    {
+      "name": "Casa Risa, Yucatan, Mexico",
+      "askingUSD": 149000,
+      "reason": "Advertised beach walk and pool; original date, title and publication evidence incomplete"
     }
   ],
   "excluded": [
@@ -263,7 +268,9 @@
       "wa-aberdeen-riverfront-2607083"
     ],
     "removed": 0,
-    "ageExpired": 0
+    "ageExpired": 0,
+    "finalConfirmedActive": 7,
+    "finalUnverified": 59
   },
   "photoAudit": {
     "existingDecoded": 65,
@@ -271,7 +278,9 @@
       "es-nijar-calle-mayor-110464608"
     ],
     "newPhotosOpened": 3,
-    "embedNotVerified": true
+    "embedNotVerified": true,
+    "currentCatalogWithImageUrls": 68,
+    "currentCatalogMissing": 1
   },
   "publication": {
     "before": 66,
@@ -284,7 +293,17 @@
       "today": 0,
       "week": 9
     },
-    "after": "pending independent deployment verification"
+    "after": {
+      "catalogCommit": "94fd3870bf52ba392a589a2b49de6dc819c35eaa",
+      "deployId": "6b2163cb8b83de2e02034109",
+      "netlifyState": "ready",
+      "publishedAt": "2026-12-15T15:59:22.708Z",
+      "verifiedRepoCount": 69,
+      "previous66Preserved": true,
+      "liveServedJsonVerified": false,
+      "liveTabsVerified": false,
+      "reason": "Production deploy confirmed by Netlify project and deploy details; direct web requests to site and listings.json inaccessible."
+    }
   },
   "next": "Remaining 243 unverified regional queries and 68 blocked/unverified source inventories; prioritize independent western OR/WA inventories, remaining regional and specialist pages, exact existing status checks and Nijar photo. No duplicate collector or schedule change."
 }
