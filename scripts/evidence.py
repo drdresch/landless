@@ -82,17 +82,36 @@ def snapshot(task):
     return redact(result)
 
 
+from fair_queue import REGION_ORDER, round_robin
+
+
 def candidates(limit=40):
     known={url_key(r['url']) for name in ('listings.json','archived-listings.json')
            for r in read(ROOT/name,[]) if r.get('url')}
-    queue={url_key(r['url']):r for p in sorted(PRIVATE.glob('*-all-leads.json'))
+    queue={url_key(r['url']):dict(r, _lead_day=p.name[:10]) for p in sorted(PRIVATE.glob('*-all-leads.json'))
            for r in read(p,[]) if r.get('url') and not (is_maine_lead(r) or is_excluded_island_apartment(r))
            and url_key(r['url']) not in known}
     unusual=re.compile(r'camp|resort|mill|moulin|école|school|gare|station|island|isla|molino|aldea|river|creek|brook|waterfront|cabañ|parador|beach|playa|finca|retreat|nursery|hatchery|lodge',re.I)
+    # Recently attempted unresolved leads stay eligible, but don't repeatedly
+    # crowd out other properties when the review budget is finite.
+    last_review = {}
+    for p in sorted((PRIVATE / "evidence").glob("*/*/index.json")):
+        for item in read(p, {}).get("properties", []):
+            if item.get("kind") == "discovery" and item.get("url"):
+                last_review[url_key(item["url"])] = p.parent.parent.name
+    distinctive = re.compile(r"camp|resort|mill|moulin|école|school|gare|station|molino|aldea|parador|retreat|nursery|hatchery|lodge|motel|balneario", re.I)
+    dwelling = re.compile(r"cabin|house|home|cottage|bungalow|villa|maison|casa|vivienda|cabañ", re.I)
+    def priority(row):
+        title = row.get("title", "")
+        return (bool(last_review.get(url_key(row["url"]))),
+                0 if distinctive.search(title) else 1 if dwelling.search(title) else 2,
+                last_review.get(url_key(row["url"]), ""),
+                -int(row.get("_lead_day", "0000-00-00").replace("-", "")),
+                row["url"])
     groups=defaultdict(list)
-    for row in queue.values():
+    for row in sorted(queue.values(), key=priority):
         host=urlsplit(row['url']).hostname or ''
-        if not re.search(r'/(?:listing|listings|property|properties|propriete|bien|annonce|homes-for-sale|realestateandhomes-detail|homedetails)/',urlsplit(row['url']).path,re.I):
+        if not re.search(r'/(?:listing|listings|property|properties|propriete|bien|annonce|annonces|detail-annonce|inmueble|inmuebles|propiedades|homes-for-sale|realestateandhomes-detail|homedetails)/|/(?:home|land)/\d+|/comprar/vivienda/|/ad/ventes_immobilieres/',urlsplit(row['url']).path,re.I):
             continue
         price=re.search(r'\$([\d,]+)',row.get('title',''))
         if price and float(price[1].replace(',',''))>250000:continue
@@ -101,14 +120,21 @@ def candidates(limit=40):
             r'\b(?:houses?|cottages?|bungalows?|villas?|homes?|townhouses?)\b', title, re.I)
         if not island_home and not unusual.search(title):continue
         groups[(row.get('region','US'),host)].append(row)
-    groups={k:deque(v) for k,v in sorted(groups.items())}
-    selected=[]
-    while groups and len(selected)<limit:
-        for key in list(groups):
-            row=groups[key].popleft()
-            selected.append(dict(row,kind='discovery'))
-            if not groups[key]:del groups[key]
-            if len(selected)>=limit:break
+    # Balance hosts within each region, then balance regions. Regions with
+    # many domains must not receive more first-pass slots than other regions.
+    per_region = defaultdict(list)
+    for (region, host), rows in groups.items():
+        per_region[region].extend(rows)
+    ordered = []
+    for region, rows in per_region.items():
+        ordered.extend(round_robin(sorted(rows, key=priority),
+                                   lambda row: urlsplit(row["url"]).hostname or ""))
+    selected = []
+    for row in round_robin(ordered, lambda row: row.get("region", "US"), REGION_ORDER):
+        if len(selected) >= limit:
+            break
+        row = {k: v for k, v in row.items() if k != "_lead_day"}
+        selected.append(dict(row, kind="discovery"))
     return selected
 
 

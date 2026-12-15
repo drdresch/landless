@@ -5,9 +5,12 @@ import html
 import json
 import re
 import time
+import threading
+import urllib.error
 import urllib.parse
 import xml.etree.ElementTree as ET
 from collections import deque
+from fair_queue import REGION_ORDER, round_robin
 from datetime import datetime, timezone
 
 from discover import PRIVATE, ROOT, fetch, is_maine_lead, is_excluded_island_apartment, read, save, today
@@ -156,11 +159,21 @@ def page(query, number, engine):
     root=ET.fromstring(fetch(url)[2])
     return [(e.findtext("title",""),e.findtext("link","")) for e in root.findall(".//item")]
 
+# A provider that refuses or times out should not consume every region's budget.
+_ENGINE_COOLDOWN = {}
+_ENGINE_LOCK = threading.Lock()
+
+
 def search(job):
     area,q,number=job
     attempts=[]
     domain=q.split()[0][5:].lower().removeprefix("www.") if q.startswith("site:") else None
     for engine in ("brave","duckduckgo","bing"):
+        with _ENGINE_LOCK:
+            cooling = _ENGINE_COOLDOWN.get(engine, 0) > time.monotonic()
+        if cooling:
+            attempts.append({"engine": engine, "error": "provider cooldown after rate limit or timeout"})
+            continue
         try:
             rows=page(q,number,engine)
             hits={}
@@ -178,6 +191,10 @@ def search(job):
             if hits: return list(hits.values()),attempts
         except Exception as exc:
             attempts.append({"engine":engine,"error":str(exc)})
+            code = getattr(exc, "code", None)
+            if code in (403, 429) or "timed out" in str(exc).lower():
+                with _ENGINE_LOCK:
+                    _ENGINE_COOLDOWN[engine] = time.monotonic() + (300 if code in (403, 429) else 60)
     return [],attempts
 
 def discover(scope, region=None, category=None, workers=6, checkpoint=None,
@@ -239,22 +256,32 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
             fresh.append((path,state))
     # Give every region a first pass before filling the queue with one
     # region's backlog. Preserve alternation between fresh work and retries.
-    def region_round_robin(queue):
-        by_area={}
-        for item in queue:
-            by_area.setdefault(item[1]["area"], deque()).append(item)
-        while by_area:
-            for area, pending in list(by_area.items()):
-                yield pending.popleft()
-                if not pending:
-                    del by_area[area]
-
-    todo=deque()
-    fresh=deque(region_round_robin(fresh))
-    resumed=deque(region_round_robin(resumed))
+    # First reserve one fresh query per region. Only then interleave older
+    # retries, so a large historical backlog cannot consume the first pass.
+    fresh = deque(round_robin(fresh, lambda item: item[1]["area"], REGION_ORDER))
+    resumed = deque(round_robin(resumed, lambda item: item[1]["area"], REGION_ORDER))
+    first = []
+    covered = set()
+    for item in list(fresh):
+        area = item[1]["area"]
+        if area not in covered:
+            first.append(item)
+            covered.add(area)
+            fresh.remove(item)
+    for item in list(resumed):
+        area = item[1]["area"]
+        if area not in covered:
+            first.append(item)
+            covered.add(area)
+            resumed.remove(item)
+    mixed = []
     while fresh or resumed:
-        if fresh:todo.append(fresh.popleft())
-        if resumed:todo.append(resumed.popleft())
+        if fresh:
+            mixed.append(fresh.popleft())
+        if resumed:
+            mixed.append(resumed.popleft())
+    todo = deque(round_robin(first, lambda item: item[1]["area"], REGION_ORDER))
+    todo.extend(round_robin(mixed, lambda item: item[1]["area"], REGION_ORDER))
     page_counts={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
         active={}

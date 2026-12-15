@@ -8,6 +8,7 @@ from html.parser import HTMLParser
 from urllib.parse import urljoin,urlsplit
 from discover import ROOT,PRIVATE,fetch,is_maine_lead,is_excluded_island_apartment,read,save,today
 from regions import AREAS,source_region
+from fair_queue import REGION_ORDER, round_robin
 
 class Links(HTMLParser):
     def __init__(self):
@@ -144,8 +145,10 @@ def run(scope,workers=6,sync=False,deadline=None):
     path=PRIVATE/(str(today())+"-"+scope+"-inventory.json")
     state=read(path,{})
     sources=configured_sources(scope)
+    # Schedule a source from each region before another source from a region.
+    ordered = list(round_robin(sources.items(), lambda item: item[1]["region"], REGION_ORDER))
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:
-        jobs={pool.submit(inventory,s,state.get(d),deadline):d for d,s in sources.items()
+        jobs={pool.submit(inventory,s,state.get(d),deadline):d for d,s in ordered
               if state.get(d,{}).get("version")!=2 or state[d].get("remaining")}
         for job in concurrent.futures.as_completed(jobs):
             row=job.result()

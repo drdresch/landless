@@ -124,3 +124,7 @@ timeouts, unresolved domains and unparseable inventories remain source gaps.
 Use the original evidence-review and conflict-safe publication process above.
 The hosted reviewer never treats "detected today" as original listing age,
 changes favorites, or publishes raw leads. Unsupported evidence stays private.
+
+## December 15 regional coverage correction
+
+All-region discovery now alternates OR, PR, WA, MX, CA, ES, West, FR, US in the first pass; source inventories, queued leads and evidence reviews use regional round-robin scheduling rather than allowing many domains from one region to monopolize the budget. Fresh regional queries precede additional historical retries. Rate-limited or timing-out search providers cool down rather than consuming each subsequent query. The reviewer prioritizes unusual improved properties and homes and deprioritizes previously reviewed candidates, but never treats queue selection as eligibility. Foreign URL formats enter evidence review; unsupported original dates, currencies and ownership still require connected-web review. The morning task must independently cover remaining gaps and revisit missed inventory from the preceding seven dates. No fixed publication quotas, schedule changes, paid provider, public-site changes or weakened validation gates.

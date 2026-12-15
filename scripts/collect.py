@@ -11,6 +11,7 @@ from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 from checkpoint import Checkpoints, restore_all
 from discover import PRIVATE, ROOT, is_maine_lead, is_excluded_island_apartment, read, save, today
 from regions import discover, focused_plan, plan
+from fair_queue import REGION_ORDER, round_robin
 from search_coverage import summarize
 from sources import configured_sources, run as inventories
 
@@ -84,6 +85,7 @@ def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
     # duplicates and original publication dates still need evidence review.
     pending=[row for key,row in queue.items() if key not in known]
     pending.sort(key=lambda row:(-len(row["lanes"]),row["url"]))
+    pending = list(round_robin(pending, lambda row: row.get("region", "US"), REGION_ORDER))
     save(review_path,pending)
     journal.add(review_path,pending)
     receipt=summarize(PRIVATE,day,scope,configured,planner,job_scope)
