@@ -1,0 +1,168 @@
+{
+  "url": "https://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado",
+  "title": "5-Acre Camping Basecamp with Mount Blanca Views",
+  "region": "US",
+  "source": "landflip.com",
+  "lanes": [
+    "landflip.com"
+  ],
+  "regions": [
+    "US"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T22:59:17.553891+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado",
+  "canonical": "https://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado",
+  "sha256": "ffcbfbd34b2d22869dfd5883c87093b21a3b3048c93f3ece6121b1430f4c439f",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "theme-color": "#318603",
+    "description": "5 acres for sale in Blanca, Costilla County, Colorado. 5-Acre Camping Basecamp with Mount Blanca Views. Asking $7,500. Owner financing available. View property details on LANDFLIP.",
+    "twitter:domain": "landflip.com",
+    "fb:app_id": "724629387558007",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "LANDFLIP",
+    "apple-mobile-web-app-status-bar-style": "black",
+    "og:title": "5-Acre Camping Basecamp with Mount Blanca Views - For Sale - Costilla County, CO",
+    "og:description": "5 acres for sale in Blanca, Costilla County, Colorado. 5-Acre Camping Basecamp with Mount Blanca Views. Asking $7,500. Owner financing available. View property details on LANDFLIP.",
+    "og:url": "https://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado",
+    "og:site_name": "LANDFLIP",
+    "og:image": "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-pubqvrat_detail.jpg",
+    "og:image:alt": "5-Acre Camping Basecamp with Mount Blanca Views, Blanca, Costilla County, Colorado",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@landflip",
+    "twitter:creator": "@landflip",
+    "twitter:title": "5-Acre Camping Basecamp with Mount Blanca Views - For Sale - Costilla County, CO",
+    "twitter:description": "5 acres for sale in Blanca, Costilla County, Colorado. 5-Acre Camping Basecamp with Mount Blanca Views. Asking $7,500. Owner financing available. View property details on LANDFLIP.",
+    "twitter:image": "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-pubqvrat_detail.jpg",
+    "twitter:image:alt": "5-Acre Camping Basecamp with Mount Blanca Views, Blanca, Costilla County, Colorado",
+    "sentry-trace": "6d4867da8d954c2e8d5ba3590ef231b3-a9d2edbc7e8cd9ef-0",
+    "baggage": "sentry-trace_id=6d4867da8d954c2e8d5ba3590ef231b3,sentry-environment=production,sentry-release=f04f26c,sentry-public_key=e38e49453492bf7dd4e4e13d3c073294,sentry-org_id=4511870289707008,sentry-transaction=middleware%20GET,sentry-sampled=false,sentry-sample_rand=0.09484253122333608,sentry-sample_rate=0.001"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Land for Sale by Owner",
+          "item": "https://www.landflip.com/land-fsbo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Colorado",
+          "item": "https://www.landflip.com/land-for-sale/colorado"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Costilla County",
+          "item": "https://www.landflip.com/land-for-sale/colorado/costilla-county"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Blanca",
+          "item": "https://www.landflip.com/land-for-sale/colorado/blanca-city"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado",
+      "url": "https://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado",
+      "name": "5-Acre Camping Basecamp with Mount Blanca Views",
+      "description": "Set across flat ground in San Luis Valley Ranches, this 5-acre parcel offers an easy setup for outdoor weekends and clear views of Mount Blanca and the surrounding hills. The level terrain makes it simple to pull in, set up camp, and enjoy wide-open views across the valley floor. For outdoor…",
+      "image": [
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-pubqvrat_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-nzagevli_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-xxojfogl_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-pcacjsli_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-szuoibit_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-fgklztrr_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-hpsddndl_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-pmveftkg_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-gpdaiudd_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-hhpiwwqq_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-jlgxzuox_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-tumlfsck_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-tekvcaca_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-kotpxuxm_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-cscawvwz_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-ijgjboiv_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-kwznivdi_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-fqfkigug_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-zzbnhukc_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-swrqtjhr_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-qkwhkpgj_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-ucuhymyp_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-lhevnqwx_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-pbynroqc_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-maeyjias_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-qjksbbst_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-gcvoeouy_detail.webp",
+        "https://cdn.landflip.com/listings/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado-kjlwirwl_detail.webp"
+      ],
+      "datePosted": "2026-10-29T22:42:31.037Z",
+      "dateModified": "2026-11-12T04:50:35.550Z",
+      "mainEntity": {
+        "@type": "Place",
+        "name": "5-Acre Camping Basecamp with Mount Blanca Views",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Ramath Rd",
+          "postalCode": "81123",
+          "addressLocality": "Blanca",
+          "addressRegion": "CO",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.372639,
+          "longitude": -105.651472
+        },
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Acreage",
+            "value": 5,
+            "unitCode": "ACR"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Price per acre",
+            "value": 1500,
+            "unitText": "USD per acre"
+          }
+        ]
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 7500,
+        "priceCurrency": "USD",
+        "url": "https://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-10-29T22:42:31.037Z",
+        "seller": {
+          "@type": "RealEstateAgent",
+          "name": "Open Skies Land LLC",
+          "url": "https://www.landflip.com/seller/25870/open-skies-land-llc",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New Orleans",
+            "addressRegion": "LA",
+            "addressCountry": "US"
+          },
+          "telephone": "504-300-9209"
+        }
+      }
+    }
+  ],
+  "text": "5-Acre Camping Basecamp with Mount Blanca Views - For Sale - Costilla County, CO | LANDFLIP\nSkip to content\nCookies on this site\nEssential cookies keep the site working. Analytics and advertising follow regional defaults and your choices. Select Essential Only to turn both off, or Manage to review your settings. Details in the Cookie Policy.\nAccept AllEssential OnlyManage\nMenuSearch LandLand Pros\nAISearchSearch or describe landSearch or describe20 acres in TN20 acres with a creek20 acres with a creek in Tennessee under $200,000Hunting in TXHunting land in TexasHunting land in Texas under $500,000Land in GALand with a pond in GAWooded land in Georgia with a pond and a cabinSearchSearch or describe landSearch or describe\nUse My Location\nList Your Land\nJoin\nSign In\nLand for Sale by Owner/\nColorado/\nCostilla County/\nBlanca\nSaveShareHideReport\nhttps://www.landflip.com/land/1000247/5-acre-camping-basecamp-with-mount-blanca-views-blanca-costilla-county-colorado·Listing #1000247·Printed from a listing updated Nov 11, 2026\nPhotosVideoMap\n1 / 28\n1 / 28\nPhoto 1 of 28.\nLoading map\nPlay the video tour for 5-Acre Camping Basecamp with Mount Blanca Views\n5-Acre Camping Basecamp with Mount Blanca Views\nRamath Rd, Blanca, CO 81123\n$7,500\n5 Acres\nAbout this land\nSet across flat ground in San Luis Valley Ranches, this 5-acre parcel offers an easy setup for outdoor weekends and clear views of Mount Blanca and the surrounding hills. The level terrain makes it simple to pull in, set up camp, and enjoy wide-open views across the valley floor.\nFor outdoor recreation, the parcel sits in an excellent location for anglers, hunters, and hikers. Smith Reservoir State Wildlife Area is just 20 minutes away, offering coldwater trout fishing, a boat ramp, and seasonal waterfowl hunting. You are also only 30 minutes from Great Sand Dunes National Park and Preserve, where you can hike North America's tallest dunes, explore dark night skies, and experience seasonal flows along Medano Creek. The wetlands and wildlife habitats of Alamosa National Wildlife Refuge are also only 30 minutes away. Additional nearby day trips include hiking to the crevice waterfall at Zapata Falls (28 minutes), exploring Blanca Wetlands (46 minutes), and warm-water fishing or camping at Sanchez Reservoir State Wildlife Area (43 minutes).\nCostilla County allows recreational camping in an RV or tent for up to 14 days in any consecutive three-month period without a long-term permit, making the property a practical retreat between outdoor adventures. There is no required deadline to build, giving you the freedom to hold the land purely for recreation or develop it later. If you choose to build in the future, the level ground is well suited for construction, with county rules permitting single-family homes of at least 600 square feet or modern manufactured homes built in 1976 or newer.\nOwner financing is available directly through Open Skies Land with $199 down and $159 per month for 60 months. We can also discuss alternative terms, including adjusted down payments or repayment schedules. There is never a prepayment penalty, so you are free to pay off your balance early at any time.\nWhen you need supplies, the town of Blanca is only 20 minutes away, and regional services, groceries, and dining in Alamosa are just a 30-minute drive.\nIf you have questions about this property or our owner-financing options, feel free to get in touch.\nProperty details:\n• County: Costilla County\n• Size: 5.026 acres\n• APN: 70385630\n• Address: Ramath Rd, Blanca, Colorado 81123\n• Access: Dirt Rd via Ramath Rd\n• Elevation: 7650\n• Map Link:\n• Annual Taxes: $120\n• Subdivision: San Luis Valley Ranches\n• Zoning info: Estate Residential\n• Camping: RV's or camping allowed 14 days every three months as per county regulations. Long term camping permit can be obtained while constructing a home.\n• Building: Manufactured homes are allowed, minimum home size of 600 sq ft. Building or modifying the property is possible only after property is fully paid.\n• No timeline for building- sit on the land as long as you'd like.\nPricing details:\n• Discount Cash Price: $7,500\n• Owner Financed Price: $199 Down Payment + $159 Per month for 60 Months.\n• $199 document fee required to secure property and initiate purchase contract.\nContact us to learn more about this and other properties in our inventory.\nDiscover Life in Costilla County\nOutdoor Recreation\nCostilla County is a playground for anyone who loves the outdoors. With over 300 days of sunshine a year, you’ll enjoy hiking, fishing, boating, camping, hunting, and stargazing in every season. The Sangre de Cristo Mountains rise dramatically along the eastern horizon, while wide-open valley floors give you endless space to roam. Just to the north, the surreal dunes of Great Sand Dunes National Park & Preserve rise 750 feet into the sky — the tallest dunes in North America and a certified Dark Sky Park.\nWater lovers are equally at home here. The Rio Grande River flows through the valley, while Mountain Home, Smith, and Sanchez Reservoirs provide easy access for fishing, kayaking, camping, and wildlife watching. Day trips open up even more options: the Conejos River, Rio de los Pinos, and Red River (NM) all offer classic mountain fishing, and blue-ribbon trout waters on the upper Rio Grande near Del Norte are just an hour away.\nHiking & Trails\nWhether you’re looking for a gentle day hike or a challenge worthy of Colorado’s tallest peaks, the trails here deliver. Local favorites include Zapata Falls with its hidden waterfall, the peaceful Lily Lake and Spring Creek trails, and summit hikes like Ute Peak and Teddy’s Peak. For serious climbers, Mount Lindsey, Blanca Peak, and Culebra Peak (by permit) provide unforgettable 14er ascents with sweeping views across the San Luis Valley.\nParks, Forests & Wilderness\nThis land is surrounded by permanently protected natural treasures.\n• Great Sand Dunes National Park – towering dunes, hiking, sandboarding, and stargazing.\n• Rio Grande National Forest – nearly 2 million acres of mountains, rivers, and trails west of the valley.\n• San Isabel National Forest – to the northeast, with alpine lakes and high mountain peaks.\n• Carson National Forest (NM) – just across the southern border, expanding your playground into New Mexico.\n• Sangre de Cristo Wilderness – 220,000 acres of pristine backcountry with alpine lakes and rugged peaks.\n• La Garita Wilderness – a massive volcanic landscape northwest of the valley, traversed by the Continental Divide Trail.\n• State Wildlife Areas – Mountain Home, Smith, and Sanchez Reservoirs, all offering fishing, boating, and camping.\nWildlife and Hunting\nWildlife is part of daily life here. Herds of elk and mule deer roam the hills, pronghorn antelope dart across the valley floor, and wild horses still run free near Sanchez Reservoir. Bird watchers will find golden eagles, bald eagles, sandhill cranes, and wild turkeys throughout the seasons. For hunters, the area’s game management units are known for strong success rates and trophy animals, including elk, mule deer, and pronghorn.\nHistory and Culture\nCostilla County is proudly known as “Where Colorado Began.” San Luis, the state’s oldest town, is home to the Stations of the Cross shrine. Fort Garland, once commanded by Kit Carson, preserves Colorado’s frontier military history. The Los Caminos Antiguos Scenic Byway connects these landmarks while telling the story of Native peoples, Spanish settlers, mountain men, and pioneers who all left their mark on this valley.\nClimate and Lifestyle\nAt 7,500–8,000 feet in elevation, the air is clean and crisp, the nights are cool, and the skies are clear. Summers rarely climb out of the 80s, evenings drop into the 40s, and winters bring highs in the 30s with cold nights. With over 300 days of sunshine, the San Luis Valley is one of the best regions in the country for solar energy, gardening, and outdoor living.\nLife here is about slowing down, reconnecting with nature, and enjoying freedom. Some landowners camp or RV seasonally, others build cabins or full-time homes, and many choose off-grid independence powered by sun and wind. Whatever your vision, this landscape gives you room to breathe.\nBuilding and Living Options\nMost parcels here are zoned Estate Residential, allowing maximum flexibility. You can build a custom cabin, tiny home, manufactured home, or modern retreat. Accessory buildings like garages, barns, and workshops are welcome, and camping or RV use is allowed with county permits. Off-grid living is especially popular, with excellent conditions for solar, wells, and septic. There are no HOA restrictions, giving you freedom to design the lifestyle you want.\nNearby Attractions\nOwning land here means world-class destinations are always close by:\n• Great Sand Dunes National Park – 1 hour\n• Mountain Home, Smith, and Sanchez Reservoirs – minutes away\n• Historic San Luis & Fort Garland – 15–30 minutes\n• Alamosa – 45 minutes, the valley’s hub with shopping, restaurants, hospital, and Adams State University\n• Rio Grande National Forest – 30 minutes\n• Taos Ski Valley- 1.5 hours\n• Wolf Creek Ski Area – 2 hours, famous for Colorado’s deepest powder\n• Carson National Forest (NM) – 30 minutes south\n• Colorado Springs – 2.5 hours\n• Denver International Airport – 4 hours\nWe believe owning land isn’t just about property lines. It’s about the freedom, peace, and adventure that comes with it. When you make Costilla County your home base, you’re not just buying land. You’re buying a lifestyle.\nProperty details\nProperty\nType\nRecreational land\nAcreage\n5 Acres\nPrice per acre\n$1,500/acre\nAnnual taxes\n$120\nCountry\nUnited States\nState\nColorado\nCounty\nCostilla County\nCity\nBlanca\nZIP code\n81123\nStreet address\nRamath Rd\nZoning\nResidential\nParcel number (APN)\n70385630\nListing ID\n1000247\nThe median asking price for listings over 3 acres in Costilla County is $1,626 per acre, based on 294 available listings on LANDFLIP. Asking prices are not verified closing prices.Terrain and access\nTerrain\nLevel Land\nRoad access\nDirt RoadLand use and cover\nCurrent use\nRecreational · Hunting · HomesiteUtilities and services\nUtilities\nCell ServiceConstraints and diligence\nMobile homes\nAllowed\nRV use\nAllowedTerms\nSale terms\nOwner Financed\nMaps & documents\nLocation Map\nDirections\nFrom: Alamosa, Colorado 81101, USA\n-Follow Fourth St to US-160 E\n2 min (0.5 mi)\n-Turn left onto US-160 E\n16 min (15.7 mi)\n-Continue on Mountain View Rd. Take Boulder Rd to Ramath Rd\n18 min (9.6 mi)\n37.37264, -105.65147Get Directions\nTags\nAntelope\nBoating\nCamping\nCell service\nCreek or stream\nDeer\nDunes\nEagle\nFishing\nHiking\nHills\nHomesite\nHunting\nIn subdivision\nKayaking\nLevel land\nMountain\nOwner financed\nRanch\nRecreational\nReservoir\nTrails\nTrout\nTurkey\nValley\nViews\nWaterfall\nWaterfowl\nWetlands\nWildlife\nListing history\nListing history\nDateEventPrice\nOct 29, 2026Listed$7,500\nEstimated monthly payment\n$48/mo\nEstimate only. Assumes 20% down ($1,500), 7.5% interest and a 20-year term. Excludes property taxes, insurance and closing costs, and is not an offer of credit.\n20% down is the friendly end of what land lenders ask. Many want 30–50% on raw acreage.\nUpdated Nov 11, 2026·Listing #1000247\nCreate a free buyer profile\nSave listings, get an email when a price drops and keep your messages to sellers in one place.Join\nAsk about this landRules\nSend Open Skies Land LLC a question. Replies go to the email address you provide.\nHave an account? Sign InFirst and last nameEmailPhoneMessageI'd like more information about \"5-Acre Camping Basecamp with Mount Blanca Views.\" Is it still available?\nLeave this empty\nWant new listings by email? Choose your filters in search results and select Save Search and Get Alerts.Send Message\nBy sending, you agree to our terms and Privacy Policy. We send your inquiry to the seller or their team. We do not sell inquiries to lenders or third parties.\nListed by\nOpen Skies Land LLC47 More Listings\nChad Wittfeld\nNew Orleans, LA\nShow Phone\n504-300-9209openskiesland.comFollow\nEverything on this listing comes from the seller: features, description, directions, sales history, photos, maps, boundaries and files. LANDFLIP and its advertisers publish it as is and make no guarantee, warranty or representation about it, express or implied. It is subject to errors, omissions, prior sale and withdrawal, so do your own due diligence before you buy. LANDFLIP is not a party to any part of a transaction between a buyer and a seller on this site. Questions about this property go to the seller, through the form on this page.\nMore from Open Skies Land LLCView This Seller\nShowcase\n5.07 Acres·$17,500\n5 Acre Mountain Seclusion\nFort Garland, Costilla County, Colorado\nNew\n1.03 Acres·$9,450\n1 Acre for Homestead Near Grand Canyon with Trees\nWilliams, Coconino County, Arizona\n5 Acres·$7,950\n5-Acre Lot at the Base of MT. Blanca Near Alamosa\nBlanca, Costilla County, Colorado\nNew\n5 Acres·$7,500\n5-Acre Off-Grid Homestead with Mntn Views & Access\nSan Acacio, Costilla County, Colorado\n5 Acres·$7,500\n5 Acres by Major Public Lands with Mountain Views\nSan Acacio, Costilla County, Colorado\n4.6 Acres·$8,900\nFlat Land, Power Nearby, Foothills, 4.60 Acr Land\nFort Garland, Costilla County, Colorado\n1.75 Acres·$8,950\n1.75 Acres Near Sanchez Reservoir, Wild Horse View\nChama, Costilla County, Colorado\n5.26 Acres·$14,950\n5.3 Wooded Foothill Acres Near Costilla Greenbelt\nFort Garland, Costilla County, Colorado\nGet Land Smart\nBy United Country Real EstateA Beginner’s Guide to Buying Hunting Land\nBy Pat PorterTips for Buying Great Deer Hunting Land\nBy Curtis SeltzerTips for Hunting Hunting Land\nBy Eric KurfehsClearing Overgrown Hunting Land Without Destroying Wildlife Habitat\nBy Erik PetersonEight Questions to Ask Before You Owner-Finance Land\nBy PotlatchDelticHow Do You Assess the Wildlife on a Property You Are Considering?\nAnswer the December 2026 Pulse · LANDTHINK\nWhich issue should newly elected lawmakers make their top priority for landowners and buyers in 2027?\nLower property taxesProtect property rightsLower inflation and interest ratesLimit foreign land ownershipImprove rural roads, internet and powerProtect water rights\nVote\nVote to see the results so far.\nLand for Sale by Owner/\nColorado/\nCostilla County/\nBlanca\nExplore More\nBrowse Land\nLand for Sale by Owner\nLand Auctions\nLand for Lease\nSell Land\nAdvertise\nContact Us\nPolicies\nLANDFLIP Network\nFARMFLIPFarms for Sale\nRANCHFLIPRanches for Sale\nLOTFLIPLots of 20 Acres or Less\nAUCTIONFLIPLand Auctions\nCOMMERCIALFLIPCommercial Property\nLANDTHINKGet Land Smart\nSubscribe to the LANDFLIP newsletter\nLeave this emptySubscribe\nUnsubscribe at any time.\n© 2026 LANDFLIP, Inc. LANDFLIP® is a registered trademark.\nTerms of Use\n·Privacy Policy\n·Buying Land Safely\n·Cookie Preferences\n·Do Not Sell or Share My Personal Information\n$7,500\nOpen Skies Land LLCAsk a Question"
+}

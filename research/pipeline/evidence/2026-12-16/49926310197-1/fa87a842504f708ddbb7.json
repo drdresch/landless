@@ -1,0 +1,179 @@
+{
+  "url": "https://www.finditpr.com/propiedad/Sector-Campo-Alegre-224-Aguadilla-PR-00603/63431",
+  "title": "Sector Campo Alegre 224, Aguadilla",
+  "region": "PR",
+  "source": "finditpr.com",
+  "lanes": [
+    "finditpr.com"
+  ],
+  "regions": [
+    "PR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T22:59:18.800448+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/Sector-Campo-Alegre-224-Aguadilla-PR-00603/63431",
+  "canonical": "https://www.finditpr.com/propiedad/Sector-Campo-Alegre-224-Aguadilla-PR-00603/63431",
+  "sha256": "8482a3f203d51accf1ba07a4e00d9ac450aba405862bed3932cc416c0f60ea2e",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "Propiedad terrera ubicada en el Sector Campo Alegre de Aguadilla, a walking distance del centro del pueblo. Distribuida en tres cuartos, un baño, sala, com",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Aguadilla,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "70000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "70000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "Sector Campo Alegre 224, Aguadilla - Casa en Venta | Findit",
+    "og:description": "Propiedad terrera ubicada en el Sector Campo Alegre de Aguadilla, a walking distance del centro del pueblo. Distribuida en tres cuartos, un baño, sala, com",
+    "og:url": "https://www.finditpr.com/propiedad/Sector-Campo-Alegre-224-Aguadilla-PR-00603/63431",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/daac8b93e40fbc00.png",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Aguadilla",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "Sector Campo Alegre 224, Aguadilla - Casa en Venta",
+    "twitter:description": "Propiedad terrera ubicada en el Sector Campo Alegre de Aguadilla, a walking distance del centro del pueblo. Distribuida en tres cuartos, un baño, sala, com",
+    "twitter:image": "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/847a896eb66d9800.png",
+    "sentry-trace": "ee0d0fd173c94b4e9d882060b42df6cd-827c0b33fec2fe1b-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=ee0d0fd173c94b4e9d882060b42df6cd,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.4542980446000454,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "Sector Campo Alegre 224, Aguadilla",
+      "description": "Propiedad terrera ubicada en el Sector Campo Alegre de Aguadilla, a walking distance del centro del pueblo. Distribuida en tres cuartos, un baño, sala, comedor, cocina y balcón. Se vende solo la estructura; el solar es arrendado, pagando $9 anuales.La ubicación, a pasos del casco urbano de Aguadilla y a minutos del Aeropuerto Rafael Hernández y las playas del área oeste, sostiene demanda de renta durante todo el año.Oportunidad dirigida al inversionista que busca entrar al mercado con capital reducido.No aplica para financiamiento. Para coordinar tu visita, ¡comunícate hoy!",
+      "url": "https://www.finditpr.com/propiedad/Sector-Campo-Alegre-224-Aguadilla-PR-00603/63431",
+      "image": [
+        "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/847a896eb66d9800.png",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/40b834898ad90a00.png",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/c878267badbda900.png",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/daac8b93e40fbc00.png",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/3fe2d90a9fa77800.png",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/KW/prod/86ad7d71680a71ff32bfcd0062c828563de284842079e58f67deade7448cec00/e5e80e0cc7c2ab00.png"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Sector Campo Alegre 224",
+        "addressLocality": "Aguadilla",
+        "addressRegion": "PR",
+        "postalCode": "00603",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.426348157791857,
+        "longitude": -67.15310586688256
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "70000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 3,
+      "numberOfBathroomsTotal": 1,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 700,
+        "unitCode": "FTK"
+      },
+      "additionalType": "https://schema.org/House",
+      "provider": {
+        "@type": "Organization",
+        "name": "Amplia MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Aguadilla",
+          "item": "https://www.finditpr.com/aguadilla/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Sector Campo Alegre 224",
+          "item": "https://www.finditpr.com/propiedad/Sector-Campo-Alegre-224-Aguadilla-PR-00603/63431"
+        }
+      ]
+    }
+  ],
+  "text": "Sector Campo Alegre 224, Aguadilla - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nAguadilla\n/\nSector Campo Alegre 224\nSector Campo Alegre 224\nAguadilla, PR 00603\nGuardarCompartirReportarDestacar\nDestacar\n6 fotos\nSector Campo Alegre 224\nAguadilla, PR 00603\n$70,000\nCasa en venta\n3 cuartos\n1 baño\n700 ft2\nFindit ID: 63431\nPublicado hace 98 días\n$70,000\nFindit ID: 63431\nPublicado hace 98 días\nCasa en venta\n3 cuartos\n1 baño\n700 ft2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nPropiedad terrera ubicada en el Sector Campo Alegre de Aguadilla, a walking distance del centro del pueblo. Distribuida en tres cuartos, un baño, sala, comedor, cocina y balcón. Se vende solo la estructura; el solar es arrendado, pagando $9 anuales.La ubicación, a pasos del casco urbano de Aguadilla y a minutos del Aeropuerto Rafael Hernández y las playas del área oeste, sostiene demanda de renta durante todo el año.Oportunidad dirigida al inversionista que busca entrar al mercado con capital reducido.No aplica para financiamiento. Para coordinar tu visita, ¡comunícate hoy!\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: --\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 18.42635, -67.15311\nInterior\nCuartos: 3\nAire Acondicionado: --\nBaños Completos: 1\nMedios Baños: --\nEspacios de estacionamientos: --\nTipo de estacionamiento: Garage\nPiso: --\nExterior\nÁrea exterior: --\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Alan Batlle Alicea(787) •••-••••Mostrar\nKW Puerto Rico(787) •••-••••Mostrar\nInformación de la fuente\nMLS: Amplia MLSMLS ID: PRKW8B4100\nÚltima actualización:18 sep 2026, 7:40 AM\nCopyright, Red Ventures Coqui LLC.. La información se considera confiable pero no está garantizada. La información proporcionada es exclusivamente para el uso personal y no comercial de los consumidores. Se puede utilizar solo con el propósito de identificar posibles propiedades que los consumidores puedan estar interesado en comprar o alquilar.\nExplora más en Aguadilla\nCasas en venta en Aguadilla\nCasas en venta en 00603\nCasas baratas en venta en Aguadilla\nCasas en venta en Arenales\nCasas en venta en Ceiba Alta\nCasas en venta en Ceiba Baja\nCasas en venta en Corrales\nPropiedades Similares\nSector Campo Alegre 227, Aguadilla\n$70,000\nSector Campo Alegre 227\nAguadilla 00603 PR\n2 cuartos\n1 baño\n720 ft2\nCasa en venta\nKW Puerto Rico\nPublicado hace 1 día\n7, Callejon A, Aguadilla\n$275,000\n7, Callejon A\nAguadilla 00603 PR\n4 cuartos\n2 baños\n1,400 ft2\nCasa en venta\nMGG REALTY GROUP\nPublicado hace 1 día\nAguadilla, Aguadilla\n$550,000\nAguadilla\nAguadilla 00603 PR\n5 cuartos\n5 baños\nCasa en venta\nListado por agente\nPublicado hace 1 día\nPueblos Cercanos\nAguada\nMoca\nIsabela\nRincon\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

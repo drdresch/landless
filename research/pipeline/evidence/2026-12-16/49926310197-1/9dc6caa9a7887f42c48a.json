@@ -1,0 +1,8 @@
+{
+  "kind": "existing",
+  "id": "dayscreek",
+  "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+  "checkedAt": "2026-12-16T22:59:07.427164+00:00",
+  "status": "unverified",
+  "error": "<urlopen error [Errno -5] No address associated with hostname>"
+}

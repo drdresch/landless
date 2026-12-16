@@ -1,0 +1,8 @@
+{
+  "kind": "existing",
+  "id": "redway",
+  "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+  "checkedAt": "2026-12-16T22:59:07.425680+00:00",
+  "status": "unverified",
+  "error": "<urlopen error [Errno -5] No address associated with hostname>"
+}

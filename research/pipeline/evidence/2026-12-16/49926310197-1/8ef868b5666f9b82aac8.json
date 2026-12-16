@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "redfin.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "redfin.com",
+  "title": "Old Chesterbrook Rd, Mclean, VA 22101",
+  "url": "https://www.redfin.com/VA/McLean/Old-Chesterbrook-Rd-22101/home/143477001",
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T22:59:17.791275+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 405: Not Allowed"
+}

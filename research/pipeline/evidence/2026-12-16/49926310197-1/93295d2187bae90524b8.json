@@ -1,0 +1,107 @@
+{
+  "kind": "existing",
+  "id": "fr-sommery-87301069",
+  "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+  "checkedAt": "2026-12-16T22:59:11.528133+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+  "canonical": "https://monagence-immobiliere.fr/fr/propriete/vente+maison+sommery+a-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel+87301069",
+  "sha256": "d3b8a6a9fe2891aa71de2b1f4b09a1d68b837e0b83d94ca6a539795e935a04f7",
+  "meta": {
+    "description": " Chargée d’histoire et plein de potentiel, cet ancien café de la gare est implantée sur un agréable terrain de 766 m² et bénéficie de belles dépendances avec deux garages ainsi qu’un grand hangar, offrant de nombreuses possibilités de stockage ou d’atelier.La...",
+    "og:title": " À vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel",
+    "og:description": " Chargée d’histoire et plein de potentiel, cet ancien café de la gare est implantée sur un agréable terrain de 766 m² et bénéficie de belles dépendances avec deux garages ainsi qu’un grand hangar, offrant de nombreuses possibilités de stockage ou d’atelier.La...",
+    "og:image": "https://media.apimo.pro/cache/b6eefe20ad75585437fcaf15298da960_b690109091_1195-original.jpg",
+    "og:image:width": "1195",
+    "og:image:height": "896",
+    "og:url": "https://monagence-immobiliere.fr/fr/propriete/vente+maison+sommery+a-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel+87301069",
+    "viewport": "width=device-width"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069#agency",
+          "name": "Mon Agence Immobiliere",
+          "url": "https://www.monagence-immobiliere.fr",
+          "email": "contact@monagence-immobiliere.fr",
+          "telephone": "+33-0232805880",
+          "logo": "https://media.apimo.pro/logos/82827d5693f20f752eb5a22a2581d5ee_5651f6105c-original.png",
+          "image": "https://media.apimo.pro/agency/4c012cc9fcd4025f7dfb02b596ce159b_d969d82cb0_1920-original.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "128, rue D'uelzen",
+            "addressLocality": "Boos",
+            "postalCode": "76520",
+            "addressRegion": "Seine-Maritime",
+            "addressCountry": "FR"
+          }
+        },
+        {
+          "@type": "RealEstateListing",
+          "@id": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069#listing",
+          "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+          "name": " À vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel",
+          "description": "Chargée d’histoire et plein de potentiel, cet ancien café de la gare est implantée sur un agréable terrain de 766 m² et bénéficie de belles dépendances avec deux garages ainsi qu’un grand hangar, offrant de nombreuses possibilités de stockage ou d’atelier.\r\n\r\nLa maison se compose au rez de chaussée d’une salle à manger, d’un salon, d’une cuisine, d’une arrière cuisine, d’une salle de bain et d’un WC. À l’étage, vous découvrirez trois chambres, un bureau, un WC ainsi qu’un grenier offrant encore un potentiel intéressant. Le bien dispose d'une cave. \r\n\r\nPlusieurs travaux importants ont déjà été réalisés, notamment la toiture qui est récente ainsi que les menuiseries de la façade avant. La maison est également raccordée au tout à l’égout.\r\n\r\nCette propriété constitue une belle opportunité pour les personnes souhaitant rénover une ancienne bâtisse et lui redonner vie, tout en profitant d’un terrain agréable et de dépendances généreuses. Avec ses volumes, son histoire et ses nombreuses possibilités d’aménagement, cet ancien Café de la Gare n’attend plus que votre projet pour retrouver tout son charme.\r\n\r\nUne visite permettra de découvrir pleinement le potentiel de cette propriété.\r\n\r\nTessa JEN, agent commercial inscrite au RSAC de Dieppe sous le n°106 516 495",
+          "image": [
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/484c7f6f1ddacc90a39637ba7df5888f.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/96b7892f5d5f6f3317142f8c1a2f6da1.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/aff92e67e38c78a6ad77b0e107d899e5.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/d4a9dabeb93c0dc0e74a0f8858e9a54d.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/adde688ef038754bd6459770c52cb150.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/b084f241bc110f33039581e4e7cb1f26.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/fa989e619f130c70938d29b0407d99e8.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/55e21068b1175fb674956265cded6a73.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/efc30923b78b7938efa88f8a501acdd1.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/9c7774d69b0de743fcd4bf28408eaeae.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/9a56f6180541f5c66067951a772a6193.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/5c7b617f7c98a6a4633648c83761d124.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/315d1fa2b82778ca20693d3faa7a37e1.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/43eb913cb2164564232188eca944eee4.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/34c1468af077572cf42757214d926e26.jpg",
+            "https://d36vnx92dgl2c5.cloudfront.net/prod/Cello/3187/media/7593b30c028507eda8d8e8fa5aa8f3f3.jpg"
+          ],
+          "datePosted": "2026-08-31",
+          "dateModified": "2026-09-17",
+          "about": {
+            "@type": "House",
+            "@id": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069#property",
+            "name": " À vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel",
+            "identifier": "87301069",
+            "numberOfRooms": 6,
+            "numberOfBedrooms": 3,
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": 121.0,
+              "unitCode": "MTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Sommery",
+              "postalCode": "76440",
+              "addressCountry": "FR"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 49.63,
+              "longitude": 1.44
+            }
+          },
+          "offers": {
+            "@type": "Offer",
+            "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+            "price": 143000,
+            "priceCurrency": "EUR",
+            "validFrom": "2026-08-31",
+            "seller": {
+              "@id": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069#agency"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "text": "À vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel\nSelection\nFacebook\nInstagram\nAccueil\nVentes\nLocations\nImmobilier neuf\nEstimation\nBiens Vendus\nMurs commerciaux\nNos agences\nContact\nVente Maison Sommery\nRéf. 87301069\n6 pièces\n3 chambres\n121 m²\n143 000 €\nAjouter à la sélection\nAccueil\nVente maison Sommery, 6 pièces, 3 chambres, 121 m², 143 000 €\nRésumé\nRéférence 87301069\nPièces 6 pièces\nSurface 121 m²\nType de chauffage Sans chauffage\nEaux usées Tout à l'égout\nÉtat À rénover\nVue Dégagée Campagne\nInformations complémentaires\nÀ vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel143 000 €\nChargée d’histoire et plein de potentiel, cet ancien café de la gare est implantée sur un agréable terrain de 766 m² et bénéficie de belles dépendances avec deux garages ainsi qu’un grand hangar, offrant de nombreuses possibilités de stockage ou d’atelier.\nLa maison se compose au rez de chaussée d’une salle à manger, d’un salon, d’une cuisine, d’une arrière cuisine, d’une salle de bain et d’un WC. À l’étage, vous découvrirez trois chambres, un bureau, un WC ainsi qu’un grenier offrant encore un potentiel intéressant. Le bien dispose d'une cave.\nPlusieurs travaux importants ont déjà été réalisés, notamment la toiture qui est récente ainsi que les menuiseries de la façade avant. La maison est également raccordée au tout à l’égout.\nCette propriété constitue une belle opportunité pour les personnes souhaitant rénover une ancienne bâtisse et lui redonner vie, tout en profitant d’un terrain agréable et de dépendances généreuses. Avec ses volumes, son histoire et ses nombreuses possibilités d’aménagement, cet ancien Café de la Gare n’attend plus que votre projet pour retrouver tout son charme.\nUne visite permettra de découvrir pleinement le potentiel de cette propriété.\nTessa JEN, agent commercial inscrite au RSAC de Dieppe sous le n°106 516 495\nAutres visuels\nPas d'informations disponibles\nSurfaces\n1 Terrain 766 m²\n1 Salon 14 m²\n1 Salle à manger 19 m²\n1 Cuisine 8 m²\n1 Toilettes 1 m²\n1 Salle de bains 7 m²\n1 Dégagement 11 m²\n1 Chambre 17 m²\n1 Chambre 13 m²\n1 Chambre 16 m²\n1 Bureau 5 m²\n1 Toilettes 1 m²\n1 Palier 9 m²\nProximités\nÉcole primaire 90 mètres\nGarderie 90 mètres\nGare 400 mètres\nSupermarché 10 kilomètres\nPrestations\nInternet\nDouble vitrage\nMentions légales\nHonoraires à la charge du vendeur\nTaxe foncière\n464 € / an\nPas de procédure en cours\nLa localisation est approximative et à titre\nindicative.\nTessa\nJEN\nCommercial\n+33 6 36 29 01 93\ntessa@monagence-immobiliere.fr\nContact\nJ’ai lu et j'accepte la politique de confidentialité de ce site\nEnvoyer\nPartager\nFacebook\nTwitter\nWhatsapp\nLinkedin\nVente Maison, Sommery\nPartage ce bien par e-mail\nJ’ai lu et j'accepte la politique de confidentialité de ce site\nEnvoyer\nEfficacité énergétique\nNavigation\nAccueil\nVentes\nLocations\nImmobilier neuf\nEstimation\nBiens Vendus\nMurs commerciaux\nNos agences\nContact\nInformations légales\nHonoraires\nDonnées personnelles\nUtilisation des cookies\nMentions légales\nContactez-nous\nMon Agence Immobiliere\n128, rue D'uelzen\n76520\nBoos\nFrance\n+33 2 32 80 58 80\ncontact@monagence-immobiliere.fr\nLangues\nfr\nSuivez-nous sur les réseaux\nFacebook\nInstagram\n©2026\nMon Agence Immobiliere\nMentions légales\nHonoraires d'agence\nChanger ses préférences cookies\nDesign by Apimo™\nCe site est protégé par reCAPTCHA et les règles de confidentialité et les conditions d'utilisation de Google s'appliquent."
+}

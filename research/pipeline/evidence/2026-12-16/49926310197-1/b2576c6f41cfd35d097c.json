@@ -1,0 +1,181 @@
+{
+  "url": "https://www.finditpr.com/propiedad/2-Calle-Munoz-Rivera-Pmb-50-Lares-PR-00669/65025",
+  "title": "2, Calle Muñoz Rivera Pmb 50, Lares",
+  "region": "PR",
+  "source": "finditpr.com",
+  "lanes": [
+    "finditpr.com"
+  ],
+  "regions": [
+    "PR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T22:59:20.069784+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/2-Calle-Munoz-Rivera-Pmb-50-Lares-PR-00669/65025",
+  "canonical": "https://www.finditpr.com/propiedad/2-Calle-Munoz-Rivera-Pmb-50-Lares-PR-00669/65025",
+  "sha256": "8552a8fd62f36d629b3dc2431aeb5c7ecd6402760efc7166136a76f179be70e6",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "NEW LISTING IN LARES (Espino Ward). Spacious country residence featuring 3,170 sq. ft. of living space and 1.8 *cuerdas* of land. The home is laid out over",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Lares,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "272000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "272000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "2, Calle Muñoz Rivera Pmb 50, Lares - Casa en Venta | Findit",
+    "og:description": "NEW LISTING IN LARES (Espino Ward). Spacious country residence featuring 3,170 sq. ft. of living space and 1.8 *cuerdas* of land. The home is laid out over",
+    "og:url": "https://www.finditpr.com/propiedad/2-Calle-Munoz-Rivera-Pmb-50-Lares-PR-00669/65025",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://images.finditpr.com/stellar/PR9124867/4-6ba4d7b19fb28f7749fdeec2ae82fd81-m4-448eb8aff9.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Lares",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "2, Calle Muñoz Rivera Pmb 50, Lares - Casa en Venta",
+    "twitter:description": "NEW LISTING IN LARES (Espino Ward). Spacious country residence featuring 3,170 sq. ft. of living space and 1.8 *cuerdas* of land. The home is laid out over",
+    "twitter:image": "https://images.finditpr.com/stellar/PR9124867/1-6ba4d7b19fb28f7749fdeec2ae82fd81-m1-91d1729073.jpg",
+    "sentry-trace": "62e7ac35976e4b41b82fa88c319f053c-90af9d2ee50aecff-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=62e7ac35976e4b41b82fa88c319f053c,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.7169191409626214,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "2, Calle Muñoz Rivera Pmb 50, Lares",
+      "description": "NEW LISTING IN LARES (Espino Ward). Spacious country residence featuring 3,170 sq. ft. of living space and 1.8 *cuerdas* of land. The home is laid out over two levels. The upper level includes 3 bedrooms, 2 bathrooms, a living room, a modern kitchen, a dining area, a family room, a laundry area, and a single-car carport. The lower level features 1 bedroom, a kitchen area, a dining area, a family room, and terraces with gazebos—ideal for a pool and family gatherings. It also boasts a large, beautiful backyard for family enjoyment. Qualifies for down payment assistance!",
+      "url": "https://www.finditpr.com/propiedad/2-Calle-Munoz-Rivera-Pmb-50-Lares-PR-00669/65025",
+      "image": [
+        "https://images.finditpr.com/stellar/PR9124867/1-6ba4d7b19fb28f7749fdeec2ae82fd81-m1-91d1729073.jpg",
+        "https://images.finditpr.com/stellar/PR9124867/2-6ba4d7b19fb28f7749fdeec2ae82fd81-m2-fecd6aa96e.jpg",
+        "https://images.finditpr.com/stellar/PR9124867/3-6ba4d7b19fb28f7749fdeec2ae82fd81-m3-f98b05f950.jpg",
+        "https://images.finditpr.com/stellar/PR9124867/4-6ba4d7b19fb28f7749fdeec2ae82fd81-m4-448eb8aff9.jpg",
+        "https://images.finditpr.com/stellar/PR9124867/5-6ba4d7b19fb28f7749fdeec2ae82fd81-m5-19c782f16a.jpg",
+        "https://images.finditpr.com/stellar/PR9124867/6-6ba4d7b19fb28f7749fdeec2ae82fd81-m6-1f3cba63ca.jpg",
+        "https://images.finditpr.com/stellar/PR9124867/7-6ba4d7b19fb28f7749fdeec2ae82fd81-m7-4e05aab8e9.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "2, Calle Muñoz Rivera Pmb 50",
+        "addressLocality": "Lares",
+        "addressRegion": "PR",
+        "postalCode": "00669",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.27119355,
+        "longitude": -66.89043094
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "272000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 4,
+      "numberOfBathroomsTotal": 4,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 1206,
+        "unitCode": "FTK"
+      },
+      "additionalType": "https://schema.org/House",
+      "yearBuilt": 1976,
+      "provider": {
+        "@type": "Organization",
+        "name": "Stellar MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Lares",
+          "item": "https://www.finditpr.com/lares/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "2, Calle Muñoz Rivera Pmb 50",
+          "item": "https://www.finditpr.com/propiedad/2-Calle-Munoz-Rivera-Pmb-50-Lares-PR-00669/65025"
+        }
+      ]
+    }
+  ],
+  "text": "2, Calle Muñoz Rivera Pmb 50, Lares - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nLares\n/\n2, Calle Muñoz Rivera Pmb 50\n2, Calle Muñoz Rivera Pmb 50\nLares, PR 00669\nGuardarCompartirReportarDestacar\nDestacar\n7 fotos\n2, Calle Muñoz Rivera Pmb 50\nLares, PR 00669\n$272,000\nCasa en venta\n4 cuartos\n4 baños\n1,206 ft2\nFindit ID: 65025\nPublicado hace 68 días\n$272,000\nFindit ID: 65025\nPublicado hace 68 días\nCasa en venta\n4 cuartos\n4 baños\n1,206 ft2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nNEW LISTING IN LARES (Espino Ward). Spacious country residence featuring 3,170 sq. ft. of living space and 1.8 *cuerdas* of land. The home is laid out over two levels. The upper level includes 3 bedrooms, 2 bathrooms, a living room, a modern kitchen, a dining area, a family room, a laundry area, and a single-car carport. The lower level features 1 bedroom, a kitchen area, a dining area, a family room, and terraces with gazebos—ideal for a pool and family gatherings. It also boasts a large, beautiful backyard for family enjoyment. Qualifies for down payment assistance!\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: 1976\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 18.27119, -66.89043\nInterior\nCuartos: 4\nAire Acondicionado: --\nBaños Completos: 3\nMedios Baños: 1\nEspacios de estacionamientos: --\nTipo de estacionamiento: --\nPiso: --\nExterior\nÁrea exterior: 7,195.616 m2\nElectrodomésticos\nNone\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Sugey Martinez(787) •••-••••Mostrar\nMARTINEZ & ASOCIADOS REAL ESTATE(787) •••-••••Mostrar\nInformación de la fuente\nMLS: Stellar MLSMLS ID: PR9124867\nÚltima actualización:10 oct 2026, 6:54 AM\nLa información del IDX de Stellar MLS se proporciona exclusivamente para uso personal y no comercial, y no puede utilizarse para ningún otro propósito que no sea identificar posibles propiedades en las que los consumidores puedan estar interesados en comprar. La información se considera fiable pero no está garantizada.\nInformación de las propiedades presentada por la agencia MLS local: Bluepath Group LLC - contact@finditpr.com\nExplora más en Lares\nCasas en venta en Lares\nCasas en venta en 00669\nCasas baratas en venta en Lares\nCasas en venta en Pueblo de Lares\nCasas en venta en Bartolo\nCasas en venta en Buenos Aires\nCasas en venta en Espino\nPropiedades Similares\nCarr 431, Carr 431 La Gloria, Lares\nOpcionada\n$220,000\nCarr 431, Carr 431 La Gloria\nLares 00669 PR\n4 cuartos\n2 baños\n3,000 ft2\nCasa en venta\nMARTINEZ & ASOCIADOS REAL ESTATE\nPublicado hace 1 día\n151, Calle Albizu Campos Bo Pueblo, Lares\nOpcionada\n$235,000\n151, Calle Albizu Campos Bo Pueblo\nLares 00669 PR\n3 cuartos\n2 baños\n1,203 ft2\nCasa en venta\nMARTINEZ & ASOCIADOS REAL ESTATE\nPublicado hace 1 día\n94, Albizu Campos, Lares\nOpcionada\n$242,000\n94, Albizu Campos\nLares 00669 PR\n6 cuartos\n3 baños\n3,000 ft2\nCasa en venta\nMARTINEZ & ASOCIADOS REAL ESTATE\nPublicado hace 1 día\nPueblos Cercanos\nSan Sebastian\nLas Marias\nUtuado\nAdjuntas\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

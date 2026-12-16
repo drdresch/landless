@@ -1,0 +1,104 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $45,000      220231728 MLS    Build your dream home on this 0.79 acre residential homesite located in the Running Y Resort Community. Convenient location in the West Ridge Neighborhood with views and easy access to resort entrance and amenities.  The Running Y Resort is sought after for its natural beauty and many homeowner amenities that include fitness center, indoor pool and sauna, tennis, pickleball, basketball, and volleyball courts, playground, miles of paved walking trails, wildland trails and fishing pond. Resort amenities include an 18 hole Arnold Palmer golf course, restaurants, spa, ice skating, roller rink, neighborhood market, and more. The Running Y Resort Community hosts social events perfect if you are new to the area. Don't miss this opportunity! Water, sewer, power and cable at lot.   Crossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls                 Listing courtesy of Fisher Nicholson Realty, LLC.      ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/220231728/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T22:59:19.588341+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/220231728/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/220231728/",
+  "sha256": "b6cc7c9d02f36176a7b73e0d1242689d3e3d9e5ff6b062bef861113b123d2a61",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property Crossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls, 97601 has  bedrooms,  bathrooms with  square feet.",
+    "keywords": "Crossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls, 97601, MLS® Number 220231728",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/220231728/",
+    "og:type": "website",
+    "og:title": "Crossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls, 97601",
+    "og:image": "https://property-images.realgeeks.com/ordatashare2/f5469fb5f3323920a4c3c64ae5f60cb9.jpg",
+    "og:description": "Property Crossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls, 97601 has  bedrooms,  bathrooms with  square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "Crossbill Drive Lot 1065 Unit Lot 1065",
+    "og:locality": "Klamath Falls",
+    "og:postal-code": "97601",
+    "og:latitude": "42.27746",
+    "og:longitude": "-121.897487",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b173c8aa1682ae7e23777a8"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/220231728/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/220231728/",
+      "name": "Crossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls",
+      "description": "Build your dream home on this 0.79 acre residential homesite located in the Running Y Resort Community. Convenient location in the West Ridge Neighborhood with views and easy access to resort entrance and amenities.  The Running Y Resort is sought after for its natural beauty and many homeowner amenities that include fitness center, indoor pool and sauna, tennis, pickleball, basketball, and volleyball courts, playground, miles of paved walking trails, wildland trails and fishing pond. Resort amenities include an 18 hole Arnold Palmer golf course, restaurants, spa, ice skating, roller rink, neighborhood market, and more. The Running Y Resort Community hosts social events perfect if you are new to the area. Don't miss this opportunity! Water, sewer, power and cable at lot.",
+      "image": [
+        "https://property-images.realgeeks.com/ordatashare2/f5469fb5f3323920a4c3c64ae5f60cb9.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/fdb3843e15d759780202a44b2ee6cb60.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/bd33c6c2280b4c33aff5728387a7d98a.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/647c47a9cf50b3526954e76c2e0cfdc1.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/d8d1b9bc2a3104f92ed107198c4f170b.jpg"
+      ],
+      "datePosted": "2026-12-07",
+      "mainEntity": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Crossbill Drive Lot 1065 Unit Lot 1065",
+          "addressLocality": "Klamath Falls",
+          "addressRegion": "OR",
+          "postalCode": "97601"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 42.27746,
+          "longitude": -121.897487
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 45000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "Crossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls, 97601\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\nCrossbill Drive Lot 1065 Unit Lot 1065, Klamath Falls, OR 97601\n$45,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$45,000\nStatus\nACTIVE\nDays on Market\n9\nMLS#\n220231728\nSubtype\nLand\nLot Size\n34,412\nAcres\n0.79\nSubdivision\nRunning Yresort\nNeighborhood\nRunning Yresort\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nBuild your dream home on this 0.79 acre residential homesite located in the Running Y Resort Community. Convenient location in the West Ridge Neighborhood with views and easy access to resort entrance and amenities. The Running Y Resort is sought after for its natural beauty and many homeowner amenities that include fitness center, indoor pool and sauna, tennis, pickleball, basketball, and volleyball courts, playground, miles of paved walking trails, wildland trails and fishing pond. Resort amenities include an 18 hole Arnold Palmer golf course, restaurants, spa, ice skating, roller rink, neighborhood market, and more. The Running Y Resort Community hosts social events perfect if you are new to the area. Don't miss this opportunity! Water, sewer, power and cable at lot.\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nTaxes\n$242\nHOA Fee\n$158\nZoning\nFR\nElementary School\nJoseph Conger Elem\nMiddle School\nPonderosa Middle\nView\nMountain(s)\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of Fisher Nicholson Realty, LLC.\nThe content relating to real estate for sale on this website comes in part form the MLS of Central Oregon. Real Estate listings held by Brokerages other than West Coast Real Estate are marked with the Reciprocity/IDX logo, and detailed information about these properties includes the name of the listing Brokerage. © MLS of Central Oregon (MLSCO). This content was last updated on . Some properties which appear for sale on this website may subsequently have sold or may no longer be available. All information provided is deemed reliable but is not guaranteed and should be independently verified. All content displayed on this website is restricted to personal, non-commercial use, and only for ascertaining information regarding real property for sale. The consumer will not copy, retransmit not redistribute any of the content from this website. The consumer is reminded that all listing content provided by automatic transmission by MLSCO is © MLS of Central Oregon (MLSCO).\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

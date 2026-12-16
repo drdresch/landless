@@ -1,0 +1,111 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $200,000      4 Beds ⋅    1 Baths ⋅    220231870 MLS    Great Opportunity in Stewart-Lennox!  Located in a quiet area of Stewart-Lennox, this recently updated home is an excellent opportunity for an owner or investor. The property features a large fenced lot and a detached garage (garage door needed). Conveniently located near a gas station and Dollar General, making everyday essentials easily accessible. Don't miss this opportunity!\r\nOwner Finance considered with $30,000 down.   4336 Cleveland Avenue, Klamath Falls                 Listing courtesy of Action Realty.      ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/220231870/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T22:59:17.395189+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/220231870/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/220231870/",
+  "sha256": "13e1da45f9aa8a6d4cfe682bb5c71e6d2bc0332af433663a5b7fa9251be15f56",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 4336 Cleveland Avenue, Klamath Falls, 97601 has 4 bedrooms, 1 bathrooms with 1340 square feet.",
+    "keywords": "4336 Cleveland Avenue, Klamath Falls, 97601, MLS® Number 220231870",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/220231870/",
+    "og:type": "website",
+    "og:title": "4336 Cleveland Avenue, Klamath Falls, 97601",
+    "og:image": "https://property-images.realgeeks.com/ordatashare2/cd7b14db394cb5b7f9c211c095812a5b.jpg",
+    "og:description": "Property 4336 Cleveland Avenue, Klamath Falls, 97601 has 4 bedrooms, 1 bathrooms with 1340 square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "4336 Cleveland Avenue",
+    "og:locality": "Klamath Falls",
+    "og:postal-code": "97601",
+    "og:latitude": "42.191352",
+    "og:longitude": "-121.811821",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b22495c1a6eeda8d5e6c3b9"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/220231870/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/220231870/",
+      "name": "4336 Cleveland Avenue, Klamath Falls",
+      "description": "Great Opportunity in Stewart-Lennox!  Located in a quiet area of Stewart-Lennox, this recently updated home is an excellent opportunity for an owner or investor. The property features a large fenced lot and a detached garage (garage door needed). Conveniently located near a gas station and Dollar General, making everyday essentials easily accessible. Don't miss this opportunity!\r\nOwner Finance considered with $30,000 down.",
+      "image": [
+        "https://property-images.realgeeks.com/ordatashare2/cd7b14db394cb5b7f9c211c095812a5b.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/95dd58e790424b8c900529c78d416a4f.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/df6b7e48f21be26082ada8c368f232b5.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/e704239c0199b2fd969cd32f7feeffeb.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/419e5a6c14d3e28c195d4fb1505af722.jpg"
+      ],
+      "datePosted": "2026-12-10",
+      "mainEntity": {
+        "@type": "SingleFamilyResidence",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4336 Cleveland Avenue",
+          "addressLocality": "Klamath Falls",
+          "addressRegion": "OR",
+          "postalCode": "97601"
+        },
+        "numberOfBedrooms": 4,
+        "numberOfBathroomsTotal": 1,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 42.191352,
+          "longitude": -121.811821
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 1340,
+          "unitText": "square feet"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 200000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "4336 Cleveland Avenue, Klamath Falls, 97601\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n4336 Cleveland Avenue, Klamath Falls, OR 97601\n$200,000\n4\nBD\n1\nBA\n1,340\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$200,000\nStatus\nACTIVE\nDays on Market\n6\nMLS#\n220231870\nSubtype\nResidential\nStyle\nTraditional\nYear Built\n1931\nBedrooms\n4\nBathrooms\n1\nFull Baths\n1\nLiving Area\n1,340\nLot Size\n7,405\nAcres\n0.17\nSubdivision\nStewart\nNeighborhood\nStewart\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nGreat Opportunity in Stewart-Lennox! Located in a quiet area of Stewart-Lennox, this recently updated home is an excellent opportunity for an owner or investor. The property features a large fenced lot and a detached garage (garage door needed). Conveniently located near a gas station and Dollar General, making everyday essentials easily accessible. Don't miss this opportunity!\nOwner Finance considered with $30,000 down.\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nInterior Features\nShower/Tub Combo, Fiberglass Stall Shower\nTaxes\n$1,055\nProperty Description\nTraditional\nZoning\nMD\nFlooring\nCarpet, Laminate, Vinyl\nAppliances\nWater Heater\nHeating\nElectric, Natural Gas\nAir Conditioning\nNone\nStories\nOne\nLevels\nOne\nRoof\nMetal\nFoundation\nConcrete Perimeter\nParking Features\nDetached, Driveway, Gravel\nGarage Spaces\n1\nElementary School\nJoseph Conger Elem\nMiddle School\nPonderosa Middle\nHigh School\nKlamath Union High\nView\nTerritorial, Neighborhood\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of Action Realty.\nThe content relating to real estate for sale on this website comes in part form the MLS of Central Oregon. Real Estate listings held by Brokerages other than West Coast Real Estate are marked with the Reciprocity/IDX logo, and detailed information about these properties includes the name of the listing Brokerage. © MLS of Central Oregon (MLSCO). This content was last updated on . Some properties which appear for sale on this website may subsequently have sold or may no longer be available. All information provided is deemed reliable but is not guaranteed and should be independently verified. All content displayed on this website is restricted to personal, non-commercial use, and only for ascertaining information regarding real property for sale. The consumer will not copy, retransmit not redistribute any of the content from this website. The consumer is reminded that all listing content provided by automatic transmission by MLSCO is © MLS of Central Oregon (MLSCO).\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

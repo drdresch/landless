@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "pincali.com"
+  ],
+  "region": "MX",
+  "regions": [
+    "MX"
+  ],
+  "source": "pincali.com",
+  "title": "416 departamentos en preventa en Playa del Carmen, ROO",
+  "url": "https://www.pincali.com:443/inmuebles/departamentos-en-desarrollo-en-playa-del-carmen-quintana-roo",
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T22:59:17.287896+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}
