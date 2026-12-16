@@ -285,7 +285,9 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
             mixed.append(fresh.popleft())
         if resumed:
             mixed.append(resumed.popleft())
-    todo = deque(round_robin(first, lambda item: item[1]["area"], REGION_ORDER))
+    # Both first-pass groups are already in regional order. Re-sorting them
+    # together can let a retry jump ahead of a fresh query.
+    todo = deque(first)
     todo.extend(round_robin(mixed, lambda item: item[1]["area"], REGION_ORDER))
     page_counts={}
     with concurrent.futures.ThreadPoolExecutor(max_workers=workers) as pool:

@@ -77,8 +77,10 @@ class Pipeline(unittest.TestCase):
                     patch.object(regions, "plan", return_value=planned), \
                     patch.object(regions, "search", return_value=([], [{"engine": "brave", "matches": 0}])) as search:
                 list(regions.discover("all", workers=1))
-            self.assertEqual([call.args[0][0] for call in search.call_args_list],
-                             ["OR", "WA", "FR", "PR", "OR", "WA"])
+            searched = [call.args[0][0] for call in search.call_args_list]
+            expected_first_pass = [area for area in regions.REGION_ORDER
+                                   if area in {"OR", "WA", "FR", "PR"}]
+            self.assertEqual(searched, expected_first_pass + ["OR", "WA"])
 
     def test_blocked_first_page_retries_next_day_even_if_query_changes(self):
         first = dt.date(2026, 12, 3)
