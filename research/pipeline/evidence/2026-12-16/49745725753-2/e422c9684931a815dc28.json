@@ -1,0 +1,163 @@
+{
+  "url": "https://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or",
+  "title": "Deer Camp Lot Above Sprague River",
+  "region": "US",
+  "source": "landflip.com",
+  "lanes": [
+    "landflip.com"
+  ],
+  "regions": [
+    "US"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T15:56:27.654720+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or",
+  "canonical": "https://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or",
+  "sha256": "6823f573b42852735752bf809b55270b3b87a63c35cc561d0d2b905f0d360bc0",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "theme-color": "#318603",
+    "description": "2.42 acres for sale in Sprague River, Klamath County, Oregon. Deer Camp Lot Above Sprague River. Asking $21,500. Owner financing available. View property details on LANDFLIP.",
+    "twitter:domain": "landflip.com",
+    "fb:app_id": "724629387558007",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "LANDFLIP",
+    "apple-mobile-web-app-status-bar-style": "black",
+    "og:title": "Deer Camp Lot Above Sprague River - For Sale - Klamath County, OR",
+    "og:description": "2.42 acres for sale in Sprague River, Klamath County, Oregon. Deer Camp Lot Above Sprague River. Asking $21,500. Owner financing available. View property details on LANDFLIP.",
+    "og:url": "https://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or",
+    "og:site_name": "LANDFLIP",
+    "og:image": "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-pkmbduwh_detail.jpg",
+    "og:image:alt": "Deer Camp Lot Above Sprague River, Klamath County, Oregon",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@landflip",
+    "twitter:creator": "@landflip",
+    "twitter:title": "Deer Camp Lot Above Sprague River - For Sale - Klamath County, OR",
+    "twitter:description": "2.42 acres for sale in Sprague River, Klamath County, Oregon. Deer Camp Lot Above Sprague River. Asking $21,500. Owner financing available. View property details on LANDFLIP.",
+    "twitter:image": "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-pkmbduwh_detail.jpg",
+    "twitter:image:alt": "Deer Camp Lot Above Sprague River, Klamath County, Oregon",
+    "sentry-trace": "5eb3e2024abc4a0ea932768d6825e8ed-beaca0af39a1f63a-0",
+    "baggage": "sentry-trace_id=5eb3e2024abc4a0ea932768d6825e8ed,sentry-environment=production,sentry-release=25fdebc,sentry-public_key=e38e49453492bf7dd4e4e13d3c073294,sentry-org_id=4511870289707008,sentry-transaction=middleware%20GET,sentry-sampled=false,sentry-sample_rand=0.5880615535802521,sentry-sample_rate=0.001"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Land for Sale by Owner",
+          "item": "https://www.landflip.com/land-fsbo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Oregon",
+          "item": "https://www.landflip.com/land-for-sale/oregon"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Klamath County",
+          "item": "https://www.landflip.com/land-for-sale/oregon/klamath-county"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Sprague River",
+          "item": "https://www.landflip.com/land-for-sale/oregon/sprague-river-city"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or",
+      "url": "https://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or",
+      "name": "Deer Camp Lot Above Sprague River",
+      "description": "Own 2.42 Acres of Level High Desert Above the Sprague River Valley, near Sprague River, in Klamath County, Oregon • 2.42 Acres • Bluff View of the Sprague River • Public Land All Around • Cell Coverage • $325 Down, $275 a Month Before first light you're on your tailgate with a cup of coffee…",
+      "image": [
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-pkmbduwh_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-tmqrxoqv_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-qznoexpw_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-fignlosb_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-fckrbmqx_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-cpnyobrm_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-wjvmurnu_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-tuwbfiut_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-ifpqunva_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-wxhogzlk_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-abtcadpc_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-xekbroah_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-mpvgcxfc_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-svdaublq_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-mxbkkbxq_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-lqidfsmv_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-jkkdbimp_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-jumrhuuf_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-whpaknfe_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-lwqhfquz_detail.webp",
+        "https://cdn.landflip.com/listings/424815/deer-camp-lot-above-sprague-river-klamath-or-sfjsutbc_detail.webp"
+      ],
+      "datePosted": "2026-09-04T16:59:00.000Z",
+      "dateModified": "2026-12-09T03:10:22.069Z",
+      "mainEntity": {
+        "@type": "Place",
+        "name": "Deer Camp Lot Above Sprague River",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rim Dr",
+          "postalCode": "97639",
+          "addressLocality": "Sprague River",
+          "addressRegion": "OR",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 42.47087,
+          "longitude": -121.4623
+        },
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Acreage",
+            "value": 2.42,
+            "unitCode": "ACR"
+          }
+        ]
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 21500,
+        "priceCurrency": "USD",
+        "url": "https://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-09-04T16:59:00.000Z",
+        "seller": {
+          "@type": "RealEstateAgent",
+          "name": "Skyline Land Partners",
+          "url": "https://www.landflip.com/seller/26420/skyline-land-partners",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Portland",
+            "addressRegion": "OR",
+            "addressCountry": "US"
+          },
+          "telephone": "971-509-6266"
+        },
+        "priceSpecification": [
+          {
+            "@type": "PriceSpecification",
+            "price": 21500,
+            "priceCurrency": "USD",
+            "validFrom": "2026-09-04T16:59:00.000Z"
+          }
+        ]
+      }
+    }
+  ],
+  "text": "Deer Camp Lot Above Sprague River - For Sale - Klamath County, OR | LANDFLIP\nSkip to content\nCookies on this site\nEssential cookies keep the site working. Analytics and advertising follow regional defaults and your choices. Select Essential Only to turn both off, or Manage to review your settings. Details in the Cookie Policy.\nAccept AllEssential OnlyManage\nMenuSearch LandLand Pros\nAISearchSearch or describe landSearch or describe20 acres in TN20 acres with a creek20 acres with a creek in Tennessee under $200,000Hunting in TXHunting land in TexasHunting land in Texas under $500,000Land in GALand with a pond in GAWooded land in Georgia with a pond and a cabinSearchSearch or describe landSearch or describe\nUse My Location\nList Your Land\nJoin\nSign In\nLand for Sale by Owner/\nOregon/\nKlamath County/\nSprague River\nSaveShareHideReport\nhttps://www.landflip.com/land/424815/deer-camp-lot-above-sprague-river-klamath-or·Listing #424815·Printed from a listing updated Dec 8, 2026\nPhotosVideoMap\nShowcase\n1 / 21\nShowcase\n1 / 21\nPhoto 1 of 21.\nLoading map\nPlay the video tour for Deer Camp Lot Above Sprague River\nDeer Camp Lot Above Sprague River\nRim Dr, Sprague River, OR 97639\n$21,500\n2.42 Acres\nAbout this land\nOwn 2.42 Acres of Level High Desert Above the Sprague River Valley, near Sprague River, in Klamath County, Oregon\n• 2.42 Acres\n• Bluff View of the Sprague River\n• Public Land All Around\n• Cell Coverage\n• $325 Down, $275 a Month\nBefore first light you're on your tailgate with a cup of coffee, binoculars around your neck and your pack leaning on a tire.\nMessage me through LandFlip with your name, cell number, email and the word Antler, and I'll take $250 off this parcel, cash or terms, through December 30.\nYour truck sits on your own 2.42 acres, and it's cold enough that you zip your jacket to your chin. By sunup you're out on the public land around you, glassing a far ridge for deer. Around noon you're back at your lot for lunch. You fold the tailgate down, pull a camp chair over to where the ground falls away at the bluff, and look down on the Sprague River winding through the meadow, with timbered ridges stacked up behind it and mountains past those. Nobody else's truck is parked here, and nobody is going to ask you to move it. You've got all afternoon, and you're spending it on your own ground.\nThe Land And Where It Sits\nRim Drive runs right to this lot, and on the recorded plat the lot fronts it. You're looking at 2.42 acres of level, open high desert on a tableland above the Sprague River valley, near Sprague River, in Klamath County, Oregon. Elevation runs from 4,560 to 4,569 feet. That's nine feet of change across a whole parcel, so for any practical purpose the ground you'd use is flat, and your tent, trailer and truck all sit level. Low sage and bunchgrass grow across bare, light soil, with juniper dotted over the lot. Dark lava rock pokes up between the clumps. Denser juniper and pine cover surrounding ground. Rim Drive is a public road that the county does not maintain, and no road district covers it. Klamath County rates the wildfire hazard on this ground high, which is why the county attaches fire safety rules to any home built here.\nWhy This Land Stands Out\nA view you own: You don't have to drive anywhere to see the river. Walk to the bluff on your own lot and the whole valley is laid out below you.\nA full size lot: At 2.42 acres, this lot clears the county's two acre minimum for this zone. You get room to spread out, park a trailer, set up camp, and keep plenty of space between you and a neighbor.\nDeer country: Three quarters of the country around here is public land, and it holds deer.\nCell coverage: Cell coverage reaches the parcel, enough to pull a forecast, call home from camp, or send a photo of that view.\nPublic road frontage: The lot fronts Rim Drive, a public road, and that matters later: Klamath County won't issue building permits without proof of legal access to a public road.\nWhat You Can Do Here\nMake camp here. Camping is allowed on this lot for up to 21 days in any six month period. Bring a tent, a camper or a trailer, and it's your camp. While you camp, nothing hooks into a septic system, so bring a self contained camper or a portable toilet.\nRun your hunting season from it. A licensed hunter gets up to 42 camping days during a state sanctioned season, twice the usual limit. Park the truck, stage your gear, hunt public land, and come back to eat at your own table.\nPut up a shed. Accessory buildings are a permitted use in this zone. An accessory building 14 feet tall or under can sit as close as 5 feet from a side or rear line, so a gear shed or a carport fits without crowding the lot.\nBring the animals. Large animals such as horses are allowed outright in this zone, up to two per acre, and small animals up to 24 per acre.\nBuild later, through the county. The lot is zoned Rural Residential. A single family home is a permitted use there, through the county's site plan review, and veterans get a 10 percent discount on site plan review fees. Manufactured homes are allowed outright, and a mobile home needs a conditional use permit. County setbacks in this zone are 25 feet in front, 10 feet on each side and 25 feet in back, with a 35 foot height limit. Legal lot status is a county Planning determination made parcel by parcel, so a house is a plan you take to the county, not a promise from me. Because of that high wildfire hazard rating, the county requires Class B roofing, a spark arrestor, and a 30 foot fuel break around any home you build.\nUtilities And Off-Grid Planning\nPlan the services in this order: water, septic, then power. For water, Oregon allows an exempt domestic well without a water right, up to 15,000 gallons a day, and watering a lawn or garden of a half acre or less is exempt too. Septic is the step people skip. Oregon requires a septic system for a house, and the first move is a county site evaluation, currently $921, where a county specialist digs test pits and decides whether the lot works and what system it will take. Going off grid does not change that. A composting toilet or graywater recycling does not replace septic under Oregon rules, and only the owner or a licensed installer can put one in. For cooking and heat, no piped natural gas service area covers this ground, so propane is the answer.\nAnnual Ownership Costs\nHolding this lot is cheap. Rural land in Klamath County outside town is taxed at roughly half the town rate. Oregon also taxes property on the lower of assessed value and market value, and assessed value can only grow by a capped amount each year, so your bill doesn't jump to match your purchase price the year after closing. No road district covers Rim Drive, so there is no road assessment on the bill either. If you build later, ask an insurance agent about coverage before you break ground, because I can't quote that cost for you.\nPublic Lands And Recreation\nDeer and elk both live in this country, and elk are by draw permit only, so you put in for that tag ahead of time rather than showing up and hoping. If you'd rather fish, the Sprague River below your bluff and the Williamson River both draw anglers. One more thing for camp: this land sits in a forest protection district with declared fire seasons and burn bans, so check the current fire restrictions before you light a campfire.\nThe Fremont-Winema National Forest is near, and Klamath Marsh National Wildlife Refuge makes a day trip for watching birds and wildlife.\nAbout Sprague River And The Area\nSprague River is a small community about 4 miles from your lot, about 15 minutes, and it's where you'll find gas. Chiloquin is about 27 miles, about 35 minutes. It has a small market and the Chiloquin Ranger District office, where you can pick up forest maps. Klamath Falls, the county seat, is about 54 miles, about an hour and ten, with full supermarkets and full services.\nFor bigger trips, the Highway 62 entrance to Crater Lake National Park is about 57 miles, about an hour and fifteen, and Rim Village on the crater rim is about 63 miles, about an hour and a half. Bend is about 138 miles, about two and a half hours. All of these are dry road drive times measured from this lot.\nStraight Answers\nCan I live in an RV on it? No. The county allows living in an RV only in narrow cases, such as while a home is under construction, and that takes a temporary use permit issued after the building permit.\nPrice And Owner Financing\nBuy it outright, or put $325 down and pay $275 a month, straight through me. No banks, no credit checks. Pay cash and the deed is yours at closing. Buy on terms and it's yours when the last payment clears.\nCash price: $21,500\nOr on terms:\nDown payment: $325\nMonthly payment: $275 for 120 months\nMonthly note fee: $10\nMonthly tax escrow: $5\nOne time doc fee: $249\nAnnual property taxes: $51 a year\n$574 gets you started ($325 down + $249 doc fee).\nOn financed purchases you're covered for 90 days: a refund of what you paid for the land, or a swap for any other Skyline parcel. Fees are not included.\nHow Buying Works\n1. Send me a message through LandFlip with your name, cell number, email and the word Antler, and tell me cash or owner financing. That gets you $250 off.\n2. Pay the down payment plus the doc fee (cash buyers pay the cash price plus the doc fee).\n3. I send the paperwork to sign.\n4. Make your monthly payments.\n5. Your last payment clears and the deed is yours (cash: the deed is yours at closing).\nProperty Details\nLocation: near Sprague River, in Klamath County, Oregon\nAPN: R345424\nAcreage: 2.42 acres\nZoning: Rural Residential, two acre minimum\nTerrain: Level, open high desert, nine feet of change across the lot\nElevation: 4,560 to 4,569 feet\nRoad Access: Rim Drive, a public road the county does not maintain\nPower: Pacific Power territory, line extension quote required, solar is an option\nWater: Well\nAnnual Property Taxes: $51 a year\nReady To Make This Your Own?\n• The free property report, with the county rules, utilities and costs of owning in one place\n• Want a look before the drive? I'll send the drone video\n• The county planning and septic contacts, so you can confirm every step for your 2.42 acres\n• A copy of the recorded plat sheet showing the lot on Rim Drive\n• The full 120 month owner financing schedule, every payment spelled out\nReserve this parcel: message me with your name, cell, email and the word Antler, and I'll send the property report and take $250 off today.\nProperty details\nProperty\nType\nRecreational land\nAcreage\n2.42 Acres\nAnnual taxes\n$51\nCountry\nUnited States\nState\nOregon\nCounty\nKlamath County\nCity\nSprague River\nZIP code\n97639\nStreet address\nRim Dr\nZoning\nResidential\nParcel number (APN)\nR345424\nListing ID\n424815Terrain and access\nTerrain\nLevel Land · Desert\nRoad access\nDirt RoadLand use and cover\nCurrent use\nRecreational · HuntingUtilities and services\nUtilities\nCell Service\nInternet\nSatelliteTerms\nSale terms\nOwner Financed\nMaps & documents\nTopo Map\nPlat\nAerial Map\nLocation Map\nBrochure\nBrochure\nBrochure\nBrochure\nDirections\nFrom the community of Sprague River, head north on Sprague River Road, County Road 858, about 0.7 miles. Turn right onto Drews Road, County Road 599, and go east about 0.8 miles. Bear left onto Tableland Road and follow it northeast. Pass the first Rim Drive junction, and at the second, about 1 mile along, turn right onto Rim Drive and follow it east about 1 mile. The lot is on the right.\n42.47087, -121.46230Get Directions\nTags\nBluff\nCamping\nCell service\nDeer\nDesert\nFishing\nHunting\nIn subdivision\nInternet available\nJuniper trees\nLevel land\nMobile home\nMountain\nOwner financed\nRecreational\nRoad frontage\nRural\nSatellite\nShed\nUndeveloped\nValley\nWildlife\nListing history\nListing history\nDateEventPrice\nSep 4, 2026Price added$21,500\nSep 4, 2026Listed—\nEstimated monthly payment\n$139/mo\nEstimate only. Assumes 20% down ($4,300), 7.5% interest and a 20-year term. Excludes property taxes, insurance and closing costs, and is not an offer of credit.\n20% down is the friendly end of what land lenders ask. Many want 30–50% on raw acreage.\nUpdated Dec 8, 2026·Listing #424815\nCreate a free buyer profile\nSave listings, get an email when a price drops and keep your messages to sellers in one place.Join\nAsk about this landRules\nSend Skyline Land Partners a question. Replies go to the email address you provide.\nHave an account? Sign InFirst and last nameEmailPhoneMessageI'd like more information about \"Deer Camp Lot Above Sprague River.\" Is it still available?\nLeave this empty\nWant new listings by email? Choose your filters in search results and select Save Search and Get Alerts.Send Message\nBy sending, you agree to our terms and Privacy Policy. We send your inquiry to the seller or their team. We do not sell inquiries to lenders or third parties.\nListed by\nSkyline Land Partners4 More Listings\nJason Pancheau\nPortland, OR\nShow Phone\n971-509-6266Follow\nEverything on this listing comes from the seller: features, description, directions, sales history, photos, maps, boundaries and files. LANDFLIP and its advertisers publish it as is and make no guarantee, warranty or representation about it, express or implied. It is subject to errors, omissions, prior sale and withdrawal, so do your own due diligence before you buy. LANDFLIP is not a party to any part of a transaction between a buyer and a seller on this site. Questions about this property go to the seller, through the form on this page.\nMore from Skyline Land PartnersView This Seller\n1.02 Acres·$7,500\nJuniper Acre at the End of the Road\nConcho, Apache County, Arizona\n1.04 Acres·$7,500\nCampground Full, Your Concho Lot\nConcho, Apache County, Arizona\n1.14 Acres·$6,500\nCamp Now, Build Later on This Lot\nSanders, Apache County, Arizona\n1.14 Acres·$6,500\nSage Acre Near Petrified Forest\nSanders, Apache County, Arizona\nGet Land Smart\nBy United Country Real EstateA Beginner’s Guide to Buying Hunting Land\nBy Pat PorterTips for Buying Great Deer Hunting Land\nBy Curtis SeltzerTips for Hunting Hunting Land\nBy Eric KurfehsClearing Overgrown Hunting Land Without Destroying Wildlife Habitat\nBy Erik PetersonEight Questions to Ask Before You Owner-Finance Land\nBy PotlatchDelticHow Do You Assess the Wildlife on a Property You Are Considering?\nAnswer the December 2026 Pulse · LANDTHINK\nWhich issue should newly elected lawmakers make their top priority for landowners and buyers in 2027?\nLower property taxesProtect property rightsLower inflation and interest ratesLimit foreign land ownershipImprove rural roads, internet and powerProtect water rights\nVote\nVote to see the results so far.\nLand for Sale by Owner/\nOregon/\nKlamath County/\nSprague River\nExplore More\nBrowse Land\nLand for Sale by Owner\nLand Auctions\nLand for Lease\nSell Land\nAdvertise\nContact Us\nPolicies\nLANDFLIP Network\nFARMFLIPFarms for Sale\nRANCHFLIPRanches for Sale\nLOTFLIPLots of 20 Acres or Less\nAUCTIONFLIPLand Auctions\nCOMMERCIALFLIPCommercial Property\nLANDTHINKGet Land Smart\nSubscribe to the LANDFLIP newsletter\nLeave this emptySubscribe\nUnsubscribe at any time.\n© 2026 LANDFLIP, Inc. LANDFLIP® is a registered trademark.\nTerms of Use\n·Privacy Policy\n·Buying Land Safely\n·Cookie Preferences\n·Do Not Sell or Share My Personal Information\n$21,500\nSkyline Land PartnersAsk a Question"
+}

@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "redfin.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "redfin.com",
+  "title": "LOT #1 Brook Rd, Mclean, VA 22102",
+  "url": "https://www.redfin.com/VA/McLean/LOT-1-Brook-Rd-22102/home/205193483",
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T15:56:27.853344+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 405: Not Allowed"
+}

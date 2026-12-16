@@ -1,0 +1,172 @@
+{
+  "url": "https://www.finditpr.com/propiedad/19-Urb-Brooklyn-Arroyo-PR-00714/66876",
+  "title": "19, Urb. Brooklyn, Arroyo",
+  "region": "PR",
+  "source": "finditpr.com",
+  "lanes": [
+    "finditpr.com"
+  ],
+  "regions": [
+    "PR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T15:56:28.355620+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/19-Urb-Brooklyn-Arroyo-PR-00714/66876",
+  "canonical": "https://www.finditpr.com/propiedad/19-Urb-Brooklyn-Arroyo-PR-00714/66876",
+  "sha256": "b201d14931d6b87eb041d957312c80b1e3bdf02b8d6a6fdf32c60b78a53e024a",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "Excellent opportunity to own a concrete single-family home in the Brooklyn community of Arroyo, Puerto Rico. Situated on a 347.07-square-meter lot this pro",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Arroyo,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "165000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "165000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "19, Urb. Brooklyn, Arroyo - Casa en Venta | Findit",
+    "og:description": "Excellent opportunity to own a concrete single-family home in the Brooklyn community of Arroyo, Puerto Rico. Situated on a 347.07-square-meter lot this pro",
+    "og:url": "https://www.finditpr.com/propiedad/19-Urb-Brooklyn-Arroyo-PR-00714/66876",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://images.finditpr.com/stellar/PR9126129/3-cc7f8b344f2c03931a6c71036bf66e7f-m3-988692e039.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Arroyo",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "19, Urb. Brooklyn, Arroyo - Casa en Venta",
+    "twitter:description": "Excellent opportunity to own a concrete single-family home in the Brooklyn community of Arroyo, Puerto Rico. Situated on a 347.07-square-meter lot this pro",
+    "twitter:image": "https://images.finditpr.com/stellar/PR9126129/1-cc7f8b344f2c03931a6c71036bf66e7f-m1-5076a98877.jpg",
+    "sentry-trace": "16710b375da14c7d83589c31c40c055e-8c793bb81841873a-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=16710b375da14c7d83589c31c40c055e,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.742851310183339,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "19, Urb. Brooklyn, Arroyo",
+      "description": "Excellent opportunity to own a concrete single-family home in the Brooklyn community of Arroyo, Puerto Rico. Situated on a 347.07-square-meter lot this property features 2 bedrooms, 1 bathroom, a spacious primary bedroom, living room, dining room, kitchen, covered carport, and backyard. Originally designed with three bedrooms, two were combined to create an exceptionally spacious primary bedroom. The property offers a comfortable layout, functional living spaces, and outdoor space with great potential. An excellent opportunity for a primary residence or real estate investment. Schedule your showing today!",
+      "url": "https://www.finditpr.com/propiedad/19-Urb-Brooklyn-Arroyo-PR-00714/66876",
+      "image": [
+        "https://images.finditpr.com/stellar/PR9126129/1-cc7f8b344f2c03931a6c71036bf66e7f-m1-5076a98877.jpg",
+        "https://images.finditpr.com/stellar/PR9126129/2-cc7f8b344f2c03931a6c71036bf66e7f-m2-33cae5d01f.jpg",
+        "https://images.finditpr.com/stellar/PR9126129/3-cc7f8b344f2c03931a6c71036bf66e7f-m3-988692e039.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "19, Urb. Brooklyn",
+        "addressLocality": "Arroyo",
+        "addressRegion": "PR",
+        "postalCode": "00714",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.97447535,
+        "longitude": -66.0603595
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "165000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 2,
+      "numberOfBathroomsTotal": 1,
+      "additionalType": "https://schema.org/House",
+      "yearBuilt": 1964,
+      "provider": {
+        "@type": "Organization",
+        "name": "Stellar MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Arroyo",
+          "item": "https://www.finditpr.com/arroyo/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "19, Urb. Brooklyn",
+          "item": "https://www.finditpr.com/propiedad/19-Urb-Brooklyn-Arroyo-PR-00714/66876"
+        }
+      ]
+    }
+  ],
+  "text": "19, Urb. Brooklyn, Arroyo - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nArroyo\n/\n19, Urb. Brooklyn\n19, Urb. Brooklyn\nArroyo, PR 00714\nGuardarCompartirReportarDestacar\nDestacar\n3 fotos\n19, Urb. Brooklyn\nArroyo, PR 00714\n$165,000\nCasa en venta\n2 cuartos\n1 baño\n347.086 m2\nFindit ID: 66876\nPublicado hace 14 días\n$165,000\nFindit ID: 66876\nPublicado hace 14 días\nCasa en venta\n2 cuartos\n1 baño\n347.086 m2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nExcellent opportunity to own a concrete single-family home in the Brooklyn community of Arroyo, Puerto Rico. Situated on a 347.07-square-meter lot this property features 2 bedrooms, 1 bathroom, a spacious primary bedroom, living room, dining room, kitchen, covered carport, and backyard. Originally designed with three bedrooms, two were combined to create an exceptionally spacious primary bedroom. The property offers a comfortable layout, functional living spaces, and outdoor space with great potential. An excellent opportunity for a primary residence or real estate investment. Schedule your showing today!\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: 1964\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 17.97448, -66.06036\nInterior\nCuartos: 2\nAire Acondicionado: --\nBaños Completos: 1\nMedios Baños: --\nEspacios de estacionamientos: 2\nTipo de estacionamiento: Garage\nPiso: --\nExterior\nÁrea exterior: 347.086 m2\nElectrodomésticos\nNone\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Oralyn Garcia Ramos(787) •••-••••Mostrar\nORALYN GARCIA REAL ESTATE(787) •••-••••Mostrar\nInformación de la fuente\nMLS: Stellar MLSMLS ID: PR9126129\nÚltima actualización:3 dic 2026, 7:55 AM\nLa información del IDX de Stellar MLS se proporciona exclusivamente para uso personal y no comercial, y no puede utilizarse para ningún otro propósito que no sea identificar posibles propiedades en las que los consumidores puedan estar interesados en comprar. La información se considera fiable pero no está garantizada.\nInformación de las propiedades presentada por la agencia MLS local: Bluepath Group LLC - contact@finditpr.com\nExplora más en Arroyo\nCasas en venta en Arroyo\nCasas en venta en 00714\nCasas baratas en venta en Arroyo\nCasas en venta en Pueblo de Arroyo\nCasas en venta en Palmas\nCasas en venta en Ancones\nCasas en venta en Guasimas\nPropiedades Similares\n11, Quintas De Guasima, Arroyo\n$146,000\n11, Quintas De Guasima\nArroyo 00714 PR\n3 cuartos\n1 baño\n740 ft2\nCasa en venta\nCORAL REALTY\nPublicado hace 1 día\n184, Calle Mango, Arroyo\n$289,900\n184, Calle Mango\nArroyo 00714 PR\n7 cuartos\n2,677 ft2\nCasa en venta\nBOCHECIAMP REAL ESTATE\nPublicado hace 1 día\nComunidad Las 500 Calle Cuarzo Parcela 131, Arroyo\nOpcionada\n$99,000\nComunidad Las 500 Calle Cuarzo Parcela 131\nArroyo 00714 PR\n3 cuartos\n1 baño\n1,300 ft2\nCasa en venta\nKW Puerto Rico\nPublicado hace 1 día\nPueblos Cercanos\nGuayama\nPatillas\nCayey\nMaunabo\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

@@ -1,0 +1,181 @@
+{
+  "url": "https://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co",
+  "title": "Your Own Off-Road Basecamp, $179 Down, No Bank",
+  "region": "US",
+  "source": "landflip.com",
+  "lanes": [
+    "landflip.com"
+  ],
+  "regions": [
+    "US"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T15:56:25.520625+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co",
+  "canonical": "https://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co",
+  "sha256": "209711262cd86e7d6374cd69f40e616feea8db35ca232f5e27889752d060d48b",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "theme-color": "#318603",
+    "description": "4.98 acres for sale in Blanca, Costilla County, Colorado. Your Own Off-Road Basecamp. Asking $7,999. Owner financing available. View property details on LANDFLIP.",
+    "twitter:domain": "landflip.com",
+    "fb:app_id": "724629387558007",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "LANDFLIP",
+    "apple-mobile-web-app-status-bar-style": "black",
+    "og:title": "Your Own Off-Road Basecamp - 4.98 Acres for Sale - Costilla County, CO",
+    "og:description": "4.98 acres for sale in Blanca, Costilla County, Colorado. Your Own Off-Road Basecamp. Asking $7,999. Owner financing available. View property details on LANDFLIP.",
+    "og:url": "https://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co",
+    "og:site_name": "LANDFLIP",
+    "og:image": "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-thdvugpq_detail.jpg",
+    "og:image:alt": "Your Own Off-Road Basecamp, $179 Down, No Bank, Blanca, Costilla County, Colorado",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@landflip",
+    "twitter:creator": "@landflip",
+    "twitter:title": "Your Own Off-Road Basecamp - 4.98 Acres for Sale - Costilla County, CO",
+    "twitter:description": "4.98 acres for sale in Blanca, Costilla County, Colorado. Your Own Off-Road Basecamp. Asking $7,999. Owner financing available. View property details on LANDFLIP.",
+    "twitter:image": "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-thdvugpq_detail.jpg",
+    "twitter:image:alt": "Your Own Off-Road Basecamp, $179 Down, No Bank, Blanca, Costilla County, Colorado",
+    "sentry-trace": "188838b50eea40809a7793b7f604d4c2-848be1589a18aa90-0",
+    "baggage": "sentry-trace_id=188838b50eea40809a7793b7f604d4c2,sentry-environment=production,sentry-release=25fdebc,sentry-public_key=e38e49453492bf7dd4e4e13d3c073294,sentry-org_id=4511870289707008,sentry-transaction=middleware%20GET,sentry-sampled=false,sentry-sample_rand=0.6698546382885635,sentry-sample_rate=0.001"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Land for Sale by Owner",
+          "item": "https://www.landflip.com/land-fsbo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Colorado",
+          "item": "https://www.landflip.com/land-for-sale/colorado"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Costilla County",
+          "item": "https://www.landflip.com/land-for-sale/colorado/costilla-county"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Blanca",
+          "item": "https://www.landflip.com/land-for-sale/colorado/blanca-city"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co",
+      "url": "https://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co",
+      "name": "Your Own Off-Road Basecamp, $179 Down, No Bank",
+      "description": "A lifted Xterra tried to reach this one and turned back. The driver's verdict: a good 4x4 truck would make it just fine. It sits on a ridge in a field of lava rock. He said it feels like a safari. That road is the perk: it keeps the crowds out, and your camp is at the end. $179 down, then $179 a…",
+      "image": [
+        "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-thdvugpq_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-awknhglk_detail.webp",
+        "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-hpicivee_detail.webp",
+        "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-pxzshbur_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-vgyhskcp_detail.webp",
+        "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-idzdffnd_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-ltulirbf_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-hwsamqwl_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-zugaywbs_detail.webp",
+        "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-jijzhifs_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-szlblcon_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-aysbsfvr_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-hbsnwgla_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-vdijkcyu_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-rmqpwkaq_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-slyltvnz_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-fejbkhlw_detail.webp",
+        "https://cdn.landflip.com/listings/420639/your-own-off-road-basecamp-179-down-no-bank-blanca-costilla-county-colorado-fijvtrbz_detail.webp",
+        "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-rnholeyh_detail.webp",
+        "https://cdn.landflip.com/listings/420639/4-98-acres-near-mount-blanca-in-co-blanca-costilla-county-colorado-mjdimadc_detail.webp"
+      ],
+      "datePosted": "2026-06-09T19:36:00.000Z",
+      "dateModified": "2026-12-15T23:00:10.006Z",
+      "mainEntity": {
+        "@type": "Place",
+        "name": "Your Own Off-Road Basecamp, $179 Down, No Bank",
+        "address": {
+          "@type": "PostalAddress",
+          "postalCode": "81123",
+          "addressLocality": "Blanca",
+          "addressRegion": "CO",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.3567,
+          "longitude": -105.4904
+        },
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Acreage",
+            "value": 4.98,
+            "unitCode": "ACR"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Price per acre",
+            "value": 1606,
+            "unitText": "USD per acre"
+          }
+        ]
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 7999,
+        "priceCurrency": "USD",
+        "url": "https://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-06-09T19:36:00.000Z",
+        "seller": {
+          "@type": "RealEstateAgent",
+          "name": "Easylanding Properties",
+          "url": "https://www.landflip.com/seller/26395/easylanding-properties",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Boulder",
+            "addressRegion": "CO",
+            "addressCountry": "US"
+          },
+          "telephone": "954-758-5965"
+        },
+        "priceSpecification": [
+          {
+            "@type": "PriceSpecification",
+            "price": 8500,
+            "priceCurrency": "USD",
+            "validFrom": "2026-06-09T19:36:00.000Z",
+            "validThrough": "2026-11-25T17:04:46.952Z"
+          },
+          {
+            "@type": "PriceSpecification",
+            "price": 6999,
+            "priceCurrency": "USD",
+            "validFrom": "2026-11-25T17:04:46.952Z",
+            "validThrough": "2026-12-02T13:28:22.796Z"
+          },
+          {
+            "@type": "PriceSpecification",
+            "price": 7999,
+            "priceCurrency": "USD",
+            "validFrom": "2026-12-02T13:28:22.796Z"
+          }
+        ]
+      }
+    }
+  ],
+  "text": "Your Own Off-Road Basecamp - 4.98 Acres for Sale - Costilla County, CO | LANDFLIP\nSkip to content\nCookies on this site\nEssential cookies keep the site working. Analytics and advertising follow regional defaults and your choices. Select Essential Only to turn both off, or Manage to review your settings. Details in the Cookie Policy.\nAccept AllEssential OnlyManage\nMenuSearch LandLand Pros\nAISearchSearch or describe landSearch or describe20 acres in TN20 acres with a creek20 acres with a creek in Tennessee under $200,000Hunting in TXHunting land in TexasHunting land in Texas under $500,000Land in GALand with a pond in GAWooded land in Georgia with a pond and a cabinSearchSearch or describe landSearch or describe\nUse My Location\nList Your Land\nJoin\nSign In\nLand for Sale by Owner/\nColorado/\nCostilla County/\nBlanca\nSaveShareHideReport\nhttps://www.landflip.com/land/420639/4-98-acres-near-mount-blanca-in-co-costilla-co·Listing #420639·Printed from a listing updated Dec 15, 2026\nPhotosVideoMap\nShowcase\n1 / 20\nShowcase\n1 / 20\nPhoto 1 of 20.\nLoading map\nPlay the video tour for Your Own Off-Road Basecamp, $179 Down, No Bank\nYour Own Off-Road Basecamp, $179 Down, No Bank\nBlanca, Costilla County, Colorado 81123\n$7,999\n4.98 Acres\nAbout this land\nA lifted Xterra tried to reach this one and turned back. The driver's verdict: a good 4x4 truck would make it just fine.\nIt sits on a ridge in a field of lava rock. He said it feels like a safari. That road is the perk: it keeps the crowds out, and your camp is at the end.\n$179 down, then $179 a month for 60 months. No bank, no credit check. Camp on it while you pay.\nTell us what you drive, and we'll send the map pin.\nPicture your third trip out here\nIt's been one of those weeks. Traffic both ways, phone buzzing, people everywhere. Friday, you load the rig and go.\nThen the pavement ends. The tires hit dirt, dust fills the mirror, and you feel your shoulders drop a little. You're not there yet, but the week is already behind you.\nYou know the road from here, and it's your favorite part. You take it slow over the lava rock, get up on the ridge, and turn off the engine.\nNothing. No neighbor's generator. No campground music. Just the wind moving across the valley and, once it gets dark, a sky full of stars.\nYour phone lost its signal a while back. Good. You came out here to disconnect. And around the second coffee on Saturday morning, you start to reconnect, with yourself, or with whoever you brought along.\nThat's when you catch yourself thinking: \"Best idea I've had in years. And it costs me about six dollars a day.\"\nYou can camp up to 14 days every 3 months, no permit needed, from day one. Fort Garland is about 10 miles away for gas and basics. Take it slow on the last stretch.\nThe simple way to get it\n• $179/mo for 60 months, about $6 a day\n• $468 to reserve it today: $179 down + $289 doc fee\n• Your down payment is refundable for 30 days.\n• Pay it off early anytime, no penalty.\nWant to pay it off faster, or pay cash? Talk to us first. The less we finance, the better your price. (The price at the top of this page is for cash.)\nGOOD TO KNOW\n• The road is rough and barely maintained. We can't promise your rig will make it, so tell us what you drive before you reserve.\n• Winter is hard up there. Plan your first trip for the warmer months.\n• Phone and GPS cut out. Download your map before you leave town.\n• It's a tent and 4x4 lot. Want to pull in an RV or build soon? Ask us, we have easier ones.\nWho you're dealing with\nI'm JB. I started Easylanding Properties because banks don't want to lend on empty land, and realtors don't want to sell it: the commission is too small. So people who just want a piece of land of their own end up with nobody to help them. That's the gap we fill.\nThe first time I bought land myself, I ran into problems I didn't see coming. So now we check title, legal access, back taxes and flood zone, and we tell you the hard parts too, like this road.\nYour contract is directly with us. When it's paid off, the warranty deed is recorded in your name.\nSo, what do you drive?\nReaching us takes about a minute:\n1. Tap \"Ask a Question\" on this page.\n2. Leave your name, email and phone.\n3. Tell us what you drive and what your first trip would look like.\nWe'll get back to you within 24 hours, usually sooner, with the map pin and the video. Then we'll look at it together and see if it's the right spot for you. If it isn't, we'll tell you, and help you find one that is.\nProperty details\nProperty\nType\nLand\nAcreage\n4.98 Acres\nPrice per acre\n$1,606/acre\nAnnual taxes\n$126\nCountry\nUnited States\nState\nColorado\nCounty\nCostilla County\nCity\nBlanca\nZIP code\n81123\nZoning\nResidential\nParcel number (APN)\n70318220\nListing ID\n420639\nThe median asking price for listings over 3 acres in Costilla County is $1,638 per acre, based on 291 available listings on LANDFLIP. Asking prices are not verified closing prices.Terrain and access\nTerrain\nGently Rolling\nRoad access\nDirt RoadTerms\nSale terms\nOwner Financed\nMaps & documents\nAerial Map\nLocation Map\nParcel Map\nDirections\nHead toward Smith Ave\n102 ft\nTurn left onto Smith Ave\n0.2 mi\nTurn left onto US-160 E/Main St/E US Hwy 160\nContinue to follow US-160 E\n2.6 mi\nTurn right onto Rd 17/Smith Ln\n5.9 mi\nRd 17/Smith Ln turns right and becomes Seventeenth St\n1.0 mi\nSeventeenth St turns right and becomes Aztec Ave\n0.8 mi\nTurn left onto 20th St\nDestination will be on the right\n37.35670, -105.49040Get Directions\nTags\nGently rolling\nOwner financed\nValley\nListing history\nListing history\nDateEventPriceRelative price\nDec 2, 2026Price increased$7,999+$1,000\nNov 25, 2026Price reduced$6,999−$1,501\nJun 9, 2026Price added$8,500\nJun 9, 2026Listed—\nEstimated monthly payment\n$52/mo\nEstimate only. Assumes 20% down ($1,600), 7.5% interest and a 20-year term. Excludes property taxes, insurance and closing costs, and is not an offer of credit.\n20% down is the friendly end of what land lenders ask. Many want 30–50% on raw acreage.\nUpdated Dec 15, 2026·Listing #420639\nCreate a free buyer profile\nSave listings, get an email when a price drops and keep your messages to sellers in one place.Join\nAsk about this landRules\nSend Easylanding Properties a question. Replies go to the email address you provide.\nHave an account? Sign InFirst and last nameEmailPhoneMessageI'd like more information about \"Your Own Off-Road Basecamp, $179 Down, No Bank.\" Is it still available?\nLeave this empty\nWant new listings by email? Choose your filters in search results and select Save Search and Get Alerts.Send Message\nBy sending, you agree to our terms and Privacy Policy. We send your inquiry to the seller or their team. We do not sell inquiries to lenders or third parties.\nListed by\nEasylanding Properties15 More Listings\nJean-Baptiste Ournac\nBoulder, CO\nShow Phone\n954-758-5965easylandingproperties.comFollow\nEverything on this listing comes from the seller: features, description, directions, sales history, photos, maps, boundaries and files. LANDFLIP and its advertisers publish it as is and make no guarantee, warranty or representation about it, express or implied. It is subject to errors, omissions, prior sale and withdrawal, so do your own due diligence before you buy. LANDFLIP is not a party to any part of a transaction between a buyer and a seller on this site. Questions about this property go to the seller, through the form on this page.\nMore from Easylanding PropertiesView This Seller\nShowcase\n10 Acres·$15,999\nOwn the Lot Next Door Too. $169 Down, No Bank\nJaroso, Costilla County, Colorado\nShowcase\n0.22 Acre·$8,500\nTrade Traffic for Tall Pines. $199 Down, No Bank\nFlorahome, Putnam County, Florida\n4.96 Acres·$8,500\nOwn Land Without a Bank, $200 Down to Start\nBlanca, Costilla County, Colorado\n4.92 Acres·$8,499\nHe Sold His Land and Regretted It for 15 Years\nSan Luis, Costilla County, Colorado\n2.35 Acres·$8,999\nYour Winter Escape in AZ, $350 Down\nYucca, Mohave County, Arizona\n5.14 Acres·$8,499\nSpace and Peace, No Bank Needed\nBlanca, Costilla County, Colorado\n5.15 Acres·$8,500\nOff-The-Path Land for Campers & Atv\nSan Luis, Costilla County, Colorado\n5.05 Acres·$8,500\nOff-Grid Homestead Colorado\nBlanca, Costilla County, Colorado\nGet Land Smart\nBy Jonathan GoodeBuying Land for the First Time, Where do I Start?\nBy Erik PetersonEight Questions to Ask Before You Owner-Finance Land\nBy Robert KingLand Loans: Advice from a Land Lender\nBy PotlatchDelticWhy It’s a Good Time to Buy Land\nBy PotlatchDelticThings to Consider When Purchasing Recreational Land\nBy Pat PorterFinancing Rural Real Estate\nAnswer the December 2026 Pulse · LANDTHINK\nWhich issue should newly elected lawmakers make their top priority for landowners and buyers in 2027?\nLower property taxesProtect property rightsLower inflation and interest ratesLimit foreign land ownershipImprove rural roads, internet and powerProtect water rights\nVote\nVote to see the results so far.\nLand for Sale by Owner/\nColorado/\nCostilla County/\nBlanca\nExplore More\nBrowse Land\nLand for Sale by Owner\nLand Auctions\nLand for Lease\nSell Land\nAdvertise\nContact Us\nPolicies\nLANDFLIP Network\nFARMFLIPFarms for Sale\nRANCHFLIPRanches for Sale\nLOTFLIPLots of 20 Acres or Less\nAUCTIONFLIPLand Auctions\nCOMMERCIALFLIPCommercial Property\nLANDTHINKGet Land Smart\nSubscribe to the LANDFLIP newsletter\nLeave this emptySubscribe\nUnsubscribe at any time.\n© 2026 LANDFLIP, Inc. LANDFLIP® is a registered trademark.\nTerms of Use\n·Privacy Policy\n·Buying Land Safely\n·Cookie Preferences\n·Do Not Sell or Share My Personal Information\n$7,999\nEasylanding PropertiesAsk a Question"
+}

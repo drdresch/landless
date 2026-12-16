@@ -1,0 +1,85 @@
+{
+  "kind": "existing",
+  "id": "dayscreek",
+  "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+  "checkedAt": "2026-12-16T15:56:19.511575+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+  "canonical": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+  "sha256": "8ceeec7ff07bcdc4ca61ed5a1f820aae66d141c2c81d4c049a1a7df4d48437f8",
+  "meta": {
+    "format-detection": "telephone=no",
+    "": "https://www.zillowstatic.com/static/images/social/share_thumbnail.png",
+    "referrer": "always",
+    "viewport": "width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0",
+    "msapplication-TileColor": "#3366b8",
+    "msapplication-TileImage": "https://www.zillowstatic.com/static/images/logos/zillow-logo-win8-tile.png",
+    "msapplication-config": "none",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
+    "fb:app_id": "172285552816089",
+    "google-translate-customization": "691f1bfccade71b5-c065751219a379dd-g64cedb67f5ea020a-a",
+    "google-signin-clientid": "238648973530.apps.googleusercontent.com",
+    "google-signin-scope": "openid profile email",
+    "google-signin-cookiepolicy": "single_host_origin",
+    "og:site_name": "Zillow",
+    "description": "Zillow has 31 photos of this $189,000 34.02 Acres lot located at 750 Ferguson Ln, Days Creek, OR 97429 MLS #781356577.",
+    "author": "Zillow, Inc.",
+    "Copyright": "Copyright (c) 2006-2026 Zillow, Inc.",
+    "ROBOTS": "ALL",
+    "og:type": "zillow_fb:home",
+    "og:zillow_fb:address": "750 Ferguson Ln",
+    "zillow_fb:beds": "0",
+    "zillow_fb:baths": "0",
+    "zillow_fb:description": "This is a Vacant Land. It is located at 750 Ferguson Ln, Days Creek, OR.",
+    "og:title": "750 Ferguson Ln, Days Creek, OR 97429 | MLS #781356577 | Zillow",
+    "og:url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+    "og:image": "https://photos.zillowstatic.com/fp/c36d2a45aad681e32fb97b3e6d885f77-cc_ft_1536.jpg",
+    "og:description": "This is a Vacant Land. It is located at 750 Ferguson Ln, Days Creek, OR.",
+    "next-head-count": "57",
+    "pod-group-name": "web-platform-render-for-sale-page-sub-app"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "RealEstateListing",
+        "Product"
+      ],
+      "@id": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "name": "750 Ferguson Ln, Days Creek, OR 97429",
+      "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/c36d2a45aad681e32fb97b3e6d885f77-p_d.jpg",
+      "description": "NOT A DRIVE-BY — REALTOR MUST BE PRESENT FOR ALL SHOWINGS!Beautiful riverfront property offering privacy, incredible potential, and the opportunity to create your own peaceful retreat. Enjoy spectacular mountain views, fresh country air, and the tranquility of nature. Follow the path down to your own private spot along the South Umpqua River—perfect for camping, fishing, relaxing, or simply enjoying the sounds of the water.Wildlife is abundant, making this a true nature lover’s getaway. Despite the secluded feel, you’re just minutes from I-5 and a short drive to both Grants Pass and Roseburg. Whether you envision building your dream home, creating a weekend escape, or simply owning your own piece of riverfront paradise, this property is worth exploring. Schedule a showing with your REALTOR today!",
+      "inLanguage": "en-US",
+      "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "itemOffered": {
+          "@context": "https://schema.org",
+          "@type": "Place",
+          "name": "750 Ferguson Ln, Days Creek, OR 97429",
+          "address": {
+            "@context": "https://schema.org",
+            "@type": "PostalAddress",
+            "streetAddress": "750 Ferguson Ln",
+            "addressLocality": "Days Creek",
+            "addressRegion": "OR",
+            "postalCode": "97429"
+          },
+          "geo": {
+            "@context": "https://schema.org",
+            "@type": "GeoCoordinates",
+            "latitude": 42.928246,
+            "longitude": -123.06477
+          },
+          "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/"
+        },
+        "price": 189000,
+        "priceCurrency": "USD",
+        "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ],
+  "text": "750 Ferguson Ln, Days Creek, OR 97429 | MLS #781356577 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 31 photos\n$189,000\n750 Ferguson Ln, Days Creek, OR 97429\n--beds\n0baths\n34.02Acres\nUnimproved Land\nBuilt in ----\n34.02 Acres Lot\n$-- Zestimate®\n$--/sqft\n$-- HOA\nWhat's special\nFresh country airRiverfront property offering privacySpectacular mountain viewsTranquility of nature\nNOT A DRIVE-BY — REALTOR MUST BE PRESENT FOR ALL SHOWINGS!Beautiful riverfront property offering privacy, incredible potential, and the opportunity to create your own peaceful retreat. Enjoy spectacular mountain views, fresh country air, and the tranquility of nature. Follow the path down to your own private spot along the South Umpqua River—perfect for camping, fishing, relaxing, or simply enjoying the sounds of the water.Wildlife is abundant, making this a true nature lover’s getaway. Despite the secluded feel, you’re just minutes from I-5 and a short drive to both Grants Pass and Roseburg. Whether you envision building your dream home, creating a weekend escape, or simply owning your own piece of riverfront paradise, this property is worth exploring. Schedule a showing with your REALTOR today!Show more\n111 days\non Zillow\n568\nviews\n65\nsaves\nMonthly payment\nEstimated monthly payment$1,822\nPrincipal & interest$1,547\nMortgage insurance$0\nProperty taxes$170\nHome insurance$105\nHOA fees$0\nUtilitiesNot included\nAll calculations are estimates and provided by Zillow, Inc. for informational purposes only. Actual amounts may vary.\nHOA fees may include property taxes on listings classified as Co-Ops. Contact the listing agent and/or owner for fee details.\nSee how much you could borrow to make a competitive offer.\nGet pre-qualified\nContact agentLoading"
+}

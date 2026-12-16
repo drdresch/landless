@@ -1,0 +1,47 @@
+{
+  "url": "https://parkmarketplace.com/listings/colorado-rockies-campground-closed/",
+  "title": "Colorado Rockies Campground",
+  "region": "US",
+  "source": "parkmarketplace.com",
+  "lanes": [
+    "parkmarketplace.com"
+  ],
+  "regions": [
+    "US"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T15:56:28.334339+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://parkmarketplace.com/listings/colorado-rockies-campground-closed/",
+  "canonical": "https://www.parkmarketplace.com/listings/colorado-rockies-campground-closed/",
+  "sha256": "d6cb97cc562e570b105ad8b7bbed493f46e66bc08472fb7eb4936c7fd02b5c07",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "description": "Campground — closed.",
+    "og:type": "website",
+    "og:title": "Colorado Rockies Campground — Sold | Park Marketplace",
+    "og:description": "Campground — closed.",
+    "og:url": "https://www.parkmarketplace.com/listings/colorado-rockies-campground-closed/",
+    "og:image": "https://www.parkmarketplace.com/images/campground-tents.jpg"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "Colorado Rockies Campground",
+      "description": "Campground — closed.",
+      "url": "https://www.parkmarketplace.com/listings/colorado-rockies-campground-closed/",
+      "image": "https://www.parkmarketplace.com/images/campground-tents.jpg",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Colorado"
+      },
+      "broker": {
+        "@type": "RealEstateAgent",
+        "name": "Park Marketplace",
+        "url": "https://www.parkmarketplace.com/"
+      }
+    }
+  ],
+  "text": "Colorado Rockies Campground — Sold | Park Marketplace\nPark Marketplace\nOutdoor Hospitality\n☰\nListings\nResources\nInsights\nSell / Valuation\nAbout\nContact\nHome / Listings / Colorado Rockies Campground\nSoldCampground\nColorado Rockies Campground\nColorado\nPrice$2,500,000\nLocationColorado\nWhat’s my park worth? Talk to a broker\nAbout this property\nCampground — closed.\nThis property has sold. Browse our current listings or get a free valuation if you’re thinking of selling.\nMore listings\nMoab RV Park — Moab, Utah\nWhitewater RV Park — Mountain View, Arkansas\nGolden Colorado Campground — Golden, Colorado\nPark Marketplace\nMarketplace for RV Parks, Campgrounds, Tiny Home Villages & Glamping Resorts\nPark Marketplace LLC · Licensed Real Estate Brokerage · Serving buyers and sellers across all 50 states.\nExplore\nCurrent listings\nLuxury division\nFree valuation\nAbout the team\nContact\nResources\nOwner resources\nMarket insights\nCourses & mastermind\nDeal alerts\nFree valuation\nContact\n[email protected]\n(720) 248-7175\n© 2026 Park Marketplace LLC. All rights reserved.\nSite admin"
+}

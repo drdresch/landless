@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "redfin.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "redfin.com",
+  "title": "12205 Waples Mill Rd, Oakton, VA 22124",
+  "url": "https://www.redfin.com/VA/Oakton/12205-Waples-Mill-Rd-22124/home/9509392",
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T15:56:25.857828+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 405: Not Allowed"
+}

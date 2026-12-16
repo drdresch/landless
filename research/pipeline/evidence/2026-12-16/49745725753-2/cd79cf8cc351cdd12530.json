@@ -1,0 +1,111 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $225,000      3 Beds ⋅    2 Baths ⋅    220231733 MLS    What a remarkable opportunity in beautiful Rogue River, just 5 miles from the I-5 freeway and approximately 30 minutes from both Medford and Grants Pass. This gorgeous 2.53-acre property offers a peaceful, park-like setting with excellent road access, beautiful mature trees, and incredibly flat, usable acreage. Whether you envision building your dream home, creating a small farm, or simply enjoying the privacy and beauty of country living, this property offers tremendous potential. The essentials are already in place, including a well, septic system, and power. The existing manufactured home is livable but not financeable, offering the potential to live on the property while building your dream home and eventually removing the existing home. Buyer to perform their own due diligence regarding permitted uses and development possibilities. A truly special setting combining convenience, natural beauty, and usable acreage. Opportunities like this are becoming harder to find.   7310 W Evans Creek Road, Rogue River                 Listing courtesy of John L. Scott Medford.      ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/220231733/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-16T15:56:27.923774+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/220231733/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/220231733/",
+  "sha256": "eff975f4e1fa1fc6bd1f80583f3e42e43eabf257c20a9a835bf73c5efcc7091e",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 7310 W Evans Creek Road, Rogue River, 97537 has 2 bedrooms, 1 bathrooms with 840 square feet.",
+    "keywords": "7310 W Evans Creek Road, Rogue River, 97537, MLS® Number 220231733",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/220231733/",
+    "og:type": "website",
+    "og:title": "7310 W Evans Creek Road, Rogue River, 97537",
+    "og:image": "https://property-images.realgeeks.com/ordatashare2/ea11e0e14c1dc734f81cf929e09c2dcb.jpg",
+    "og:description": "Property 7310 W Evans Creek Road, Rogue River, 97537 has 2 bedrooms, 1 bathrooms with 840 square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "7310 W Evans Creek Road",
+    "og:locality": "Rogue River",
+    "og:postal-code": "97537",
+    "og:latitude": "42.526034",
+    "og:longitude": "-123.18386",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b174d6bb0122d95f73777a8"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/220231733/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/220231733/",
+      "name": "7310 W Evans Creek Road, Rogue River",
+      "description": "What a remarkable opportunity in beautiful Rogue River, just 5 miles from the I-5 freeway and approximately 30 minutes from both Medford and Grants Pass. This gorgeous 2.53-acre property offers a peaceful, park-like setting with excellent road access, beautiful mature trees, and incredibly flat, usable acreage. Whether you envision building your dream home, creating a small farm, or simply enjoying the privacy and beauty of country living, this property offers tremendous potential. The essentials are already in place, including a well, septic system, and power. The existing manufactured home is livable but not financeable, offering the potential to live on the property while building your dream home and eventually removing the existing home. Buyer to perform their own due diligence regarding permitted uses and development possibilities. A truly special setting combining convenience, natural beauty, and usable acreage. Opportunities like this are becoming harder to find.",
+      "image": [
+        "https://property-images.realgeeks.com/ordatashare2/ea11e0e14c1dc734f81cf929e09c2dcb.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/3939123ce5ea7248b7afe7da220a2b8d.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/664055786500190e8886366fbf1e5b32.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/a5c70821d910c9121cafb08e100cddc5.jpg",
+        "https://property-images.realgeeks.com/ordatashare2/a6d4784df18dad1b685770178a5a645d.jpg"
+      ],
+      "datePosted": "2026-12-07",
+      "mainEntity": {
+        "@type": "Residence",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7310 W Evans Creek Road",
+          "addressLocality": "Rogue River",
+          "addressRegion": "OR",
+          "postalCode": "97537"
+        },
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 42.526034,
+          "longitude": -123.18386
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 840,
+          "unitText": "square feet"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 225000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "7310 W Evans Creek Road, Rogue River, 97537\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n7310 W Evans Creek Road, Rogue River, OR 97537\n$225,000\n2\nBD\n1\nBA\n840\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$225,000\nStatus\nACTIVE\nDays on Market\n9\nMLS#\n220231733\nSubtype\nResidential\nStyle\nTraditional\nYear Built\n1973\nBedrooms\n2\nBathrooms\n1\nFull Baths\n1\nLiving Area\n840\nLot Size\n110,206\nAcres\n2.53\nSubdivision\nMinthorne Subdivision\nNeighborhood\nMinthorne Subdivision\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nWhat a remarkable opportunity in beautiful Rogue River, just 5 miles from the I-5 freeway and approximately 30 minutes from both Medford and Grants Pass. This gorgeous 2.53-acre property offers a peaceful, park-like setting with excellent road access, beautiful mature trees, and incredibly flat, usable acreage. Whether you envision building your dream home, creating a small farm, or simply enjoying the privacy and beauty of country living, this property offers tremendous potential. The essentials are already in place, including a well, septic system, and power. The existing manufactured home is livable but not financeable, offering the potential to live on the property while building your dream home and eventually removing the existing home. Buyer to perform their own due diligence regarding permitted uses and development possibilities. A truly special setting combining convenience, natural beauty, and usable acreage. Opportunities like this are becoming harder to find.\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nTaxes\n$1,544\nProperty Description\nTraditional\nZoning\nRR-5\nFlooring\nCarpet, Laminate\nAppliances\nCooktop, Dryer, Range, Refrigerator, Washer, Water Heater\nHeating\nDuctless\nAir Conditioning\nDuctless\nStories\nOne\nLevels\nOne\nRoof\nRolled/Hot Mop\nFoundation\nPillar/Post/Pier\nParking Features\nDriveway\nElementary School\nRogue River Elem\nMiddle School\nRogue River Middle\nHigh School\nRogue River Jr/Sr High\nView\nTerritorial, Neighborhood\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of John L. Scott Medford.\nThe content relating to real estate for sale on this website comes in part form the MLS of Central Oregon. Real Estate listings held by Brokerages other than West Coast Real Estate are marked with the Reciprocity/IDX logo, and detailed information about these properties includes the name of the listing Brokerage. © MLS of Central Oregon (MLSCO). This content was last updated on . Some properties which appear for sale on this website may subsequently have sold or may no longer be available. All information provided is deemed reliable but is not guaranteed and should be independently verified. All content displayed on this website is restricted to personal, non-commercial use, and only for ascertaining information regarding real property for sale. The consumer will not copy, retransmit not redistribute any of the content from this website. The consumer is reminded that all listing content provided by automatic transmission by MLSCO is © MLS of Central Oregon (MLSCO).\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}
