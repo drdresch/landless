@@ -19,7 +19,42 @@ concurrency:
   group: landless-discovery
   cancel-in-progress: false
 jobs:
+  reach-discovery:
+    if: github.event_name != 'workflow_dispatch' || inputs.collect != false
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: scripts/reach_discovery.py
+          sparse-checkout-cone-mode: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install pinned Agent Reach in an isolated read-only job
+        run: |
+          mkdir -p "$RUNNER_TEMP/reach-home"
+          curl --fail --location --max-time 60 --output "$RUNNER_TEMP/agent-reach.zip" https://github.com/Panniantong/Agent-Reach/releases/download/v1.6.2/agent-reach.zip
+          echo "f68440550018764d935317437e404c091fa54db789d5b87c0ea80968393edd92  $RUNNER_TEMP/agent-reach.zip" | sha256sum --check
+          unzip -q "$RUNNER_TEMP/agent-reach.zip" -d "$RUNNER_TEMP/reach-src"
+          python -m venv "$RUNNER_TEMP/reach-venv"
+          "$RUNNER_TEMP/reach-venv/bin/python" -m pip install "$RUNNER_TEMP/reach-src/agent-reach"
+          HOME="$RUNNER_TEMP/reach-home" "$RUNNER_TEMP/reach-venv/bin/agent-reach" add web
+      - name: Search public web sources without credentials
+        run: |
+          HOME="$RUNNER_TEMP/reach-home" python scripts/reach_discovery.py --exe "$RUNNER_TEMP/reach-venv/bin/agent-reach" --output "$RUNNER_TEMP/reach-receipt.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: landless-reach-receipt
+          path: ${{ runner.temp }}/reach-receipt.json
+          retention-days: 7
   discover-review-publish:
+    needs: reach-discovery
+    if: always() && !cancelled()
     runs-on: ubuntu-latest
     timeout-minutes: 35
     env:
@@ -44,12 +79,19 @@ jobs:
       - name: Validate photographic screening
         id: photo_gate
         run: python scripts/photo_review.py
+      - name: Retrieve optional search receipt
+        if: github.event_name != 'workflow_dispatch' || inputs.collect != false
+        uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: landless-reach-receipt
+          path: ${{ runner.temp }}/reach-input
       - name: Fresh discovery with durable private checkpoints
         id: collect
         if: github.event_name != 'workflow_dispatch' || inputs.collect != false
         continue-on-error: true
         run: |
-          args=(--scope all --seconds 900 --sync)
+          args=(--scope all --seconds 900 --sync --reach "$RUNNER_TEMP/reach-input/reach-receipt.json")
           if [[ "$LANDLESS_SEARCH_PROFILE" == deep ]]; then
             args+=(--deep)
           fi
@@ -78,3 +120,4 @@ jobs:
       - name: Keep incomplete discovery visibly unsuccessful
         if: always() && steps.collect.outcome == 'failure'
         run: exit 2
+
