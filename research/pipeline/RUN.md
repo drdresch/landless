@@ -130,3 +130,16 @@ changes favorites, or publishes raw leads. Unsupported evidence stays private.
 All-region discovery now alternates OR, PR, WA, MX, CA, ES, West, FR, US in the first pass; source inventories, queued leads and evidence reviews use regional round-robin scheduling rather than allowing many domains from one region to monopolize the budget. Fresh regional queries precede additional historical retries. Rate-limited or timing-out search providers cool down rather than consuming each subsequent query. The reviewer prioritizes unusual improved properties and homes and deprioritizes previously reviewed candidates, but never treats queue selection as eligibility. Foreign URL formats enter evidence review; unsupported original dates, currencies and ownership still require connected-web review. The morning task must independently cover remaining gaps and revisit missed inventory from the preceding seven dates. No fixed publication quotas, schedule changes, paid provider, public-site changes or weakened validation gates.
 
 Direct inventory seeds were independently located on December 15 for FinditPR, Idealista, Leggett and Trinity County Properties. These are inventory starting points, not proof of complete coverage; the hosted runner may still be blocked. The historical Klamath-heavy shared portal query is no longer the default. The remaining non-PNW sources must still be searched independently.
+
+
+### Supplemental public-web discovery
+
+The existing daily workflow also runs Agent Reach 1.6.2 (pinned release
+archive, SHA-256 checked), using only the public web channel in a separate
+read-only job. No API key, paid service, social account or new schedule is
+required. Search snippets are never proof of price, status, date or ownership.
+Known direct broker/property URLs can enter the ordinary evidence queue;
+other leads, including social posts and auctions, stay in the private
+`*-reach-coverage.json` receipt for follow-up. The receipt also records
+unavailable searches. If Reach is unavailable, normal collection still runs.
+Existing catalog and publication gates remain in force.
