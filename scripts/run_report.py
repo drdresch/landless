@@ -35,6 +35,11 @@ def report():
                f"Status: {reach.get('status','unknown')}; attempted {reach.get('attempts',0)} searches; "
                f"{reach.get('candidateLeads',0)} unverified review candidates; {reach.get('privateLeads',0)} retained leads.",
                'Search hits do not establish sale status, value, ownership, or publication eligibility.']
+    text+=['## Alternate-source verification',
+           f"Subjects with alternate pages: {sum(bool(r.get('alternatePages')) for r in decisions)}; "
+           f"alternate pages checked: {sum(r.get('alternatePages',0) for r in decisions)}; "
+           f"validated cross-source changes: {sum(r.get('engine')=='cross-source-v1' for r in decisions)}.",
+           'Independent listings may syndicate the same MLS feed; corroboration is not title verification.']
     text+=['## Source coverage','```json',json.dumps(coverage.get('counts',{'error':'coverage receipt missing'}),indent=2),'```',
            'Unverified dates, identity, ownership, currency, status, or photographs keep a candidate private. Raw leads are not validated properties.']
     result='\n\n'.join(text)+'\n'

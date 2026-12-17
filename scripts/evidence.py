@@ -183,11 +183,31 @@ def gather():
     batch=f"{os.environ.get('GITHUB_RUN_ID','manual')}-{os.environ.get('GITHUB_RUN_ATTEMPT','1')}"
     folder=PRIVATE/'evidence'/str(today())/batch
     tasks=[dict(kind='existing',id=r['id'],url=r['url']) for r in read(ROOT/'listings.json')]
-    tasks+=candidates()
+    from verification_lookup import read_lookup
+    from reach_discovery import clean_url
+    lookup, extra = read_lookup(os.environ.get("LANDLESS_ALTERNATE_LOOKUP",""),today())
+    known={url_key(r["url"]) for name in ("listings.json","archived-listings.json")
+           for r in read(ROOT/name,[]) if r.get("url")}
+    # Reserve a bounded part of candidate review for fresh alternate-source
+    # pairs, with normal fair-queue slots preserved for all regions.
+    extra=[r for r in extra if url_key(r["url"]) not in known and not (is_maine_lead(r) or is_excluded_island_apartment(r))]
+    chosen=[]; seen=set(known)
+    for row in extra[:10]+candidates():
+        key=url_key(row["url"])
+        if key not in seen:
+            chosen.append(row);seen.add(key)
+        if len(chosen)>=40:break
+    tasks+=chosen
+    def with_alternates(task):
+        primary=snapshot(task)
+        links=lookup.get(clean_url(task["url"]),[])
+        if links:
+            primary["alternateEvidence"]=[snapshot(dict(url=u,kind="alternate")) for u in links[:3]]
+        return primary
     paths=[]
     summary=[]
     with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        for item in pool.map(snapshot,tasks):
+        for item in pool.map(with_alternates,tasks):
             name=hashlib.sha256(item['url'].encode()).hexdigest()[:20]+'.json'
             path=folder/name
             save(path,item)

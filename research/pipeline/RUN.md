@@ -144,4 +144,24 @@ other leads, including social posts and auctions, stay in the private
 unavailable searches. If Reach is unavailable, normal collection still runs.
 Existing catalog and publication gates remain in force.
 
-The December 17 search repair passed all 43 local pipeline tests. To run it immediately, use GitHub Actions → Landless daily discovery → Run workflow on `main` with collection enabled. The public Netlify build remains an allowlisted static export, and only source-verified catalog decisions can change listings.
+### Cross-source verification (December 17)
+
+The read-only Agent Reach job now looks up alternative listing URLs by MLS or
+specific property location, including a rotating batch of previously
+unverified subjects and fresh PNW leads. It supplies URLs, never search
+snippet facts. The normal evidence job opens those pages separately, captures
+their exact source evidence, and reserves up to ten of forty new review slots
+for paired alternate leads without removing the remaining regional queue.
+The first cross-source adapter supports Redfin and Coldwell Banker MLS
+advertisements. Both source families must match MLS, actual address and
+active asking price; conflicting status, identity or price remains private.
+New OR/WA land listings additionally need matching original listing-history
+events, parcel ID, acreage, distinctive description and a decoded,
+source-specific photographic gallery screened by the existing visual gate.
+An advertised full-parcel sale is not independent title verification; reject
+leasehold, auction and other nonstandard transaction descriptions. Other
+regions and listing formats retain the previous verifier and manual review.
+The December 17 Trail property was manually checked against live source pages
+and both MLS histories. The earliest current MLS date (Sept 17) is used;
+historical ads were removed in 2020. The actual barn photo was downloaded and
+visually checked. No new schedule, service key or paid search was added.

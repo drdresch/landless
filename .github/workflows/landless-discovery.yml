@@ -22,14 +22,17 @@ jobs:
   reach-discovery:
     if: github.event_name != 'workflow_dispatch' || inputs.collect != false
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 18
     permissions:
       contents: read
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          sparse-checkout: scripts/reach_discovery.py
+          sparse-checkout: |
+            scripts/
+            listings.json
+            research/pipeline/*-all-review-*.json
           sparse-checkout-cone-mode: false
       - uses: actions/setup-python@v5
         with:
@@ -46,11 +49,17 @@ jobs:
       - name: Search public web sources without credentials
         run: |
           HOME="$RUNNER_TEMP/reach-home" python scripts/reach_discovery.py --exe "$RUNNER_TEMP/reach-venv/bin/agent-reach" --output "$RUNNER_TEMP/reach-receipt.json"
+      - name: Look up alternate MLS listing sources
+        if: always() && !cancelled()
+        run: |
+          HOME="$RUNNER_TEMP/reach-home" python scripts/verification_lookup.py --exe "$RUNNER_TEMP/reach-venv/bin/agent-reach" --catalog listings.json --reach "$RUNNER_TEMP/reach-receipt.json" --journal research/pipeline --output "$RUNNER_TEMP/alternate-lookup.json"
       - uses: actions/upload-artifact@v4
         if: always()
         with:
           name: landless-reach-receipt
-          path: ${{ runner.temp }}/reach-receipt.json
+          path: |
+            ${{ runner.temp }}/reach-receipt.json
+            ${{ runner.temp }}/alternate-lookup.json
           retention-days: 7
   discover-review-publish:
     needs: reach-discovery
@@ -98,6 +107,8 @@ jobs:
           python scripts/collect.py "${args[@]}"
       - name: Review source evidence and publish validated decisions
         if: always() && steps.tests.outcome == 'success' && steps.photo_gate.outcome == 'success'
+        env:
+          LANDLESS_ALTERNATE_LOOKUP: ${{ runner.temp }}/reach-input/alternate-lookup.json
         run: python scripts/review.py --publish
       - name: Audit current listing pages, decode photos, and verify production
         if: always() && steps.tests.outcome == 'success'

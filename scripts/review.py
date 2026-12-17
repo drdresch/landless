@@ -207,19 +207,33 @@ def run(do_publish=False,existing_only=False):
             stamp=dt.datetime.fromisoformat(evidence['checkedAt'])
             if (dt.datetime.now(dt.timezone.utc)-stamp).total_seconds()>3600:
                 raise ValueError('source evidence is stale; refetch required')
-            observation=decide(evidence,catalog,archive)
+            try:
+                observation=decide(evidence,catalog,archive)
+            except (ValueError,KeyError,TypeError) as original:
+                if not evidence.get("alternateEvidence"):raise
+                fresh=[]
+                for alternate in evidence["alternateEvidence"]:
+                    try:
+                        age=(dt.datetime.now(dt.timezone.utc)-dt.datetime.fromisoformat(alternate["checkedAt"])).total_seconds()
+                        if 0<=age<=3600:fresh.append(alternate)
+                    except (ValueError,KeyError,TypeError):continue
+                evidence=dict(evidence,alternateEvidence=fresh)
+                from crosscheck import decide as alternate_decide
+                try:observation=alternate_decide(evidence,catalog,archive,check_photo)
+                except (ValueError,KeyError,TypeError) as second:
+                    raise ValueError(str(original)+"; alternate review: "+str(second)) from second
             if observation:
                 # Exercise the same budget, date, identity and archival gates
                 # before adding this observation to a publishable batch.
                 catalog,archive,_=apply(catalog,archive,[observation],today())
                 observations.append(observation)
-            dispositions.append(dict(url=evidence['url'],result='validated change' if observation else 'active; no material change'))
+            dispositions.append(dict(url=evidence['url'],result='validated change' if observation else 'active; no material change',engine=observation.get('reviewEngine') if observation else None,alternatePages=len(evidence.get('alternateEvidence',[]))))
         except (ValueError,KeyError,TypeError) as exc:
-            dispositions.append(dict(url=evidence['url'],result='unverified',reason=str(exc)))
+            dispositions.append(dict(url=evidence['url'],result='unverified',reason=str(exc),alternatePages=len(evidence.get('alternateEvidence',[]))))
     path=PRIVATE/f'{today()}-all-reviewed-{batch}.json'
     save(path,observations)
     receipt=PRIVATE/f'{today()}-all-review-{batch}.json'
-    result=dict(date=str(today()),engine='source-native-v1',observations=len(observations),dispositions=dispositions,
+    result=dict(date=str(today()),engine='source-native-and-cross-source-v1',observations=len(observations),dispositions=dispositions,
                 sourceCoverageComplete=False,publication=None)
     # Expiration is applied by the established publisher even if no new source
     # observation qualifies. Unknown-age records are retained.

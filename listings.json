@@ -2205,5 +2205,40 @@
     "originalListed": "2026-12-11",
     "originalDateSource": "https://www.redfin.com/OR/Vida/49790-McKenzie-Hwy-97488/home/26147811",
     "primarySource": "https://www.rockwellrealestate.com/property/514363571/"
+  },
+  {
+    "id": "or-mls-220228876",
+    "name": "Early-1900s barn and seasonal creek",
+    "location": "0 OR-62, Trail, Jackson County, Oregon",
+    "address": "0 Or-62",
+    "state": "OR",
+    "mls": "220228876",
+    "parcel": "10217182",
+    "price": 110000.0,
+    "acres": 2.62,
+    "url": "https://www.redfin.com/OR/Trail/Highway-62-97541/home/131079548",
+    "water": "Seasonal creek on property. Rogue River across the road; river frontage, legal access and swimming not established.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Early-1900s barn advertised; no primary residence included.",
+    "utilities": "Electricity available; no water or sewer service listed. Verify connections and septic feasibility.",
+    "why": "A historic barn, seasonal creek and 2.62 acres near the Rogue River for $110,000.",
+    "risks": "Verify title, boundaries, condition of barn, legal access, SR-1 building eligibility, water, septic and wildfire exposure. No dwelling or riverfront claim. Earlier MLS advertisements were removed in 2020.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity",
+      "power-near"
+    ],
+    "score": 7.8,
+    "source": "NextHome Van Vleet Legacy Properties / MLSCO 220228876",
+    "image": "https://ssl.cdn-redfin.com/photo/199/bigphoto/876/220228876_4_0.jpg",
+    "added": "2026-12-17",
+    "updated": "2026-12-17",
+    "originalListed": "2026-09-17",
+    "originalDateSource": "https://www.compass.com/homedetails/0-Or-62-Trail-Trail-OR-97541/2GBG0D_pid/"
   }
 ]

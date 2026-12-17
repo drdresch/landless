@@ -1,0 +1,64 @@
+[
+  {
+    "source": "https://www.compass.com/homedetails/0-Or-62-Trail-Trail-OR-97541/2GBG0D_pid/",
+    "status": "active",
+    "identityChecked": true,
+    "reviewEngine": "cross-source-v1",
+    "evidence": [
+      {
+        "url": "https://www.redfin.com/OR/Trail/Highway-62-97541/home/131079548",
+        "sha256": "5351dd6fa3f0d561294aa46eed297b59522395be26d6861cd471c9aa004343e2"
+      },
+      {
+        "url": "https://www.coldwellbankerhomes.com/or/trail/0-or-62/pid_73810694/",
+        "sha256": "1001f70678b9b11a4f7439328647c892af3fd522e52014d62d7e25d5e8d06e22"
+      },
+      {
+        "url": "https://www.compass.com/homedetails/0-Or-62-Trail-Trail-OR-97541/2GBG0D_pid/",
+        "note": "Current MLS 220228876 listed September 17; Redfin and Coldwell history show September 18. Use earliest date. Historic MLS ads removed May 2020."
+      },
+      {
+        "url": "https://www.homes.com/property/0-or-62-trail-or-unit-220228876/epkxbd2sfs62v/",
+        "note": "MLS history, parcel and land area corroborate. No sewer/water service; electricity available."
+      },
+      {
+        "url": "https://ssl.cdn-redfin.com/photo/199/bigphoto/876/220228876_4_0.jpg",
+        "note": "Downloaded and decoded 1280x960 JPEG; visually inspected actual barn and field. Gallery URL tied to MLS 220228876."
+      }
+    ],
+    "id": "or-mls-220228876",
+    "record": {
+      "id": "or-mls-220228876",
+      "name": "Early-1900s barn and seasonal creek",
+      "location": "0 OR-62, Trail, Jackson County, Oregon",
+      "address": "0 Or-62",
+      "state": "OR",
+      "mls": "220228876",
+      "parcel": "10217182",
+      "price": 110000.0,
+      "acres": 2.62,
+      "url": "https://www.redfin.com/OR/Trail/Highway-62-97541/home/131079548",
+      "water": "Seasonal creek on property. Rogue River across the road; river frontage, legal access and swimming not established.",
+      "waterfront": true,
+      "waterType": "creek",
+      "buildings": "Early-1900s barn advertised; no primary residence included.",
+      "utilities": "Electricity available; no water or sewer service listed. Verify connections and septic feasibility.",
+      "why": "A historic barn, seasonal creek and 2.62 acres near the Rogue River for $110,000.",
+      "risks": "Verify title, boundaries, condition of barn, legal access, SR-1 building eligibility, water, septic and wildfire exposure. No dwelling or riverfront claim. Earlier MLS advertisements were removed in 2020.",
+      "categories": [
+        "getaway"
+      ],
+      "features": [
+        "waterfront",
+        "buildings",
+        "oddity",
+        "power-near"
+      ],
+      "score": 7.8,
+      "source": "NextHome Van Vleet Legacy Properties / MLSCO 220228876",
+      "image": "https://ssl.cdn-redfin.com/photo/199/bigphoto/876/220228876_4_0.jpg"
+    },
+    "originalListed": "2026-09-17",
+    "photoChecked": true
+  }
+]
