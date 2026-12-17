@@ -1,0 +1,566 @@
+{
+  "date": "2026-12-17",
+  "engine": "source-native-v1",
+  "observations": 0,
+  "dispositions": [
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://castlerealtyhumboldt.com/homes-for-sale/57-Acres-Ridge-Road-Mad-River-CA-95526-438710520",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.byowner.com/homes/moclips/51-fifth-street-wa-98562-nwm2591250",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Mapleton/Bernhardt-Creek-Rd-97453/home/62219465",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+      "result": "unverified",
+      "reason": "address or MLS identity needs review"
+    },
+    {
+      "url": "https://www.idealista.com/en/inmueble/110464608/",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+      "result": "unverified",
+      "reason": "source redirected away from the exact advertisement"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4890544&Sec=1",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4903263&Sec=1",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4895443&Sec=1",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/cameron-rd-tehachapi-ca-93561/5521344",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.northwestrealtors.com/property/21-2594571-153-hammer-way-forks-WA-98331",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/veneta-or-97487/5560084",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/6250-mad9-rd-mad-river-ca-95552/5683385",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://seattlehouses.com/listings/44458-quill-drive-davenport-wa-99122",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.immobilier-noteo.com/annonces-immobilieres/annonces/vente-maison-t4-67m2-mostuejouls-12720-105977.htm",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.habitaclia.com/comprar/vivienda/penamellera-baja/1f973eb4-8135-4dbf-a317-89f27fe0a766/d",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997?from=https%3A%2F%2Fbskimmobilier.com%2Fbien%2Fflottemanville%2Fmaison-ancienne-de-139-m%2F339443",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.rockwellrealestate.com/property/615387373/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "result": "active; no material change"
+    },
+    {
+      "url": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20311241-151-Lion-Lake-Trail-Trinity-Center-CA-96091",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/259-yolla-bolly-rd-igo-ca-96047/5683403",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+      "result": "active; no material change"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/30-Carretera-157_Orocovis_PR_00720_M94953-94535",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/181-n-rustic-ridge-dr-lilliwaup-wa-98555/3fDzVutmFnM",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+      "result": "unverified",
+      "reason": "address or MLS identity needs review"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/",
+      "result": "active; no material change"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/",
+      "result": "unverified",
+      "reason": "address or MLS identity needs review"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/143-state-route-105-aberdeen-wa-98520/3YngLCgf7jn",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/262-stub-rd-onalaska-wa-98570/i183DAU6H0G",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Siletz/702-E-Logsden-Rd-97380/home/207297561",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.rockwellrealestate.com/property/514363571/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/",
+      "result": "unverified",
+      "reason": "asking price exceeds budget"
+    },
+    {
+      "url": "https://casalerta.com/properties/39206",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/",
+      "result": "unverified",
+      "reason": "asking price exceeds budget"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-condominio-en-desarrollo-en-ciudad-de-mexico",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.crexi.com/properties/2284760/california-china-grade-riverfront",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.grupocountryhomes.com/propiedad/2514-casa-de-campo-del-siglo-xviii-con-piscinas-en-el-luberon",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://circaoldhouses.com/property/the-entrepreneurial-opportunity/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/13200-Mallard-Cove-Blvd_Orlando_FL_32837_M58374-81537",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/16463143-apartment-for-sale-san-pedro-de-alcantara",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D22/location-maison-a-louer-cotes-d-armor.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.landflip.com/land/1000415/build-homes-camp-enjoy-rv-living-for-399-mo-van-horn-culberson-county-texas",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://tropicalcoastproperties.com/properties/listings/details/pref3325-pref3325-penthouse-with-ocean-and-sunset-views",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-condominio-en-desarrollo-en-merida-yucatan",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20305456-6250-Mad9-Road-Mad-River-CA-95552",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.remax.com/homes-for-sale/or/bend/city/4105800",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.historicproperties.com/Listing/Start",
+      "result": "unverified",
+      "reason": "source redirected away from the exact advertisement"
+    },
+    {
+      "url": "https://casalerta.com/properties/39220",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.grupocountryhomes.com/propiedad/1375-pazo-del-siglo-xiii-con-22-hectareas-de-finca-con-vinas",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.parkbrokerage.com/homes-for-sale/airport-village-mobile-home-park/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-alvarado-veracruz",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/220231938/",
+      "result": "unverified",
+      "reason": "active status not established"
+    },
+    {
+      "url": "https://www.kyero.com/en/property/19160870-country-house-for-sale-tortella",
+      "result": "unverified",
+      "reason": "primary visible active-for-sale status missing"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.redfin.com/MD/Bethesda/6228-Clearwood-Rd-20817/home/10668566",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://tropicalcoastproperties.com/properties/listings/all-listings/11-residential",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-chihuahua-chihuahua",
+      "result": "unverified",
+      "reason": "source not accessible"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20305658-3380-Dutch-Creek-Road-Junction-City-CA-96048",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.grupocountryhomes.com/propiedad/2390-casa-rustica-con-gran-finca-piscina-climatizada-y-capilla-en-cospeito",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D35/location-maison-a-louer-ille-et-vilaine.html",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://casalerta.com/properties/39462",
+      "result": "unverified",
+      "reason": "missing or ambiguous exact-subject offer"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-ciudad-de-mexico",
+      "result": "unverified",
+      "reason": "source not accessible"
+    }
+  ],
+  "sourceCoverageComplete": false,
+  "publication": {
+    "added": [],
+    "expired": [],
+    "unavailable": [],
+    "prices": [],
+    "duplicates": [],
+    "needsReview": [],
+    "live": {
+      "commit": "9aa7efb070761251f8d060a65850cfb319c0c033",
+      "deploy": "6b243b77b97cfc9f2291b744",
+      "catalogSHA256": "b32c193ade732e7099d04a19bbc201cce7ca996c4a9df312f1518f245c8473e5",
+      "properties": 69,
+      "today": 0,
+      "week": 12
+    }
+  }
+}
