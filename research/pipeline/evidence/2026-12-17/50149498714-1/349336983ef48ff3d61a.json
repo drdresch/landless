@@ -1,0 +1,85 @@
+{
+  "kind": "existing",
+  "id": "wa-cosmopolis-north-river-2605996",
+  "url": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+  "checkedAt": "2026-12-17T20:26:48.138818+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+  "canonical": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+  "sha256": "89c47294f5309e5b411cddd1fa331852c61d1170db0e16dd506216f6b793c2a6",
+  "meta": {
+    "format-detection": "telephone=no",
+    "": "https://www.zillowstatic.com/static/images/social/share_thumbnail.png",
+    "referrer": "always",
+    "viewport": "width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0",
+    "msapplication-TileColor": "#3366b8",
+    "msapplication-TileImage": "https://www.zillowstatic.com/static/images/logos/zillow-logo-win8-tile.png",
+    "msapplication-config": "none",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
+    "fb:app_id": "172285552816089",
+    "google-translate-customization": "691f1bfccade71b5-c065751219a379dd-g64cedb67f5ea020a-a",
+    "google-signin-clientid": "238648973530.apps.googleusercontent.com",
+    "google-signin-scope": "openid profile email",
+    "google-signin-cookiepolicy": "single_host_origin",
+    "og:site_name": "Zillow",
+    "description": "Zillow has 16 photos of this $115,000 5 Acres lot located at 2 XXX North River Road, Cosmopolis, WA 98537 MLS #2605996.",
+    "author": "Zillow, Inc.",
+    "Copyright": "Copyright (c) 2006-2026 Zillow, Inc.",
+    "ROBOTS": "ALL",
+    "og:type": "zillow_fb:home",
+    "og:zillow_fb:address": "2 XXX North River Road",
+    "zillow_fb:beds": "0",
+    "zillow_fb:baths": "0",
+    "zillow_fb:description": "This is a 0 square foot, Vacant Land. It is located at 2 XXX North River Road, Cosmopolis, WA.",
+    "og:title": "2 XXX North River Road, Cosmopolis, WA 98537 | MLS #2605996 | Zillow",
+    "og:url": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+    "og:image": "https://photos.zillowstatic.com/fp/1f4b57bea6afdd625a8a5c90f8c6453b-cc_ft_1536.jpg",
+    "og:description": "This is a 0 square foot, Vacant Land. It is located at 2 XXX North River Road, Cosmopolis, WA.",
+    "next-head-count": "57",
+    "pod-group-name": "web-platform-render-for-sale-page-sub-app"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "RealEstateListing",
+        "Product"
+      ],
+      "@id": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+      "name": "2 Xxx North River Road, Cosmopolis, WA 98537",
+      "url": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/1f4b57bea6afdd625a8a5c90f8c6453b-p_d.jpg",
+      "description": "Rare opportunity to own 5 acres of beautiful riverfront property along North River Road just before Brooklyn in Pacific County! Boasting over 200 feet of river frontage, this scenic parcel offers a wonderful combination of natural beauty, privacy, and recreational appeal. Mature Douglas firs and alder trees create a peaceful Pacific Northwest setting, while a large, level area provides an excellent potential building site for your future home or private getaway. Enjoy the sights and sounds of the river, surrounded by the beauty of nature and your own wooded retreat. Electricity is available at the street; property will require installation of a private well and septic system. Currently classified as Designated Forest Land. Whether you're looking to build, create a recreational escape, or simply invest in a beautiful piece of Pacific Northwest property, this unique riverfront offering is full of possibilities!",
+      "inLanguage": "en-US",
+      "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "itemOffered": {
+          "@context": "https://schema.org",
+          "@type": "Place",
+          "name": "2 Xxx North River Road, Cosmopolis, WA 98537",
+          "address": {
+            "@context": "https://schema.org",
+            "@type": "PostalAddress",
+            "streetAddress": "2 XXX North River Road",
+            "addressLocality": "Cosmopolis",
+            "addressRegion": "WA",
+            "postalCode": "98537"
+          },
+          "geo": {
+            "@context": "https://schema.org",
+            "@type": "GeoCoordinates",
+            "latitude": 46.7796,
+            "longitude": -123.53147
+          },
+          "url": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/"
+        },
+        "price": 115000,
+        "priceCurrency": "USD",
+        "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ],
+  "text": "2 XXX North River Road, Cosmopolis, WA 98537 | MLS #2605996 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 16 photos\nListed by: Spivey Realty Group, LLC • Kaylan Forbis 360-580-3322 • kaylan@spiveyrealtygroup.com\n$115,000\n2 XXX North River Road, Cosmopolis, WA 98537\n--beds\n--baths\n5Acres\nUnimproved Land\nBuilt in ----\n5 Acres Lot\n$-- Zestimate®\n$--/sqft\n$-- HOA\nWhat's special\nLarge level area\nRare opportunity to own 5 acres of beautiful riverfront property along North River Road just before Brooklyn in Pacific County! Boasting over 200 feet of river frontage, this scenic parcel offers a wonderful combination of natural beauty, privacy, and recreational appeal. Mature Douglas firs and alder trees create a peaceful Pacific Northwest setting, while a large, level area provides an excellent potential building site for your future home or private getaway. Enjoy the sights and sounds of the river, surrounded by the beauty of nature and your own wooded retreat. Electricity is available at the street; property will require installation of a private well and septic system. Currently classified as Designated Forest Land. Whether you're looking to build, create a recreational escape, or simply invest in a beautiful piece of Pacific Northwest property, this unique riverfront offering is full of possibilities!Show more\n--\non Zillow\n620\nviews\n87\nsaves\nMonthly payment\nEstimated monthly payment$1,822\nPrincipal & interest$1,547\nMortgage insurance$0\nProperty taxes$170\nHome insurance$105\nHOA fees$0\nUtilitiesNot included\nAll calculations are estimates and provided by Zillow, Inc. for informational purposes only. Actual amounts may vary.\nHOA fees may include property taxes on listings classified as Co-Ops. Contact the listing agent and/or owner for fee details.\nSee how much you could borrow to make a competitive offer.\nGet pre-qualified\nContact agentLoading"
+}

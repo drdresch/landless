@@ -1,0 +1,196 @@
+{
+  "url": "https://www.finditpr.com/propiedad/213-Calle-Iglesias-Vieques-PR-00765/50373",
+  "title": "213, Calle Iglesias, Vieques",
+  "region": "PR",
+  "source": "finditpr.com",
+  "lanes": [
+    "finditpr.com"
+  ],
+  "regions": [
+    "PR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:49.263777+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/213-Calle-Iglesias-Vieques-PR-00765/50373",
+  "canonical": "https://www.finditpr.com/propiedad/213-Calle-Iglesias-Vieques-PR-00765/50373",
+  "sha256": "8f4709405bcd5457cbe727e92c52645ce286514bb4cda8bafa7e2245c794518a",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "Welcome to Mambiche Nest, a charming hillside retreat on Vieques Island, Puerto Rico, where cozy Caribbean living meets expansive ocean views. Perched abov",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Vieques,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "269000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "269000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "213, Calle Iglesias, Vieques - Casa en Venta | Findit",
+    "og:description": "Welcome to Mambiche Nest, a charming hillside retreat on Vieques Island, Puerto Rico, where cozy Caribbean living meets expansive ocean views. Perched abov",
+    "og:url": "https://www.finditpr.com/propiedad/213-Calle-Iglesias-Vieques-PR-00765/50373",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://images.finditpr.com/stellar/PR9118453/4-a3390151ef12be0ed1430d818f918571-m4-a570dbc5df.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Vieques",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "213, Calle Iglesias, Vieques - Casa en Venta",
+    "twitter:description": "Welcome to Mambiche Nest, a charming hillside retreat on Vieques Island, Puerto Rico, where cozy Caribbean living meets expansive ocean views. Perched abov",
+    "twitter:image": "https://images.finditpr.com/stellar/PR9118453/1-a3390151ef12be0ed1430d818f918571-m1-7b4f53fbde.jpg",
+    "sentry-trace": "602ede3da69a4f5d9b6d0b3313279614-91630168f2ef0eae-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=602ede3da69a4f5d9b6d0b3313279614,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.3984321543305822,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "213, Calle Iglesias, Vieques",
+      "description": "Welcome to Mambiche Nest, a charming hillside retreat on Vieques Island, Puerto Rico, where cozy Caribbean living meets expansive ocean views. Perched above the surrounding landscape in the Mambiche neighborhood, this solidly built, multi-level concrete home offers the comforting feeling of being tucked away in your own little nest, with sweeping views across Tamarindo Hill, the ocean, and toward the main island of Puerto Rico. Refreshing trade winds, abundant natural light, and an inviting sense of intimacy make this a wonderful place to slow down and embrace island life.\r\n\r\nThe two-bedroom, one-bath residence captures much of the charm of a treehouse while offering the permanence and practicality of concrete construction. The main living level features a full kitchen with space for a dining nook and a comfortable living area with two sets of French doors opening onto a breezy balcony. Whether enjoying your morning coffee, reading a favorite book, or simply watching the changing colors of the ocean, this inviting indoor-outdoor living space takes full advantage of the home's elevated setting. Natural cross-ventilation and prevailing trade winds enhance comfort throughout the residence.\r\n\r\nTwo bedrooms are situated on either side of a centrally located full bathroom, providing a practical and comfortable layout for everyday living, accommodating guests, or creating a dedicated home office.\r\n\r\nThe flat concrete roof offers intriguing possibilities for further enhancing the property's outdoor living experience. Imagine creating a rooftop garden, shaded pergola, or open-air lounge where you could enjoy even more expansive views of the island and surrounding waters, subject to applicable permitting and structural requirements.\r\n\r\nThe lower level includes a laundry area, workshop space, and an additional enclosed room currently used as an office and storage area. These flexible spaces provide opportunities for an artist's studio, hobby room, remote workspace, or storage for beach and recreational equipment, allowing the property to adapt to a variety of interests and lifestyles.\r\n\r\nDespite its tucked-away hillside setting, Mambiche Nest is conveniently located just minutes from downtown Isabel Segunda, neighborhood shops, restaurants, the ferry terminal, and Vieques' new medical clinic. The island's spectacular beaches, airport, and other amenities are all within easy reach, making this an appealing location for both year-round and seasonal living.\r\n\r\nMambiche Nest is an opportunity to enjoy the beauty and simplicity of Caribbean living without sacrificing the conveniences of everyday life. Whether you are seeking a permanent residence, a seasonal island escape, or a personal retreat, this charming home offers an inviting combination of comfort, character, flexibility, ocean views, and refreshing tropical breezes.\r\n\r\nNot every Caribbean home needs to be grand to be extraordinary. Sometimes, all you need is a comfortable place to call your own, a gentle breeze, and a beautiful view that reminds you why you fell in love with Vieques in the first place. Come discover your own little nest in paradise.",
+      "url": "https://www.finditpr.com/propiedad/213-Calle-Iglesias-Vieques-PR-00765/50373",
+      "image": [
+        "https://images.finditpr.com/stellar/PR9118453/1-a3390151ef12be0ed1430d818f918571-m1-7b4f53fbde.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/2-a3390151ef12be0ed1430d818f918571-m2-1d5104ca61.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/3-a3390151ef12be0ed1430d818f918571-m3-995b0f63e2.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/4-a3390151ef12be0ed1430d818f918571-m4-a570dbc5df.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/5-a3390151ef12be0ed1430d818f918571-m5-5380e54747.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/6-a3390151ef12be0ed1430d818f918571-m6-64fed7efac.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/7-a3390151ef12be0ed1430d818f918571-m7-8006c4a328.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/8-a3390151ef12be0ed1430d818f918571-m8-2f75c0f352.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/9-a3390151ef12be0ed1430d818f918571-m9-ed7196e4fa.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/10-a3390151ef12be0ed1430d818f918571-m10-47c1cc79e4.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/11-a3390151ef12be0ed1430d818f918571-m11-1b8a4100fb.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/12-a3390151ef12be0ed1430d818f918571-m12-fde4df3b41.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/13-a3390151ef12be0ed1430d818f918571-m13-3a9dfff494.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/14-a3390151ef12be0ed1430d818f918571-m14-0706f7ae07.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/15-a3390151ef12be0ed1430d818f918571-m15-d7c4b18bea.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/16-a3390151ef12be0ed1430d818f918571-m16-05f260c42c.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/17-a3390151ef12be0ed1430d818f918571-m17-c0658bd0a3.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/18-a3390151ef12be0ed1430d818f918571-m18-559c33c758.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/19-a3390151ef12be0ed1430d818f918571-m19-94b1e0a1be.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/20-a3390151ef12be0ed1430d818f918571-m20-a6206cde9f.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/21-a3390151ef12be0ed1430d818f918571-m21-324ff2953a.jpg",
+        "https://images.finditpr.com/stellar/PR9118453/22-a3390151ef12be0ed1430d818f918571-m22-d3a32dfed7.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "213, Calle Iglesias",
+        "addressLocality": "Vieques",
+        "addressRegion": "PR",
+        "postalCode": "00765",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.14391971,
+        "longitude": -65.43966317
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "269000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 2,
+      "numberOfBathroomsTotal": 1,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 1084,
+        "unitCode": "FTK"
+      },
+      "additionalType": "https://schema.org/House",
+      "yearBuilt": 1990,
+      "provider": {
+        "@type": "Organization",
+        "name": "Stellar MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Vieques",
+          "item": "https://www.finditpr.com/vieques/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "213, Calle Iglesias",
+          "item": "https://www.finditpr.com/propiedad/213-Calle-Iglesias-Vieques-PR-00765/50373"
+        }
+      ]
+    }
+  ],
+  "text": "213, Calle Iglesias, Vieques - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nVieques\n/\n213, Calle Iglesias\n213, Calle Iglesias\nVieques, PR 00765\nGuardarCompartirReportarDestacar\nDestacar\n22 fotos\n213, Calle Iglesias\nVieques, PR 00765\n$269,000\nPrecio inicial $395,000\nCasa en venta\n2 cuartos\n1 baño\n1,084 ft2\nFindit ID: 50373\nPublicado hace 339 días\n$269,000\nPrecio inicial $395,000\nFindit ID: 50373\nPublicado hace 339 días\nCasa en venta\n2 cuartos\n1 baño\n1,084 ft2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nWelcome to Mambiche Nest, a charming hillside retreat on Vieques Island, Puerto Rico, where cozy Caribbean living meets expansive ocean views. Perched above the surrounding landscape in the Mambiche neighborhood, this solidly built, multi-level concrete home offers the comforting feeling of being tucked away in your own little nest, with sweeping views across Tamarindo Hill, the ocean, and toward the main island of Puerto Rico. Refreshing trade winds, abundant natural light, and an inviting sense of intimacy make this a wonderful place to slow down and embrace island life.\nThe two-bedroom, one-bath residence captures much of the charm of a treehouse while offering the permanence and practicality of concrete construction. The main living level features a full kitchen with space for a dining nook and a comfortable living area with two sets of French doors opening onto a breezy balcony. Whether enjoying your morning coffee, reading a favorite book, or simply watching the changing colors of the ocean, this inviting indoor-outdoor living space takes full advantage of the home's elevated setting. Natural cross-ventilation and prevailing trade winds enhance comfort throughout the residence.\nTwo bedrooms are situated on either side of a centrally located full bathroom, providing a practical and comfortable layout for everyday living, accommodating guests, or creating a dedicated home office.\nThe flat concrete roof offers intriguing possibilities for further enhancing the property's outdoor living experience. Imagine creating a rooftop garden, shaded pergola, or open-air lounge where you could enjoy even more expansive views of the island and surrounding waters, subject to applicable permitting and structural requirements.\nThe lower level includes a laundry area, workshop space, and an additional enclosed room currently used as an office and storage area. These flexible spaces provide opportunities for an artist's studio, hobby room, remote workspace, or storage for beach and recreational equipment, allowing the property to adapt to a variety of interests and lifestyles.\nDespite its tucked-away hillside setting, Mambiche Nest is conveniently located just minutes from downtown Isabel Segunda, neighborhood shops, restaurants, the ferry terminal, and Vieques' new medical clinic. The island's spectacular beaches, airport, and other amenities are all within easy reach, making this an appealing location for both year-round and seasonal living.\nMambiche Nest is an opportunity to enjoy the beauty and simplicity of Caribbean living without sacrificing the conveniences of everyday life. Whether you are seeking a permanent residence, a seasonal island escape, or a personal retreat, this charming home offers an inviting combination of comfort, character, flexibility, ocean views, and refreshing tropical breezes.\nNot every Caribbean home needs to be grand to be extraordinary. Sometimes, all you need is a comfortable place to call your own, a gentle breeze, and a beautiful view that reminds you why you fell in love with Vieques in the first place. Come discover your own little nest in paradise.\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: 1990\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 18.14392, -65.43966\nInterior\nCuartos: 2\nAire Acondicionado: Split\nBaños Completos: 1\nMedios Baños: --\nEspacios de estacionamientos: --\nTipo de estacionamiento: --\nPiso: Loza Italiana\nExterior\nÁrea exterior: 550.729 m2\nElectrodomésticos\nCooktop\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Bob Gevinski(787) •••-••••Mostrar\nROBERT GEVINSKI(787) •••-••••Mostrar\nInformación de la fuente\nMLS: Stellar MLSMLS ID: PR9118453\nÚltima actualización:15 dic 2026, 9:03 PM\nLa información del IDX de Stellar MLS se proporciona exclusivamente para uso personal y no comercial, y no puede utilizarse para ningún otro propósito que no sea identificar posibles propiedades en las que los consumidores puedan estar interesados en comprar. La información se considera fiable pero no está garantizada.\nInformación de las propiedades presentada por la agencia MLS local: Bluepath Group LLC - contact@finditpr.com\nExplora más en Vieques\nCasas en venta en Vieques\nCasas en venta en 00765\nCasas baratas en venta en Vieques\nCasas en venta en Puerto Ferro\nCasas en venta en Puerto Real\nCasas en venta en Punta Arenas\nCasas en venta en Florida\nPropiedades Similares\nE115, Calle M-garcia, Vieques\n$179,000\nE115, Calle M-garcia\nVieques 00765 PR\n1 cuarto\n1 baño\n625 ft2\nCasa en venta\nISLAND REAL ESTATE\nPublicado hace 1 día\nR-4, Casa De Rosa, Vieques\n$299,000\nR-4, Casa De Rosa\nVieques 00765 PR\n3 cuartos\n2 baños\n1,364 ft2\nCasa en venta\nBRAVOS BOYZ\nPublicado hace 1 día\nE-3, Casa Que Cutie, Vieques\n$299,000\nE-3, Casa Que Cutie\nVieques 00765 PR\n3 cuartos\n1 baño\n800 ft2\nCasa en venta\nBRAVOS BOYZ\nPublicado hace 1 día\nPueblos Cercanos\nCeiba\nCulebra\nNaguabo\nFajardo\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

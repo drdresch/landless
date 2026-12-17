@@ -1,0 +1,555 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Achat Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:51.517789+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html",
+  "sha256": "61674b269902461f02c57624db77cced59f7357ba98ddc8d3220a41864c414c3",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Sarthe Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Sarthe avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Sarthe avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Pays de la Loire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R52/achat-maison-a-vendre-pays-de-la-loire.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Sarthe (72)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Sarthe avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Sarthe Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D72/achat-maison-a-vendre-sarthe.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Allonnes (72700)",
+                  "description": "Située sur la commune d'Allonnes, dans le secteur des Métairies : Maison de plain-pied d'environ 100 m² habitables, à fort potentiel, avec vue dégagée. Distribution du bien : Entrée Salon-séjour d'environ 37 m² avec espace bureau Véranda de 23 m² Cuisine séparée Trois chambres Salle d'eau et WC séparés Combles aménagés pouvant faire office de quatrième chambre selon vos besoins, ou offrir un bel espace supplémentaire Garage attenant et cave Terrain sans vis-à-vis, avec vue dégagée. Travaux de rénovation à prévoir. Un bien à fort potentiel, idéal pour profiter d'une vie de plain-pied !",
+                  "sku": "0001386906__w17919020314736320",
+                  "mpn": "0001386906__w17919020314736320",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0001386906__w17919020314736320/achat-maison-a-vendre-72700-allonnes-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17919020314736320_1791904854642/maison-en-vente-allonnes-72700-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0001386906__w17919020314736320/achat-maison-a-vendre-72700-allonnes-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "157500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "RÉSEAU NOTAIRES & CONSEILS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "17 rue de la Gare",
+                        "postalCode": "72230",
+                        "addressLocality": "Arnage",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0001386906__w17919020314736320/achat-maison-a-vendre-72700-allonnes-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Mansigné (72510)",
+                  "description": "Cette maison de plain-pied, idéalement située au coeur du village, se compose de : Une entrée - couloir, pièce de vie de 20m², cuisine, cellier, salle d'eau avec w.c., deux chambres. Le bien dispose également d'un grenier, d'une cour couverte ainsi que d'un espace débarras. Une belle opportunité à saisir ! Cette maison conviendra parfaitement à ceux qui souhaitent profiter de la proximité des commerces et des commodités du bourg, mais également aux investisseurs à la recherche d'un bien destiné à la location.",
+                  "sku": "0000013858__w17975184452871045",
+                  "mpn": "0000013858__w17975184452871045",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013858__w17975184452871045/achat-maison-a-vendre-72510-mansigne-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17975184452871045_1797525066161/maison-en-vente-mansigne-72510-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013858__w17975184452871045/achat-maison-a-vendre-72510-mansigne-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "81572",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Emmanuel GAUTIER",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Boulevard Dubois-Lecordier",
+                        "postalCode": "72510",
+                        "addressLocality": "Pontvallain",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013858__w17975184452871045/achat-maison-a-vendre-72510-mansigne-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente La Chapelle-d'Aligné (72300)",
+                  "description": "Découvrez cette belle maison récente aux prestations modernes et économes en énergie, offrant un cadre de vie idéal pour toute la famille. Un intérieur spacieux et fonctionnel • Au rez-de-chaussée : Une lumineuse pièce de vie avec cuisine aménagée ouverte, idéale pour vos moments de convivialité. L'espace nuit de plain-pied dessert trois chambres, une salle de bains, des toilettes indépendantes, ainsi qu'un couloir et un dégagement offrant de beaux volumes de rangement. • À l'étage : Un palier distribue deux chambres supplémentaires ainsi qu'une salle d'eau moderne avec toilettes. Extérieurs et dépendances Profitez d'un jardin agréable agrémenté d'une terrasse avec pergola pour vos repas en extérieur, ainsi que d'un cabanon de jardin. Côté pratique, le bien dispose d'une buanderie et d'un garage convenant aux deux-roues. Confort et performance énergétique • Chauffage et climatisation : Pompe à chaleur au rez-de-chaussée, radiateurs électriques à l'étage, et climatisation réversible sur les deux niveaux pour un confort optimal été comme hiver. • Économies d'énergie : Ballon d'eau chaude thermodynamique et installation de panneaux solaires (6 kW) en autoconsommation pour réduire significativement vos factures.",
+                  "sku": "0000013868_72042-553",
+                  "mpn": "0000013868_72042-553",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013868_72042-553/achat-maison-a-vendre-72300-la-chapelle-d-aligne-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/555f24221e34845962c2882d3ca9fe9de3660458_20261214155736/maison-en-vente-la-chapelle-d-aligne-72300-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013868_72042-553/achat-maison-a-vendre-72300-la-chapelle-d-aligne-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "248850",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Audrey CHANTEUX",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "6 bd Jean Moulin",
+                        "postalCode": "72200",
+                        "addressLocality": "La Flèche",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013868_72042-553/achat-maison-a-vendre-72300-la-chapelle-d-aligne-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Savigné-l'Évêque (72460)",
+                  "description": "Maison 5 pièces - 95 m² - SAVIGNÉ-L'ÉVÊQUE (72460) Située en plein coeur de Savigné-l'Évêque, à proximité des commerces et des commodités, cette maison ancienne de 94,76 m² habitables, édifiée sur une parcelle de 475 m², offre un beau potentiel d'aménagement. Elle se compose : Au rez-de-chaussée : - Une cuisine - Une salle à manger avec cheminée - Un salon dans le prolongement - Une chambre - Une salle d'eau - Un WC indépendant - Un couloir avec placard À l'étage : - Deux chambres mansardées - Un WC - Un grenier À l'extérieur - Une véranda - Un garage - Une dépendance à usage d'atelier en fond de jardin - Une cave - Un jardin avec puits Chauffage par pompe à chaleur air/eau Des travaux de rénovation sont à prévoir, offrant la possibilité de repenser les espaces et de personnaliser cette maison selon vos envies.",
+                  "sku": "l800244104",
+                  "mpn": "l800244104",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/l800244104/achat-maison-a-vendre-72460-savigne-l-eveque-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/l800244104_1797498812837_1/maison-en-vente-savigne-l-eveque-72460-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/l800244104/achat-maison-a-vendre-72460-savigne-l-eveque-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "168000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LMY Notaires",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "50 avenue Guy Bouriat",
+                        "postalCode": "72530",
+                        "addressLocality": "Yvré-l'Évêque",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/l800244104/achat-maison-a-vendre-72460-savigne-l-eveque-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Le Mans (72100)",
+                  "description": "Maison à vendre au Mans (72100) dans la Sarthe (72) À vendre, maison de 100 m² habitables située au Mans, sur une parcelle de 365 m². Le bien comprend au rez-de-chaussée séjour-salon, cuisine aménagée et équipée salle d'eau, wc et une autre pièce à usage de chambre ou salon; à l'étage trois chambre et salle d'eau. La construction date de 1960. Le prix de vente est fixé à 169 950 EUR. La maison dispose d'un sous-sol. Les commodités à proximité comprennent le bus et le tramway, ce qui facilite les déplacements dans la ville et vers les différents quartiers du Mans. Le Mans est une ville située dans le département de la Sarthe, avec un réseau de transports urbains comprenant plusieurs lignes de bus et de tramway. Le secteur permet un accès aux services du centre-ville, aux commerces, aux établissements scolaires, ainsi qu'aux axes de circulation de l'agglomération. La ville dispose également d'équipements publics, d'espaces verts et d'une gare permettant les liaisons régionales et nationales. Ce bien peut convenir pour une résidence principale, avec une distribution sur plusieurs pièces et une surface de terrain permettant différents usages selon le projet de l'acquéreur. Contactez notre office notarial pour obtenir de plus amples renseignements sur cette maison à vendre au Mans.",
+                  "sku": "0000016687__w17931867142223240",
+                  "mpn": "0000016687__w17931867142223240",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000016687__w17931867142223240/achat-maison-a-vendre-72100-le-mans-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17931867142223240_1797344372994/maison-en-vente-le-mans-72100-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000016687__w17931867142223240/achat-maison-a-vendre-72100-le-mans-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "169950",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Fabrice DUVAL",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "18 rue Saint Jacques",
+                        "postalCode": "72560",
+                        "addressLocality": "Changé",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000016687__w17931867142223240/achat-maison-a-vendre-72100-le-mans-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Thoigné (72260)",
+                  "description": "À THOIGNÉ – BELLE MAISON FAMILIALE DE 195 M² AVEC DÉPENDANCES ET TERRAIN DE 2 320 M² Située dans un environnement calme, au coeur du village de Thoigné, cette spacieuse maison familiale d'environ 195 m² habitables offre de beaux volumes et un fort potentiel pour accueillir une famille ou développer un projet nécessitant de vastes espaces annexes. Au rez-de-chaussée, vous découvrirez une entrée desservant une cuisine équipée, une arrière-cuisine avec accès à la terrasse, une buanderie ainsi qu'une salle de bains et un WC indépendant. La pièce de vie, agrémentée d'une cheminée avec insert et récupérateur de chaleur, apporte une atmosphère chaleureuse et conviviale. Un couloir dessert ensuite trois chambres supplémentaires ainsi qu'un espace de rangement. À l'étage, une belle mezzanine distribue deux chambres, dont une spacieuse chambre parentale avec dégagement servant de bureau et salle d'eau privative avec WC. À l'extérieur, la propriété dispose de nombreux espaces annexes : un grand hangar avec grenier, un garage attenant, ainsi que deux autres dépendances offrant de multiples possibilités de stockage, d'atelier ou d'aménagement selon vos besoins. Une agréable terrasse, une cour et un jardin complètent l'ensemble, sur une parcelle cadastrée de 2 320 m². Côté confort, la maison bénéficie d'un chauffage par pompe à chaleur air/eau complété par un chauffage au bois, du double vitrage et d'une connexion à la fibre optique. Son classement énergétique en C constitue également un atout appréciable. Côté commodités, vous profiterez de la proximité de Courgains, à environ 2 km, où se trouvent notamment une boulangerie et des services de proximité. Marolles-les-Braults, à environ 6 km, offre un ensemble de commerces et de services du quotidien : supermarché, pharmacie, professionnels de santé, établissements scolaires, collège et autres commodités. Une propriété généreuse par ses surfaces et ses dépendances, idéale pour les amateurs d'espace, les familles nombreuses ou ceux qui recherchent un bien offrant de nombreuses possibilités d'utilisation.",
+                  "sku": "0001386705_72126-3296",
+                  "mpn": "0001386705_72126-3296",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0001386705_72126-3296/achat-maison-a-vendre-72260-thoigne-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/6adb6724767f139f5d5a43267b8ae3692f51b368_20261208171044/maison-en-vente-thoigne-72260-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0001386705_72126-3296/achat-maison-a-vendre-72260-thoigne-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "198640",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "ACP NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "10 bis rue Louatron",
+                        "postalCode": "72170",
+                        "addressLocality": "Beaumont-sur-Sarthe",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0001386705_72126-3296/achat-maison-a-vendre-72260-thoigne-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Bonnétable (72110)",
+                  "description": "Situé entre le centre bourg et Super U, venez découvrir cette habitation de 70 m² habitables, comprenant : Au rez-de-chaussée : Entrée, salon / séjour avec cheminée, dégagement, cuisine avec cheminée insert, WC. A l'étage : Palier, une chambre, salle d'eau, une chambre avec salle de bains privative, WC et placards. Au sous-sol : Cave. A l'extérieur : Terrain clos de murs, terrasse, dépendance comprenant un atelier avec grenier de stockage et une pièce isolé, petit abri. De plus : - Les huisseries sont en bois double vitrage avec des volets battants en bois. - Une chaudière au gaz de ville assure la production de chauffage et d'eau chaude. - L'assainissement est collectif (tout-à-l'égout). Une visite s'impose !",
+                  "sku": "0000013808__w15797916255136713",
+                  "mpn": "0000013808__w15797916255136713",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013808__w15797916255136713/achat-maison-a-vendre-72110-bonnetable-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w15797916255136713_1797417732958/maison-en-vente-bonnetable-72110-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013808__w15797916255136713/achat-maison-a-vendre-72110-bonnetable-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "107000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "ACP NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "53 avenue du 8 mai 1945",
+                        "postalCode": "72110",
+                        "addressLocality": "Bonnétable",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013808__w15797916255136713/achat-maison-a-vendre-72110-bonnetable-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente La Flèche (72200)",
+                  "description": "EN EXCLUSIVITE CHEZ VOTRE NOTAIRE -RARE EN CENTRE-VILLE DE LA FLÈCHE (72) - Grand Ensemble Immobilier Professionnel & Modularité Exceptionnelle Investisseurs, professions libérales, artisans, promoteurs ou structures médicales : saisissez une opportunité unique au coeur de la Sarthe ! Situé stratégiquement dans le centre-ville dynamique de La Flèche, cet ensemble immobilier à usage professionnel offre un potentiel de configuration remarquable sur un terrain clos de 1 536 m² bénéficiant de deux entrées indépendantes. Idéal pour centraliser votre activité, créer un pôle multi professionnels ou réaliser un investissement locatif à forte valeur ajoutée. Des volumes généreux et modulables (Près de 700 m² utiles) : Bâtiment Tertiaire (env. 117 m²) : Parfaitement agencé pour des bureaux ou un siège social. Comprend un accueil chaleureux, 7 bureaux indépendants, une cuisine équipée et des sanitaires. Bâtiment Showroom (env. 170 m²) : Idéal pour valoriser vos produits ou accueillir du public. Offre une vaste salle d'exposition, 2 grandes pièces polyvalentes et des sanitaires. Bâtiment Multi bureaux / Clinique (env. 204 m²) : Configuration optimale pour un cabinet médical, paramédical ou du coworking. Dispose d'un accueil, de 10 pièces indépendantes, 2 salles d'eau et 3 WC. Espace Logistique & Stockage (env. 204 m²) : Un grand atelier fonctionnel complété par 3 garages fermés et une dépendance. Parking & Extérieurs : Nombreuses places de stationnement sécurisées dans la cour intérieure pour vos collaborateurs et votre clientèle. Les points forts qui font la différence : Accessibilité parfaite : Les deux entrées distinctes permettent de dissocier facilement les flux de visiteurs et les livraisons logistiques. Emplacement de premier choix : En plein centre-ville, à deux pas des commerces, des écoles, des services publics et des grands axes de circulation (Idéalement situé dans le triangle Le Mans / Angers / Tours). Potentiel de découpe : Les bâtiments indépendants permettent une division foncière ou locative aisée pour maximiser votre rendement. Ce bien est situé dans un secteur permettant d'accéder aux commodités de la ville, avec une localisation à proximité des principaux points d'intérêt de La Flèche. Contactez notre office notarial pour obtenir de plus amples renseignements sur cet immeuble à vendre à La Flèche.",
+                  "sku": "0000017194__w1794296696318800",
+                  "mpn": "0000017194__w1794296696318800",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w1794296696318800/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w1794296696318800_1795699898200/maison-en-vente-la-fleche-72200-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w1794296696318800/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "503040",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS NOTAIRES DU SUD SARTHE - Me François VERRON",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 avenue d'Obernkirchen",
+                        "postalCode": "72200",
+                        "addressLocality": "La Flèche",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w1794296696318800/achat-maison-a-vendre-72200-la-fleche-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente La Flèche (72200)",
+                  "description": "VENTE EN VIAGER OCCUPÉ - DEMEURE HISTORIQUE DU XVIIe SIÈCLE - LA FLÈCHE (72200) en hyper centre Manoir urbain datant du XVIIe siècle, Une période de grand essor architectural pour La Flèche sous l'impulsion d'Henri IV et de Guillaume Fouquet de la Varenne. situé dans le coeur historique de la ville. Voûtes et murs peints. L'édifice est remarquable pour les peintures murales et les voûtes peintes datant du XVIIe siècle, dissimulées sous les enduits ultérieurs et redécouvertes au fil des travaux. Investissez dans un bien d'exception chargé d'histoire en coeur de ville à La Flèche. Découvrez un ancien manoir du XVIIe siècle témoignant du riche passé architectural fléchois sous Henri IV. Cette demeure de caractère séduit par son authenticité, ses beaux volumes et ses éléments d'époque remarquablement préservés, dont une rare fresque murale représentant Le Jugement de Pâris. Édifiée sur une parcelle de 634 m², la propriété dispose de deux accès distincts par une majestueuse porte d'époque, offrant un potentiel remarquable à terme (résidence familiale, maison d'hôtes, profession libérale ou division). Extérieurs et annexes : À l'abri des regards, un jardin paysagé et arboré, entièrement clos de murs en pierre, complété par une grande dépendance en pierre et brique d'époque déjà rénovée. Constitution d'un patrimoine historique rare à prix décoté. Bien en partie rénové avec un fort potentiel de valorisation future. Emplacement privilégié, au calme et à proximité immédiate des commerces et commodités du centre-ville. Une opportunité patrimoniale unique pour les amateurs de vieilles pierres et d'investissement de caractère. Pour toutes informations complémentaires n'hésitez pas à contacter l office notariale de Maitre Verron à La Fleche",
+                  "sku": "0000017194__w17930076402245653",
+                  "mpn": "0000017194__w17930076402245653",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17930076402245653/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17930076402245653_1795700738697/maison-en-vente-la-fleche-72200-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17930076402245653/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "271286",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS NOTAIRES DU SUD SARTHE - Me François VERRON",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 avenue d'Obernkirchen",
+                        "postalCode": "72200",
+                        "addressLocality": "La Flèche",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17930076402245653/achat-maison-a-vendre-72200-la-fleche-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente La Flèche (72200)",
+                  "description": "A VENDRE , maison de bourg, dépendances et terrain (en partie constructible) à 8 minutes de la flèche (Sarthe 72) Situé en plein coeur du bourg de Mareil-sur-Loir (72), à seulement 8 minutes de La Flèche, découvrez cet ensemble immobilier unique offrant de superbes volumes et de nombreuses possibilités d'aménagement. Idéal pour une famille, un artisan ou un projet de chambres d'hôtes / investissement. L'ensemble comprend une maison d'habitation principale partiellement à rafraîchir, ainsi que de vastes dépendances sur un terrain entièrement clos et en partie constructible. Caractéristiques de la maison principale (environ 108 m² - habitable immédiatement) : Espaces de vie : Un bureau, un espace véranda lumineux ouvrant sur une courette intérieure avec barbecue et préau entièrement rénové. Espace nuit : 3 chambres confortables. Sanitaires : Une salle d'eau récente avec douche à l'italienne. Annexes directes : Un cellier attenant et une grande cave saine d'environ 22 m². Dépendances & Extérieurs : Grange de qualité : Un potentiel exceptionnel de 100 m² au sol (idéal stockage, atelier ou extension). Stationnement : Un grand garage de 22 m², un second garage de surface équivalente et un carport pouvant abriter deux véhicules. Terrain : Une parcelle entièrement close, comprenant une partie constructible (opportunité d'extension ou de revente de lot). La configuration rare de cet ensemble permet de laisser libre cours à vos projets professionnels ou personnels.",
+                  "sku": "0000017194__w17915376965354101",
+                  "mpn": "0000017194__w17915376965354101",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17915376965354101/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17915376965354101_1794582057172/maison-en-vente-la-fleche-72200-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17915376965354101/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "146280",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS NOTAIRES DU SUD SARTHE - Me François VERRON",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 avenue d'Obernkirchen",
+                        "postalCode": "72200",
+                        "addressLocality": "La Flèche",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17915376965354101/achat-maison-a-vendre-72200-la-fleche-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente La Flèche (72200)",
+                  "description": "A VENDRE À LA FLÈCHE (72200) | Maison bourgeoise rénovée avec jardin clos Vous rêvez du charme de l'ancien sans les contraintes des gros travaux ? Découvrez cette superbe maison bourgeoise baignée de lumière, idéalement située dans un quartier recherché à deux pas du centre-ville de La Flèche. Ce qui va vous faire craquer : Le cachet authentique : Tomettes anciennes, majestueux escalier d'époque et belle hauteur sous plafond de style haussmannien. Une rénovation soignée : Menuiseries bois sur mesure en double vitrage, isolation renforcée, électricité et plomberie refaites à neuf. Un extérieur rare en ville : Un jardin arboré et intime, entièrement clos de murs en pierre. Un beau potentiel : Des volumes généreux et modulables pour s'adapter à tous vos projets de vie. Envie d'en savoir plus ou de planifier une visite ? Contactez directement notre office notarial en message privé ou par téléphone. Contactez notre office notarial pour obtenir de plus amples renseignements sur cette maison à vendre à La Fleche",
+                  "sku": "0000017194__w17903485041858094",
+                  "mpn": "0000017194__w17903485041858094",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17903485041858094/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17903485041858094_1796741794671/maison-en-vente-la-fleche-72200-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17903485041858094/achat-maison-a-vendre-72200-la-fleche-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "272480",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS NOTAIRES DU SUD SARTHE - Me François VERRON",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 avenue d'Obernkirchen",
+                        "postalCode": "72200",
+                        "addressLocality": "La Flèche",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17903485041858094/achat-maison-a-vendre-72200-la-fleche-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Fillé (72210)",
+                  "description": "À VENDRE :à 15 km du mans Superbe Pavillon Atypique (2010) - Fillé-sur-Sarthe (72210) Découvrez ce magnifique pavillon contemporain d'artisan, alliant prestations de haute qualité, volumes généreux et agencement atypique. Située dans un environnement calme et privilégié à seulement quelques kilomètres du Mans, cette maison baignée de lumière est exposée plein sud et implantée sur un parc clos et arboré de 4 100 m². Elle offre un mode de chauffage très compétitif et un cadre de vie idéal pour une famille. au RDC : espace Accueil : Grande entrée cathédrale avec une superbe cage d'escalier (ouvrage d'artisan) Pièce de Vie : Vaste salon séjour traversant de 58 m² environ, doté de grandes baies vitrées orientées plein sud, offrant un accès direct à la terrasse et une vue imprenable sur le parc. Cuisine : Cuisine ouverte haut de gamme, entièrement aménagée et équipée par Créa Cuisine (four, plaques à induction, micro-ondes, lave-vaisselle et réfrigérateur américain). Au 1er Étage : Mezzanine / Palier : Un grand palier lumineux, idéal pour aménager un second coin salon, un espace de lecture ou un espace de jeu. Un grand garage double avec portes motorisées électriques. Terrain d'environ 4 100 m² entièrement clos, sécurisé par un portail électrique et agrémenté d'une élégante balustrade. Le jardin arboré dispose également d'un chalet en bois pour le stockage du matériel d'extérieur. La maison se situe à Fillé-sur-Sarthe, une commune recherchée pour son calme et sa proximité immédiate avec les commodités. Vous profiterez des grands axes de la Sarthe (72) et d'un accès rapide à la ville du Mans. Contactez notre office notarial pour obtenir de plus amples renseignements sur maison à vendre à La Flèche.",
+                  "sku": "0000017194__w17888826782965953",
+                  "mpn": "0000017194__w17888826782965953",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17888826782965953/achat-maison-a-vendre-72210-fille-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17888826782965953_1796739763445/maison-en-vente-fille-72210-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17888826782965953/achat-maison-a-vendre-72210-fille-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "398240",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS NOTAIRES DU SUD SARTHE - Me François VERRON",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 avenue d'Obernkirchen",
+                        "postalCode": "72200",
+                        "addressLocality": "La Flèche",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000017194__w17888826782965953/achat-maison-a-vendre-72210-fille-sarthe.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Sarthe Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n704 Annonces immobilières\nde notaires de maison à vendre en Sarthe\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nSarthe (72)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n9 photos\n157 500 €\nAchat - maison Allonnes 72700\nSituée sur la commune d'Allonnes, dans le secteur des Métairies : Maison de\nplain-pied d'environ 100 m² habitables, à fort potentiel, avec vue dégagée.\nDistribution du bien : Entrée Salon-séjour d'environ 37 m² avec espace bureau\nVéranda de 23 m² Cuisine séparée Trois chambres Salle d'eau et WC séparés\nCombles aménagés pouvant faire office de quatrième chambre selon vos besoins, ou\noffrir un bel espace supplémentaire Garage attenant et cave Terrain sans\nvis-à-vis, avec vue dégagée. Travaux de rénovation à prévoir. Un bien à fort\npotentiel, idéal pour profiter d'une vie de plain-pied !\n99 m²\n6\n4\nRéf : PB-1894\n7 photos\n81 572 €\nAchat - maison Mansigné 72510\nCette maison de plain-pied, idéalement située au coeur du village, se compose de\n: Une entrée - couloir, pièce de vie de 20m², cuisine, cellier, salle d'eau avec\nw.c., deux chambres. Le bien dispose également d'un grenier, d'une cour couverte\nainsi que d'un espace débarras. Une belle opportunité à saisir ! Cette maison\nconviendra parfaitement à ceux qui souhaitent profiter de la proximité des\ncommerces et des commodités du bourg, mais également aux investisseurs à la\nrecherche d'un bien destiné à la location.\n58 m²\n109 m²\n4\n2\nRéf : MAIS/0114\n15 photos\n248 850 €\nAchat - maison La Chapelle-d'Aligné 72300\nDécouvrez cette belle maison récente aux prestations modernes et économes en\nénergie, offrant un cadre de vie idéal pour toute la famille. Un intérieur\nspacieux et fonctionnel • Au rez-de-chaussée : Une lumineuse pièce de vie avec\ncuisine aménagée ouverte, idéale pour vos moments de convivialité. L'espace nuit\nde plain-pied dessert trois chambres, une salle de bains, des toilettes\nindépendantes, ainsi qu'un couloir et un dégagement offrant de beaux volumes de\nrangement. • À l'étage : Un palier distribue deux chambres supplémentaires ainsi\nqu'une salle d'eau moderne avec toilettes. Extérieurs et dépendances Profitez\nd'un jardin agréable agrémenté d'une terrasse avec pergola pour vos repas en\nextérieur, ainsi que d'un cabanon de jardin. Côté pratique, le bien dispose\nd'une buanderie et d'un garage convenant aux deux-roues. Confort et performance\nénergétique • Chauffage et climatisation : Pompe à chaleur au rez-de-chaussée,\nradiateurs électriques à l'étage, et climatisation réversible sur les deux\nniveaux pour un confort optimal été comme hiver. • Économies d'énergie : Ballon\nd'eau chaude thermodynamique et installation de panneaux solaires (6 kW) en\nautoconsommation pour réduire significativement vos factures.\n118 m²\n860 m²\n6\n5\nRéf : 72042-553\n13 photos\n168 000 €\nAchat - maison Savigné-l'Évêque 72460\nMaison 5 pièces - 95 m² - SAVIGNÉ-L'ÉVÊQUE (72460) Située en plein coeur de\nSavigné-l'Évêque, à proximité des commerces et des commodités, cette maison\nancienne de 94,76 m² habitables, édifiée sur une parcelle de 475 m², offre un\nbeau potentiel d'aménagement. Elle se compose : Au rez-de-chaussée : - Une\ncuisine - Une salle à manger avec cheminée - Un salon dans le prolongement - Une\nchambre - Une salle d'eau - Un WC indépendant - Un couloir avec placard À\nl'étage : - Deux chambres mansardées - Un WC - Un grenier À l'extérieur - Une\nvéranda - Un garage - Une dépendance à usage d'atelier en fond de jardin - Une\ncave - Un jardin avec puits Chauffage par pompe à chaleur air/eau Des travaux de\nrénovation sont à prévoir, offrant la possibilité de repenser les espaces et de\npersonnaliser cette maison selon vos envies.\n94 m²\n475 m²\n4\n3\nRéf : LMY/LAN\n12 photos\n169 950 €\nAchat - maison Le Mans 72100\nMaison à vendre au Mans (72100) dans la Sarthe (72) À vendre, maison de 100 m²\nhabitables située au Mans, sur une parcelle de 365 m². Le bien comprend au\nrez-de-chaussée séjour-salon, cuisine aménagée et équipée salle d'eau, wc et une\nautre pièce à usage de chambre ou salon; à l'étage trois chambre et salle d'eau.\nLa construction date de 1960. Le prix de vente est fixé à 169 950 EUR. La maison\ndispose d'un sous-sol. Les commodités à proximité comprennent le bus et le\ntramway, ce qui facilite les déplacements dans la ville et vers les différents\nquartiers du Mans. Le Mans est une ville située dans le département de la\nSarthe, avec un réseau de transports urbains comprenant plusieurs lignes de bus\net de tramway. Le secteur permet un accès aux services du centre-ville, aux\ncommerces, aux établissements scolaires, ainsi qu'aux axes de circulation de\nl'agglomération. La ville dispose également d'équipements publics, d'espaces\nverts et d'une gare permettant les liaisons régionales et nationales. Ce bien\npeut convenir pour une résidence principale, avec une distribution sur plusieurs\npièces et une surface de terrain permettant différents usages selon le projet de\nl'acquéreur. Contactez notre office notarial pour obtenir de plus amples\nrenseignements sur cette maison à vendre au Mans.\n100 m²\n365 m²\n6\n3\nRéf : 16687/54\n27 photos\n198 640 €\nAchat - maison Thoigné 72260\nÀ THOIGNÉ – BELLE MAISON FAMILIALE DE 195 M² AVEC DÉPENDANCES ET TERRAIN DE 2\n320 M² Située dans un environnement calme, au coeur du village de Thoigné, cette\nspacieuse maison familiale d'environ 195 m² habitables offre de beaux volumes et\nun fort potentiel pour accueillir une famille ou développer un projet\nnécessitant de vastes espaces annexes. Au rez-de-chaussée, vous découvrirez une\nentrée desservant une cuisine équipée, une arrière-cuisine avec accès à la\nterrasse, une buanderie ainsi qu'une salle de bains et un WC indépendant. La\npièce de vie, agrémentée d'une cheminée avec insert et récupérateur de chaleur,\napporte une atmosphère chaleureuse et conviviale. Un couloir dessert ensuite\ntrois chambres supplémentaires ainsi qu'un espace de rangement. À l'étage, une\nbelle mezzanine distribue deux chambres, dont une spacieuse chambre parentale\navec dégagement servant de bureau et salle d'eau privative avec WC. À\nl'extérieur, la propriété dispose de nombreux espaces annexes : un grand hangar\navec grenier, un garage attenant, ainsi que deux autres dépendances offrant de\nmultiples possibilités de stockage, d'atelier ou d'aménagement selon vos\nbesoins. Une agréable terrasse, une cour et un jardin complètent l'ensemble, sur\nune parcelle cadastrée de 2 320 m². Côté confort, la maison bénéficie d'un\nchauffage par pompe à chaleur air/eau complété par un chauffage au bois, du\ndouble vitrage et d'une connexion à la fibre optique. Son classement énergétique\nen C constitue également un atout appréciable. Côté commodités, vous profiterez\nde la proximité de Courgains, à environ 2 km, où se trouvent notamment une\nboulangerie et des services de proximité. Marolles-les-Braults, à environ 6 km,\noffre un ensemble de commerces et de services du quotidien : supermarché,\npharmacie, professionnels de santé, établissements scolaires, collège et autres\ncommodités. Une propriété généreuse par ses surfaces et ses dépendances, idéale\npour les amateurs d'espace, les familles nombreuses ou ceux qui recherchent un\nbien offrant de nombreuses possibilités d'utilisation.\n194 m²\n2 320 m²\n7\n5\nRéf : 72126-3296\n10 photos\n107 000 €\nAchat - maison Bonnétable 72110\nSitué entre le centre bourg et Super U, venez découvrir cette habitation de 70\nm² habitables, comprenant : Au rez-de-chaussée : Entrée, salon / séjour avec\ncheminée, dégagement, cuisine avec cheminée insert, WC. A l'étage : Palier, une\nchambre, salle d'eau, une chambre avec salle de bains privative, WC et placards.\nAu sous-sol : Cave. A l'extérieur : Terrain clos de murs, terrasse, dépendance\ncomprenant un atelier avec grenier de stockage et une pièce isolé, petit abri.\nDe plus : - Les huisseries sont en bois double vitrage avec des volets battants\nen bois. - Une chaudière au gaz de ville assure la production de chauffage et\nd'eau chaude. - L'assainissement est collectif (tout-à-l'égout). Une visite\ns'impose !\n70 m²\n170 m²\n3\n2\nRéf : 13808/429\n7 photos\n503 040 €\nAchat - maison La Flèche 72200\nEN EXCLUSIVITE CHEZ VOTRE NOTAIRE -RARE EN CENTRE-VILLE DE LA FLÈCHE (72) -\nGrand Ensemble Immobilier Professionnel & Modularité Exceptionnelle\nInvestisseurs, professions libérales, artisans, promoteurs ou structures\nmédicales : saisissez une opportunité unique au coeur de la Sarthe ! Situé\nstratégiquement dans le centre-ville dynamique de La Flèche, cet ensemble\nimmobilier à usage professionnel offre un potentiel de configuration remarquable\nsur un terrain clos de 1 536 m² bénéficiant de deux entrées indépendantes. Idéal\npour centraliser votre activité, créer un pôle multi professionnels ou réaliser\nun investissement locatif à forte valeur ajoutée. Des volumes généreux et\nmodulables (Près de 700 m² utiles) : Bâtiment Tertiaire (env. 117 m²) :\nParfaitement agencé pour des bureaux ou un siège social. Comprend un accueil\nchaleureux, 7 bureaux indépendants, une cuisine équipée et des sanitaires.\nBâtiment Showroom (env. 170 m²) : Idéal pour valoriser vos produits ou\naccueillir du public. Offre une vaste salle d'exposition, 2 grandes pièces\npolyvalentes et des sanitaires. Bâtiment Multi bureaux / Clinique (env. 204 m²)\n: Configuration optimale pour un cabinet médical, paramédical ou du coworking.\nDispose d'un accueil, de 10 pièces indépendantes, 2 salles d'eau et 3 WC. Espace\nLogistique & Stockage (env. 204 m²) : Un grand atelier fonctionnel complété par\n3 garages fermés et une dépendance. Parking & Extérieurs : Nombreuses places de\nstationnement sécurisées dans la cour intérieure pour vos collaborateurs et\nvotre clientèle. Les points forts qui font la différence : Accessibilité\nparfaite : Les deux entrées distinctes permettent de dissocier facilement les\nflux de visiteurs et les livraisons logistiques. Emplacement de premier choix :\nEn plein centre-ville, à deux pas des commerces, des écoles, des services\npublics et des grands axes de circulation (Idéalement situé dans le triangle Le\nMans / Angers / Tours). Potentiel de découpe : Les bâtiments indépendants\npermettent une division foncière ou locative aisée pour maximiser votre\nrendement. Ce bien est situé dans un secteur permettant d'accéder aux commodités\nde la ville, avec une localisation à proximité des principaux points d'intérêt\nde La Flèche. Contactez notre office notarial pour obtenir de plus amples\nrenseignements sur cet immeuble à vendre à La Flèche.\n492 m²\n1 536 m²\n20\nRéf : 545\n2 photos\n271 286 €\nAchat - maison La Flèche 72200\nVENTE EN VIAGER OCCUPÉ - DEMEURE HISTORIQUE DU XVIIe SIÈCLE - LA FLÈCHE (72200)\nen hyper centre Manoir urbain datant du XVIIe siècle, Une période de grand essor\narchitectural pour La Flèche sous l'impulsion d'Henri IV et de Guillaume Fouquet\nde la Varenne. situé dans le coeur historique de la ville. Voûtes et murs\npeints. L'édifice est remarquable pour les peintures murales et les voûtes\npeintes datant du XVIIe siècle, dissimulées sous les enduits ultérieurs et\nredécouvertes au fil des travaux. Investissez dans un bien d'exception chargé\nd'histoire en coeur de ville à La Flèche. Découvrez un ancien manoir du XVIIe\nsiècle témoignant du riche passé architectural fléchois sous Henri IV. Cette\ndemeure de caractère séduit par son authenticité, ses beaux volumes et ses\néléments d'époque remarquablement préservés, dont une rare fresque murale\nreprésentant Le Jugement de Pâris. Édifiée sur une parcelle de 634 m², la\npropriété dispose de deux accès distincts par une majestueuse porte d'époque,\noffrant un potentiel remarquable à terme (résidence familiale, maison d'hôtes,\nprofession libérale ou division). Extérieurs et annexes : À l'abri des regards,\nun jardin paysagé et arboré, entièrement clos de murs en pierre, complété par\nune grande dépendance en pierre et brique d'époque déjà rénovée. Constitution\nd'un patrimoine historique rare à prix décoté. Bien en partie rénové avec un\nfort potentiel de valorisation future. Emplacement privilégié, au calme et à\nproximité immédiate des commerces et commodités du centre-ville. Une opportunité\npatrimoniale unique pour les amateurs de vieilles pierres et d'investissement de\ncaractère. Pour toutes informations complémentaires n'hésitez pas à contacter l\noffice notariale de Maitre Verron à La Fleche\n479 m²\n634 m²\n15\n3\nRéf : 540\n11 photos\n146 280 €\nAchat - maison La Flèche 72200\nA VENDRE , maison de bourg, dépendances et terrain (en partie constructible) à 8\nminutes de la flèche (Sarthe 72) Situé en plein coeur du bourg de\nMareil-sur-Loir (72), à seulement 8 minutes de La Flèche, découvrez cet ensemble\nimmobilier unique offrant de superbes volumes et de nombreuses possibilités\nd'aménagement. Idéal pour une famille, un artisan ou un projet de chambres\nd'hôtes / investissement. L'ensemble comprend une maison d'habitation principale\npartiellement à rafraîchir, ainsi que de vastes dépendances sur un terrain\nentièrement clos et en partie constructible. Caractéristiques de la maison\nprincipale (environ 108 m² - habitable immédiatement) : Espaces de vie : Un\nbureau, un espace véranda lumineux ouvrant sur une courette intérieure avec\nbarbecue et préau entièrement rénové. Espace nuit : 3 chambres confortables.\nSanitaires : Une salle d'eau récente avec douche à l'italienne. Annexes directes\n: Un cellier attenant et une grande cave saine d'environ 22 m². Dépendances &\nExtérieurs : Grange de qualité : Un potentiel exceptionnel de 100 m² au sol\n(idéal stockage, atelier ou extension). Stationnement : Un grand garage de 22\nm², un second garage de surface équivalente et un carport pouvant abriter deux\nvéhicules. Terrain : Une parcelle entièrement close, comprenant une partie\nconstructible (opportunité d'extension ou de revente de lot). La configuration\nrare de cet ensemble permet de laisser libre cours à vos projets professionnels\nou personnels.\n108 m²\n1 577 m²\n7\n3\nRéf : 533\n20 photos\n272 480 €\nAchat - maison La Flèche 72200\nA VENDRE À LA FLÈCHE (72200) | Maison bourgeoise rénovée avec jardin clos Vous\nrêvez du charme de l'ancien sans les contraintes des gros travaux ? Découvrez\ncette superbe maison bourgeoise baignée de lumière, idéalement située dans un\nquartier recherché à deux pas du centre-ville de La Flèche. Ce qui va vous faire\ncraquer : Le cachet authentique : Tomettes anciennes, majestueux escalier\nd'époque et belle hauteur sous plafond de style haussmannien. Une rénovation\nsoignée : Menuiseries bois sur mesure en double vitrage, isolation renforcée,\nélectricité et plomberie refaites à neuf. Un extérieur rare en ville : Un jardin\narboré et intime, entièrement clos de murs en pierre. Un beau potentiel : Des\nvolumes généreux et modulables pour s'adapter à tous vos projets de vie. Envie\nd'en savoir plus ou de planifier une visite ? Contactez directement notre office\nnotarial en message privé ou par téléphone. Contactez notre office notarial pour\nobtenir de plus amples renseignements sur cette maison à vendre à La Fleche\n150 m²\n480 m²\n10\n5\nRéf : 530\n16 photos\n398 240 €\nAchat - maison Fillé 72210\nÀ VENDRE :à 15 km du mans Superbe Pavillon Atypique (2010) - Fillé-sur-Sarthe\n(72210) Découvrez ce magnifique pavillon contemporain d'artisan, alliant\nprestations de haute qualité, volumes généreux et agencement atypique. Située\ndans un environnement calme et privilégié à seulement quelques kilomètres du\nMans, cette maison baignée de lumière est exposée plein sud et implantée sur un\nparc clos et arboré de 4 100 m². Elle offre un mode de chauffage très compétitif\net un cadre de vie idéal pour une famille. au RDC : espace Accueil : Grande\nentrée cathédrale avec une superbe cage d'escalier (ouvrage d'artisan) Pièce de\nVie : Vaste salon séjour traversant de 58 m² environ, doté de grandes baies\nvitrées orientées plein sud, offrant un accès direct à la terrasse et une vue\nimprenable sur le parc. Cuisine : Cuisine ouverte haut de gamme, entièrement\naménagée et équipée par Créa Cuisine (four, plaques à induction, micro-ondes,\nlave-vaisselle et réfrigérateur américain). Au 1er Étage : Mezzanine / Palier :\nUn grand palier lumineux, idéal pour aménager un second coin salon, un espace de\nlecture ou un espace de jeu. Un grand garage double avec portes motorisées\nélectriques. Terrain d'environ 4 100 m² entièrement clos, sécurisé par un\nportail électrique et agrémenté d'une élégante balustrade. Le jardin arboré\ndispose également d'un chalet en bois pour le stockage du matériel d'extérieur.\nLa maison se situe à Fillé-sur-Sarthe, une commune recherchée pour son calme et\nsa proximité immédiate avec les commodités. Vous profiterez des grands axes de\nla Sarthe (72) et d'un accès rapide à la ville du Mans. Contactez notre office\nnotarial pour obtenir de plus amples renseignements sur maison à vendre à La\nFlèche.\n200 m²\n4 108 m²\n9\n4\nRéf : 521\nImmobilier en Sarthe\nAchat appartement en Sarthe - Achat bien agricole en Sarthe - Achat divers en Sarthe - Achat fonds et/ou murs commerciaux en Sarthe - Achat garage et parking en Sarthe - Achat immeuble en Sarthe - Achat maison en Sarthe - Achat propriété en Sarthe - Achat terrain de loisirs, bois, étangs en Sarthe - Achat terrain à bâtir en Sarthe - Location appartement en Sarthe - Location fonds et/ou murs commerciaux en Sarthe - Location garage et parking en Sarthe - Location maison en Sarthe\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières en Sarthe\nAchat maison au Mans (72000)\n82 biens\nAchat maison à Bonnétable (72110)\n14 biens\nAchat maison à Changé (72560)\n17 biens\nAchat maison à Ferté-Bernard (72400)\n21 biens\nAchat maison à Flèche (72200)\n37 biens\nAchat maison à Mamers (72600)\n11 biens\nAchat maison à Sablé-sur-Sarthe (72300)\n16 biens\nAchat maison à Suze-sur-Sarthe (72210)\n12 biens\nLe département de Sarthe\nDans le département de la Sarthe, les créations d'entreprises s'élèvent à 2 400. Ce qui s'accompagne d'un bon tissu économique avec 23 748 entreprises au total. Les 134 hypermarchés et supermarchés témoignent de ce dynamisme. Tout cela participe au maintien des services publics avec 218 bureaux de poste, 78 collèges et 44 lycées.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 108 notaires et 60 offices notariaux du département de la Sarthe. Découvrez l'immobilier des notaires en Sarthe.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

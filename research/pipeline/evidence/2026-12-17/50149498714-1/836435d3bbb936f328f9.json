@@ -1,0 +1,31 @@
+{
+  "kind": "existing",
+  "id": "or-mls-220228876",
+  "url": "https://www.redfin.com/OR/Trail/Highway-62-97541/home/131079548",
+  "checkedAt": "2026-12-17T20:26:48.430352+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 405: Not Allowed",
+  "alternateEvidence": [
+    {
+      "url": "https://www.redfin.com/OR/Trail/26877-Highway-62-97541/home/130999588",
+      "kind": "alternate",
+      "checkedAt": "2026-12-17T20:26:48.574817+00:00",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Trail/Loper-Ln-97541/home/166027689",
+      "kind": "alternate",
+      "checkedAt": "2026-12-17T20:26:48.612270+00:00",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Trail/6534-Crowfoot-Rd-97541/home/165910570",
+      "kind": "alternate",
+      "checkedAt": "2026-12-17T20:26:48.721075+00:00",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed"
+    }
+  ]
+}

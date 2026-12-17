@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "pincali.com"
+  ],
+  "region": "MX",
+  "regions": [
+    "MX"
+  ],
+  "source": "pincali.com",
+  "title": "168 casas en preventa en Tijuana, BCN",
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-tijuana-baja-california",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:50.820281+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}

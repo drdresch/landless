@@ -1,0 +1,447 @@
+{
+  "kind": "existing",
+  "id": "or-reedsport-ash-valley-550322877",
+  "url": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+  "checkedAt": "2026-12-17T20:26:47.236551+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+  "canonical": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+  "sha256": "29e069ef23d2fe23233f9a7a4b16053246c9e855f9edc58ff4d4b0ccfacb9db8",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "For Sale - Carlson Rd, Reedsport, OR - $249,000. View details, map and photos of this single family property with 2 bedrooms and 1 total baths. MLS# 550322877.",
+    "keywords": "Carlson Rd, Reedsport, OR, 97467, single family, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "Carlson Rd, Reedsport, OR 97467 - MLS 550322877 - Coldwell Banker",
+    "og:description": "For Sale - Carlson Rd, Reedsport, OR - $249,000. View details, map and photos of this single family property with 2 bedrooms and 1 total baths. MLS# 550322877.",
+    "og:image": "https://m.cbhomes.com/p/283/550322877/79fb0474F320420/original.webp",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/oregon-real-estate/",
+            "name": "Oregon Real Estate"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/douglas-county/",
+            "name": "Douglas County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/reedsport/",
+            "name": "Reedsport"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/97467/",
+            "name": "97467"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "Carlson Rd"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+          "name": "Carlson Rd, Reedsport, OR 97467",
+          "image": [
+            "https://m.cbhomes.com/p/283/550322877/79fb0474F320420/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/76b2609e1805464/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/8D1d097ffbF54fe/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/2C3d003EF584418/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/543282E2472d4F0/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/A3C5dE033C6145B/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/8Efc8b77f14f413/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/55a18AC607BD446/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/21c75430DA7946e/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/3DD95b45541d45B/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/38EAe667eca2450/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/a436fD4cc7C44E2/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/6526BF3e961744e/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/95d6BacC44244FE/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/dfF9c473A2d9499/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/B3A718E62390443/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/97303C8c38dF4bf/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/F6Aea1723eF9405/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/F7cd3b0f7a4849b/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/3C74232ac569429/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/1fD99fD4581e453/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/3e8d42B172a0402/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/0BE817FB49544B1/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/551A63D2caad42d/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/70F666914e7842B/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/2De4ad74104A4D0/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/2d08FcC78a7F42d/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/10fF42392455495/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/D40C7CE85C1F4Fe/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/866a0aFb546c437/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/bd29c22f527D4E7/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/872158A4B014455/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/902DeF499a2b439/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/76ac003A67364fC/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/F2163C3f0bD74D5/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/eedFFbC56216464/full.webp",
+            "https://m.cbhomes.com/p/283/550322877/c9F3bd5f507A49F/full.webp",
+            "https://m1.cbhomes.com/p/283/550322877/b486aD39F4Cd42f/full.webp"
+          ],
+          "description": "Discover the property Carlson Rd, Reedsport, OR 97467 for sale. Secluded Off-Grid Log Cabin Retreat nestled in Oregon's Coastal Mountains and beautiful Ash Valley! Less Than 15 Minutes to Loon Lake, 30 Minutes to the Umpqua River, and 45 minutes to quaint Winchester Bay and the Pacific Ocean!! Thoreau didn't have it this good, in this unique 5 acre off-grid former home and property of author Ellie Keeland and local legend 'Loon Lake Lloyd'! Unplug here, and get to know the wildlife, whether as an author's retreat, a 'back to basics' self-sufficient farm and barn, or a simple hunting cabin in the heart of Roosevelt Elk country, this is pristine paradise with pasture, and year-round Holiday Creek running through the property!! Discover this rare opportunity for your very private, and tranquil, wilderness getaway in this handcrafted log home, with gravity fed spring water. Excellent southern exposure for solar potential, future gardens, and special outdoor projects!!! Property is being sold AS-IS - it is ready for someone with imagination, a sense of adventure, and a vision for its potential. NOTE: access involves rough terrain and will require a 4-wheel drive vehicle to access. No drive-bys. Buyer's Realtor must be present and showings shall be scheduled in advance. Wildlife galore - elk, eagles, hawks, buzzards, owls, turkeys, woodpeckers, waterfowl, grouse, quail, song and hummingbirds, amphibians, bats, pack rats, chipmunks, squirrels, skunks, mink, beaver, otter, bobcat, coyotes, wolves, deer, bear, and mountain lion.",
+          "datePosted": "2026-11-10T00:00:00-05:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 249000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/"
+          },
+          "mainEntity": {
+            "@type": "SingleFamilyResidence",
+            "numberOfBathroomsTotal": 1,
+            "numberOfFullBathrooms": 1,
+            "numberOfBedrooms": 2,
+            "yearBuilt": "1930",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": "1222",
+              "unitCode": "FTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Carlson Rd",
+              "addressLocality": "Reedsport",
+              "addressRegion": "OR",
+              "postalCode": "97467",
+              "addressCountry": "US"
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Interior Features",
+                "value": "Hardwood Floors"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Fireplace(s)",
+                "value": "Stove"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Full Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Main - Full Baths",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bedrooms",
+                "value": "2"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Primary Bedroom",
+                "value": "Lower"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Bedroom 2",
+                "value": "Upper"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Exterior Features",
+                "value": "4X4 Only Access, Barn(s), Cross Fenced, Deck, Outbuilding, Yard"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Parking Features",
+                "value": "Driveway"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Douglas"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "HWY 38 to Loon Lake Rd, 12.5 miles to Carlson (L) 1.5 miles to house on right"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Elem School District",
+                "value": "Elkton"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "High School District",
+                "value": "Elkton"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Elementary School",
+                "value": "Highland"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Middle School",
+                "value": "Reedsport"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "High School",
+                "value": "Reedsport"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Community Name",
+                "value": "265 - Douglas Co: North Douglas County"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Type",
+                "value": "Wood Stove"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Fuel",
+                "value": "Wood Burning"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Sewer",
+                "value": "Septic Tank"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water",
+                "value": "Spring"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Detached",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Architectural Style",
+                "value": "Cabin, Log"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Roof",
+                "value": "Metal"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Windows",
+                "value": "Wood Frames"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Stories/Levels",
+                "value": "2"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Square Feet",
+                "value": "1, 222"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Year Built",
+                "value": "1930"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "5"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "217, 800"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size",
+                "value": "5 to 6.99 Acres"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Dimensions",
+                "value": "281' x 875'"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Frontage",
+                "value": "Dirt, Gravel"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Features",
+                "value": "Gentle Sloping, Hilly, Level, Trees"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front Name",
+                "value": "Holiday Creek"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front Desc.",
+                "value": "Creek"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Amount",
+                "value": "$849.59"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Year",
+                "value": "2025"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash, Other"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Legal Description",
+                "value": "TRACT M&B INST 80-4738, ACRES 5.00"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Disclosures/Reports",
+                "value": "Disclosure"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property ID",
+                "value": "R63320"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/283/550322877/79fb0474F320420/original.webp"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "Carlson Rd, Reedsport, OR 97467 - MLS 550322877 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Reedsport\nHomes for Rent in Reedsport\nCondos & Townhomes in Reedsport\nOpen Houses in Reedsport\nRecent Sales in Reedsport\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Reedsport\nReal Estate Offices in Reedsport\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nOregon Real Estate\nDouglas County\nReedsport\n97467\nCarlson Rd\nCarlson Rd Reedsport, OR 97467\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/38\nSee This Home\nSave This Listing\nShare This Link\nClose\nView All Photos\n$249,000\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nFor Sale\nActive\nSingle Family\n2 Beds\n1 Full Bath\n1,222 Sq. Ft.\nSave\nHide\nContact\nShare\n38 Photos\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/38\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nSecluded Off-Grid Log Cabin Retreat nestled in Oregon's Coastal Mountains and beautiful Ash Valley! Less Than 15 Minutes to Loon Lake, 30 Minutes to the Umpqua River, and 45 minutes to quaint Winchester Bay and the Pacific Ocean!! Thoreau didn't have it this good, in this unique 5 acre off-grid former home and property of author Ellie Keeland and local legend 'Loon Lake Lloyd'! Unplug here, and get to know the wildlife, whether as an author's retreat, a 'back to basics' self-sufficient farm and barn, or a simple hunting cabin in the heart of Roosevelt Elk country, this is pristine paradise with pasture, and year-round Holiday Creek running through the property!! Discover this rare opportunity for your very private, and tranquil, wilderness getaway in this handcrafted log home, with gravity fed spring water. Excellent southern exposure for solar potential, future gardens, and special outdoor projects!!! Property is being sold AS-IS - it is ready for someone with imagination, a sense of adventure, and a vision for its potential. NOTE: access involves rough terrain and will require a 4-wheel drive vehicle to access. No drive-bys. Buyer's Realtor must be present and showings shall be scheduled in advance. Wildlife galore - elk, eagles, hawks, buzzards, owls, turkeys, woodpeckers, waterfowl, grouse, quail, song and hummingbirds, amphibians, bats, pack rats, chipmunks, squirrels, skunks, mink, beaver, otter, bobcat, coyotes, wolves, deer, bear, and mountain lion.\nFull Property Details\nFull Property Details for Carlson Rd\nGeneral\nPrice: $249,000\nTaxes: $849 (2025)\nStatus: Active\nType: Single Family\nSource: RWMLS\nMLS ID: 550322877\nUpdated: 11/10/2026\nAdded to Site: 37 day(s) ago\nInterior\nInterior Features: Hardwood Floors\nFireplace(s): Stove\nRooms\nBathrooms\nTotal Bathrooms: 1\nFull Bathrooms: 1\nMain - Full Baths: 1\nBedrooms\nTotal Bedrooms: 2\nPrimary Bedroom: Lower\nBedroom 2: Upper\nExterior\nExterior Features: 4X4 Only Access, Barn(s), Cross Fenced, Deck, Outbuilding, Yard\nParking\nParking Features: Driveway\nLocation\nCounty: Douglas\nDriving Directions: HWY 38 to Loon Lake Rd, 12.5 miles to Carlson (L) 1.5 miles to house on right\nSchool Information\nElem School District: Elkton\nHigh School District: Elkton\nElementary School: Highland\nMiddle School: Reedsport\nHigh School: Reedsport\nCommunity\nCommunity Name: 265 - Douglas Co: North Douglas County\nHeating & Cooling\nHeating Type: Wood Stove\nHeating Fuel: Wood Burning\nUtilities\nSewer: Septic Tank\nWater: Spring\nStructural Information\nProperty Detached: Yes\nArchitectural Style: Cabin, Log\nRoof: Metal\nWindows: Wood Frames\nStories/Levels: 2\nSquare Feet: 1,222\nYear Built: 1930\nLot Features\nLot Size (Acres): 5\nLot Size (Sq. Ft.): 217,800\nLot Size: 5 to 6.99 Acres\nLot Dimensions: 281' x 875'\nFrontage: Dirt, Gravel\nLot Features: Gentle Sloping, Hilly, Level, Trees\nWater Features\nWater Front: Yes\nWater Front Name: Holiday Creek\nWater Front Desc.: Creek\nFinancial Considerations\nTax Amount: $849.59\nTax Year: 2025\nTerms: Cash, Other\nDisclosures and Reports\nLegal Description: TRACT M&B INST 80-4738, ACRES 5.00\nDisclosures/Reports: Disclosure\nProperty ID: R63320\nQuickly Find Out More\nListed by eXp Realty, LLC (888) 814-9613, Amanda Legaspino (541) 915-9815\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nSee This Home\nSee This HomeClose\nSee This Home\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nComment optional\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nListing agentMeet the Listing agent\n— Carlson Rd —\nAmanda Legaspino\neXp Realty, LLC\n888-814-9613\n541-915-9815\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nPrice & Sales History\nPrice & Sales History for Carlson Rd\nGet Price Alerts and Save Property\nDate\nDetails\nPrice\nChange\nSource\n11/10/2026\nListed\n$249,000\n—\nMLS\nGet Price Alerts and Save Property\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nTax History\nTax History for Carlson Rd\nYear\nProperty Taxes\nChange\nTax Assessment\nChange\n2025\n$26,509\n3%\n$2,201,691\n3%\n2024\n$25,787\n3%\n$2,139,857\n3%\n2023\n$25,092\n5%\n$2,078,262\n6%\n2021\n$23,793\n-2%\n$1,962,115\n—\n2022\n$24,379\n2%\n$1,962,115\n3%\n2021\n$23,793\n6%\n$1,907,522\n3%\n2019\n$22,385\n-1%\n$1,852,929\n3%\n2018\n$22,719\n13%\n$1,799,785\n6%\n2017\n$20,095\n—\n$1,698,170\n—\n2016\n$20,137\n2%\n$1,698,170\n3%\n2015\n$19,791\n4%\n$1,648,335\n3%\n2014\n$19,030\n3%\n$1,600,982\n3%\n2013\n$18,488\n—\n$1,554,839\n—\nView All\nDisclaimer: Historical tax information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nEstimate the Cost\nEstimate the Cost for Carlson Rd\nPurchase Price\n$\nDown Payment\nPercentage\n%\n$ Amount\n$\nInterest Rate\n%\nLoan Type\n30 Year Fixed15 Year Fixed5/1 ARM\nInsurance (Yearly)\n$\nProperty Tax (Yearly)\n$\nUpdate\n*These costs are estimates, and the interest rates assume exceptional credit standing.\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nListed by eXp Realty, LLC (888) 814-9613, Amanda Legaspino (541) 915-9815\nCarlson Rd, Reedsport, OR 97467 (MLS# 550322877) is a\nSingle Family property with 2 bedrooms and 1 full bathroom.\nCarlson Rd is currently listed for $249,000 and was received on November 10, 2026.\nWant to learn more about Carlson Rd?\nDo you have questions about finding other\nSingle Family\nreal estate for sale\nin Reedsport?\nYou can browse all Reedsport real estate or\ncontact a Coldwell Banker agent to request more information.\nTour this property\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nAll information provided is deemed reliable but is not guaranteed and should be independently verified. The content relating to real estate for sale on this web site comes in part from the IDX program of the RMLS of Portland Oregon. Real estate listings held by brokerage firms other than Coldwell Banker Bain are marked with the RMLS logo and detailed information about these properties includes the names of the listing brokers. Copyright © 2026 RMLS, Portland, Oregon. Last updated: Dec 16 2026 10:13PM\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Bain and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}

@@ -1,0 +1,94 @@
+{
+  "lanes": [
+    "grupocountryhomes.com"
+  ],
+  "region": "ES",
+  "regions": [
+    "ES"
+  ],
+  "source": "grupocountryhomes.com",
+  "title": "Gran casa del siglo XVI restaurada junto al Camino de Santiago en Vedra",
+  "url": "https://www.grupocountryhomes.com/propiedad/2261-gran-casa-del-siglo-xvi-completamente-restaurada-en-vedra",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:49.578078+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.grupocountryhomes.com/propiedad/2261-gran-casa-del-siglo-xvi-completamente-restaurada-en-vedra",
+  "canonical": "https://www.grupocountryhomes.com/propiedad/2261-gran-casa-del-siglo-xvi-completamente-restaurada-en-vedra",
+  "sha256": "8eaa4a09b8532e85fae9ef4011d77d7debc28872ff810bbeafb6eb96dd033a04",
+  "meta": {
+    "": "IE=edge",
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Casa de piedra en venta junto al Camino de Santiago. Con 5 dormitorios, casa anexa, hórreo tradicional y elementos históricos. A 15 minutos de Santiago.",
+    "author": "Galician Country Homes",
+    "og:type": "article",
+    "og:locale": "es_ES",
+    "og:locale:alternate": "de_DE",
+    "og:url": "https://www.grupocountryhomes.com/propiedad/2261-gran-casa-del-siglo-xvi-completamente-restaurada-en-vedra",
+    "og:title": "Gran casa del siglo XVI completamente restaurada en Vedra",
+    "og:description": "Casa de piedra en venta junto al Camino de Santiago. Con 5 dormitorios, casa anexa, hórreo tradicional y elementos históricos. A 15 minutos de Santiago.",
+    "og:image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2261/imagenes/98-2261-682af157750a8.jpg",
+    "og:image:secure_url": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2261/imagenes/98-2261-682af157750a8.jpg",
+    "og:image:type": "image/jpeg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@",
+    "twitter:creator": "@",
+    "twitter:title": "Gran casa del siglo XVI completamente restaurada en Vedra - Galician Country Homes",
+    "twitter:description": "Casa de piedra en venta junto al Camino de Santiago. Con 5 dormitorios, casa anexa, hórreo tradicional y elementos históricos. A 15 minutos de Santiago.",
+    "twitter:image:src": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2261/imagenes/98-2261-682af157750a8.jpg"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateListing",
+          "name": "Gran casa del siglo XVI restaurada junto al Camino de Santiago en Vedra",
+          "description": "Entre muros centenarios que guardan la memoria de un monasterio desaparecido, esta casa del siglo XVI ofrece una experiencia única de vivir la historia. La propiedad, restaurada con mimo y dotada de elementos arquitectónicos únicos, te invita a formar parte de su legado en pleno Camino de Santiago, en el corazón del Valle del Ulla y a solo 15 minutos de la ciudad compostelana.",
+          "url": "https://www.grupocountryhomes.com/propiedad/2261-gran-casa-del-siglo-xvi-completamente-restaurada-en-vedra",
+          "inLanguage": "es-ES",
+          "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2261/imagenes/98-2261-682af157750a8.jpg",
+          "price": 599000,
+          "priceCurrency": "EUR",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Vedra",
+            "addressRegion": "A Coruña",
+            "addressCountry": "ES"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 42.776364,
+            "longitude": -8.397747
+          },
+          "numberOfRooms": 5,
+          "numberOfBathroomsTotal": 3
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.grupocountryhomes.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Propiedades",
+              "item": "https://www.grupocountryhomes.com/comprar/1"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Gran casa del siglo XVI restaurada junto al Camino de Santiago en Vedra"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "Gran casa del siglo XVI completamente restaurada en Vedra\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea de propietarios\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea propietarios\nVer fotos (30)\nGran casa del siglo XVI restaurada junto al Camino de Santiago en Vedra\nID: 2261\nVedra - A Coruña | Casa rústica\nGalician Rustic\nA Coruña\nCamino de Santiago\nCountry Gold\nEntorno fluvial\n599.000 €\nInformación general\nEntre muros centenarios que guardan la memoria de un monasterio desaparecido, esta casa del siglo XVI ofrece una experiencia única de vivir la historia. La propiedad, restaurada con mimo y dotada de elementos arquitectónicos únicos, te invita a formar parte de su legado en pleno Camino de Santiago, en el corazón del Valle del Ulla y a solo 15 minutos de la ciudad compostelana.\nLista para habitar\nAmueblada\nCerca del río\nCamino de Santiago\nVarias edificaciones\nReformada\nGran casa\nEdificio histórico\nVer más información\nPropiedad restaurada en el Camino de Santiago, historia viva entre piedras centenarias\nEsta excepcional propiedad se encuentra en el concello de Vedra, en el corazón del Valle del Ulla, una zona conocida antiguamente como la 'Huerta de Santiago' por su microclima privilegiado y la abundancia de sus cosechas. Su ubicación es extraordinaria, a tan solo 15 minutos de Santiago de Compostela con su aeropuerto internacional, y a una hora de las principales ciudades gallegas.\nEspecialmente relevante es su situación junto al Camino de Santiago (Vía de la Plata y Camino de Invierno), cuya ruta pasa justo por delante de la propiedad. La casa principal, datada de finales del siglo XVI, fue edificada en su mayoría con piedras y elementos constructivos del Monasterio de San Xoan da Cova, del que hay constancia hasta 1571, cuando una fuerte crecida del río Ulla lo destruyó. La esquina sur de la casa está adornada con un valioso capitel románico del siglo XII, procedente del mismo monasterio, que representa uno de los Milagros de San Nicolás. Presiden la entrada principal dos estatuas de seres mitológicos talladas en piedra, un león y un dragón, con al menos 200 años de antigüedad.\nUna casa histórica que preserva su esencia y abraza la modernidad\nEn 1986 se abordó una remodelación íntegra de todo el conjunto, manteniendo todos los elementos arquitectónicos significativos y la estructura original.\nInteriores de carácter único, con acabados en madera y piedra tradicional\nLa planta baja alberga una impresionante bodega con dos lagares antiguos y una lagareta, todo ello labrado en piedra, que evidencia el antiguo poderío vinícola de la propiedad. También encontramos un espacio actualmente utilizado como oficina que, según cuenta la tradición, fue una cárcel en tiempos de la Santa Inquisición.\nLa planta superior incluye un amplio y luminoso salón-comedor con una imponente chimenea de piedra y horno de leña, que conecta con una galería que da acceso al balcón de la casa. La cocina, equipada con la tradicional cocina de leña y electrodomésticos modernos, tiene salida directa al patio interior. La misma planta cuenta con 5 espaciosos dormitorios y 3 cuartos de baño completos. Los suelos y las vigas de madera vista en techos aportan calidez a todos los espacios, mientras que los marcos de piedra labrada en ventanas y puertas mantienen el carácter original de la construcción.\nConstrucciones complementarias y espacios exteriores con encanto\nAnexa a la vivienda principal se encuentra la antigua casa de los caseros, una edificación de 100 m² por planta distribuidos en dos alturas, cuya cubierta de madera fue completamente restaurada en 2005.\nLa propiedad se completa con un hórreo típico gallego de cuatro claros con madera de carballo (remodelado en 1990), una pequeña nave para aperos de labranza, zonas de patio con una fuente de piedra y un hermoso jardín con árboles y plantas ornamentales. Los patios empedrados conectan armoniosamente todas las construcciones del conjunto.\nComprar casa en el Valle del Ulla, corazón de la Galicia rural a un paso de Santiago\nEsta casa de piedra en venta se encuentra en el Valle del Ulla, donde la tradición rural se mantiene viva en un entorno de extraordinaria belleza natural. Santiago de Compostela, a solo 15 minutos, ofrece todos los servicios y atractivos de una ciudad Patrimonio de la Humanidad, mientras que el aeropuerto internacional facilita las conexiones con cualquier destino. Las autopistas gallegas conectan fácilmente con Pontevedra, A Coruña, Lugo y Ourense, todas ellas a una hora de distancia.\nLa propiedad goza de una ubicación única, en pleno Camino de Santiago. Su entorno conserva un patrimonio excepcional con molinos de agua, iglesias románicas y pazos señoriales que hablan de la riqueza histórica y cultural de esta región. Los bosques de robles y castaños, los prados donde pace el ganado y los senderos que conectan aldeas centenarias crean un paisaje de postal perfecto para la desconexión y el contacto con la naturaleza.\nEsta propiedad representa una oportunidad única para habitar un pedazo de historia gallega, en un entorno natural con excelentes comunicaciones, y en plena Vía de la Plata del Camino de Santiago.\n* Publicación con fines informativos, no vinculantes o contractuales. Puede contener errores o estar sujeto a variaciones.\nDetalles de la propiedad\nSuperficie total\n1.894 m²\nSuperficie construida\n428 m²\nBaños\n3\nDormitorios\n5\nOrientación\nTodas\nAmueblado\nSi\nConsumo de energía\nEn trámite\n999 kW h m² / año\nEmisiones\nEn trámite\n999 kg CO₂ m² / año\nVer etiqueta calificación energética\n999\n999\nA destacar de esta propiedad\nConstrucción del siglo XVI completamente restaurada\nEn pleno Camino de Santiago (Vía de la Plata y Camino de Invierno)\nCasa anexa adicional, hórreo, nave y espacios exteriores\nElementos arquitectónicos históricos\nBien conectada con ciudades y aeropuerto\nVisita virtual 360°\nPropiedades relacionadas\nCamino de Santiago\nEntorno fluvial\nGalician Rustic\nOportunidades\nID: 1891\nConjunto de casas junto al Camino de Santiago en Guitiriz\nGuitiriz ·\nLugo\n219.000 €\nEntorno fluvial\nGalician Rustic\nID: 3203\nCasa de piedra lista para habitar con jardín, garaje y alpendre en Covelo\nCovelo ·\nPontevedra\n298.000 €\nPor seguridad, se muestra una ubicación aproximada.\nSolicita más información:\n¿Estás interesado en esta propiedad? Consultanos tus dudas y nos pondremos en contacto contigo lo antes posible.\nTu solicitud se ha enviado correctamente.\n×\nNombre*:\nApellidos*:\nEmail *:\nTeléfono *:\n¿Tienes WhatsApp en ese teléfono?\nLo recomendamos para ofrecerte una atención más rápida y personalizada.\nSí\nNo\nAñade tus comentarios *:\nEstoy interesado en recibir más información sobreGran casa del siglo XVI restaurada junto al Camino de Santiago en Vedra (ID: 2261)\nAcepto las condiciones de uso, la información básica de Protección de Datos y darme de alta en Grupo Country Homes.\nSolicitar información\nReferencia de la propiedad: 2261\nPropiedades relacionadas\nCamino de Santiago\nEntorno fluvial\nGalician Rustic\nOportunidades\nID: 1891\nConjunto de casas junto al Camino de Santiago en Guitiriz\nGuitiriz ·\nLugo\n219.000 €\nEntorno fluvial\nGalician Rustic\nID: 3203\nCasa de piedra lista para habitar con jardín, garaje y alpendre en Covelo\nCovelo ·\nPontevedra\n298.000 €\nHonramos el legado de nuestra gente y de nuestra tierra, que se nos confía mediante sus propiedades en venta, para encontrar dignos herederos de esta historia viva.\nSíguenos\nEnlaces de interés\nSobre nosotros\nServicios\nGalician Rustic\nCountry Gold\nPropiedades\nVender una propiedad\nBlog\nContacto\nPropiedades\nCasas rurales en Lugo\nCasas rurales A Coruña\nCasas rurales Pontevedra\nCasas rurales Ourense\nCasas rurarles Asturias\nCasas rurales en España\nContacto\nC/ Jose Pardo, 25 27370 Rábade (Lugo) España\ninfo@gch.com.es\nAtención telefónica\n+34 982 390 959\nLunes a Viernes: 9.00 - 16.00\n(GMT+1: Madrid)\nCambiar idioma\nSuscríbete a la newsletter\nEntérate de todas nuestras novedades directamente en tu correo electrónico.\nQuiero inscribirme\nPrivacidad\nCookies\nAviso Legal\nCanal de información\nPrensa\n© 2026 Todos los derechos reservados."
+}

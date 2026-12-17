@@ -1,0 +1,555 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Achat Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:50.184816+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html",
+  "sha256": "2cd29830f9ddf9ddd39c1119867f3db39ead39614b3804b0ba52e146f9157448",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Pas-de-Calais Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Pas-de-Calais avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Pas-de-Calais avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Hauts-de-France",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R32/achat-maison-a-vendre-hauts-de-france.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Pas-de-Calais (62)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Pas-de-Calais avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Pas-de-Calais Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D62/achat-maison-a-vendre-pas-de-calais.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Béthune (62400)",
+                  "description": "BETHUNE EN EXCLUSIVITE, Maison de ville à rénover D'une surface de 70 m² habitable, elle se compose au rez-de-chaussée d'un salon-séjour, une cuisine et une salle de bains. A l'étage, vous trouverez 2 chambres Grenier aménageable (possibilité chambre) Cave et jardin Sv bois et CC Gaz DPE : CLASSE ENERGIE : E (307), CLASSE CLIMAT : E (67) Estimation des coûts annuels d'énergie du logement pour un usage standard : entre 1990 € et 2740 € Prix moyens des énergies indexés sur les années 2021, 2022, 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
+                  "sku": "0000013322_62023-4008",
+                  "mpn": "0000013322_62023-4008",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013322_62023-4008/achat-maison-a-vendre-62400-bethune-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/4733712b6ad0f5df6c3a70102668aa105f503b17_20261201154523/maison-en-vente-bethune-62400-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013322_62023-4008/achat-maison-a-vendre-62400-bethune-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "60500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SARL Vincent HOLLANDER, Sarah HOLLANDER, Maxime HOLLANDER et Arnaud DELILLE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "54 place Maréchal Foch",
+                        "postalCode": "62400",
+                        "addressLocality": "Béthune",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013322_62023-4008/achat-maison-a-vendre-62400-bethune-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Gouy-en-Artois (62123)",
+                  "description": "Maison à vendre à rénover ou raser pour le terrain comprenant : Au RDC :cuisine ,salle, deux chambres ,cellier, A l'étage :combles non aménagés. Dépendances et jardin.",
+                  "sku": "0000013293_62113-1278",
+                  "mpn": "0000013293_62113-1278",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013293_62113-1278/achat-maison-a-vendre-62123-gouy-en-artois-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/941b8eb8a5a82156767f238f40fa60fd18da498a_20261217090854/maison-en-vente-gouy-en-artois-62123-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013293_62113-1278/achat-maison-a-vendre-62123-gouy-en-artois-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "53000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Nadège BURGHGRAEVE-DAUCOURT",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 rue St Kilien",
+                        "postalCode": "62690",
+                        "addressLocality": "Aubigny-en-Artois",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013293_62113-1278/achat-maison-a-vendre-62123-gouy-en-artois-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Achicourt (62217)",
+                  "description": "QUARTIER CITADELLE : Plain pied individuel comprenant entrée, salon séjour, cuisine, 2 chambres, salle d'eau, WC. De plus : terrasse, garage, jardin clos et arboré. Le tout sur environ 450 m².",
+                  "sku": "0000013232_62001-1214",
+                  "mpn": "0000013232_62001-1214",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013232_62001-1214/achat-maison-a-vendre-62217-achicourt-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/24b54d46dfd61f7a36a693b05ee517cd9d533381_20261215163632/maison-en-vente-achicourt-62217-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013232_62001-1214/achat-maison-a-vendre-62217-achicourt-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "162800",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SARL BECU & PELOILLE NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 Boulevard Vauban",
+                        "postalCode": "62000",
+                        "addressLocality": "Arras",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013232_62001-1214/achat-maison-a-vendre-62217-achicourt-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Grigny (62140)",
+                  "description": "Maison à vendre à Grigny (62140) en Pas-de-Calais (62) À vendre à Grigny, maison de 87 m² implantée sur un terrain de 2434 m². Le bien se compose d'une salle à manger de 17m2, une cuisine ouverte, un salon, une salle d'eau, un WC. A l'étage: un palier distribuant 4 chambres. Un garage et zone de stockage. Un grand jardin de plus de 2300m2. Cette maison propose une configuration adaptée à différents usages résidentiels, avec plusieurs pièces permettant d'organiser les espaces de vie, de nuit et de rangement selon les besoins. La surface du terrain permet d'envisager un usage extérieur étendu, avec possibilité d'aménagements selon le projet de l'acquéreur. Grigny est une commune située dans le Pas-de-Calais, dans un secteur desservi par les services de proximité du quotidien. Selon votre organisation, la localisation peut convenir à une résidence principale ou à un projet d'acquisition avec recherche de terrain. Pour un achat immobilier dans le secteur de Grigny, cette maison à vendre peut correspondre à un projet recherchant une surface de terrain supérieure à la moyenne, avec une maison individuelle offrant plusieurs pièces et chambres. Contactez notre office notarial pour obtenir de plus amples renseignements sur maison à vendre à Grigny.",
+                  "sku": "0000013241__w17961957864636300",
+                  "mpn": "0000013241__w17961957864636300",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013241__w17961957864636300/achat-maison-a-vendre-62140-grigny-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17961957864636300_1796196449666/maison-en-vente-grigny-62140-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013241__w17961957864636300/achat-maison-a-vendre-62140-grigny-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "84799",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL DEHEUL et MILOT, notaires associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "6 place Garbé",
+                        "postalCode": "62140",
+                        "addressLocality": "Hesdin-la-Forêt",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013241__w17961957864636300/achat-maison-a-vendre-62140-grigny-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Wicquinghem (62650)",
+                  "description": "L'office notarial vous propose en exclusivité un pavillon en hauteur, comprenant en plain-pied un couloir desservant un salon-séjour, une cuisine, deux chambres, une salle d'eau et un sanitaire. Un sous-sol complet. Une dépendance. Ideal premier achat. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.",
+                  "sku": "0000013290__w17957040519327450",
+                  "mpn": "0000013290__w17957040519327450",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013290__w17957040519327450/achat-maison-a-vendre-62650-wicquinghem-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17957040519327450_1797500421802/maison-en-vente-wicquinghem-62650-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013290__w17957040519327450/achat-maison-a-vendre-62650-wicquinghem-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "127400",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Camille DELANNOY-DERAMECOURT Notaire",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "16 Grand'Place",
+                        "postalCode": "62650",
+                        "addressLocality": "Hucqueliers",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013290__w17957040519327450/achat-maison-a-vendre-62650-wicquinghem-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Équihen-Plage (62224)",
+                  "description": "EQUIHEN-PLAGE maison à vendre. Découvrez cette maison bénéficiant d'un environnement privilégié et d'une agréable vue sur la mer. Dès l'entrée, vous découvrirez un bel espace de vie d'une surface habitable de 50 m², composé d'un séjour salon lumineux, cuisine ouverte aménagée, prolongé par une terrasse offrant une vue panoramique sur la mer. Ce niveau dispose également d'une chambre et d'une salle de bains de plain-pied À l'étage, une seconde chambre, un second salon ouvrant sur une terrasse avec vue dégagée, ainsi qu'une seconde salle de bains. (possibilité d'aménager en deux chambres) Un sous-sol avec garage et espace buanderie complète l'ensemble. À l'extérieur, vous profiterez d'un jardin ainsi que d'une dépendance, une propriété sublimée par ses espaces extérieurs et sa vue sur la mer.",
+                  "sku": "0000013254_62055-3995",
+                  "mpn": "0000013254_62055-3995",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013254_62055-3995/achat-maison-a-vendre-62224-equihen-plage-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/2d2ea250af8d2abced89ab5d86c0a95ed64c8c4c_20261216155438/maison-en-vente-equihen-plage-62224-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013254_62055-3995/achat-maison-a-vendre-62224-equihen-plage-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "440000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Grégory SENICOURT, Jonathan CLERY et Julien DENOYELLE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "5 place d'Angleterre",
+                        "postalCode": "62200",
+                        "addressLocality": "Boulogne-sur-Mer",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013254_62055-3995/achat-maison-a-vendre-62224-equihen-plage-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Divion (62460)",
+                  "description": "Maison individuelle de plain-pied à restaurer, à vendre sur Divion dans le Pas-de-Calais (62), 109 m2 sur 518 m2 de terrain Idéalement situé, ce plain-pied est une opportunité à saisir! Il est construit en ossature bois et se compose: d'un salon/salle à manger de 28 m2 une cuisine de 13 m2 quatre chambres de 20, 11, 11, et 9.5 m2 une buanderie une salle de bain un WC un garage Jardin clôturé Chauffage électrique Menuiseries double vitrage bois et volets bois Tout à l'égout Des travaux sont à prévoir ( électricité, plomberie, menuiseries....)",
+                  "sku": "l800244090",
+                  "mpn": "l800244090",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/l800244090/achat-maison-a-vendre-62460-divion-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/l800244090_1797435128865_1/maison-en-vente-divion-62460-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/l800244090/achat-maison-a-vendre-62460-divion-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "136500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Lucie PELC",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "107 boulevard Victor Hugo",
+                        "postalCode": "62400",
+                        "addressLocality": "Béthune",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/l800244090/achat-maison-a-vendre-62460-divion-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Oye-Plage (62215)",
+                  "description": "Maison individuelle de plain-pied construite en 1960, d'une superficie de 88 m², bénéficiant d'une exposition Sud-Est et d'un agréable jardin sans vis-à-vis. Elle se compose d'une entrée, d'un WC, d'une salle de bains, d'une pièce de vie, d'une cuisine, de trois chambres ainsi qu'un espace buanderie. À l'extérieur, vous profiterez d'une terrasse en bois, d'un jardin sans vis-à-vis, d'un abri et de deux dépendances offrant des espaces de rangement supplémentaires. La maison dispose de menuiseries PVC double vitrage, de volets manuels, d'un chauffage électrique et d'un raccordement au tout-à-l'égout. La toiture est en ardoise d'origine, la façade est crépie et le ballon d'eau chaude a plus de 10 ans. Stationnement facile. Absence de garage. Des travaux sont à prévoir, mais cette maison offre un beau potentiel et de belles possibilités d'aménagement pour créer un intérieur à votre goût. Une opportunité à découvrir pour les amateurs de rénovation ou pour un premier projet immobilier !",
+                  "sku": "0001307405__w1797335214961973",
+                  "mpn": "0001307405__w1797335214961973",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0001307405__w1797335214961973/achat-maison-a-vendre-62215-oye-plage-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w1797335214961973_1797336590733/maison-en-vente-oye-plage-62215-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0001307405__w1797335214961973/achat-maison-a-vendre-62215-oye-plage-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "127500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Jean-Michel ROUSSEL, Dorothée LENOIRE, Sébastien LEUCCI et Florian ALDERWEIRELD",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "22 rue Dupouy",
+                        "postalCode": "59140",
+                        "addressLocality": "Dunkerque",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0001307405__w1797335214961973/achat-maison-a-vendre-62215-oye-plage-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Violaines (62138)",
+                  "description": "Découvrez cette maison offrant de beaux volumes et un agencement fonctionnel. Au rez-de-chaussée, elle se compose d'un agréable séjour de 45 m², d'une cuisine, d'une véranda donnant sur le jardin, d'une salle de bains, d'un WC indépendant ainsi que de deux espaces celliers. Ce niveau offre également la possibilité d'aménager une chambre supplémentaire selon vos besoins. À l'étage, vous trouverez deux chambres déjà aménagées, ainsi qu'un palier. Côté extérieur, vous profiterez d'un jardin sans vis-à-vis, agrémenté d'un chalet de jardin, idéal pour le rangement ou le bricolage. La maison dispose également d'un garage de 33 m² et d'un espace de stationnement devant l'habitation, permettant de stationner plusieurs véhicules. Un bien offrant de belles possibilités d'aménagement, idéal pour une famille ou pour ceux qui recherchent un extérieur agréable et des espaces de rangement. À découvrir sans tarder ! Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
+                  "sku": "0000013272_62024-1849",
+                  "mpn": "0000013272_62024-1849",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013272_62024-1849/achat-maison-a-vendre-62138-violaines-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/9ab549277915c9bb72c00688baddfd647026aacc_20261215180343/maison-en-vente-violaines-62138-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013272_62024-1849/achat-maison-a-vendre-62138-violaines-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "188000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Sandrine LAGACHE-LIBESSART",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "85 rue Eugène Haynaut",
+                        "postalCode": "62400",
+                        "addressLocality": "Béthune",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013272_62024-1849/achat-maison-a-vendre-62138-violaines-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Guînes (62340)",
+                  "description": "Maison indépendante en semi plain pied comprenant : -au rez-de-chaussée : salon / séjour avec cuisine ouverte, buanderie, véranda, une chambre, dressing avec salle d'eau, salle de bains, WC -à l'étage : palier, trois chambres et deux dressing Cuisine d'été - garage et dépendance Be",
+                  "sku": "0000013243_62098-2487",
+                  "mpn": "0000013243_62098-2487",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013243_62098-2487/achat-maison-a-vendre-62340-guines-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/ea3288b7a802edfd7071b73292c6c8e54daf950d_20261216114845/maison-en-vente-guines-62340-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013243_62098-2487/achat-maison-a-vendre-62340-guines-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "255320",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL OPERANDI Notaires Associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "72 Bd Constantin Senlecq",
+                        "postalCode": "62610",
+                        "addressLocality": "Ardres",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013243_62098-2487/achat-maison-a-vendre-62340-guines-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Michel-sur-Ternoise (62130)",
+                  "description": "L'étude de Maître Véronique DHOTEL vous propose sur la commune de Saint-Michel-sur-Ternoise ce pavillon individuel de 1964 composé : - Au rez-de-chaussée : un hall d'entrée, WC, une cuisine équipée, une salle à manger avec insert à gaz, un salon, une salle d'eau et deux chambres ; - Combles aménagés ; - Sous-sol complet carrelé en rez-de-jardin équipé d'un monte-escalier motorisé avec une partie chauffée composée d'une cuisine équipée, une chaufferie, une salle de bains, WC séparés, une chambre et un second espace non chauffé dédié au garage ; - Balcon, terrasse et jardin arboré sur l'arrière bordé par \"La Ternoise\".",
+                  "sku": "0000015259_62114-837",
+                  "mpn": "0000015259_62114-837",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000015259_62114-837/achat-maison-a-vendre-62130-saint-michel-sur-ternoise-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/b59f6e236302269fb2e3b2f812f810ac675128cc_20261028155739/maison-en-vente-saint-michel-sur-ternoise-62130-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000015259_62114-837/achat-maison-a-vendre-62130-saint-michel-sur-ternoise-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "199720",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Anne-Véronique DHOTEL-DELABY",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "14 rue du Général de Gaulle",
+                        "postalCode": "62690",
+                        "addressLocality": "Aubigny-en-Artois",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000015259_62114-837/achat-maison-a-vendre-62130-saint-michel-sur-ternoise-pas-de-calais.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Pol-sur-Ternoise (62130)",
+                  "description": "L'étude de Maître Véronique DHOTEL vous propose sur la commune de Saint-Pol-sur-Ternoise, cette maison de ville de plain pied d'environ 102 m² et composée : - Au rez-de-chaussée : un hall d'entrée, un salon, deux chambres, une cuisine dinatoire, une salle de bains (baignoire, douche et WC séparés) et une véranda ; - A l'étage : un grenier aménageable d'environ 50 m² ; - A l'extérieur : un garage, une terrasse et un jardin arboré. NOTE : un terrain à bâtir en fond de parcelle est actuellement détaché de la présente vente et il est possible de l'acquérir en supplément, portant ainsi le prix de vente à 157 800 euros, frais de négociation inclus. La surface totale du terrain passerait alors à plus de 700 m².",
+                  "sku": "0000015259_62114-835",
+                  "mpn": "0000015259_62114-835",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000015259_62114-835/achat-maison-a-vendre-62130-saint-pol-sur-ternoise-pas-de-calais.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/0f5f643659e226011d8f5a9030e19802925100bd_20261019154716/maison-en-vente-saint-pol-sur-ternoise-62130-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000015259_62114-835/achat-maison-a-vendre-62130-saint-pol-sur-ternoise-pas-de-calais.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "126360",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Anne-Véronique DHOTEL-DELABY",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "14 rue du Général de Gaulle",
+                        "postalCode": "62690",
+                        "addressLocality": "Aubigny-en-Artois",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000015259_62114-835/achat-maison-a-vendre-62130-saint-pol-sur-ternoise-pas-de-calais.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Pas-de-Calais Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n630 Annonces immobilières\nde notaires de maison à vendre dans le Pas-de-Calais\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nPas-de-Calais (62)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n8 photos\n60 500 €\nAchat - maison Béthune 62400\nBETHUNE EN EXCLUSIVITE, Maison de ville à rénover D'une surface de 70 m²\nhabitable, elle se compose au rez-de-chaussée d'un salon-séjour, une cuisine et\nune salle de bains. A l'étage, vous trouverez 2 chambres Grenier aménageable\n(possibilité chambre) Cave et jardin Sv bois et CC Gaz DPE : CLASSE ENERGIE : E\n(307), CLASSE CLIMAT : E (67) Estimation des coûts annuels d'énergie du logement\npour un usage standard : entre 1990 € et 2740 € Prix moyens des énergies indexés\nsur les années 2021, 2022, 2023 (abonnements compris). Les informations sur les\nrisques auxquels ce bien est exposé sont disponibles sur le site Géorisques :\nwww.georisques.gouv.fr\n70 m²\n193 m²\n4\n2\nRéf : 62023-4008\n4 photos\n53 000 €\nAchat - maison Gouy-en-Artois 62123\nMaison à vendre à rénover ou raser pour le terrain comprenant : Au RDC :cuisine\n,salle, deux chambres ,cellier, A l'étage :combles non aménagés. Dépendances et\njardin.\n71 m²\n1 020 m²\n4\n2\nRéf : 62113-1278\n9 photos\n162 800 €\nAchat - maison Achicourt 62217\nQUARTIER CITADELLE : Plain pied individuel comprenant entrée, salon séjour,\ncuisine, 2 chambres, salle d'eau, WC. De plus : terrasse, garage, jardin clos et\narboré. Le tout sur environ 450 m².\n64 m²\n450 m²\n3\n2\nRéf : 62001-1214\n1 photos\n84 799 €\nAchat - maison Grigny 62140\nMaison à vendre à Grigny (62140) en Pas-de-Calais (62) À vendre à Grigny, maison\nde 87 m² implantée sur un terrain de 2434 m². Le bien se compose d'une salle à\nmanger de 17m2, une cuisine ouverte, un salon, une salle d'eau, un WC. A\nl'étage: un palier distribuant 4 chambres. Un garage et zone de stockage. Un\ngrand jardin de plus de 2300m2. Cette maison propose une configuration adaptée à\ndifférents usages résidentiels, avec plusieurs pièces permettant d'organiser les\nespaces de vie, de nuit et de rangement selon les besoins. La surface du terrain\npermet d'envisager un usage extérieur étendu, avec possibilité d'aménagements\nselon le projet de l'acquéreur. Grigny est une commune située dans le\nPas-de-Calais, dans un secteur desservi par les services de proximité du\nquotidien. Selon votre organisation, la localisation peut convenir à une\nrésidence principale ou à un projet d'acquisition avec recherche de terrain.\nPour un achat immobilier dans le secteur de Grigny, cette maison à vendre peut\ncorrespondre à un projet recherchant une surface de terrain supérieure à la\nmoyenne, avec une maison individuelle offrant plusieurs pièces et chambres.\nContactez notre office notarial pour obtenir de plus amples renseignements sur\nmaison à vendre à Grigny.\n87 m²\n2 434 m²\n7\n4\nRéf : 083/2186\n8 photos\n127 400 €\nAchat - maison Wicquinghem 62650\nL'office notarial vous propose en exclusivité un pavillon en hauteur, comprenant\nen plain-pied un couloir desservant un salon-séjour, une cuisine, deux chambres,\nune salle d'eau et un sanitaire. Un sous-sol complet. Une dépendance. Ideal\npremier achat. Les informations sur les risques auxquels ce bien est exposé sont\ndisponibles sur le site Géorisques : www.georisques.gouv.fr.\n74 m²\n1 000 m²\n4\nRéf : 62086/160\n10 photos\n440 000 €\nAchat - maison Équihen-Plage 62224\nEQUIHEN-PLAGE maison à vendre. Découvrez cette maison bénéficiant d'un\nenvironnement privilégié et d'une agréable vue sur la mer. Dès l'entrée, vous\ndécouvrirez un bel espace de vie d'une surface habitable de 50 m², composé d'un\nséjour salon lumineux, cuisine ouverte aménagée, prolongé par une terrasse\noffrant une vue panoramique sur la mer. Ce niveau dispose également d'une\nchambre et d'une salle de bains de plain-pied À l'étage, une seconde chambre, un\nsecond salon ouvrant sur une terrasse avec vue dégagée, ainsi qu'une seconde\nsalle de bains. (possibilité d'aménager en deux chambres) Un sous-sol avec\ngarage et espace buanderie complète l'ensemble. À l'extérieur, vous profiterez\nd'un jardin ainsi que d'une dépendance, une propriété sublimée par ses espaces\nextérieurs et sa vue sur la mer.\n131 m²\n830 m²\n6\n2\nRéf : 62055-3995\n9 photos\n136 500 €\nAchat - maison Divion 62460\nMaison individuelle de plain-pied à restaurer, à vendre sur Divion dans le\nPas-de-Calais (62), 109 m2 sur 518 m2 de terrain Idéalement situé, ce plain-pied\nest une opportunité à saisir! Il est construit en ossature bois et se compose:\nd'un salon/salle à manger de 28 m2 une cuisine de 13 m2 quatre chambres de 20,\n11, 11, et 9.5 m2 une buanderie une salle de bain un WC un garage Jardin clôturé\nChauffage électrique Menuiseries double vitrage bois et volets bois Tout à\nl'égout Des travaux sont à prévoir ( électricité, plomberie, menuiseries....)\n109 m²\n518 m²\n5\n4\nRéf : LP2026-12\n11 photos\n127 500 €\nAchat - maison Oye-Plage 62215\nMaison individuelle de plain-pied construite en 1960, d'une superficie de 88 m²,\nbénéficiant d'une exposition Sud-Est et d'un agréable jardin sans vis-à-vis.\nElle se compose d'une entrée, d'un WC, d'une salle de bains, d'une pièce de vie,\nd'une cuisine, de trois chambres ainsi qu'un espace buanderie. À l'extérieur,\nvous profiterez d'une terrasse en bois, d'un jardin sans vis-à-vis, d'un abri et\nde deux dépendances offrant des espaces de rangement supplémentaires. La maison\ndispose de menuiseries PVC double vitrage, de volets manuels, d'un chauffage\nélectrique et d'un raccordement au tout-à-l'égout. La toiture est en ardoise\nd'origine, la façade est crépie et le ballon d'eau chaude a plus de 10 ans.\nStationnement facile. Absence de garage. Des travaux sont à prévoir, mais cette\nmaison offre un beau potentiel et de belles possibilités d'aménagement pour\ncréer un intérieur à votre goût. Une opportunité à découvrir pour les amateurs\nde rénovation ou pour un premier projet immobilier !\n88 m²\n958 m²\n4\n3\nRéf : R1618\n8 photos\n188 000 €\nAchat - maison Violaines 62138\nDécouvrez cette maison offrant de beaux volumes et un agencement fonctionnel. Au\nrez-de-chaussée, elle se compose d'un agréable séjour de 45 m², d'une cuisine,\nd'une véranda donnant sur le jardin, d'une salle de bains, d'un WC indépendant\nainsi que de deux espaces celliers. Ce niveau offre également la possibilité\nd'aménager une chambre supplémentaire selon vos besoins. À l'étage, vous\ntrouverez deux chambres déjà aménagées, ainsi qu'un palier. Côté extérieur, vous\nprofiterez d'un jardin sans vis-à-vis, agrémenté d'un chalet de jardin, idéal\npour le rangement ou le bricolage. La maison dispose également d'un garage de 33\nm² et d'un espace de stationnement devant l'habitation, permettant de stationner\nplusieurs véhicules. Un bien offrant de belles possibilités d'aménagement, idéal\npour une famille ou pour ceux qui recherchent un extérieur agréable et des\nespaces de rangement. À découvrir sans tarder ! Les informations sur les risques\nauxquels ce bien est exposé sont disponibles sur le site Géorisques :\nwww.georisques.gouv.fr\n102 m²\n346 m²\n2\nRéf : 62024-1849\n16 photos\n255 320 €\nAchat - maison Guînes 62340\nMaison indépendante en semi plain pied comprenant : -au rez-de-chaussée : salon\n/ séjour avec cuisine ouverte, buanderie, véranda, une chambre, dressing avec\nsalle d'eau, salle de bains, WC -à l'étage : palier, trois chambres et deux\ndressing Cuisine d'été - garage et dépendance Be\n136 m²\n1 000 m²\n5\n4\nRéf : 62098-2487\n16 photos\n199 720 €\nAchat - maison Saint-Michel-sur-Ternoise 62130\nL'étude de Maître Véronique DHOTEL vous propose sur la commune de\nSaint-Michel-sur-Ternoise ce pavillon individuel de 1964 composé : - Au\nrez-de-chaussée : un hall d'entrée, WC, une cuisine équipée, une salle à manger\navec insert à gaz, un salon, une salle d'eau et deux chambres ; - Combles\naménagés ; - Sous-sol complet carrelé en rez-de-jardin équipé d'un\nmonte-escalier motorisé avec une partie chauffée composée d'une cuisine équipée,\nune chaufferie, une salle de bains, WC séparés, une chambre et un second espace\nnon chauffé dédié au garage ; - Balcon, terrasse et jardin arboré sur l'arrière\nbordé par \"La Ternoise\".\n159 m²\n1 377 m²\n9\n3\nRéf : 62114-837\n12 photos\n126 360 €\nAchat - maison Saint-Pol-sur-Ternoise 62130\nL'étude de Maître Véronique DHOTEL vous propose sur la commune de\nSaint-Pol-sur-Ternoise, cette maison de ville de plain pied d'environ 102 m² et\ncomposée : - Au rez-de-chaussée : un hall d'entrée, un salon, deux chambres, une\ncuisine dinatoire, une salle de bains (baignoire, douche et WC séparés) et une\nvéranda ; - A l'étage : un grenier aménageable d'environ 50 m² ; - A l'extérieur\n: un garage, une terrasse et un jardin arboré. NOTE : un terrain à bâtir en fond\nde parcelle est actuellement détaché de la présente vente et il est possible de\nl'acquérir en supplément, portant ainsi le prix de vente à 157 800 euros, frais\nde négociation inclus. La surface totale du terrain passerait alors à plus de\n700 m².\n102 m²\n390 m²\n4\n2\nRéf : 62114-835\nImmobilier dans le Pas-de-Calais\nAchat appartement dans le Pas-de-Calais - Achat divers dans le Pas-de-Calais - Achat fonds et/ou murs commerciaux dans le Pas-de-Calais - Achat garage et parking dans le Pas-de-Calais - Achat immeuble dans le Pas-de-Calais - Achat maison dans le Pas-de-Calais - Achat propriété dans le Pas-de-Calais - Achat terrain de loisirs, bois, étangs dans le Pas-de-Calais - Achat terrain à bâtir dans le Pas-de-Calais - Location appartement dans le Pas-de-Calais - Location divers dans le Pas-de-Calais - Location fonds et/ou murs commerciaux dans le Pas-de-Calais - Location garage et parking dans le Pas-de-Calais - Location maison dans le Pas-de-Calais - Viager maison dans le Pas-de-Calais\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans le Pas-de-Calais\nAchat maison à Arras (62000)\n26 biens\nAchat maison à Auchel (62260)\n15 biens\nAchat maison à Boulogne-sur-Mer (62200)\n23 biens\nAchat maison à Bruay-la-Buissière (62700)\n19 biens\nAchat maison à Béthune (62400)\n11 biens\nAchat maison à Hesdin-la-Forêt (62140)\n13 biens\nAchat maison à Hénin-Beaumont (62110)\n14 biens\nAchat maison à Saint-Pol-sur-Ternoise (62130)\n10 biens\nLe département du Pas-de-Calais\nDans le département du Pas de Calais, les créations d'entreprises s'élèvent à 6 296. Ce qui s'accompagne d'un bon tissu économique avec 57 012 entreprises au total. Les 366 hypermarchés et supermarchés témoignent de ce dynamisme. Tout cela participe au maintien des services publics avec 264 bureaux de poste, 160 collèges et 91 lycées.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 239 notaires et 115 offices notariaux du département du Pas de Calais. Découvrez l'immobilier des notaires dans le Pas-de-Calais.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

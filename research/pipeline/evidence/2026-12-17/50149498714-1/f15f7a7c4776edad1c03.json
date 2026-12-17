@@ -1,0 +1,125 @@
+{
+  "kind": "existing",
+  "id": "or-vida-mckenzie-burned-514363571",
+  "url": "https://www.rockwellrealestate.com/property/514363571/",
+  "checkedAt": "2026-12-17T20:26:48.216002+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.rockwellrealestate.com/property/514363571/",
+  "canonical": "https://www.rockwellrealestate.com/property/514363571/",
+  "sha256": "1f9c714d8cea75f998d8225409263f622b65e4b52e4f15edb270e00b060a6681",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 49790 MCKENZIE HWY, Vida, 97488 has  bedrooms,  bathrooms with  square feet.",
+    "keywords": "49790 MCKENZIE HWY, Vida, 97488, MLS Number 514363571",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.rockwellrealestate.com/property/514363571/",
+    "og:type": "website",
+    "og:title": "49790 MCKENZIE HWY, Vida, 97488",
+    "og:image": "https://property-images.realgeeks.com/orreg/3cbea4db65b20529c7e7e1dbb1d486dd.jpg",
+    "og:description": "Property 49790 MCKENZIE HWY, Vida, 97488 has  bedrooms,  bathrooms with  square feet.",
+    "og:site_name": "Rockwell Real Estate LLC",
+    "og:street-address": "49790 MCKENZIE HWY",
+    "og:locality": "Vida",
+    "og:postal-code": "97488",
+    "og:latitude": "44.121019",
+    "og:longitude": "-122.41381",
+    "google-site-verification": "f1h-XqR9x2fJCrZwvZ6ikDJ9UMrZQzUfK2Zt1ue6jh8",
+    "facebook-domain-verification": "5m1rvvamx2ylcy3wrhoc0e204woh6s",
+    "data-property-id": "6b1c3d085576a0649df43416"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.rockwellrealestate.com/#organization",
+          "name": "Rockwell Real Estate LLC",
+          "url": "https://www.rockwellrealestate.com/",
+          "telephone": "541.292.4444",
+          "logo": "https://u.realgeeks.media/rockwellrealestate/logo-full-wht.png"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.rockwellrealestate.com/#website",
+          "url": "https://www.rockwellrealestate.com/",
+          "name": "Rockwell Real Estate LLC",
+          "publisher": {
+            "@id": "https://www.rockwellrealestate.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.rockwellrealestate.com/property/514363571/",
+      "url": "https://www.rockwellrealestate.com/property/514363571/",
+      "name": "49790 MCKENZIE HWY, Vida",
+      "description": "A rare opportunity to create something special along the beautiful McKenzie River! This 0.51-acre residential property offers a prime riverfront location with fishing right out your back door. Formerly a homesite lost in the Holiday Farm Fire, the property is ready for a new vision and the possibility of becoming home once again. Ideally situated as a gateway to the recreational treasures of the McKenzie River corridor and Willamette Valley, this is an opportunity to enjoy the beauty, lifestyle, and outdoor adventure this area has to offer. Well and septic condition and status are currently unknown. Buyer to perform all due diligence regarding property condition, utilities, zoning, and land use.",
+      "image": [
+        "https://property-images.realgeeks.com/orreg/3cbea4db65b20529c7e7e1dbb1d486dd.jpg",
+        "https://property-images.realgeeks.com/orreg/5aa76df8d556b84d3edd7e9bc4063088.jpg",
+        "https://property-images.realgeeks.com/orreg/1cbb2b15a123bfb35107ed4e168151e1.jpg",
+        "https://property-images.realgeeks.com/orreg/52503f0e16d84d9c268b4df20415ab08.jpg",
+        "https://property-images.realgeeks.com/orreg/8d8c4aa73a96df8d83c91956cd45d8c0.jpg"
+      ],
+      "datePosted": "2026-12-11",
+      "mainEntity": {
+        "@type": "Place",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "49790 MCKENZIE HWY",
+          "addressLocality": "Vida",
+          "addressRegion": "OR",
+          "postalCode": "97488"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.121019,
+          "longitude": -122.41381
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 99000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.rockwellrealestate.com/#organization"
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "Jake Rockwell",
+      "image": "https://u.realgeeks.media/rockwellrealestate/Rockwell_Long_NO_Contact_all_white.png",
+      "@id": "https://www.rockwellrealestate.com/#",
+      "url": "https://www.rockwellrealestate.com/",
+      "telephone": "541 292 4444",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ï»¿ï»¿839 E Jackson St Suite B",
+        "addressLocality": "Medford",
+        "addressRegion": "OR",
+        "postalCode": "97504",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 42.33132,
+        "longitude": -122.862586
+      },
+      "sameAs": [
+        "https://www.facebook.com/RockwellGroupSouthernOregon",
+        "https://www.instagram.com/rockwell_real_estate/",
+        "https://twitter.com/4rockwell",
+        "https://www.linkedin.com/company/rockwell-real-estate/",
+        "https://www.pinterest.ca/jaker0241/"
+      ]
+    }
+  ],
+  "text": "49790 MCKENZIE HWY, Vida, 97488\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nContact Us\nSign up / Sign in\nShare\n541.292.4444\nShare this with your friends\nCopy\nClose\n541.292.4444\nRockwell Real Estate LLC\nCall\nClose\n49790 MCKENZIE HWY, Vida, OR 97488\nCourtesy of Keller Williams Realty Eugene and Springfield .\n$99,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nSchedule Virtual Tour\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView Virtual Tour\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nSchedule Virtual Tour\nList Price\n$99,000\nStatus\nACTIVE\nMLS#\n514363571\nLot Size (Acres)\n0.51\nContact Us\nCall Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nCall Now\n541.292.4444\nProperty Description\nA rare opportunity to create something special along the beautiful McKenzie River! This 0.51-acre residential property offers a prime riverfront location with fishing right out your back door. Formerly a homesite lost in the Holiday Farm Fire, the property is ready for a new vision and the possibility of becoming home once again. Ideally situated as a gateway to the recreational treasures of the McKenzie River corridor and Willamette Valley, this is an opportunity to enjoy the beauty, lifestyle, and outdoor adventure this area has to offer. Well and septic condition and status are currently unknown. Buyer to perform all due diligence regarding property condition, utilities, zoning, and land use.\n541.292.4444\nContact Us\nSchedule Virtual Tour\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nArea\nLane Co: Mc Kenzie Valley\nWaterfront Description\nYes\nRequest Info\nSchedule Showing\nSchedule Virtual Tour\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nThe content relating to real estate for sale on this site comes in part from the IDX program of the RMLS of Portland, Oregon. Real Estate listings held by brokerage firms other than this firm are marked with the RMLS logo, and detailed information about these properties include the name of the listing's broker. Listing content is copyright © 2026 RMLS of Portland, Oregon. All information provided is deemed reliable but is not guaranteed and should be independently verified. This content last updated on . Some properties which appear for sale on this web site may subsequently have sold or may no longer be available.\nOpen footer navigation menu\nHome\nAdvanced Search\nSell\nBuy\nFeatured Properties\nLuxury Homes\nResources\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nGet in Touch\nArizona: 480.500.7973 Oregon: 541.292.4444\nArizona Address\n6991 E Camelback Rd. D-300, Scottsdale, AZ 85251 Southern Oregon\n839 E Jackson St. Medford, OR, 97504 Willamette Valley\n425 SW 2nd Suite 101B, Albany, OR 97321\nAll Rights Reserved | Privacy Policy\nCondo Search\nMLS # Search\nForeclosure Search\nZip Code Search\nAddress Search\nSold Search\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nRockwell Real Estate Group | eXp Realty, LLC\nhttps://t3.realgeeks.media/thumbnail/4M7ZouL2Kjtb8jPdc6oljyy6dDU=/fit-in/200x43/filters:format(png)/u.realgeeks.media/rockwellrealestate/header.png\nhttps://t3.realgeeks.media/thumbnail/ARD8d3Uc8jp97-PqM8XT-BxJYEA=/fit-in/400x86/filters:format(png)/u.realgeeks.media/rockwellrealestate/header.png"
+}

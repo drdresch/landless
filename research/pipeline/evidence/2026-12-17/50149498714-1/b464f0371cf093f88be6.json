@@ -1,0 +1,15 @@
+{
+  "lanes": [
+    "regional search"
+  ],
+  "region": "ES",
+  "regions": [
+    "ES"
+  ],
+  "title": "Bend, OR Homes For Sale & Real Estate - REMAX",
+  "url": "https://www.remax.com/homes-for-sale/or/bend/city/4105800",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:50.107377+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 403: Forbidden"
+}

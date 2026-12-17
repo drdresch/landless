@@ -1,0 +1,555 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Location Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:52.850689+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html",
+  "sha256": "b5fa21681207b7b121ca94dbd92f9491902c66d03a9a1159d9df814eeba36db9",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Location maison Sarthe Immonot",
+    "description": "Trouvez la location idéale maison en Sarthe. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:description": "Trouvez la location idéale maison en Sarthe. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Location immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-immobilier-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à louer",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-maison-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Pays de la Loire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R52/location-maison-a-louer-pays-de-la-loire.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Sarthe (72)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Trouvez la location idéale maison en Sarthe. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+          "name": "Location maison Sarthe Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D72/location-maison-a-louer-sarthe.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Le Luart (72390)",
+                  "description": "Un pavillon, Au rez-de-chaussée : un hall d'entrée avec escalier, une cuisine aménagée et équipée ouverte sur le salon séjour, une chambre, une salle de bains aménagée avec douche et baignoire. un poêle à granules. A l'étage un palier et deux chambres. Un garage attenant carrelé, isolé et porte électrique avec un espace buanderie. Un garage indépendant avec un appentis.",
+                  "sku": "0000013835_72085-L489",
+                  "mpn": "0000013835_72085-L489",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013835_72085-L489/location-maison-72390-le-luart-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/304ddda27c3df34c25256d8eb5f6d914a849866a_20261214150114/maison-en-location-le-luart-72390-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013835_72085-L489/location-maison-72390-le-luart-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "780",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LEVEQUE et Associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 rue Robert Garnier",
+                        "postalCode": "72400",
+                        "addressLocality": "La Ferté-Bernard",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013835_72085-L489/location-maison-72390-le-luart-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Le Mans (72000)",
+                  "description": "Maison de 53m2 située quartier Geneslay et comprenant: Séjour, 2 chambres, cuisine, salle d'eau, WC, pièce et véranda jardinet chauffage individuel électrique Libre Les frais d'acte à la charge du locataire de 500€ comprennent les frais d'état des lieux s'élevant à 18eTTc Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
+                  "sku": "0000013804_72010-L783",
+                  "mpn": "0000013804_72010-L783",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013804_72010-L783/location-maison-72000-le-mans-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/b6d6901b3fd6b65155ccaf2c6429c88cfbe75c70_20261211155221/maison-en-location-le-mans-72000-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013804_72010-L783/location-maison-72000-le-mans-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "680",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Jérôme FOURNIER, et Anne-Virginie FOURNIER-POUPLARD",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "28 rue du Port",
+                        "postalCode": "72000",
+                        "addressLocality": "Le Mans",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013804_72010-L783/location-maison-72000-le-mans-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location La-Ferté-Bernard (72400)",
+                  "description": "Maison à louer à La-Ferté-Bernard comprenant au-rez-de-chaussée : entrée, buanderie 16m², garage. A l'étage : cuisine aménagée 7.5m², séjour 14m², deux chambres dont une avec placard 9.3m² chacune, salle d'eau avec wc 4.5m². Cave sur le dessous. Jardin sur l'arrière, cour sur l'avant avec portail électrique, le tout pour 200m². Double vitrage PVC, volets électriques, chauffage gaz de ville, tout à l'égout. Logement disponible fin février. Loyer 610 EUR Charges 25EUR correspondant à l'entretien de la chaudière et l'enlèvement des ordures ménagères. Travaux d'isolation par l'extérieur réalisés depuis la réalisation du DPE.",
+                  "sku": "l800243958",
+                  "mpn": "l800243958",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/l800243958/location-maison-72400-la-ferte-bernard-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/l800243958_1796380448569_8/maison-en-location-la-ferte-bernard-72400-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/l800243958/location-maison-72400-la-ferte-bernard-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "635",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Martine ALIX-CHAPDELAINE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "19 rue Denfert Rochereau",
+                        "postalCode": "72400",
+                        "addressLocality": "La Ferté-Bernard",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/l800243958/location-maison-72400-la-ferte-bernard-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Le Mans (72100)",
+                  "description": "Maison lumineuse 3 chambres à louer - DISPONIBLE 31 JANVIER Elle se compose au rez-de-chaussée d'une belle pièce de vie lumineuse avec poêle à granulés, d'une cuisine ouverte équipée d'une plaque électrique ainsi que d'un bureau. À l'étage, vous trouverez 3 chambres, une salle de bains et un WC. À l'extérieur, vous profiterez d'une terrasse ainsi que d'un cabanon de stockage. Les + : maison lumineuse, double vitrage PVC, volets électriques, environnement calme, poêle à granulés. Loyer : 900 EUR / mois (850 EUR de loyer + 50 EUR de charges comprenant les ordures ménagères et l'entretien du poêle pris en charge par le bailleur) - Vos revenus doivent être l'équivalent de 3 loyers (2700EUR) - Carte d'identité - Contrat de travail - 3 derniers bulletins de paie - Dernier avis d'imposition - 3 dernières quittances de loyer ou taxe foncière les frais de notaire et d'état des lieux sont à diviser en deux avec le bailleur.",
+                  "sku": "l800242012",
+                  "mpn": "l800242012",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/l800242012/location-maison-72100-le-mans-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/l800242012_1779867003778_5/maison-en-location-le-mans-72100-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/l800242012/location-maison-72100-le-mans-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "900",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LMY Notaires",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "50 avenue Guy Bouriat",
+                        "postalCode": "72530",
+                        "addressLocality": "Yvré-l'Évêque",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/l800242012/location-maison-72100-le-mans-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Lamnay (72320)",
+                  "description": "Maison de bourg, Au rez-de-chaussé : Entrée, buanderie, cuisine, salon séjour. A l'étage : 2 chambres, salle de douche, WC une cour et une cave. Chauffage électrique.",
+                  "sku": "0000013835_72085-L488",
+                  "mpn": "0000013835_72085-L488",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013835_72085-L488/location-maison-72320-lamnay-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/fd5933a340fcc05674db4771fc5af5261c6e8626_20261113171558/maison-en-location-lamnay-72320-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013835_72085-L488/location-maison-72320-lamnay-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "486",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LEVEQUE et Associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 rue Robert Garnier",
+                        "postalCode": "72400",
+                        "addressLocality": "La Ferté-Bernard",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013835_72085-L488/location-maison-72320-lamnay-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Le Mans (72000)",
+                  "description": "Mancelle de 119m2 située quartier Chanzy, proche centre ville et comprenant: -au rez-de-chaussée: entrée, cuisine, WC, séjour et salon -au 1er étage: 2 chambres, salle de bains, WC -au 2ème étage: 2 chambres; salle d'eau et WC jardin clos chauffage individuel au gaz Libre Les frais d'acte à la charge du locataire de 700€ comprennent les frais d'état des lieux s'élevant à 18eTTc Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr",
+                  "sku": "0000013804_72010-L780",
+                  "mpn": "0000013804_72010-L780",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013804_72010-L780/location-maison-72000-le-mans-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/4c27aa1df1c045ec838851390c27ee63a8f09726_20261127141146/maison-en-location-le-mans-72000-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013804_72010-L780/location-maison-72000-le-mans-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1162",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Jérôme FOURNIER, et Anne-Virginie FOURNIER-POUPLARD",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "28 rue du Port",
+                        "postalCode": "72000",
+                        "addressLocality": "Le Mans",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013804_72010-L780/location-maison-72000-le-mans-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location La Guierche (72380)",
+                  "description": "LA GUIERCHE : Loue maison de 64 m² avec terrain non attenant d'environ 600 m² comprenant : entrée sur salon/séjour, cuisine, 1 chambre, salle d'eau et WC. Grand jardin non attenant. Chauffage individuel gaz (citerne). Loyer 500EUR hors charges. Dépôt de garantie 500EUR. Disponible mi-décembre. Préalablement aux visites, nous vous informons que nous devons vérifier que le profil du candidat locataire correspond aux critères d'acceptation du dossier imposés par le propriétaire en terme de solvabilité et de situation professionnelle. Pour que votre dossier soit accepté, vous devez cumuler les conditions suivantes : - avoir un garant. - percevoir un salaire net mensuel de minimum trois fois le montant du loyer. - justifier de votre salaire net mensuel par le biais de vos trois derniers bulletins de salaire ou de vos deux derniers avis d'imposition. - être en contrat à durée indéterminée (CDI) sans période d'essai, ni période de préavis de licenciement, ni démissionnaire. - pièce d'identité en cours de validité. Ces éléments sont à transmettre par mail.",
+                  "sku": "0000013854__w17093013943524220",
+                  "mpn": "0000013854__w17093013943524220",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013854__w17093013943524220/location-maison-72380-la-guierche-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17093013943524220_1795613754857/maison-en-location-la-guierche-72380-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013854__w17093013943524220/location-maison-72380-la-guierche-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "515",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Solenne GAGNEBIEN et Lucie GALLIEN",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2 rue de la Terroirie",
+                        "postalCode": "72650",
+                        "addressLocality": "La Milesse",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013854__w17093013943524220/location-maison-72380-la-guierche-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Le Mans (72000)",
+                  "description": "Maison de ville refaite à neuf avec des prestations de qualité. Au rez de chaussée une grande pièce traversante avec un espace cuisine aménagé et équipé, une lingerie, une chambre avec salle d'eau privative et un wc. Au 1er étage deux chambres avec pour l'une une petite pièce attenante pour un bureau ou dressing et pour l'autre deux petites pièces attenantes pouvant servir de bureau et dressing, une salle d'eau avec WC. Parquet dans les chambres de l'étage, climatisation dans toutes les chambres, chauffage par une chaudière à granulés et plancher chauffant. Terrasse, débarras et cave sous une partie de la surface de la maison. A 400 m d'un arrêt de tram, proximité commerces et écoles Loyer 1260,00€ + 35€ de charges (entretien chaudière et clim) Honoraires de bail 710€ - Etat des lieux 90,00€ Prévoir frais complémentaires en cas de garants ou procuration-",
+                  "sku": "0000013806_72009-L129",
+                  "mpn": "0000013806_72009-L129",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013806_72009-L129/location-maison-72000-le-mans-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/426a5d59092fffc30cac7946ceac018bfb1fca43_20251119080433/maison-en-location-le-mans-72000-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013806_72009-L129/location-maison-72000-le-mans-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1295",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "L'OFFICE - Le Mans Centre",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "26 bd René Levasseur",
+                        "postalCode": "72000",
+                        "addressLocality": "Le Mans",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013806_72009-L129/location-maison-72000-le-mans-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Le Mans (72000)",
+                  "description": "Maison mitoyenne dans un quartier résidentiel calme à proximité de la zone nord comprenant un petit jardinet devant la maison, au rez de chaussée une pièce de vie et cuisine et à l'étage une salle d'eau et une chambre. Loyer 570,00€ Charges individuelles. Frais rédaction bail environ 350,00€ , prévois frais d'état des lieux, et éventuellement de procuration.",
+                  "sku": "0000013806_72009-L134",
+                  "mpn": "0000013806_72009-L134",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013806_72009-L134/location-maison-72000-le-mans-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/c9e822a2bbe5c8902cb6cdfa859ea6343bf3d5c0_20260922152156/maison-en-location-le-mans-72000-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013806_72009-L134/location-maison-72000-le-mans-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "570",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "L'OFFICE - Le Mans Centre",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "26 bd René Levasseur",
+                        "postalCode": "72000",
+                        "addressLocality": "Le Mans",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013806_72009-L134/location-maison-72000-le-mans-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Parigné-l'Évêque (72250)",
+                  "description": "Libre immédiatement. Maison de 56M² centre de Parigné Lévéque avec garage , cave et superbe jardin arboré avec terrasse. Maison se compose d'une entrée donnant sur cuissine , salon/séjour , 1 chambre , salle de bains et wc séparé . Le tout de plain pied.Loyer : 600 € + Dépot de garantie : 600 € + frais Bail : 600 € + 60 € si caution nécessaire.",
+                  "sku": "72012_14123763",
+                  "mpn": "72012_14123763",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/72012_14123763/location-maison-72250-parigne-l-eveque-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/14123763_6_print/maison-en-location-parigne-l-eveque-72250-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/72012_14123763/location-maison-72250-parigne-l-eveque-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELAS Yohann SAADA et Lucie CHANTEPIE, notaires associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2 route de Brette",
+                        "postalCode": "72250",
+                        "addressLocality": "Parigné-l'Évêque",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/72012_14123763/location-maison-72250-parigne-l-eveque-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Montbizot (72380)",
+                  "description": "Une petite maison comprenant : au RDC salle de séjour avec coin cuisine, salle d'eau avec WC. A l'étage : grande chambre. petit jardin d'environ 110 m². Petit cabanon.",
+                  "sku": "0000013827__w15265708149694295",
+                  "mpn": "0000013827__w15265708149694295",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013827__w15265708149694295/location-maison-72380-montbizot-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w15265708149694295_1526571641275/maison-en-location-montbizot-72380-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013827__w15265708149694295/location-maison-72380-montbizot-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "375",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Antoine LEDRU",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "25 rue Général Leclerc",
+                        "postalCode": "72290",
+                        "addressLocality": "Ballon-Saint Mars",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013827__w15265708149694295/location-maison-72380-montbizot-sarthe.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Conflans-sur-Anille (72120)",
+                  "description": "Une maison individuelle à usage d'habitation toutes meublés situé(e) à CONFLANS SUR ANILLE (72120), comprenant : - Au sous sol de plain pied : entrée, cuisine aménagée et équipée (plaques, four, réfrigérateur, hotte), chaufferie, garage. - A l'étage : palier, bureau, salle de séjour - salon, une chambre, salle d'eau, water closets. - Au 2ème étage : palier, deux chambres mansardées, partie grenier. Et terrain.",
+                  "sku": "0000013829__w17816035642499752",
+                  "mpn": "0000013829__w17816035642499752",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013829__w17816035642499752/location-maison-72120-conflans-sur-anille-sarthe.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17816035642499752_1781603794209/maison-en-location-conflans-sur-anille-72120-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013829__w17816035642499752/location-maison-72120-conflans-sur-anille-sarthe.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "700",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES 72 - 41",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Quai Jean Jaurès",
+                        "postalCode": "72120",
+                        "addressLocality": "Saint-Calais",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013829__w17816035642499752/location-maison-72120-conflans-sur-anille-sarthe.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Location maison Sarthe Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n14 Annonces immobilières\nde notaires de location de maison en Sarthe\nType de transaction\nLocation\nType de bien\nMaison\nLocalisation\nSarthe (72)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n8 photos\n780 €/mois cc\nLocation - maison Le Luart 72390\nUn pavillon, Au rez-de-chaussée : un hall d'entrée avec escalier, une cuisine\naménagée et équipée ouverte sur le salon séjour, une chambre, une salle de bains\naménagée avec douche et baignoire. un poêle à granules. A l'étage un palier et\ndeux chambres. Un garage attenant carrelé, isolé et porte électrique avec un\nespace buanderie. Un garage indépendant avec un appentis.\n90 m²\n1 200 m²\n4\nRéf : 72085-L489\n7 photos\n680 €/mois cc\nLocation - maison Le Mans 72000\nMaison de 53m2 située quartier Geneslay et comprenant: Séjour, 2 chambres,\ncuisine, salle d'eau, WC, pièce et véranda jardinet chauffage individuel\nélectrique Libre Les frais d'acte à la charge du locataire de 500€ comprennent\nles frais d'état des lieux s'élevant à 18eTTc Les informations sur les risques\nauxquels ce bien est exposé sont disponibles sur le site Géorisques :\nwww.georisques.gouv.fr\n53 m²\n4\n2\nRéf : 72010-L783\n8 photos\n635 €/mois cc\nLocation - maison La Ferté-Bernard 72400\nMaison à louer à La-Ferté-Bernard comprenant au-rez-de-chaussée : entrée,\nbuanderie 16m², garage. A l'étage : cuisine aménagée 7.5m², séjour 14m², deux\nchambres dont une avec placard 9.3m² chacune, salle d'eau avec wc 4.5m². Cave\nsur le dessous. Jardin sur l'arrière, cour sur l'avant avec portail électrique,\nle tout pour 200m². Double vitrage PVC, volets électriques, chauffage gaz de\nville, tout à l'égout. Logement disponible fin février. Loyer 610 EUR Charges\n25EUR correspondant à l'entretien de la chaudière et l'enlèvement des ordures\nménagères. Travaux d'isolation par l'extérieur réalisés depuis la réalisation du\nDPE.\n67 m²\n200 m²\n3\n2\nRéf : 521\n14 photos\n900 €/mois cc\nLocation - maison Le Mans 72100\nMaison lumineuse 3 chambres à louer - DISPONIBLE 31 JANVIER Elle se compose au\nrez-de-chaussée d'une belle pièce de vie lumineuse avec poêle à granulés, d'une\ncuisine ouverte équipée d'une plaque électrique ainsi que d'un bureau. À\nl'étage, vous trouverez 3 chambres, une salle de bains et un WC. À l'extérieur,\nvous profiterez d'une terrasse ainsi que d'un cabanon de stockage. Les + :\nmaison lumineuse, double vitrage PVC, volets électriques, environnement calme,\npoêle à granulés. Loyer : 900 EUR / mois (850 EUR de loyer + 50 EUR de charges\ncomprenant les ordures ménagères et l'entretien du poêle pris en charge par le\nbailleur) - Vos revenus doivent être l'équivalent de 3 loyers (2700EUR) - Carte\nd'identité - Contrat de travail - 3 derniers bulletins de paie - Dernier avis\nd'imposition - 3 dernières quittances de loyer ou taxe foncière les frais de\nnotaire et d'état des lieux sont à diviser en deux avec le bailleur.\n85 m²\n137 m²\n5\n3\nRéf : LMY/JO\n6 photos\n486 €/mois cc\nLocation - maison Lamnay 72320\nMaison de bourg, Au rez-de-chaussé : Entrée, buanderie, cuisine, salon séjour. A\nl'étage : 2 chambres, salle de douche, WC une cour et une cave. Chauffage\nélectrique.\n65 m²\n3\nRéf : 72085-L488\n10 photos\n1 162 €/mois cc\nLocation - maison Le Mans 72000\nMancelle de 119m2 située quartier Chanzy, proche centre ville et comprenant: -au\nrez-de-chaussée: entrée, cuisine, WC, séjour et salon -au 1er étage: 2 chambres,\nsalle de bains, WC -au 2ème étage: 2 chambres; salle d'eau et WC jardin clos\nchauffage individuel au gaz Libre Les frais d'acte à la charge du locataire de\n700€ comprennent les frais d'état des lieux s'élevant à 18eTTc Les informations\nsur les risques auxquels ce bien est exposé sont disponibles sur le site\nGéorisques : www.georisques.gouv.fr\n119 m²\n6\n4\nRéf : 72010-L780\n10 photos\n515 €/mois cc\nLocation - maison La Guierche 72380\nLA GUIERCHE : Loue maison de 64 m² avec terrain non attenant d'environ 600 m²\ncomprenant : entrée sur salon/séjour, cuisine, 1 chambre, salle d'eau et WC.\nGrand jardin non attenant. Chauffage individuel gaz (citerne). Loyer 500EUR hors\ncharges. Dépôt de garantie 500EUR. Disponible mi-décembre. Préalablement aux\nvisites, nous vous informons que nous devons vérifier que le profil du candidat\nlocataire correspond aux critères d'acceptation du dossier imposés par le\npropriétaire en terme de solvabilité et de situation professionnelle. Pour que\nvotre dossier soit accepté, vous devez cumuler les conditions suivantes : -\navoir un garant. - percevoir un salaire net mensuel de minimum trois fois le\nmontant du loyer. - justifier de votre salaire net mensuel par le biais de vos\ntrois derniers bulletins de salaire ou de vos deux derniers avis d'imposition. -\nêtre en contrat à durée indéterminée (CDI) sans période d'essai, ni période de\npréavis de licenciement, ni démissionnaire. - pièce d'identité en cours de\nvalidité. Ces éléments sont à transmettre par mail.\n64 m²\n665 m²\n1\nRéf : SL-72021-421\n8 photos\n1 295 €/mois cc\nLocation - maison Le Mans 72000\nMaison de ville refaite à neuf avec des prestations de qualité. Au rez de\nchaussée une grande pièce traversante avec un espace cuisine aménagé et équipé,\nune lingerie, une chambre avec salle d'eau privative et un wc. Au 1er étage deux\nchambres avec pour l'une une petite pièce attenante pour un bureau ou dressing\net pour l'autre deux petites pièces attenantes pouvant servir de bureau et\ndressing, une salle d'eau avec WC. Parquet dans les chambres de l'étage,\nclimatisation dans toutes les chambres, chauffage par une chaudière à granulés\net plancher chauffant. Terrasse, débarras et cave sous une partie de la surface\nde la maison. A 400 m d'un arrêt de tram, proximité commerces et écoles Loyer\n1260,00€ + 35€ de charges (entretien chaudière et clim) Honoraires de bail 710€\n- Etat des lieux 90,00€ Prévoir frais complémentaires en cas de garants ou\nprocuration-\n105 m²\nRéf : 72009-L129\n5 photos\n570 €/mois cc\nLocation - maison Le Mans 72000\nMaison mitoyenne dans un quartier résidentiel calme à proximité de la zone nord\ncomprenant un petit jardinet devant la maison, au rez de chaussée une pièce de\nvie et cuisine et à l'étage une salle d'eau et une chambre. Loyer 570,00€\nCharges individuelles. Frais rédaction bail environ 350,00€ , prévois frais\nd'état des lieux, et éventuellement de procuration.\n42 m²\nRéf : 72009-L134\n12 photos\n600 €/mois cc\nLocation - maison Parigné-l'Évêque 72250\nLibre immédiatement. Maison de 56M² centre de Parigné Lévéque avec garage , cave\net superbe jardin arboré avec terrasse. Maison se compose d'une entrée donnant\nsur cuissine , salon/séjour , 1 chambre , salle de bains et wc séparé . Le tout\nde plain pied.Loyer : 600 € + Dépot de garantie : 600 € + frais Bail : 600 € +\n60 € si caution nécessaire.\n56 m²\n2\n1\nRéf : 72012-239201\n2 photos\n375 €/mois cc\nLocation - maison Montbizot 72380\nUne petite maison comprenant : au RDC salle de séjour avec coin cuisine, salle\nd'eau avec WC. A l'étage : grande chambre. petit jardin d'environ 110 m². Petit\ncabanon.\n36 m²\n110 m²\n2\n1\nRéf : CHAMP\n8 photos\n700 €/mois cc\nLocation - maison Conflans-sur-Anille 72120\nUne maison individuelle à usage d'habitation toutes meublés situé(e) à CONFLANS\nSUR ANILLE (72120), comprenant : - Au sous sol de plain pied : entrée, cuisine\naménagée et équipée (plaques, four, réfrigérateur, hotte), chaufferie, garage. -\nA l'étage : palier, bureau, salle de séjour - salon, une chambre, salle d'eau,\nwater closets. - Au 2ème étage : palier, deux chambres mansardées, partie\ngrenier. Et terrain.\n118 m²\n518 m²\n3\nRéf : 101/2007\nImmobilier en Sarthe\nAchat appartement en Sarthe - Achat bien agricole en Sarthe - Achat divers en Sarthe - Achat fonds et/ou murs commerciaux en Sarthe - Achat garage et parking en Sarthe - Achat immeuble en Sarthe - Achat maison en Sarthe - Achat propriété en Sarthe - Achat terrain de loisirs, bois, étangs en Sarthe - Achat terrain à bâtir en Sarthe - Location appartement en Sarthe - Location fonds et/ou murs commerciaux en Sarthe - Location garage et parking en Sarthe - Location maison en Sarthe\n12\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières en Sarthe\nLocation maison au Luart (72390)\n1 biens\nLocation maison au Mans (72000)\n4 biens\nLocation maison au Mans (72100)\n1 biens\nLocation maison à Arnage (72230)\n1 biens\nLocation maison à Ferté-Bernard (72400)\n2 biens\nLocation maison à Guierche (72380)\n1 biens\nLocation maison à Lamnay (72320)\n1 biens\nLocation maison à Parigné-l'Évêque (72250)\n1 biens\nLe département de Sarthe\nDans le département de la Sarthe, les créations d'entreprises s'élèvent à 2 400. Ce qui s'accompagne d'un bon tissu économique avec 23 748 entreprises au total. Les 134 hypermarchés et supermarchés témoignent de ce dynamisme. Tout cela participe au maintien des services publics avec 218 bureaux de poste, 78 collèges et 44 lycées.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 108 notaires et 60 offices notariaux du département de la Sarthe. Découvrez l'immobilier des notaires en Sarthe.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

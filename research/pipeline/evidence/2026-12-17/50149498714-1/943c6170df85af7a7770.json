@@ -1,0 +1,158 @@
+{
+  "lanes": [
+    "realspeicher.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "realspeicher.com",
+  "title": "VIEW PROPERTY",
+  "url": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:50.084497+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981",
+  "canonical": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981",
+  "sha256": "61e4e05ded501444611d87dab8e2989bae7c5588c213ee652d7772a180e0476b",
+  "meta": {
+    "": "ie=edge",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "twitter:card": "summary_large_image",
+    "og:type": "website",
+    "og:title": "15989 Katydid",
+    "twitter:title": "15989 Katydid",
+    "description": "Nestled in the forested hills above De Sabla, 15989 Katydid Ln offers a rare opportunity to own a true mountain homestead on over 40 acres with expansive views and direct access to surrounding timberland. Bordering both US Forest Service land and Sierra Pacific Industries land, this property provides a private, peaceful setting with panoramic forest views, along with sunrise and sunset vistas from the elevated homesite overlooking the Butte Creek canyon and valley beyond. The home features a spacious layout with two separate living areas, ideal for flexible living. The main level includes a primary suite downstairs, while an additional upstairs primary suite offers elevated views of the surrounding forest and ridgelines. Large windows throughout the home bring in natural light and showcase the natural beauty of the property from nearly every room. There is an attached garage and a large detached shop, along with a generous laydown area/wood yard offering ample space for equipment,",
+    "og:description": "Nestled in the forested hills above De Sabla, 15989 Katydid Ln offers a rare opportunity to own a true mountain homestead on over 40 acres with expansive views and direct access to surrounding timberland. Bordering both US Forest Service land and Sierra Pacific Industries land, this property provides a private, peaceful setting with panoramic forest views, along with sunrise and sunset vistas from the elevated homesite overlooking the Butte Creek canyon and valley beyond. The home features a spacious layout with two separate living areas, ideal for flexible living. The main level includes a primary suite downstairs, while an additional upstairs primary suite offers elevated views of the surrounding forest and ridgelines. Large windows throughout the home bring in natural light and showcase the natural beauty of the property from nearly every room. There is an attached garage and a large detached shop, along with a generous laydown area/wood yard offering ample space for equipment,",
+    "twitter:description": "Nestled in the forested hills above De Sabla, 15989 Katydid Ln offers a rare opportunity to own a true mountain homestead on over 40 acres with expansive views and direct access to surrounding timberland. Bordering both US Forest Service land and Sierra Pacific Industries land, this property provides a private, peaceful setting with panoramic forest views, along with sunrise and sunset vistas from the elevated homesite overlooking the Butte Creek canyon and valley beyond. The home features a spacious layout with two separate living areas, ideal for flexible living. The main level includes a primary suite downstairs, while an additional upstairs primary suite offers elevated views of the surrounding forest and ridgelines. Large windows throughout the home bring in natural light and showcase the natural beauty of the property from nearly every room. There is an attached garage and a large detached shop, along with a generous laydown area/wood yard offering ample space for equipment,",
+    "og:image": "https://media-production.lp-cdn.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26083981/-7004184177566883040.jpg",
+    "twitter:image": "https://media-production.lp-cdn.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26083981/-7004184177566883040.jpg",
+    "og:url": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981",
+    "og:site_name": "Doug Speicher"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://realspeicher.com/#website",
+          "url": "https://realspeicher.com/",
+          "name": "Doug Speicher",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://realspeicher.com/#organization"
+          }
+        },
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://realspeicher.com/#organization",
+          "name": "Doug Speicher",
+          "url": "https://realspeicher.com/",
+          "email": "dougspeicherjr@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "6067 Skyway, Ste. B",
+            "addressLocality": "Paradise",
+            "addressRegion": "CA",
+            "postalCode": "95969",
+            "addressCountry": "US"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://realspeicher.com/#logo",
+            "url": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1920/https://media-production.lp-cdn.com/media/9215009b-8df9-40fc-af98-43e82cc0ebf3",
+            "contentUrl": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1920/https://media-production.lp-cdn.com/media/9215009b-8df9-40fc-af98-43e82cc0ebf3"
+          }
+        },
+        {
+          "@type": "RealEstateListing",
+          "@id": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981#listing",
+          "url": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981",
+          "name": "15989 Katydid",
+          "description": "Nestled in the forested hills above De Sabla, 15989 Katydid Ln offers a rare opportunity to own a true mountain homestead on over 40 acres with expansive views and direct access to surrounding timberland. Bordering both US Forest Service land and Sierra Pacific Industries land, this property provides a private, peaceful setting with panoramic forest views, along with sunrise and sunset vistas from the elevated homesite overlooking the Butte Creek canyon and valley beyond. The home features a spacious layout with two separate living areas, ideal for flexible living. The main level includes a primary suite downstairs, while an additional upstairs primary suite offers elevated views of the surrounding forest and ridgelines. Large windows throughout the home bring in natural light and showcase the natural beauty of the property from nearly every room. There is an attached garage and a large detached shop, along with a generous laydown area/wood yard offering ample space for equipment, storage, or contractor-type use. The home features two wood-burning fireplaces, with an additional fireplace located in the detached shop, adding to the functional and rustic appeal. Designed for those seeking a rural lifestyle, the acreage provides ample space for animals, gardening, and other homestead uses, with multiple potential lookout points and areas to explore. The setting offers a balance of seclusion and accessibility, located approximately 15 minutes to local grocery and services and about 20 minutes to Paradise. Outdoor recreation is a major highlight of this location, with nearby access to Paradise Lake, Butte Creek, and The Forks of the Butte Recreation Area, including trailheads leading out to Doe Mill Ridge for hiking, biking, and off-road exploration. The historic flume system also offers additional opportunities for walking and exploring. The surrounding region is well known for fishing, hunting, hiking, and year-round outdoor recreation. This property presents a unique opportunity to enjoy a private mountain setting with direct access to nature, while still remaining within a reasonable distance to everyday conveniences.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://realspeicher.com/#website"
+          },
+          "image": "https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26083981/-7004184177566883040.jpg",
+          "datePosted": "2026-04-18T00:00:00.000Z",
+          "offers": [
+            {
+              "@type": "Offer",
+              "@id": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981#offer",
+              "availability": "https://schema.org/InStock",
+              "url": "https://realspeicher.com/properties/15989-katydid-magalia-ca-us-95954-sn26083981",
+              "validFrom": "2026-04-18T00:00:00.000Z",
+              "price": 550000,
+              "priceCurrency": "USD",
+              "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+              "seller": {
+                "@type": "Person",
+                "name": "Doug Speicher",
+                "jobTitle": "Realtor®",
+                "image": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85/https://media-production.lp-cdn.com/media/e6uqhxd9yrr5agfqhk9t",
+                "description": "As a young home buyer, he gained great insight and knowledge into real estate and is passionate about helping others in their real estate journey.",
+                "email": "doug@realspeicher.com",
+                "telephone": "(530) 680-7659",
+                "hasCredential": {
+                  "@type": "EducationalOccupationalCredential",
+                  "name": "Real Estate License",
+                  "identifier": "01978165"
+                },
+                "worksFor": {
+                  "@id": "https://realspeicher.com/#organization"
+                },
+                "sameAs": [
+                  "https://www.facebook.com/speicherrealestate/",
+                  "https://www.instagram.com/speicherrealestate/?hl=en",
+                  "https://www.linkedin.com/in/doug-speicher-jr-1828aa50/",
+                  "https://www.google.com/search?q=Doug+Speicher&ei=TKXuY-aZIvng4-EPgbeigAc&ved=0ahUKEwjm742Og5v9AhV58DgGHYGbCHAQ4dUDCBA&uact=5&oq=Doug+Speicher&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCC4QgAQQxwEQrwEyBQgAEIAEMgkIABAWEB4Q8QQyCQgAEBYQHhDxBDIJCAAQFhAeEPEEOggIABCiBBCwA0oECEEYAVDoBFjfE2CXFWgCcAB4AIABXogBswGSAQEymAEAoAEByAEBwAEB&sclient=gws-wiz-serp#lrd=0x809cd5c87dd63c25:0xbdcdd68d1844efae,1,,,,",
+                  "https://www.zillow.com/profile/dougspeicher"
+                ]
+              },
+              "itemOffered": {
+                "@type": "SingleFamilyResidence",
+                "name": "15989 Katydid",
+                "description": "Nestled in the forested hills above De Sabla, 15989 Katydid Ln offers a rare opportunity to own a true mountain homestead on over 40 acres with expansive views and direct access to surrounding timberland. Bordering both US Forest Service land and Sierra Pacific Industries land, this property provides a private, peaceful setting with panoramic forest views, along with sunrise and sunset vistas from the elevated homesite overlooking the Butte Creek canyon and valley beyond. The home features a spacious layout with two separate living areas, ideal for flexible living. The main level includes a primary suite downstairs, while an additional upstairs primary suite offers elevated views of the surrounding forest and ridgelines. Large windows throughout the home bring in natural light and showcase the natural beauty of the property from nearly every room. There is an attached garage and a large detached shop, along with a generous laydown area/wood yard offering ample space for equipment, storage, or contractor-type use. The home features two wood-burning fireplaces, with an additional fireplace located in the detached shop, adding to the functional and rustic appeal. Designed for those seeking a rural lifestyle, the acreage provides ample space for animals, gardening, and other homestead uses, with multiple potential lookout points and areas to explore. The setting offers a balance of seclusion and accessibility, located approximately 15 minutes to local grocery and services and about 20 minutes to Paradise. Outdoor recreation is a major highlight of this location, with nearby access to Paradise Lake, Butte Creek, and The Forks of the Butte Recreation Area, including trailheads leading out to Doe Mill Ridge for hiking, biking, and off-road exploration. The historic flume system also offers additional opportunities for walking and exploring. The surrounding region is well known for fishing, hunting, hiking, and year-round outdoor recreation. This property presents a unique opportunity to enjoy a private mountain setting with direct access to nature, while still remaining within a reasonable distance to everyday conveniences.",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": "3050",
+                  "unitCode": "FTK",
+                  "unitText": "Sq.Ft."
+                },
+                "numberOfBathroomsTotal": 4,
+                "numberOfBedrooms": 3,
+                "yearBuilt": 1983,
+                "amenityFeature": [
+                  {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Bedroom on Main Level"
+                  },
+                  {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Multiple Primary Suites"
+                  }
+                ],
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "15989 Katydid",
+                  "addressLocality": "Magalia",
+                  "addressRegion": "CA",
+                  "postalCode": "95954",
+                  "addressCountry": "US"
+                },
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": 39.889404,
+                  "longitude": -121.61858
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "15989 Katydid\nProperties\nFeatured Properties\nPast Transactions\nHome Search\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nLet's Connect\n(530) 680-7659\nHome\nMeet the Team\nFeatured Properties\nPast Transactions\nProperties\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nHome Search\nHome Valuation\nTestimonials\nBlog\nLet's Connect\nMy Search Portal\nSEE ALL PHOTOS\nListed by Douglas Speicher CA DRE# 01978165 with Real Broker 530-680-7659\nFor Sale\n15989 Katydid\n15989 Katydid, Magalia, CA 95954\n$550,000\nPhotos\nMap\nStreet View\nShare\nFacebook\nTwitter\nVia Email\nNestled in the forested hills above De Sabla, 15989 Katydid Ln offers a rare opportunity to own a true mountain homestead on over 40 acres with expansive views and direct access to surrounding timberland. Bordering both US Forest Service land and Sierra Pacific Industries land, this property provides a private, peaceful setting with panoramic forest views, along with sunrise and sunset vistas from the elevated homesite overlooking the Butte Creek canyon and valley beyond. The home features a spacious layout with two separate living areas, ideal for flexible living. The main level includes a primary suite downstairs, while an additional upstairs primary suite offers elevated views of the surrounding forest and ridgelines. Large windows throughout the home bring in natural light and showcase the natural beauty of the property from nearly every room. There is an attached garage and a large detached shop, along with a generous laydown area/wood yard offering ample space for equipment, storage, or contractor-type use. The home features two wood-burning fireplaces, with an additional fireplace located in the detached shop, adding to the functional and rustic appeal. Designed for those seeking a rural lifestyle, the acreage provides ample space for animals, gardening, and other homestead uses, with multiple potential lookout points and areas to explore. The setting offers a balance of seclusion and accessibility, located approximately 15 minutes to local grocery and services and about 20 minutes to Paradise. Outdoor recreation is a major highlight of this location, with nearby access to Paradise Lake, Butte Creek, and The Forks of the Butte Recreation Area, including trailheads leading out to Doe Mill Ridge for hiking, biking, and off-road exploration. The historic flume system also offers additional opportunities for walking and exploring. The surrounding region is well known for fishing, hunting, hiking, and year-round outdoor recreation. This property presents a unique opportunity to enjoy a private mountain setting with direct access to nature, while still remaining within a reasonable distance to everyday conveniences.\n3\nbeds\n4\nbaths\n3,050 Sq.Ft.\nLIVING\nAREA\n41.61\nAcres\nlot\nDoug Speicher\ntitle\nRealtor®\nPHONE\n(530) 680-7659\nEMAIL\n[email protected]\nDRE #\n01978165\nCONTACT AGENT\nFeatures & Amenities\nInterior\ntotal bedrooms3\nTotal bathrooms4\nfull bathrooms3\nhalf bathroom1\nLaundry room Laundry Room\nFlooring Laminate, Tile\nFireplace Living Room, Wood Burning\nother interior Features Bedroom on Main Level, Multiple Primary Suites\nArea & Lot\nStatus For Sale\nLiving Area3,050 Sq.Ft.\nLot Area41.61 Acres\nMLS® IDSN26083981\nTypeResidential\nYEAR BUILT1983\nView DescriptionBluff, Canyon, Mountain(s), Panoramic, River\nSchool DistrictParadise Unified\nExterior\nSTORIES2\nGarage Space4.0\nwater SourceWell\nPoolNone\nroofComposition\nlot featuresGarden, Trees\nparkingGarage, RV Access/Parking\nHEAT TYPECentral\nAIR CONDITIONINGCentral Air\nsewerSeptic Tank\nSubstructureRaised\nFinancial\nSales Price$550,000\nSchedule a Showing\nI would love to show you my beautiful property. Please select your preferred date and time below. I will be in touch shortly to confirm your appointment.\nChoose a time\nIn Person\nMeeting Type\nVia Video Chat\nNext\nSchedule a Showing\nI would love to show you my beautiful property. Please select your preferred date and time below. I will be in touch shortly to confirm your appointment.\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services. To opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary.\nPrivacy Policy.\nMiddle Name\nSchedule a Tour\nLoading\nThank You!\nThank you for your interest in 15989 Katydid, Magalia, CA 95954. We are reviewing your request and will be in touch shortly!\nChange time\nMeeting Time\nMortgage Calculator\nEstimate your monthly mortgage payment, including the principal and interest, property taxes, and HOA. Adjust the values to generate a more accurate rate.\nHome Price\nTerm\n10-year fixed\n15-year fixed\n20-year fixed\n25-year fixed\n30-year fixed\nDown Payment\nProperty Tax\nInterest Rate\nHOA Dues\nAll estimates are provided for informational purposes only. Actual amounts may vary.\nReset\n$0,000\nYour Payment\n20\n15\n65\n$0,000\nYour Payment\nPrincipal and Interest\n$0 (0%)\nProperty Taxes\n0 (0%)\nHOA Dues\n$0 (0%)\nShare\nWORK WITH SPEICHER TEAM\nOur team has gained great insight and knowledge into real estate and are passionate about helping others in their real estate journey. Contact us today to discuss all your real estate needs.\nLet's Connect\nFollow Doug on Instagram\nFollow Me\nSpeicher Real Estate\nGET IN TOUCH\nEmail\n[email protected]\nPhone Number\n(530) 680-7659\nAddress\n6067 Skyway, Ste. B\nParadise CA 95969\nCA DRE# 01978165\n02022092\nAll information is deemed reliable but not guaranteed and should be independently reviewed and verified.\nReal Estate Website Design by Luxury Presence\nCopyright © 2026\n| Privacy Policy | Sitemap\nContact Details\nSPEICHER REAL ESTATE | CA DRE# 01978165\nPhone\n(530) 680-7659\nEmail\n[email protected]\nAddress\n6067 Skyway, Ste. B\nParadise CA 95969\nSubmit a Message\nMiddle Name\nName\nEmail\nPhone\nMessage\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services. To opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary.\nPrivacy Policy.\nSubmit\nSubmitting\nSubmitted\nMessage sent successfully!\n×\nThanks, please provide more information to help serve you\nEmail\nTrigger Source\nPhone Number\nInterest\nInterested in...\nSelling & Buying\nSelling\nBuying\nRenting\nOther\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services.\nTo opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails.\nMessage and data rates may apply. Message frequency may vary.\n...\nPrivacy Policy.\nRead more\nSubmit"
+}

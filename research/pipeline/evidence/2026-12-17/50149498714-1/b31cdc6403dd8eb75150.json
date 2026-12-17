@@ -1,0 +1,555 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Achat Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:49.116892+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html",
+  "sha256": "ca5c60a2743596120e53b8e6a17b9cfa6a0a97a9967f05f378cbfd40615e2ff6",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Nord Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Nord avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Nord avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Hauts-de-France",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R32/achat-maison-a-vendre-hauts-de-france.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Nord (59)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Nord avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Nord Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D59/achat-maison-a-vendre-nord.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Cambrai (59400)",
+                  "description": "Maison de ville de 125m² comprenant : au rdc: entrée, salon-séjour de 40m², cuisine équipée avec coin repas, WC Au 1er étage: palier, chambre de 16m², chambre de 16m², pièce dressing, salle de bains Au 2ème étage: palier, chambre de 10m², chambre de 12 m², salle d'eau Cave Terrasse, Petit jardin",
+                  "sku": "0000013001_59098-11938",
+                  "mpn": "0000013001_59098-11938",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-11938/achat-maison-a-vendre-59400-cambrai-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/5f16fe653d6b1de22f5ddc1c0d394900b1db189d_20261209165240/maison-en-vente-cambrai-59400-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-11938/achat-maison-a-vendre-59400-cambrai-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "146720",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Jean-Christophe MENNECIER",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "708 avenue Général de Gaulle",
+                        "postalCode": "59231",
+                        "addressLocality": "Gouzeaucourt",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-11938/achat-maison-a-vendre-59400-cambrai-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Hazebrouck (59190)",
+                  "description": "Maison de ville de 85 m² habitable située à proximité du centre ville comprenant : Au rez-de-chaussée : Séjour de 34 m², cuisine équipée, salle de bains avec baignoire, débarras, wc Au premier étage : 2 chambres dont une grande de 18m² environ. Jardin Stationnement Chauffage poêle à pellets et électrique Menuiseries Bois double vitrage",
+                  "sku": "0000013079__w17974992097827577",
+                  "mpn": "0000013079__w17974992097827577",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013079__w17974992097827577/achat-maison-a-vendre-59190-hazebrouck-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17974992097827577_1797499480504/maison-en-vente-hazebrouck-59190-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013079__w17974992097827577/achat-maison-a-vendre-59190-hazebrouck-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "158000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Henri DORÉMIEUX et Aymeric VASSEUR",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "34 place Général de Gaulle",
+                        "postalCode": "59190",
+                        "addressLocality": "Hazebrouck",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013079__w17974992097827577/achat-maison-a-vendre-59190-hazebrouck-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Steenvoorde (59114)",
+                  "description": "STEENVOORDE - Emplacement privilégié à proximité du centre-ville et de ses commodités pour cette maison individuelle d'environ 130 m² habitables, édifiée sur une parcelle de 902 m². Elle se compose au rez-de-chaussée d'une entrée, d'une cuisine, d'un séjour de 27 m², de plusieurs chambres, d'une salle de bains, d'un WC indépendant et d'une buanderie. Une véranda d'environ 26 m² vient compléter cet espace de vie À l'étage, un palier dessert trois chambres ainsi que des espaces grenier offrant des possibilités d'aménagement ou de rangement. À l'extérieur, vous profiterez d'un agréable jardin, d'un garage de 40 m², d'un atelier de 14 m² et d'un abri de jardin. Une rénovation complète est à prévoir, mais cette maison dispose de beaux volumes et d'un emplacement recherché, offrant de nombreuses possibilités pour imaginer un projet de vie à votre image..",
+                  "sku": "0000012980__w17972623725019809",
+                  "mpn": "0000012980__w17972623725019809",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012980__w17972623725019809/achat-maison-a-vendre-59114-steenvoorde-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17972623725019809_1797262912673/maison-en-vente-steenvoorde-59114-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012980__w17972623725019809/achat-maison-a-vendre-59114-steenvoorde-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "288000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL FLANDRES LYS NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "23 place Saint Pierre",
+                        "postalCode": "59114",
+                        "addressLocality": "Steenvoorde",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012980__w17972623725019809/achat-maison-a-vendre-59114-steenvoorde-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Lille (59800)",
+                  "description": "LILLE - Vauban Esquermes - METRO Cormontaigne Beaucoup de lumière pour cette Maison - triplex d'une surface de 83.76 m² comprenant une entrée avec WC, un grand séjour de 32 m² avec cuisine ouverte, 2 chambres et une salle de bains au 1er étage, 1 chambre au 2ème étage. Idéal colocation ! 5 minutes à pieds du Métro. DPE : D. Estimation des coûts annuels d'énergie entre 1230 € et 1730 € par an. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.    Prix de vente : 271.800 € dont prix net vendeur à 260.000 € et dont 11.800€ (4.54 %)d'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude en charge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7% TTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC Les honoraires de négociation sont calculés en cumulant les résultats des tranches ci-dessus.",
+                  "sku": "0000013060_59016-1743",
+                  "mpn": "0000013060_59016-1743",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1743/achat-maison-a-vendre-59800-lille-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/0891d0f9bfb52d283b385f435abedc5b77063e7b_20260720085342/maison-en-vente-lille-59800-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1743/achat-maison-a-vendre-59800-lille-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "271800",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES LILLE ROYALE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "74 rue Royale",
+                        "postalCode": "59000",
+                        "addressLocality": "Lille",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1743/achat-maison-a-vendre-59800-lille-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Lille (59800)",
+                  "description": "LILLE Vauban-Esquermes - METRO Cormontaigne Maison d'une surface de 91 m² comprenant une entrée avec WC, un séjour et une cuisine autour d'une cour d'environ 15 m², 2 chambres et une salle de bains au 1er étage, 1 chambre au 2ème étage. 5 minutes à pieds du Métro. DPE : D. Estimation des coûts annuels d'énergie entre 1230 € et 1730 € par an. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.    Prix de vente : 292.400 € dont prix net vendeur à 280.000 € et dont 12.400€ (4.43 %)d'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude en charge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7% TTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC Les honoraires de négociation sont calculés en cumulant les résultats des tranches ci-dessus.",
+                  "sku": "0000013060_59016-1742",
+                  "mpn": "0000013060_59016-1742",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1742/achat-maison-a-vendre-59800-lille-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/cf8ab13447349f33efb4bbcf35135ebee67f5c3d_20260728161210/maison-en-vente-lille-59800-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1742/achat-maison-a-vendre-59800-lille-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "292400",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES LILLE ROYALE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "74 rue Royale",
+                        "postalCode": "59000",
+                        "addressLocality": "Lille",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1742/achat-maison-a-vendre-59800-lille-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Lille (59800)",
+                  "description": "LILLE NATIONALE-VAUBAN Belle demeure de caractère de 335 m² ayant conservé tout le charme et l'authenticité de l'ancien. Dès l'entrée un vaste hall atypique aménagé en petit salon bénéficiant d'un insert vous séduira avec son superbe escalier apparent. Double réception lumineuse, cheminée, parquet et moulures. Une cuisine équipée avec coin repas suivie d'une véranda. Pensée pour une grande famille, elle offre 7 chambres réparties sur 2 niveaux, une lingerie et 2 salles de bains. La maison est entièrement excavée. Un jardin-terrasse d'environ 50 m² orienté Est. Un double garage et une place de parking compris et accessibles directement par la maison. Cette maison allie le charme de l'ancien et le confort d'une maison familiale. A deux pas des commerces, des Ecoles et du métro. DPE : D. Estimation des coûts annuels d'énergie entre 5392 € et 7296 € par an. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.    Prix de vente : 1.240.000 € dont prix net vendeur à 1.200.000 € et dont 40.000 € (3.33 %)d'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude en charge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7% TTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC Les honoraires de négociation sont calculés en cumulant les résultats des tranches ci-dessus.",
+                  "sku": "0000013060_59016-1741",
+                  "mpn": "0000013060_59016-1741",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1741/achat-maison-a-vendre-59800-lille-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/2bf32ff27b6972be4bd0e3badf0f690488b05d26_20261110095341/maison-en-vente-lille-59800-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1741/achat-maison-a-vendre-59800-lille-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "1240000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES LILLE ROYALE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "74 rue Royale",
+                        "postalCode": "59000",
+                        "addressLocality": "Lille",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1741/achat-maison-a-vendre-59800-lille-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Seclin (59113)",
+                  "description": "SECLIN rue Parmentier - Proximité immédiate de la Gare de Seclin ! Maison des années 30 à rénover, d'une surface de 82 m². Elle comprend un salon, séjour, cuisine, salle d'eau au rez de chaussée. Au 1er étage 2 chambres dont une de passage. Au 2ème étage une 3ème chambre. Cave et grand jardin d'environ 350 m² Sud-Est. Dépendance. DPE : D . Estimation des coûts annuels d'énergie entre 1520 € et 2100€ par an. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr    Prix de vente : 127.600 € dont prix net vendeur à 120.000 € et dont 7.600 € (6.33%) d'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude en charge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7% TTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC Les honoraires de négociation sont calculés en cumulant les résultats des tranches ci-dessus.",
+                  "sku": "0000013060_59016-1721",
+                  "mpn": "0000013060_59016-1721",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1721/achat-maison-a-vendre-59113-seclin-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/ee1471586de24cc2d0c4a746156395271d9d2e41_20261123085926/maison-en-vente-seclin-59113-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1721/achat-maison-a-vendre-59113-seclin-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "127600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES LILLE ROYALE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "74 rue Royale",
+                        "postalCode": "59000",
+                        "addressLocality": "Lille",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1721/achat-maison-a-vendre-59113-seclin-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Ronchin (59790)",
+                  "description": "RONCHIN Maison d'une surface d'environ 85 m² comprenant un séjour de 28 ², une cuisine équipée ouverte, wc, 2 chambres possibilité 3 et une salle de bains. une cour et un garage. Chauffage central gaz, double vitrage. Travaux à prévoir. DPE : D (225). Estimation des coûts annuels d'énergie entre 1730 € et 2390 €. Prix de vente : 115.000 € dont prix net vendeur à 108.000 € et dont 7.000 € (6.48%) d'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude en charge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7% TTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC Les honoraires de négociation sont calculés en cumulant les résultats des tranches ci-dessus.",
+                  "sku": "0000013060_59016-1710",
+                  "mpn": "0000013060_59016-1710",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1710/achat-maison-a-vendre-59790-ronchin-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/eb06942164a87327561cb1cba139dd06a96f07b4_20260109173304/maison-en-vente-ronchin-59790-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1710/achat-maison-a-vendre-59790-ronchin-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "115000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES LILLE ROYALE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "74 rue Royale",
+                        "postalCode": "59000",
+                        "addressLocality": "Lille",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013060_59016-1710/achat-maison-a-vendre-59790-ronchin-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Coudekerque-Branche (59210)",
+                  "description": "EXCLUSIVITÉ - COUDEKERQUE-BRANCHE (59210) QUARTIER SAINTE GERMAINE : maison familiale de 95 m² avec garage, sous-sol, jardin et grenier de 47 m² aménageable Cette maison très bien entretenue est prête à être habitée elle offre un important potentiel d'agrandissement grâce à son grenier. Composition du bien Au rez-de-chaussée, équipé de volets électriques le séjour lumineux et aéré d'environ 33 m², ouvert sur une cuisine équipée d'environ 13 m², et salle de bains avec WC. À l'étage, l'espace nuit comporte trois chambres équipées de volets manuels, dont une avec WC, et un dressing de 7,3 m². Grenier : 47 m² au sol, avec plancher bois, à aménager. Les plus de cette maison familiale Un grand garage carrelé avec porte motorisée d'environ 24,8m², prolongé par un sous-sol complet d'environ 36 m², sain et carrelé à hauteur d'homme, avec électricité et point d'eau. Un accès donne sur l'extérieur, avec un jardin et une terrasse. Prestations techniques Isolation par l'extérieur, double vitrage, porte d'entrée récente, toiture en bon état. Chauffage au gaz (chaudière Viessmann), eau chaude par ballon De Dietrich. Performance énergétique DPE : C | GES : C Prix 245 575 EUR honoraires de négociation inclus, charge acquéreur, soit : 235 000 EUR net vendeur ; 10 575 EUR d'honoraires de négociation (soit 4,5 % du prix net vendeur, TTC), à la charge de l'acquéreur. Pour toute demande de renseignements ou de visite, nous vous invitons à contacter l'office notarial au 03 28 64 91 66.",
+                  "sku": "0000018389__w17966350903699350",
+                  "mpn": "0000018389__w17966350903699350",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000018389__w17966350903699350/achat-maison-a-vendre-59210-coudekerque-branche-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17966350903699350_1797434335806/maison-en-vente-coudekerque-branche-59210-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000018389__w17966350903699350/achat-maison-a-vendre-59210-coudekerque-branche-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "245575",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Cindy VAUBANT",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "20 Boulevard Vauban",
+                        "postalCode": "59210",
+                        "addressLocality": "Coudekerque-Branche",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000018389__w17966350903699350/achat-maison-a-vendre-59210-coudekerque-branche-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Gravelines (59820)",
+                  "description": "En plein centre de Gravelines, une maison de ville avec cour comprenant: Au rez-de-chaussée: entrée, salon séjour ouvert sur cuisine aménagée, wc et cour avec dépendance Au 1er étage: salle de bain, et une très grande pièce que vous pourrez moduler au gré de vos envies, en deux chambres, en salle de cinéma, en suite parentale... AU 2ème étage trois chambres Chaudière gaz Beaucoup de cachet Emplacement de choix",
+                  "sku": "0000013038__w17974344126086724",
+                  "mpn": "0000013038__w17974344126086724",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013038__w17974344126086724/achat-maison-a-vendre-59820-gravelines-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17974344126086724_1797434449784/maison-en-vente-gravelines-59820-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013038__w17974344126086724/achat-maison-a-vendre-59820-gravelines-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "192500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Vincent DELECROIX et Nicolas BUIRETTE, notaires associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "10 rue de Bergues",
+                        "postalCode": "59630",
+                        "addressLocality": "Bourbourg",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013038__w17974344126086724/achat-maison-a-vendre-59820-gravelines-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Hazebrouck (59190)",
+                  "description": "Belle maison individuelle de 1984 comprenant : Au rez-de-chaussée, un hall d'entrée, un salon/séjour, belle véranda, une cuisine équipée, un bureau aménageable en chambre, wc A l'étage, un palier dessert 3 chambres dont une de 17m², une salle de bains, un espace dressing. Beau jardin Garage attenant à la maison ainsi que deuxième garage individuel Ce bien se situe dans un secteur calme et recherché Chauffage électrique Menuiseries bois double vitrage",
+                  "sku": "0000013079__w17973293044282627",
+                  "mpn": "0000013079__w17973293044282627",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013079__w17973293044282627/achat-maison-a-vendre-59190-hazebrouck-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17973293044282627_1797329883703/maison-en-vente-hazebrouck-59190-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013079__w17973293044282627/achat-maison-a-vendre-59190-hazebrouck-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "281000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Henri DORÉMIEUX et Aymeric VASSEUR",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "34 place Général de Gaulle",
+                        "postalCode": "59190",
+                        "addressLocality": "Hazebrouck",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013079__w17973293044282627/achat-maison-a-vendre-59190-hazebrouck-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Villers-Guislain (59297)",
+                  "description": "Maison construite en briques, couverte partie en ardoises, partie en tôles, comprenant : - Au rez-de-chaussée : entrée, une pièce actuellement utilisée en bureau (mais pouvant être transformée en une chambre), salle à manger-salon, cuisine, arrière-cuisine, grande lingerie avec WC restant à terminer avec à l'étage chambre et salle de bains ; - A l'étage : palier, WC, trois chambres dont une avec dressing, salle de bains ; Cave ; Jardin ; dépendances diverses ; grange en pierres meulières ;",
+                  "sku": "0000014403_80105-535",
+                  "mpn": "0000014403_80105-535",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000014403_80105-535/achat-maison-a-vendre-59297-villers-guislain-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/5314e3f0175a4d3cec7314d17479117cb3ceb332_20261215154139/maison-en-vente-villers-guislain-59297-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000014403_80105-535/achat-maison-a-vendre-59297-villers-guislain-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "352000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Sophie EECKHOUT",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 Rue Jean Jaurès",
+                        "postalCode": "80240",
+                        "addressLocality": "Roisel",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000014403_80105-535/achat-maison-a-vendre-59297-villers-guislain-nord.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Nord Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n601 Annonces immobilières\nde notaires de maison à vendre dans le Nord\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nNord (59)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n8 photos\n146 720 €\nAchat - maison Cambrai 59400\nMaison de ville de 125m² comprenant : au rdc: entrée, salon-séjour de 40m²,\ncuisine équipée avec coin repas, WC Au 1er étage: palier, chambre de 16m²,\nchambre de 16m², pièce dressing, salle de bains Au 2ème étage: palier, chambre\nde 10m², chambre de 12 m², salle d'eau Cave Terrasse, Petit jardin\n125 m²\n165 m²\n6\n4\nRéf : 59098-11938\n6 photos\n158 000 €\nAchat - maison Hazebrouck 59190\nMaison de ville de 85 m² habitable située à proximité du centre ville comprenant\n: Au rez-de-chaussée : Séjour de 34 m², cuisine équipée, salle de bains avec\nbaignoire, débarras, wc Au premier étage : 2 chambres dont une grande de 18m²\nenviron. Jardin Stationnement Chauffage poêle à pellets et électrique\nMenuiseries Bois double vitrage\n85 m²\n213 m²\n5\n2\nRéf : 363\n10 photos\n288 000 €\nAchat - maison Steenvoorde 59114\nSTEENVOORDE - Emplacement privilégié à proximité du centre-ville et de ses\ncommodités pour cette maison individuelle d'environ 130 m² habitables, édifiée\nsur une parcelle de 902 m². Elle se compose au rez-de-chaussée d'une entrée,\nd'une cuisine, d'un séjour de 27 m², de plusieurs chambres, d'une salle de\nbains, d'un WC indépendant et d'une buanderie. Une véranda d'environ 26 m² vient\ncompléter cet espace de vie À l'étage, un palier dessert trois chambres ainsi\nque des espaces grenier offrant des possibilités d'aménagement ou de rangement.\nÀ l'extérieur, vous profiterez d'un agréable jardin, d'un garage de 40 m², d'un\natelier de 14 m² et d'un abri de jardin. Une rénovation complète est à prévoir,\nmais cette maison dispose de beaux volumes et d'un emplacement recherché,\noffrant de nombreuses possibilités pour imaginer un projet de vie à votre\nimage..\n130 m²\n902 m²\nRéf : 12985-34\n5 photos\n271 800 €\nAchat - maison Lille 59800\nLILLE - Vauban Esquermes - METRO Cormontaigne Beaucoup de lumière pour cette\nMaison - triplex d'une surface de 83.76 m² comprenant une entrée avec WC, un\ngrand séjour de 32 m² avec cuisine ouverte, 2 chambres et une salle de bains au\n1er étage, 1 chambre au 2ème étage. Idéal colocation ! 5 minutes à pieds du\nMétro. DPE : D. Estimation des coûts annuels d'énergie entre 1230 € et 1730 €\npar an. Les informations sur les risques auxquels ce bien est exposé sont\ndisponibles sur le site Géorisques : www.georisques.gouv.fr. Prix de vente :\n271.800 € dont prix net vendeur à 260.000 € et dont 11.800€ (4.54 %)d'honoraires\nde négociation à charge de l'acquéreur (selon barème de l'Etude en charge de la\nvente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7% TTC (avec un\nminimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC Les honoraires\nde négociation sont calculés en cumulant les résultats des tranches ci-dessus.\n83 m²\n111 m²\n4\n3\nRéf : 59016-1743\n5 photos\n292 400 €\nAchat - maison Lille 59800\nLILLE Vauban-Esquermes - METRO Cormontaigne Maison d'une surface de 91 m²\ncomprenant une entrée avec WC, un séjour et une cuisine autour d'une cour\nd'environ 15 m², 2 chambres et une salle de bains au 1er étage, 1 chambre au\n2ème étage. 5 minutes à pieds du Métro. DPE : D. Estimation des coûts annuels\nd'énergie entre 1230 € et 1730 € par an. Les informations sur les risques\nauxquels ce bien est exposé sont disponibles sur le site Géorisques :\nwww.georisques.gouv.fr. Prix de vente : 292.400 € dont prix net vendeur à\n280.000 € et dont 12.400€ (4.43 %)d'honoraires de négociation à charge de\nl'acquéreur (selon barème de l'Etude en charge de la vente). Honoraires (barème\nmaximum) : Tranche de 0 à 100.000€ : 7% TTC (avec un minimum de 5.000 € TTC) /\ntranche supérieure à 100.000€ : 3% TTC Les honoraires de négociation sont\ncalculés en cumulant les résultats des tranches ci-dessus.\n90 m²\n111 m²\nRéf : 59016-1742\n8 photos\n1 240 000 €\nAchat - maison Lille 59800\nLILLE NATIONALE-VAUBAN Belle demeure de caractère de 335 m² ayant conservé tout\nle charme et l'authenticité de l'ancien. Dès l'entrée un vaste hall atypique\naménagé en petit salon bénéficiant d'un insert vous séduira avec son superbe\nescalier apparent. Double réception lumineuse, cheminée, parquet et moulures.\nUne cuisine équipée avec coin repas suivie d'une véranda. Pensée pour une grande\nfamille, elle offre 7 chambres réparties sur 2 niveaux, une lingerie et 2 salles\nde bains. La maison est entièrement excavée. Un jardin-terrasse d'environ 50 m²\norienté Est. Un double garage et une place de parking compris et accessibles\ndirectement par la maison. Cette maison allie le charme de l'ancien et le\nconfort d'une maison familiale. A deux pas des commerces, des Ecoles et du\nmétro. DPE : D. Estimation des coûts annuels d'énergie entre 5392 € et 7296 €\npar an. Les informations sur les risques auxquels ce bien est exposé sont\ndisponibles sur le site Géorisques : www.georisques.gouv.fr. Prix de vente :\n1.240.000 € dont prix net vendeur à 1.200.000 € et dont 40.000 € (3.33\n%)d'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude\nen charge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ :\n7% TTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC\nLes honoraires de négociation sont calculés en cumulant les résultats des\ntranches ci-dessus.\n335 m²\n217 m²\n8\n7\nRéf : 59016-1741\n6 photos\n127 600 €\nAchat - maison Seclin 59113\nSECLIN rue Parmentier - Proximité immédiate de la Gare de Seclin ! Maison des\nannées 30 à rénover, d'une surface de 82 m². Elle comprend un salon, séjour,\ncuisine, salle d'eau au rez de chaussée. Au 1er étage 2 chambres dont une de\npassage. Au 2ème étage une 3ème chambre. Cave et grand jardin d'environ 350 m²\nSud-Est. Dépendance. DPE : D . Estimation des coûts annuels d'énergie entre 1520\n€ et 2100€ par an. Les informations sur les risques auxquels ce bien est exposé\nsont disponibles sur le site Géorisques : www.georisques.gouv.fr Prix de\nvente : 127.600 € dont prix net vendeur à 120.000 € et dont 7.600 € (6.33%)\nd'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude en\ncharge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7%\nTTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC\nLes honoraires de négociation sont calculés en cumulant les résultats des\ntranches ci-dessus.\n82 m²\n393 m²\n4\n3\nRéf : 59016-1721\n7 photos\n115 000 €\nAchat - maison Ronchin 59790\nRONCHIN Maison d'une surface d'environ 85 m² comprenant un séjour de 28 ², une\ncuisine équipée ouverte, wc, 2 chambres possibilité 3 et une salle de bains. une\ncour et un garage. Chauffage central gaz, double vitrage. Travaux à prévoir. DPE\n: D (225). Estimation des coûts annuels d'énergie entre 1730 € et 2390 €. Prix\nde vente : 115.000 € dont prix net vendeur à 108.000 € et dont 7.000 € (6.48%)\nd'honoraires de négociation à charge de l'acquéreur (selon barème de l'Etude en\ncharge de la vente). Honoraires (barème maximum) : Tranche de 0 à 100.000€ : 7%\nTTC (avec un minimum de 5.000 € TTC) / tranche supérieure à 100.000€ : 3% TTC\nLes honoraires de négociation sont calculés en cumulant les résultats des\ntranches ci-dessus.\n85 m²\n88 m²\n4\n2\nRéf : 59016-1710\n16 photos\n245 575 €\nAchat - maison Coudekerque-Branche 59210\nEXCLUSIVITÉ - COUDEKERQUE-BRANCHE (59210) QUARTIER SAINTE GERMAINE : maison\nfamiliale de 95 m² avec garage, sous-sol, jardin et grenier de 47 m² aménageable\nCette maison très bien entretenue est prête à être habitée elle offre un\nimportant potentiel d'agrandissement grâce à son grenier. Composition du bien Au\nrez-de-chaussée, équipé de volets électriques le séjour lumineux et aéré\nd'environ 33 m², ouvert sur une cuisine équipée d'environ 13 m², et salle de\nbains avec WC. À l'étage, l'espace nuit comporte trois chambres équipées de\nvolets manuels, dont une avec WC, et un dressing de 7,3 m². Grenier : 47 m² au\nsol, avec plancher bois, à aménager. Les plus de cette maison familiale Un grand\ngarage carrelé avec porte motorisée d'environ 24,8m², prolongé par un sous-sol\ncomplet d'environ 36 m², sain et carrelé à hauteur d'homme, avec électricité et\npoint d'eau. Un accès donne sur l'extérieur, avec un jardin et une terrasse.\nPrestations techniques Isolation par l'extérieur, double vitrage, porte d'entrée\nrécente, toiture en bon état. Chauffage au gaz (chaudière Viessmann), eau chaude\npar ballon De Dietrich. Performance énergétique DPE : C | GES : C Prix 245 575\nEUR honoraires de négociation inclus, charge acquéreur, soit : 235 000 EUR net\nvendeur ; 10 575 EUR d'honoraires de négociation (soit 4,5 % du prix net\nvendeur, TTC), à la charge de l'acquéreur. Pour toute demande de renseignements\nou de visite, nous vous invitons à contacter l'office notarial au 03 28 64 91\n66.\n95 m²\n200 m²\n6\n3\nRéf : 18389/17\n8 photos\n192 500 €\nAchat - maison Gravelines 59820\nEn plein centre de Gravelines, une maison de ville avec cour comprenant: Au\nrez-de-chaussée: entrée, salon séjour ouvert sur cuisine aménagée, wc et cour\navec dépendance Au 1er étage: salle de bain, et une très grande pièce que vous\npourrez moduler au gré de vos envies, en deux chambres, en salle de cinéma, en\nsuite parentale... AU 2ème étage trois chambres Chaudière gaz Beaucoup de cachet\nEmplacement de choix\n103 m²\n91 m²\n5\n4\nRéf : MAIS00875\n7 photos\n281 000 €\nAchat - maison Hazebrouck 59190\nBelle maison individuelle de 1984 comprenant : Au rez-de-chaussée, un hall\nd'entrée, un salon/séjour, belle véranda, une cuisine équipée, un bureau\naménageable en chambre, wc A l'étage, un palier dessert 3 chambres dont une de\n17m², une salle de bains, un espace dressing. Beau jardin Garage attenant à la\nmaison ainsi que deuxième garage individuel Ce bien se situe dans un secteur\ncalme et recherché Chauffage électrique Menuiseries bois double vitrage\n115 m²\n663 m²\n6\n4\nRéf : 362\n13 photos\n352 000 €\nAchat - maison Villers-Guislain 59297\nMaison construite en briques, couverte partie en ardoises, partie en tôles,\ncomprenant : - Au rez-de-chaussée : entrée, une pièce actuellement utilisée en\nbureau (mais pouvant être transformée en une chambre), salle à manger-salon,\ncuisine, arrière-cuisine, grande lingerie avec WC restant à terminer avec à\nl'étage chambre et salle de bains ; - A l'étage : palier, WC, trois chambres\ndont une avec dressing, salle de bains ; Cave ; Jardin ; dépendances diverses ;\ngrange en pierres meulières ;\n221 m²\n1 796 m²\n7\n5\nRéf : 80105-535\nImmobilier dans le Nord\nAchat appartement dans le Nord - Achat bien agricole dans le Nord - Achat divers dans le Nord - Achat fonds et/ou murs commerciaux dans le Nord - Achat garage et parking dans le Nord - Achat immeuble dans le Nord - Achat maison dans le Nord - Achat propriété dans le Nord - Achat terrain de loisirs, bois, étangs dans le Nord - Achat terrain à bâtir dans le Nord - Location appartement dans le Nord - Location divers dans le Nord - Location fonds et/ou murs commerciaux dans le Nord - Location garage et parking dans le Nord - Location immeuble dans le Nord - Location maison dans le Nord - Viager appartement dans le Nord - Viager maison dans le Nord\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans le Nord\nAchat maison à Bourbourg (59630)\n12 biens\nAchat maison à Cambrai (59400)\n40 biens\nAchat maison à Caudry (59540)\n29 biens\nAchat maison à Coudekerque-Branche (59210)\n11 biens\nAchat maison à Dunkerque (59240)\n11 biens\nAchat maison à Hazebrouck (59190)\n30 biens\nAchat maison à Merville (59660)\n14 biens\nAchat maison à Tourcoing (59200)\n11 biens\nLe département du Nord\nDans le département du Nord, les créations d'entreprises s'élèvent à 16 551. Ce qui s'accompagne d'un bon tissu économique avec 123 689 entreprises au total. Les 593 hypermarchés et supermarchés témoignent de ce dynamisme. Tout cela participe au maintien des services publics avec 398 bureaux de poste, 288 collèges et 194 lycées.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 541 notaires et 205 offices notariaux du département du Nord. Découvrez l'immobilier des notaires dans le Nord.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

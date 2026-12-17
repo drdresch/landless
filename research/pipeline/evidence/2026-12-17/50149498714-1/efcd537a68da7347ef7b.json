@@ -1,0 +1,104 @@
+{
+  "kind": "existing",
+  "id": "fr-charenton-du-cher-vm12531",
+  "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+  "checkedAt": "2026-12-17T20:26:44.059213+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+  "canonical": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+  "sha256": "0c4cd69d5fb8b5e2c3471471fdffbc847eb9aecd207dd991defd944740a8a929",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0",
+    "google-site-verification": "vnSjEnFN01gPJ2yYGsxPisD_jkoT3e8hmpGXHWLhRPo",
+    "og:url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+    "og:title": "ancienne gare - PROMPTIMMO",
+    "og:description": "Maison d’habitation, ancienne gare, offrant au RDC une grande entrée, cuisine, séjour à l’étage 4 chambres, salle d’eau et WC. Ancien quai au RDC à rénover de 49 M2. Terrain […]",
+    "og:image": "https://promptimmo.fr/wp-content/img-properties/17809288812_VM12531_1_original.jpg",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og:locale": "fr_FR",
+    "og:type": "article",
+    "og:site_name": "PROMPTIMMO",
+    "article:publisher": "https://fr-fr.facebook.com/Promptimmo/",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@promptimmo",
+    "twitter:label1": "Durée de lecture estimée",
+    "twitter:data1": "1 minute",
+    "generator": "Powered by WPBakery Page Builder - drag and drop page builder for WordPress.",
+    "msapplication-TileImage": "https://promptimmo.fr/wp-content/uploads/2017/10/cropped-LOGO-PROMPTIMMO-10000-270x270.png"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+          "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+          "name": "ancienne gare - PROMPTIMMO",
+          "isPartOf": {
+            "@id": "https://promptimmo.fr/#website"
+          },
+          "datePublished": "2026-12-17T13:00:35+00:00",
+          "breadcrumb": {
+            "@id": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/#breadcrumb"
+          },
+          "inLanguage": "fr-FR",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://promptimmo.fr/property/VM12531-PROMPTIMMO/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Accueil",
+              "item": "https://promptimmo.fr/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Properties",
+              "item": "https://promptimmo.fr/property/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "ancienne gare"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://promptimmo.fr/#website",
+          "url": "https://promptimmo.fr/",
+          "name": "PROMPTIMMO",
+          "description": "Le réseau immobilier nouvelle génération",
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://promptimmo.fr/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "fr-FR"
+        }
+      ]
+    }
+  ],
+  "text": "ancienne gare - PROMPTIMMO\nSe connecter\nSe souvenir de moi\nMot de passe oublié?\nEntrer dans mon espace\nForgot Password\nObtenir un nouveau mot de passe\nRéinitialiser mot de passe\nHint: Le mot de passe doit comporter au moins sept caractères. Pour le rendre plus fort, utilisez des lettres majuscules et minuscules, des chiffres et des symboles comme ! \" ? $ % ^ & ).\nRéinitialiser mot de passe\nMes recherches\nFermer\n×Close\nUn compte Agent est nécessaire!\nSupprimer votre bien\nËtes-vous sûre?\nNon\nOui\nSupprimer le bien\nËtes-vous sûre?\nNon\nOui\nPrix immobilier au m²\nVendre avec PROMPTIMMO\nAchat immobilier\nEstimer\nTrouver un conseiller\nEspace vendeur\nDevenir conseiller\nJean Yves Charby\nAgence\nPromptimmo\nMobile\n0630960966\nContacter l'agent\nPartager\nLa Localisation\nVente 128.00m² - CHARENTON-DU-CHER (18210) 4 chambre(s)128.00 m²MAISON\n119 500€\nancienne gare\nMaison d’habitation, ancienne gare, offrant au RDC une grande entrée, cuisine, séjour à l’étage 4 chambres, salle d’eau et WC.\nAncien quai au RDC à rénover de 49 M2.\nTerrain de 3500 M2 environ, possibilité de rajouter 1500M2 supplémentaire attenant.\nChauffage électrique, double vitrage en PVC.\nSitué à 14KM de Saint Amand Montrond et proche du canal du Berry.\nVenez découvrir cette propriété pleine de charme.\nHonoraires inclus de 3.91% TTC à la charge de l’acquéreur. Prix hors honoraires 115 000 €. Classe énergie E, Classe climat B Montant estimé des dépenses annuelles d’énergie pour un usage standard : entre 2850.00 € et 3890.00 € sur les années 2021, 2022 et 2023 (abonnements compris). Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.\nA propos du bien\nRéférence\n: VM12531-PROMPTIMMO\nNombre de pièces\n: 7\nSurface\n: 128.00 m²\nJardin\n: 5500 m²\nSalle de douche\n: 1\nWC\n: 1\nBalcon\n: non\nType de chauffage\n: électrique\nType de cuisine\n: Indépendante\nHonoraires à la charge de l'acquéreur\n: 4500 €\nContactez votre conseiller Jean Yves Charby\nTel: 0630960966\nEmail: jeanyves.charby@promptimmo.net\nImmatriculé au RSAC\nde Braize sous le numéro 809833619\nTitulaire de l’assurance VD 7.000.002 / ACI11000\nGEONIA, SASU inscrite au RCS de Paris sous la référence 53413712000018,capital 2500 euros, Carte professionnelle Transaction (sans perception de fonds): CPI75012019000040761 délivré par la CCI de Paris Île-de-France Responsabilité civile professionnelle: SNPI: VD 7.000.001/000341/22433 26, avenue Victor Hugo - 75116 PARIS\nBilan énergétique\nPerformance énergétique\nconsommation\n(énergie primaire)\n286 kWh/m².an\nLogement extrêmement performant\nPassoire\nénergétique\nLogement extrêmement peu performant\nPerformance climatique\n* Dont émissions de gaz à effet de serre\némissions\n10 kg CO2/m².an\nPeu d’émission de CO2\nEmission de CO2 très importante\nMontant estimé des dépenses annuelles d'énergie pour un usage standard :\nentre 2850€\net 3890€ par an\nsur l'année 2021, 2022, 2023.\nSimuler mon crédit\nAutres biens du négociateur\n0\nmaison\nMaison 7 pièces - 161m²\n03350 LE VILHAIN\n94 000€\n1435 m²\n4 chambres\n0\nmaison\nMaison 7 pièces - 110m²\n03350 LE BRETHON\n88 500€\n22240 m²\n4 chambres\n1\nmaison\nMaison 5 pièces - 70m²\n03360 SAINT-BONNET-TRONÇAIS\n68 000€\n490 m²\n2 chambres\n0\nmaison\nMaison 5 pièces - 85m²\n03360 AINAY-LE-CHÂTEAU\n70 000€\n634 m²\n3 chambres\n1\nmaison\nMaison 4 pièces - 95m²\n03360 URÇAY\n130 000€\n4350 m²\n2 chambres\n0\nmaison\nMaison 6 pièces - 170m²\n03350 LE BRETHON\n79 000€\n90 m²\n4 chambres\n0\nmaison\nMaison 5 pièces - 103m²\n03350 THENEUILLE\n34 500€\n3 chambres\n1\nmaison\nMaison 9 pièces - 171m²\n03360 AINAY-LE-CHÂTEAU\n69 000€\n6 chambres\n1\nmaison\nMaison 7 pièces - 154m²\n03360 AINAY-LE-CHÂTEAU\n129 000€\n1816 m²\n4 chambres\n1\nbureau\nBureau - 331m²\n03310 NÉRIS-LES-BAINS\n285 000€\n334 m²\n331 m²\n0\nmaison\nMaison 7 pièces - 127m²\n18350 CORNUSSE\n84 000€\n500 m²\n4 chambres\n0\nfonds de commerce\nFonds de commerce - 50m²\n03360 SAINT-BONNET-TRONÇAIS\n68 500€\n50 m²\n1\nterrain\nTerrain\n18200 LA GROUTTE\n20 500€\n1850 m²\nNous recrutons des négociateurs sur Braize Contactez nous\nPartager ce bien\nFacebook\nTwitter\nGoogle+\nLinkedIn\nJean Yves Charby\nContacter l'agent\nEnvoyer\nVendre – Acheter – Estimer – Nos conseillers – Devenir mandataire\nSuivez-nous\nMentions légales – Barème – Politique de Protection des Données Personnelles\nCookie Consent\nCe site utilise des cookies nécessaires à son fonctionnement et, avec votre accord, des cookies de mesure d’audience et de services tiers\nConsultez notre politique de confidentialité\nAccepterRefuserParamétrer\nPréférences\n×\nToggle EssentielEssentiel\nNom\nDescription\nDurée\nCookie Preferences\nThis cookie is used to store the user's cookie consent preferences.\n30 days\nToggle Google reCAPTCHAGoogle reCAPTCHA\nGoogle reCAPTCHA helps protect websites from spam and abuse by verifying user interactions through challenges.\nNom\nDescription\nDurée\n_GRECAPTCHA\nGoogle reCAPTCHA sets a necessary cookie (_GRECAPTCHA) when executed for the purpose of providing its risk analysis.\n179 days\nToggle LoginLogin\nThese cookies are used for managing login functionality on this website.\nNom\nDescription\nDurée\nwordpress_logged_in\nUsed to store logged-in users.\nPersistent\nwordpress_sec\nUsed to track the user across multiple sessions.\n15 days\nwordpress_test_cookie\nUsed to determine if cookies are enabled.\nSession\nToggle MarketingMarketing\nToggle Facebook PixelFacebook Pixel\nFacebook Pixel is a web analytics service that tracks and reports website traffic.\n: www.facebook.com (opens in a new window)\nNom\nDescription\nDurée\n_fbp\nUsed to track the user across multiple sessions.\n3 months\nfr\nUsed to track the user across multiple sessions.\n3 months\n_fbc\nUsed to track the last session visit.\n12 months\nToggle Politique de confidentialitéPolitique de confidentialité\nConsultez notre Politique de Protection des Données Personnelles\nAccepterFermerEnregistrer"
+}

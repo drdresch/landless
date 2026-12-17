@@ -1,0 +1,170 @@
+{
+  "lanes": [
+    "landflip.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "landflip.com",
+  "title": "5-Acre Off-Grid Homestead with Mntn Views & Access",
+  "url": "https://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:49.231261+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado",
+  "canonical": "https://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado",
+  "sha256": "8c2e1df278a53515b0d2edca9009e7ebe360e2bf06ec4c275df6e173ce9cc17c",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "theme-color": "#318603",
+    "description": "5 acres for sale in San Acacio, Costilla County, Colorado. 5-Acre Off-Grid Homestead with Mntn Views & Access. Asking $7,500. Owner financing available.",
+    "twitter:domain": "landflip.com",
+    "fb:app_id": "724629387558007",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "LANDFLIP",
+    "apple-mobile-web-app-status-bar-style": "black",
+    "og:title": "5-Acre Off-Grid Homestead with Mntn Views & Access - For Sale - Costilla County, CO",
+    "og:description": "5 acres for sale in San Acacio, Costilla County, Colorado. 5-Acre Off-Grid Homestead with Mntn Views & Access. Asking $7,500. Owner financing available.",
+    "og:url": "https://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado",
+    "og:site_name": "LANDFLIP",
+    "og:image": "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-uollfjlc_detail.jpg",
+    "og:image:alt": "5-Acre Off-Grid Homestead with Mntn Views & Access, San Acacio, Costilla County, Colorado",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@landflip",
+    "twitter:creator": "@landflip",
+    "twitter:title": "5-Acre Off-Grid Homestead with Mntn Views & Access - For Sale - Costilla County, CO",
+    "twitter:description": "5 acres for sale in San Acacio, Costilla County, Colorado. 5-Acre Off-Grid Homestead with Mntn Views & Access. Asking $7,500. Owner financing available.",
+    "twitter:image": "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-uollfjlc_detail.jpg",
+    "twitter:image:alt": "5-Acre Off-Grid Homestead with Mntn Views & Access, San Acacio, Costilla County, Colorado",
+    "sentry-trace": "68ea70f830f34b338674314fc97c4866-a2e062cb7baab128-0",
+    "baggage": "sentry-trace_id=68ea70f830f34b338674314fc97c4866,sentry-environment=production,sentry-release=0ee877d,sentry-public_key=e38e49453492bf7dd4e4e13d3c073294,sentry-org_id=4511870289707008,sentry-transaction=middleware%20GET,sentry-sampled=false,sentry-sample_rand=0.5888527086496512,sentry-sample_rate=0.001"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Land for Sale by Owner",
+          "item": "https://www.landflip.com/land-fsbo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Colorado",
+          "item": "https://www.landflip.com/land-for-sale/colorado"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Costilla County",
+          "item": "https://www.landflip.com/land-for-sale/colorado/costilla-county"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "San Acacio",
+          "item": "https://www.landflip.com/land-for-sale/colorado/san-acacio-city"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado",
+      "url": "https://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado",
+      "name": "5-Acre Off-Grid Homestead with Mntn Views & Access",
+      "description": "This flat 5-acre parcel in Rio Grande Ranchos sits at 7,677 feet with open meadow surroundings and wide views of the nearby mesas, Ute Mountain, and Mount Blanca. The level ground makes it straightforward to lay out a future home, solar setup, and outbuildings, while still giving you real peace and…",
+      "image": [
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-uollfjlc_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-ggqrbfak_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-sdkobmvn_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-fpsicvee_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-dbbqkvgh_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-jjenbmtr_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-apwnknky_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-cvvfyeln_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-pnzhvczv_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-pmbstexk_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-swbdevne_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-mtdclwqt_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-vrltqadc_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-dosiqkhp_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-zsjttzqe_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-nyrdvecn_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-ornsrcau_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-eibowbtj_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-emtnogmx_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-tmfdpdlt_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-asxbrnxb_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-tjneopwp_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-xzxvdeet_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-bvlafyhj_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-wcmgxtxu_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-aijodaan_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-dzifjnmg_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-pdinmyzj_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-ubjchiem_detail.webp",
+        "https://cdn.landflip.com/listings/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-wlsgyket_detail.webp"
+      ],
+      "datePosted": "2026-12-11T14:31:57.409Z",
+      "dateModified": "2026-12-11T15:33:27.898Z",
+      "mainEntity": {
+        "@type": "Place",
+        "name": "5-Acre Off-Grid Homestead with Mntn Views & Access",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Leslie Rd",
+          "postalCode": "81151",
+          "addressLocality": "San Acacio",
+          "addressRegion": "CO",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 37.164333,
+          "longitude": -105.664528
+        },
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Acreage",
+            "value": 5,
+            "unitCode": "ACR"
+          },
+          {
+            "@type": "PropertyValue",
+            "name": "Price per acre",
+            "value": 1500,
+            "unitText": "USD per acre"
+          }
+        ]
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 7500,
+        "priceCurrency": "USD",
+        "url": "https://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-12-11T14:31:57.409Z",
+        "seller": {
+          "@type": "RealEstateAgent",
+          "name": "Open Skies Land LLC",
+          "url": "https://www.landflip.com/seller/25870/open-skies-land-llc",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "New Orleans",
+            "addressRegion": "LA",
+            "addressCountry": "US"
+          },
+          "telephone": "504-300-9209"
+        }
+      }
+    }
+  ],
+  "text": "5-Acre Off-Grid Homestead with Mntn Views & Access - For Sale - Costilla County, CO | LANDFLIP\nSkip to content\nCookies on this site\nEssential cookies keep the site working. Analytics and advertising follow regional defaults and your choices. Select Essential Only to turn both off, or Manage to review your settings. Details in the Cookie Policy.\nAccept AllEssential OnlyManage\nMenuSearch LandLand Pros\nAISearchSearch or describe landSearch or describe20 acres in TN20 acres with a creek20 acres with a creek in Tennessee under $200,000Hunting in TXHunting land in TexasHunting land in Texas under $500,000Land in GALand with a pond in GAWooded land in Georgia with a pond and a cabinSearchSearch or describe landSearch or describe\nUse My Location\nList Your Land\nJoin\nSign In\nLand for Sale by Owner/\nColorado/\nCostilla County/\nSan Acacio\nSaveShareHideReport\nhttps://www.landflip.com/land/1002360/5-acre-off-grid-homestead-with-mntn-views-access-san-acacio-costilla-county-colorado·Listing #1002360·Printed from a listing updated Dec 11, 2026\nPhotosVideoMap\nNew\n1 / 30\nNew\n1 / 30\nPhoto 1 of 30.\nLoading map\nPlay the video tour for 5-Acre Off-Grid Homestead with Mntn Views & Access\n5-Acre Off-Grid Homestead with Mntn Views & Access\nLeslie Rd, San Acacio, CO 81151\n$7,500\n5 Acres\nAbout this land\nThis flat 5-acre parcel in Rio Grande Ranchos sits at 7,677 feet with open meadow surroundings and wide views of the nearby mesas, Ute Mountain, and Mount Blanca. The level ground makes it straightforward to lay out a future home, solar setup, and outbuildings, while still giving you real peace and quiet. Getting here is unusually easy for rural acreage—you have year-round access on county-maintained roads just one mile off Highway 142, so hauling in materials or running into town is simple without giving up your privacy.\nCostilla County keeps things flexible with no deadline to build, letting you secure the land now and develop on your own timeline. Single-family homes need to be at least 600 square feet, and manufactured homes built in 1976 or newer are allowed with standard county permits. Most properties out here run off-grid with solar power, an approved septic system, and a permitted household well or cistern—and there is no HOA adding dues or extra restrictions.\nIf you enjoy spending time outdoors, you're only four miles from the Rio Grande and public lands at the San Luis State Wildlife Area, roughly 15 minutes from Sanchez Reservoir for fishing and boating, and close to Culebra Creek for guided trout fly-fishing. For everyday errands, the historic town of San Luis is about 20 minutes away for local services, while Fort Garland is roughly 40 minutes out and Alamosa is 50 minutes away for full groceries, hardware stores, and dining.\nOwner financing is available for $199 down and $159 a month for 60 months, and you can pay off the balance early at any time with no prepayment penalty. We can also adjust the down payment, monthly amount, or repayment schedule to fit what you need. Message anytime if you have questions about the property or financing options.\n--\n-Discount Cash Price: $7,500\nOr\n-$199 Down Payment + $159 Per month for 60 Months.\n(Note: $199 document fee will be required along with $10/mo note servicing fee & $6/mo property taxes for purchase on terms.)\n--\nProperty Details:\n-County: Costilla County\n-Size: 5 acres\n-APN: 71556980\n-Address: Leslie Rd, San Acacio, CO 81151\n-GPS Center: 37.164333, -105.664528\n-Annual Taxes: $72\n-Elevation: 7677 ft\n-Access: Dirt road via Leslie Rd\n-Subdivision: Rio Grande Ranchos\n-Zoning info: Estate Residential\n-Camping: Camping: RV's or camping allowed 14 days every three months as per county regulations. Long term camping permit can be obtained while constructing a home.\n-Building: Manufactured homes are allowed, minimum home size of 600 sq ft.\n-No timeline for building- sit on the land as long as you'd like.\n--\nNearby Attractions:\n-Great Sand Dunes National Park – 1 hour\n-Mountain Home, Smith, and Sanchez Reservoirs – minutes away\n-Historic San Luis & Fort Garland – 15–30 minutes\n-Alamosa – 45 minutes, the valley’s hub with shopping, restaurants, hospital, and Adams State University\n-Rio Grande National Forest – 30 minutes\n-Taos Ski Valley- 1.5 hours\n-Wolf Creek Ski Area – 2 hours, famous for Colorado’s deepest powder\n-Carson National Forest (NM) – 30 minutes south\n-Colorado Springs – 2.5 hours\n-Denver International Airport – 4 hours\nWe believe owning land isn’t just about property lines. It’s about the freedom, peace, and adventure that comes with it. When you make Costilla County your home base, you’re not just buying land. You’re buying a lifestyle.\nProperty details\nProperty\nType\nRecreational land\nAcreage\n5 Acres\nPrice per acre\n$1,500/acre\nAnnual taxes\n$72\nCountry\nUnited States\nState\nColorado\nCounty\nCostilla County\nCity\nSan Acacio\nZIP code\n81151\nStreet address\nLeslie Rd\nZoning\nResidential\nParcel number (APN)\n71556980\nListing ID\n1002360\nThe median asking price for listings over 3 acres in Costilla County is $1,635 per acre, based on 296 available listings on LANDFLIP. Asking prices are not verified closing prices.Terrain and access\nRoad access\nDirt RoadLand use and cover\nCurrent use\nHomesite · Recreational · LivestockUtilities and services\nUtilities\nCell Service\nInternet\nSatelliteConstraints and diligence\nMobile homes\nAllowed\nRV use\nAllowedTerms\nSale terms\nOwner Financed\nMaps & documents\nLocation Map\nDirections\nFrom: San Luis, Colorado 81152\n-Head toward E Church Pl\n125 ft\n-Continue onto N Church Pl\n417 ft\n-Turn left onto CO-159 S/Main St\n-Continue to follow CO-159 S\n6.9 mi\n-Turn right onto Rd M\n5.5 mi\n-Continue onto Nance Blvd\n0.6 mi\n-Turn right onto Calvin Rd\n0.5 mi\n-Turn left onto Leslie Rd\n1.7 mi\n-Leslie Rd\nSan Acacio, CO 81151\n37.16433, -105.66453Get Directions\nTags\nCamping\nCell service\nDirt roads\nHas building\nHistoric\nHomesite\nInternet available\nLevel land\nLivestock\nMeadow\nOutbuilding\nOwner financed\nRecreational\nRenewable energy\nRural\nSatellite\nViews\nListing history\nListing history\nDateEventPrice\nDec 11, 2026Listed$7,500\nPayment estimate\nEstimated monthly payment\n$48/mo\nEstimate only. Assumes 20% down ($1,500), 7.5% interest and a 20-year term. Excludes property taxes, insurance and closing costs, and is not an offer of credit.\n20% down is the friendly end of what land lenders ask. Many want 30–50% on raw acreage.\nUpdated Dec 11, 2026·Listing #1002360\nCreate a free buyer profile\nSave listings, get an email when a price drops and keep your messages to sellers in one place.Join\nAsk about this landRules\nSend Open Skies Land LLC a question. Replies go to the email address you provide.\nHave an account? Sign InFirst and last nameEmailPhoneMessageI'd like more information about \"5-Acre Off-Grid Homestead with Mntn Views & Access.\" Is it still available?\nLeave this empty\nWant new listings by email? Choose your filters in search results and select Save Search and Get Alerts.Send Message\nBy sending, you agree to our terms and Privacy Policy. We send your inquiry to the seller or their team. We do not sell inquiries to lenders or third parties.\nListed by\nOpen Skies Land LLC47 More Listings\nChad Wittfeld\nNew Orleans, LA\nShow Phone\n504-300-9209openskiesland.comFollow\nEverything on this listing comes from the seller: features, description, directions, sales history, photos, maps, boundaries and files. LANDFLIP and its advertisers publish it as is and make no guarantee, warranty or representation about it, express or implied. It is subject to errors, omissions, prior sale and withdrawal, so do your own due diligence before you buy. LANDFLIP is not a party to any part of a transaction between a buyer and a seller on this site. Questions about this property go to the seller, through the form on this page.\nMore from Open Skies Land LLCView This Seller\nShowcase\n5.07 Acres·$17,500\n5 Acre Mountain Seclusion\nFort Garland, Costilla County, Colorado\nNew\n1.03 Acres·$9,450\n1 Acre for Homestead Near Grand Canyon with Trees\nWilliams, Coconino County, Arizona\n5 Acres·$7,950\n5-Acre Lot at the Base of MT. Blanca Near Alamosa\nBlanca, Costilla County, Colorado\n5 Acres·$7,500\n5 Acres by Major Public Lands with Mountain Views\nSan Acacio, Costilla County, Colorado\n4.6 Acres·$8,900\nFlat Land, Power Nearby, Foothills, 4.60 Acr Land\nFort Garland, Costilla County, Colorado\n1.75 Acres·$8,950\n1.75 Acres Near Sanchez Reservoir, Wild Horse View\nChama, Costilla County, Colorado\n5.26 Acres·$14,950\n5.3 Wooded Foothill Acres Near Costilla Greenbelt\nFort Garland, Costilla County, Colorado\n5 Acres·$7,500\n5-Acre Camping Basecamp with Mount Blanca Views\nBlanca, Costilla County, Colorado\nGet Land Smart\nBy Harvest ReturnsSo You Want to Buy a Cattle Ranch?\nBy Curtis SeltzerGrazing beef cattle: Happy tails to you\nBy Pat PorterTips for Buying Great Deer Hunting Land\nBy Curtis SeltzerTips for Hunting Hunting Land\nBy Eric KurfehsClearing Overgrown Hunting Land Without Destroying Wildlife Habitat\nBy Erik PetersonEight Questions to Ask Before You Owner-Finance Land\nAnswer the December 2026 Pulse · LANDTHINK\nWhich issue should newly elected lawmakers make their top priority for landowners and buyers in 2027?\nLower property taxesProtect property rightsLower inflation and interest ratesLimit foreign land ownershipImprove rural roads, internet and powerProtect water rights\nVote\nVote to see the results so far.\nWant your company here? Sponsor the Pulse\nLand for Sale by Owner/\nColorado/\nCostilla County/\nSan Acacio\nExplore More\nBrowse Land\nLand for Sale by Owner\nLand Auctions\nLand for Lease\nPro Buyer\nSell Land\nAdvertise\nContact Us\nPolicies\nLANDFLIP Network\nFARMFLIPFarms for Sale\nRANCHFLIPRanches for Sale\nLOTFLIPLots of 20 Acres or Less\nAUCTIONFLIPLand Auctions\nCOMMERCIALFLIPCommercial Property\nLANDTHINKGet Land Smart\nSubscribe to the LANDFLIP newsletter\nLeave this emptySubscribe\nUnsubscribe at any time.\n© 2026 LANDFLIP, Inc. LANDFLIP® is a registered trademark.\nTerms of Use\n·Privacy Policy\n·Buying Land Safely\n·Cookie Preferences\n·Do Not Sell or Share My Personal Information\n$7,500\nOpen Skies Land LLCAsk a Question"
+}

@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "redfin.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "redfin.com",
+  "title": "Lot 35 Block 512, Burlington, NJ 08016",
+  "url": "https://www.redfin.com/NJ/Burlington/Lot-35-Block-512-08016/home/207017521",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:51.093699+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 405: Not Allowed"
+}

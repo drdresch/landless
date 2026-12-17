@@ -1,0 +1,91 @@
+{
+  "kind": "existing",
+  "id": "or-tidewater-reetz-26-2833",
+  "url": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+  "checkedAt": "2026-12-17T20:26:47.564961+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+  "canonical": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+  "sha256": "05f48960c249fabdb7de193a1f5f4e879d1e26ab7f6508a63aef860ed9401c9a",
+  "meta": {
+    "format-detection": "telephone=no",
+    "": "https://www.zillowstatic.com/static/images/social/share_thumbnail.png",
+    "referrer": "always",
+    "viewport": "width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0",
+    "msapplication-TileColor": "#3366b8",
+    "msapplication-TileImage": "https://www.zillowstatic.com/static/images/logos/zillow-logo-win8-tile.png",
+    "msapplication-config": "none",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
+    "fb:app_id": "172285552816089",
+    "google-translate-customization": "691f1bfccade71b5-c065751219a379dd-g64cedb67f5ea020a-a",
+    "google-signin-clientid": "238648973530.apps.googleusercontent.com",
+    "google-signin-scope": "openid profile email",
+    "google-signin-cookiepolicy": "single_host_origin",
+    "og:site_name": "Zillow",
+    "description": "Zillow has 45 photos of this $249,000 2 beds, 1 bath, 1,242 sqft single family home located at 17751 E Reetz Dr, Tidewater, OR 97390 MLS #26-2833.",
+    "author": "Zillow, Inc.",
+    "Copyright": "Copyright (c) 2006-2026 Zillow, Inc.",
+    "ROBOTS": "ALL",
+    "og:type": "zillow_fb:home",
+    "og:zillow_fb:address": "17751 E Reetz Dr",
+    "zillow_fb:beds": "2",
+    "zillow_fb:baths": "1",
+    "zillow_fb:description": "This 1242 square feet Single Family home has 2 bedrooms and 1 bathroom. It is located at 17751 E Reetz Dr, Tidewater, OR.",
+    "og:title": "17751 E Reetz Dr, Tidewater, OR 97390 | MLS #26-2833 | Zillow",
+    "og:url": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+    "og:image": "https://photos.zillowstatic.com/fp/43c3cd684141715490c84074d66e2280-cc_ft_1536.jpg",
+    "og:description": "This 1242 square feet Single Family home has 2 bedrooms and 1 bathroom. It is located at 17751 E Reetz Dr, Tidewater, OR.",
+    "next-head-count": "57",
+    "pod-group-name": "web-platform-render-for-sale-page-sub-app"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "RealEstateListing",
+        "Product"
+      ],
+      "@id": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+      "name": "17751 E Reetz Dr, Tidewater, OR 97390",
+      "url": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/43c3cd684141715490c84074d66e2280-p_d.jpg",
+      "description": "Escape to your own private retreat on the Alsea River. This charming cottage sits on 175 feet of river frontage, nestled among the trees and safely above flood level on a .75-acre parcel. Swim, tube, kayak, fish, or simply relax in the sun and listen to the birds. Inside, a great room with a woodstove opens to a spacious kitchen, gathering room, and dining space, all overlooking the river. A large laundry, mud, and craft room adds everyday convenience. The generous main bedroom, cozy guest bedroom, and oversized bath provide comfortable living, while a covered deck and a screened deck offer front-row views of the river and surrounding Coast Range. A four-bay carport provides ample space for parking and storage, and a secure shed adds even more room for your gear.",
+      "inLanguage": "en-US",
+      "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "itemOffered": {
+          "@context": "https://schema.org",
+          "@type": "SingleFamilyResidence",
+          "name": "17751 E Reetz Dr, Tidewater, OR 97390",
+          "floorSize": {
+            "@context": "https://schema.org",
+            "@type": "QuantitativeValue",
+            "value": 1242
+          },
+          "numberOfBedrooms": 2,
+          "address": {
+            "@context": "https://schema.org",
+            "@type": "PostalAddress",
+            "streetAddress": "17751 E Reetz Dr",
+            "addressLocality": "Tidewater",
+            "addressRegion": "OR",
+            "postalCode": "97390"
+          },
+          "geo": {
+            "@context": "https://schema.org",
+            "@type": "GeoCoordinates",
+            "latitude": 44.370277,
+            "longitude": -123.8352
+          },
+          "url": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/"
+        },
+        "price": 249000,
+        "priceCurrency": "USD",
+        "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ],
+  "text": "17751 E Reetz Dr, Tidewater, OR 97390 | MLS #26-2833 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 45 photos\n$249,000\n17751 E Reetz Dr, Tidewater, OR 97390\n2beds\n1baths\n1,242sqft\nEst.:\n$1,627/moGet pre-qualified\nSingle Family Residence\nBuilt in 1973\n0.75 Acres Lot\n$242,200 Zestimate®\n$200/sqft\n$-- HOA\nWhat's special\nOversized bathGathering roomNestled among the treesCozy guest bedroomSpacious kitchenGenerous main bedroom\nEscape to your own private retreat on the Alsea River. This charming cottage sits on 175 feet of river frontage, nestled among the trees and safely above flood level on a .75-acre parcel. Swim, tube, kayak, fish, or simply relax in the sun and listen to the birds. Inside, a great room with a woodstove opens to a spacious kitchen, gathering room, and dining space, all overlooking the river. A large laundry, mud, and craft room adds everyday convenience. The generous main bedroom, cozy guest bedroom, and oversized bath provide comfortable living, while a covered deck and a screened deck offer front-row views of the river and surrounding Coast Range. A four-bay carport provides ample space for parking and storage, and a secure shed adds even more room for your gear.Show more\n46 days\non Zillow\n1,556\nviews\n220\nsaves\nLikely to sell faster than 84 % nearby\nMonthly payment\nEst. payment$--/mo\nPayment breakdownExplore the cost of this home by adjusting the details. Changes won't be saved.\nPrincipal & interest$1,547\nMortgage insurance$0\nProperty taxes$170\nHome insurance$105\nHOA fees$0\nUtilitiesNot included\nAll calculations are estimates and provided by Zillow, Inc. for informational purposes only. Actual amounts may vary.\nHOA fees may include property taxes on listings classified as Co-Ops. Contact the listing agent and/or owner for fee details.\nSee how much you could borrow to make a competitive offer.\nGet pre-qualified\nRequest a tour\nas early as today at 3:00 pmLoading\nContact agentLoading"
+}

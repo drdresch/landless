@@ -1,0 +1,189 @@
+{
+  "url": "https://www.finditpr.com/propiedad/94-Albizu-Campos-Lares-PR-00669/47137",
+  "title": "94, Albizu Campos, Lares",
+  "region": "PR",
+  "source": "finditpr.com",
+  "lanes": [
+    "finditpr.com"
+  ],
+  "regions": [
+    "PR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:51.165191+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/94-Albizu-Campos-Lares-PR-00669/47137",
+  "canonical": "https://www.finditpr.com/propiedad/94-Albizu-Campos-Lares-PR-00669/47137",
+  "sha256": "a7c3c672b7b83862e3ace7805fe77ab2cbca99fc9dca3158508c2ddc8f441a1f",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "STRATEGICALLY LOCATED JUST STEPS FROM ROUTE 111, SUPERMARKETS, BAKERIES, PHARMACIES, BANK, DOCTORS, AND HOSPITALS. THE SAME CUEBTA HAS MORE THAN 3,500 FOOT",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Lares,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "242000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "242000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "94, Albizu Campos, Lares - Casa en Venta | Findit",
+    "og:description": "STRATEGICALLY LOCATED JUST STEPS FROM ROUTE 111, SUPERMARKETS, BAKERIES, PHARMACIES, BANK, DOCTORS, AND HOSPITALS. THE SAME CUEBTA HAS MORE THAN 3,500 FOOT",
+    "og:url": "https://www.finditpr.com/propiedad/94-Albizu-Campos-Lares-PR-00669/47137",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://images.finditpr.com/stellar/PR9116615/4-e8703d44b98991f38716afe17c745924-m4.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Lares",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "94, Albizu Campos, Lares - Casa en Venta",
+    "twitter:description": "STRATEGICALLY LOCATED JUST STEPS FROM ROUTE 111, SUPERMARKETS, BAKERIES, PHARMACIES, BANK, DOCTORS, AND HOSPITALS. THE SAME CUEBTA HAS MORE THAN 3,500 FOOT",
+    "twitter:image": "https://images.finditpr.com/stellar/PR9116615/1-e8703d44b98991f38716afe17c745924-m1.jpg",
+    "sentry-trace": "85fb35b3460745228bd26d2378c8fc93-923f6ff889323685-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=85fb35b3460745228bd26d2378c8fc93,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.7720892185900049,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "94, Albizu Campos, Lares",
+      "description": "STRATEGICALLY LOCATED JUST STEPS FROM ROUTE 111, SUPERMARKETS, BAKERIES, PHARMACIES, BANK, DOCTORS, AND HOSPITALS. THE SAME CUEBTA HAS MORE THAN 3,500 FOOT OF CONSTRUCTION IN A WIDE DISTRIBUTION.",
+      "url": "https://www.finditpr.com/propiedad/94-Albizu-Campos-Lares-PR-00669/47137",
+      "image": [
+        "https://images.finditpr.com/stellar/PR9116615/1-e8703d44b98991f38716afe17c745924-m1.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/2-e8703d44b98991f38716afe17c745924-m2.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/3-e8703d44b98991f38716afe17c745924-m3.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/4-e8703d44b98991f38716afe17c745924-m4.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/5-e8703d44b98991f38716afe17c745924-m5.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/6-e8703d44b98991f38716afe17c745924-m6.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/7-e8703d44b98991f38716afe17c745924-m7.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/8-e8703d44b98991f38716afe17c745924-m8.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/9-e8703d44b98991f38716afe17c745924-m9.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/10-e8703d44b98991f38716afe17c745924-m10.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/11-e8703d44b98991f38716afe17c745924-m11.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/12-e8703d44b98991f38716afe17c745924-m12.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/13-e8703d44b98991f38716afe17c745924-m13.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/14-e8703d44b98991f38716afe17c745924-m14.jpg",
+        "https://images.finditpr.com/stellar/PR9116615/15-e8703d44b98991f38716afe17c745924-m15.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "94, Albizu Campos",
+        "addressLocality": "Lares",
+        "addressRegion": "PR",
+        "postalCode": "00669",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.29239949,
+        "longitude": -66.88220577
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "242000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 6,
+      "numberOfBathroomsTotal": 3,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 3000,
+        "unitCode": "FTK"
+      },
+      "additionalType": "https://schema.org/House",
+      "yearBuilt": 1983,
+      "provider": {
+        "@type": "Organization",
+        "name": "Stellar MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Lares",
+          "item": "https://www.finditpr.com/lares/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "94, Albizu Campos",
+          "item": "https://www.finditpr.com/propiedad/94-Albizu-Campos-Lares-PR-00669/47137"
+        }
+      ]
+    }
+  ],
+  "text": "94, Albizu Campos, Lares - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nLares\n/\n94, Albizu Campos\n94, Albizu Campos\nLares, PR 00669\nGuardarCompartirReportarDestacar\nDestacar\nOpcionada\n15 fotos\n94, Albizu Campos\nLares, PR 00669\n$242,000\nCasa en venta\n6 cuartos\n3 baños\n3,000 ft2\nFindit ID: 47137\nPublicado hace 434 días\n$242,000\nFindit ID: 47137\nPublicado hace 434 días\nCasa en venta\n6 cuartos\n3 baños\n3,000 ft2\nUbicaciónDirección en Google MapsStreet view\nDescripción\nSTRATEGICALLY LOCATED JUST STEPS FROM ROUTE 111, SUPERMARKETS, BAKERIES, PHARMACIES, BANK, DOCTORS, AND HOSPITALS. THE SAME CUEBTA HAS MORE THAN 3,500 FOOT OF CONSTRUCTION IN A WIDE DISTRIBUTION.\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: 1983\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 18.29240, -66.88221\nInterior\nCuartos: 6\nAire Acondicionado: --\nBaños Completos: 3\nMedios Baños: --\nEspacios de estacionamientos: 3\nTipo de estacionamiento: Garage\nPiso: --\nExterior\nÁrea exterior: 569.774 m2\nElectrodomésticos\nOther\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nInformación de la Junta de Planificación\nListado por\nListado por Sugey Martinez(787) •••-••••Mostrar\nMARTINEZ & ASOCIADOS REAL ESTATE(787) •••-••••Mostrar\nInformación de la fuente\nMLS: Stellar MLSMLS ID: PR9116615\nÚltima actualización:3 jun 2026, 11:29 AM\nLa información del IDX de Stellar MLS se proporciona exclusivamente para uso personal y no comercial, y no puede utilizarse para ningún otro propósito que no sea identificar posibles propiedades en las que los consumidores puedan estar interesados en comprar. La información se considera fiable pero no está garantizada.\nInformación de las propiedades presentada por la agencia MLS local: Bluepath Group LLC - contact@finditpr.com\nExplora más en Lares\nCasas en venta en Lares\nCasas en venta en 00669\nCasas baratas en venta en Lares\nCasas en venta en Pueblo de Lares\nCasas en venta en Bartolo\nCasas en venta en Buenos Aires\nCasas en venta en Espino\nPropiedades Similares\n151, Calle Albizu Campos Bo Pueblo, Lares\nOpcionada\n$235,000\n151, Calle Albizu Campos Bo Pueblo\nLares 00669 PR\n3 cuartos\n2 baños\n1,203 ft2\nCasa en venta\nMARTINEZ & ASOCIADOS REAL ESTATE\nPublicado hace 1 día\n2, Calle Muñoz Rivera Pmb 50, Lares\n$272,000\n2, Calle Muñoz Rivera Pmb 50\nLares 00669 PR\n4 cuartos\n4 baños\n1,206 ft2\nCasa en venta\nMARTINEZ & ASOCIADOS REAL ESTATE\nPublicado hace 1 día\nI-13, Calle I-13, Urb. Palmas Del Sol, Lares\nOpcionada\n$167,000\nI-13, Calle I-13, Urb. Palmas Del Sol\nLares 00669 PR\n3 cuartos\n2 baños\n1,050 ft2\nCasa en venta\nKASSANDRA VIERA MORALES\nPublicado hace 1 día\nPueblos Cercanos\nSan Sebastian\nLas Marias\nUtuado\nHatillo\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

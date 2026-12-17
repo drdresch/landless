@@ -1,0 +1,555 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Location Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:49.678234+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html",
+  "sha256": "dad0c2a547abaf3366a66f46c49d65381a70122504be2746e0fd062b72c6ea3b",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Location maison Nord Immonot",
+    "description": "Trouvez la location idéale maison en Nord. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:description": "Trouvez la location idéale maison en Nord. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Location immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-immobilier-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à louer",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-maison-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Hauts-de-France",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R32/location-maison-a-louer-hauts-de-france.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Nord (59)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Trouvez la location idéale maison en Nord. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+          "name": "Location maison Nord Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D59/location-maison-a-louer-nord.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Nieppe (59850)",
+                  "description": "NIEPPE - rue de la Lys - FLOCN457 MAISON DE VILLE de type 5 (env 80 m²) comprenant : REZ-DE-CHAUSSEE : séjour, cuisine, salle de bains et wc, PREMIER ETAGE : deux chambres dont une passante DEUXIEME ETAGE : une chambre et une pièce pouvant servir de chambre. EN OUTRE : jardin ELEMENTS D'EQUIPEMENTS : eau courante froide et chaude, électricité, chauffage central au gaz avec production d'eau chaude et tout l'égout. DPE : D Disponible au 09/01/2027 Loyer hors charges : 770 EUR/mois Dépôt de garantie : 770 EUR Honoraires plafonnés à 8EUR/m² : 640EUR (bail, visite et constitution du dossier)",
+                  "sku": "0000013104__w17256155801747063",
+                  "mpn": "0000013104__w17256155801747063",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013104__w17256155801747063/location-maison-59850-nieppe-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17256155801747063_1725615712800/maison-en-location-nieppe-59850-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013104__w17256155801747063/location-maison-59850-nieppe-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "770",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS BELLE NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 Grand'Place",
+                        "postalCode": "59270",
+                        "addressLocality": "Bailleul",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013104__w17256155801747063/location-maison-59850-nieppe-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Caudry (59540)",
+                  "description": "CAUDRY (59) : MAISON DE VILLE comprenant Hall d'entrée, Salon, Salle à manger, Cuisine équipée avec coin repas, wc. Etage : Palier, Salle de bains (douche), 3 Chambres. Grenier. Jardinet. HONORAIRES DE LOCATION : 430,00 € TTC (hors frais d'état des lieux si huissier).",
+                  "sku": "0000013093_59191-L1033",
+                  "mpn": "0000013093_59191-L1033",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1033/location-maison-59540-caudry-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/1fc736a7f2a900c1718e78104af23a35e80c3083_20261107120459/maison-en-location-caudry-59540-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1033/location-maison-59540-caudry-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "730",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL François-Xavier DEROUVROY, Aurélien GABET, Céline COFFIN, Charles-Edouard SUEUR, Jérôme BALLAND & Georges-Edouard DUPAS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Rue de l'Université des Métiers",
+                        "postalCode": "59540",
+                        "addressLocality": "Caudry",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1033/location-maison-59540-caudry-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Beaucamps-Ligny (59134)",
+                  "description": "A LOUER sur la commune de BEAUCAMPS-LIGNY (59134) Maison rénovée de 4 chambres, jardin et garage. Cette maison comprend au Rez-De-Chaussée un salon/séjour donnant sur une véranda avec vue sur le jardin clos et arboré. Une cuisine meublée et équipée d'une hotte, plaque, four et micro-ondes. Emplacement lave-vaisselle. Une salle de bains avec sèche serviettes, double vasques, douche et baignoire. Au premier étage, une salle de douche avec WC, lave-mains et douche. 3 belles chambres. Les combles sont aménagés en une chambre et une partie stockage le tout isolé. Une cave, un grand jardin sans vis à vis et un garage viennent compléter ce bien. Chauffage au gaz. Loyer : 1200€. Charges : 40€ (pour la taxe d'enlèvement des ordures ménagères). Dépôt de garantie : 1200€. Frais de bail : 1000€ maximum et 140€ de quote-part pour la réalisation de l'état des lieux d'entrée par commissaire de justice. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.",
+                  "sku": "0000013312_62029-L265",
+                  "mpn": "0000013312_62029-L265",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013312_62029-L265/location-maison-59134-beaucamps-ligny-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/66990a6a5064355ca6584724336c989d356f4670_20260629142102/maison-en-location-beaucamps-ligny-59134-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013312_62029-L265/location-maison-59134-beaucamps-ligny-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1240",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Elodie GRAUWIN-DESEINE, Aymeric BREVIERE et Charles-Edouard GRAUWIN",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "17 Impasse route de Lens",
+                        "postalCode": "62138",
+                        "addressLocality": "Haisnes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013312_62029-L265/location-maison-59134-beaucamps-ligny-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Renescure (59173)",
+                  "description": "Maison à LOUER à RENESCURE 1er contact par mail Maison très agréable avec 4 chambres dont une au rez-de-chaussée, un bureau, un dressing et un jardin. La maison propose au rez-de-chaussée un hall d'entrée, un salon - salle à manger avec cheminée feu de bois et insert tubée (env 30 m²), une cuisine équipée, une chambre sur parquet flottant de 10 m², une salle de bain avec baignoire, cabine de douche et meuble vasque, wc (tout à l'égout). L'étage, sur dalle béton et parquet flottant, est composé de 3 chambres (env 11, 11 et 12 m²), bureau, dressing et grenier. Jardin clos avec terrasse. Garage 2 voitures en enfilade avec grenier au-dessus. Menuiseries bois double vitrage avec persiennes Chauffage électrique Production d'eau chaude par cumulus Loyer : 750 euros / mois Dépôt de garantie : 750 euros Etat des lieux par huissier ou entre les parties Frais de bail : env 750 euros / partie",
+                  "sku": "0000012991__w17954405411076735",
+                  "mpn": "0000012991__w17954405411076735",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012991__w17954405411076735/location-maison-59173-renescure-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17954405411076735_1795440594004/maison-en-location-renescure-59173-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012991__w17954405411076735/location-maison-59173-renescure-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "750",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Franck BONNIERE et Nicolas BONNINGUES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2 rue Gaston Robbe",
+                        "postalCode": "59173",
+                        "addressLocality": "Renescure",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012991__w17954405411076735/location-maison-59173-renescure-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Cambrai (59400)",
+                  "description": "Maison de ville à louer de 136 m² environ hyper centre de Cambrai comprenant : - Une entrée donnant sur un séjour, salle à manger grande pièce ouverte de 33.50 M² - Une cuisine ouverte équipée ( four, hotte, lave vaisselle, ) de 12 M² - Une cour aménagée - WC au 1er étage : - un palier de 15 M² - 2 chambres (14 et 13 M²) - Salle de douche à l'italienne de 5 M² au 2éme étage - Une chambre sous comble - Garage Chauffage gaz, double vitrage , Volet électrique, Clim réversible. Disponible le 20 février 2027 Loyer 980 € et 20 € de provisions sur charges (taxe d'ordures ménagères)",
+                  "sku": "0000013018_59083-L1713",
+                  "mpn": "0000013018_59083-L1713",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013018_59083-L1713/location-maison-59400-cambrai-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/2bcded6cf2d1aa00c2fd4579c11cba3b9987f5c7_20221026192159/maison-en-location-cambrai-59400-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013018_59083-L1713/location-maison-59400-cambrai-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Laurent DOLE, Marie-Christine VANHOUCKE-PREVOT et Jean-Damien PARAIRE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 Mail Saint Martin",
+                        "postalCode": "59400",
+                        "addressLocality": "Cambrai",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013018_59083-L1713/location-maison-59400-cambrai-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Bantouzelle (59266)",
+                  "description": "Maison rénovée comprenant entrée, cuisine en partie équipée aménagée, un séjour, WC, salle de douche. A l'étage : 2 chambres mansardées Une cave. Un garage, cour et beau jardin avec 2 dépendances",
+                  "sku": "0000013001_59098-L480",
+                  "mpn": "0000013001_59098-L480",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L480/location-maison-59266-bantouzelle-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/5a8a71e08c2d33a1e6f5063f7fffa1f36c217087_20210611132632/maison-en-location-bantouzelle-59266-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L480/location-maison-59266-bantouzelle-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "560",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Jean-Christophe MENNECIER",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "708 avenue Général de Gaulle",
+                        "postalCode": "59231",
+                        "addressLocality": "Gouzeaucourt",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L480/location-maison-59266-bantouzelle-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Ronchin (59790)",
+                  "description": "Idéal pour jeune couple ou colocation ou société pour y loger ses salariés en centre-ville, à proximité des écoles, lycées Faidherbe et Gaston Berger et station de métro une maison à usage d'habitation de type 3 bis comprenant:: au rez-de-chaussée: dégagement, salle de bains avec meuble vasque, baignoire avec par douche, W.C, cellier, cuisine équipée niveau n-1: une pièce à l'étage: palier, deux chambres chauffage au gaz, pas de cour, pas de jardin, possibilité de garer un véhicule Superficie habitable: 71.10 m2 DPE du 09/03/2022: Classe: D Libre de suite Loyer: 700 euros + charges: (TOM/Entretien chaudière gaz) Dépôt de garantie: 700 euros Frais de rédaction de bail : environ 2/3 d'un loyer Pour la visiter, merci de contacter l'Etude au 03.21.74.99.69",
+                  "sku": "0000013259_62032-L726",
+                  "mpn": "0000013259_62032-L726",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013259_62032-L726/location-maison-59790-ronchin-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/dab7571dcc6aad574a10659bdcffdb7d112de9fb_20220307110934/maison-en-location-ronchin-59790-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013259_62032-L726/location-maison-59790-ronchin-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "700",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Matthieu LE GENTIL et François GRANDHOMME",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 rue Edouard Plachez",
+                        "postalCode": "62220",
+                        "addressLocality": "Carvin",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013259_62032-L726/location-maison-59790-ronchin-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Ligny-en-Cambrésis (59191)",
+                  "description": "LIGNY EN CIS (59191) : MAISON comprenant un séjour, une cuisine, une salle de bains (douche et wc). A l'étage : un palier, une chambre. Cave, Chauffage électrique. Cour sur le devant et jardin non attenant. HONORAIRES DE LOCATION : 360,00€ TTC (hors frais d'état des lieux si huissier).",
+                  "sku": "0000013093_59191-L1016",
+                  "mpn": "0000013093_59191-L1016",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1016/location-maison-59191-ligny-en-cambresis-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/9107cc42cd9754f10d3095f081e5b0339ba7ddfd_20261211151558/maison-en-location-ligny-en-cambresis-59191-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1016/location-maison-59191-ligny-en-cambresis-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "490",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL François-Xavier DEROUVROY, Aurélien GABET, Céline COFFIN, Charles-Edouard SUEUR, Jérôme BALLAND & Georges-Edouard DUPAS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Rue de l'Université des Métiers",
+                        "postalCode": "59540",
+                        "addressLocality": "Caudry",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1016/location-maison-59191-ligny-en-cambresis-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Saint-Hilaire-lez-Cambrai (59292)",
+                  "description": "ST-HILAIRE LEZ CAMBRAI (59) : MAISON DE VILLAGE INDIVIDUELLE comprenant Hall d'entrée, Cuisine équipée (plaques), wc, Lingerie, Salle de bains (baignoire), Séjour, Bureau, Salle de jeux. Etage : Palier, 2 Chambres, Bureau, Salle de bains (Douche et wc). Cave, Chauffage central gaz. Garage. Cour intérieure. Jardin. PROV ENTRETIEN DE CHAUDIERE : 10,00 €/mois. HONORAIRES DE LOCATION : 450,00 € TTC (hors frais de caution et d'état des lieux si huissier).",
+                  "sku": "0000013093_59191-L1036",
+                  "mpn": "0000013093_59191-L1036",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1036/location-maison-59292-saint-hilaire-lez-cambrai-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/ea803aa7db60c2e3c351d701e0a11c4f0ef84f05_20261211170050/maison-en-location-saint-hilaire-lez-cambrai-59292-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1036/location-maison-59292-saint-hilaire-lez-cambrai-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "780",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL François-Xavier DEROUVROY, Aurélien GABET, Céline COFFIN, Charles-Edouard SUEUR, Jérôme BALLAND & Georges-Edouard DUPAS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Rue de l'Université des Métiers",
+                        "postalCode": "59540",
+                        "addressLocality": "Caudry",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013093_59191-L1036/location-maison-59292-saint-hilaire-lez-cambrai-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Bailleul (59270)",
+                  "description": "Sur la commune de BAILLEUL (Nord), rue du Près aux chênes, une maison d'une surface de 68m², comprenant : - au rez-de-chaussée : salon-séjour, cuisine, wc - au 1er étage : 3 chambres, une salle-de-bains - jardin, grand garage et cave Loyer 880,00 EUR + 14,00 EUR charges mensuelles (entretien chaudière gaz) Disponible de suite Premier contact par mail UNIQUEMENT",
+                  "sku": "0000012980__w16369661481322559",
+                  "mpn": "0000012980__w16369661481322559",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012980__w16369661481322559/location-maison-59270-bailleul-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w16369661481322559_1796983570568/maison-en-location-bailleul-59270-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012980__w16369661481322559/location-maison-59270-bailleul-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "880",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL FLANDRES LYS NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "23 place Saint Pierre",
+                        "postalCode": "59114",
+                        "addressLocality": "Steenvoorde",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012980__w16369661481322559/location-maison-59270-bailleul-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Caudry (59540)",
+                  "description": "Pavillon individuel comprenant : hall d'entrée, salon/salle à manger, cuisine équipée et aménagée. Un couloir desservant 3 chambres, une salle de bains avec baignoire et cabine de douche, WC. Un sous sol complet pour 2 voitures. Une terrasse et pelouse",
+                  "sku": "0000013001_59098-L594",
+                  "mpn": "0000013001_59098-L594",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L594/location-maison-59540-caudry-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/646c32ec3a4798ec98300796cdb03822f32a8e2d_20261210180149/maison-en-location-caudry-59540-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L594/location-maison-59540-caudry-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "885",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Jean-Christophe MENNECIER",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "708 avenue Général de Gaulle",
+                        "postalCode": "59231",
+                        "addressLocality": "Gouzeaucourt",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L594/location-maison-59540-caudry-nord.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Cambrai (59400)",
+                  "description": "Maison entièrement rénovée comprenant un hall d'entrée, salon, séjour, cuisine aménagée et équipée, WC. A l'étage : palier, salle d'eau avec douche et WC sanibroyeur, 3 chambres. une cave, garage. jardin",
+                  "sku": "0000013001_59098-L593",
+                  "mpn": "0000013001_59098-L593",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L593/location-maison-59400-cambrai-nord.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/548826216956fb3a34e243232634406acbe1f02a_20261210175010/maison-en-location-cambrai-59400-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L593/location-maison-59400-cambrai-nord.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "800",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Jean-Christophe MENNECIER",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "708 avenue Général de Gaulle",
+                        "postalCode": "59231",
+                        "addressLocality": "Gouzeaucourt",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000013001_59098-L593/location-maison-59400-cambrai-nord.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Location maison Nord Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n36 Annonces immobilières\nde notaires de location de maison dans le Nord\nType de transaction\nLocation\nType de bien\nMaison\nLocalisation\nNord (59)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n123\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n9 photos\n770 €/mois cc\nLocation - maison Nieppe 59850\nNIEPPE - rue de la Lys - FLOCN457 MAISON DE VILLE de type 5 (env 80 m²)\ncomprenant : REZ-DE-CHAUSSEE : séjour, cuisine, salle de bains et wc, PREMIER\nETAGE : deux chambres dont une passante DEUXIEME ETAGE : une chambre et une\npièce pouvant servir de chambre. EN OUTRE : jardin ELEMENTS D'EQUIPEMENTS : eau\ncourante froide et chaude, électricité, chauffage central au gaz avec production\nd'eau chaude et tout l'égout. DPE : D Disponible au 09/01/2027 Loyer hors\ncharges : 770 EUR/mois Dépôt de garantie : 770 EUR Honoraires plafonnés à\n8EUR/m² : 640EUR (bail, visite et constitution du dossier)\n80 m²\n5\n4\nRéf : FLOCN457\n7 photos\n730 €/mois cc\nLocation - maison Caudry 59540\nCAUDRY (59) : MAISON DE VILLE comprenant Hall d'entrée, Salon, Salle à manger,\nCuisine équipée avec coin repas, wc. Etage : Palier, Salle de bains (douche), 3\nChambres. Grenier. Jardinet. HONORAIRES DE LOCATION : 430,00 € TTC (hors frais\nd'état des lieux si huissier).\n105 m²\nRéf : 59191-L1033\n13 photos\n1 240 €/mois cc\nLocation - maison Beaucamps-Ligny 59134\nA LOUER sur la commune de BEAUCAMPS-LIGNY (59134) Maison rénovée de 4 chambres,\njardin et garage. Cette maison comprend au Rez-De-Chaussée un salon/séjour\ndonnant sur une véranda avec vue sur le jardin clos et arboré. Une cuisine\nmeublée et équipée d'une hotte, plaque, four et micro-ondes. Emplacement\nlave-vaisselle. Une salle de bains avec sèche serviettes, double vasques, douche\net baignoire. Au premier étage, une salle de douche avec WC, lave-mains et\ndouche. 3 belles chambres. Les combles sont aménagés en une chambre et une\npartie stockage le tout isolé. Une cave, un grand jardin sans vis à vis et un\ngarage viennent compléter ce bien. Chauffage au gaz. Loyer : 1200€. Charges :\n40€ (pour la taxe d'enlèvement des ordures ménagères). Dépôt de garantie :\n1200€. Frais de bail : 1000€ maximum et 140€ de quote-part pour la réalisation\nde l'état des lieux d'entrée par commissaire de justice. Les informations sur\nles risques auxquels ce bien est exposé sont disponibles sur le site Géorisques\n: www.georisques.gouv.fr.\n110 m²\nRéf : 62029-L265\n8 photos\n750 €/mois cc\nLocation - maison Renescure 59173\nMaison à LOUER à RENESCURE 1er contact par mail Maison très agréable avec 4\nchambres dont une au rez-de-chaussée, un bureau, un dressing et un jardin. La\nmaison propose au rez-de-chaussée un hall d'entrée, un salon - salle à manger\navec cheminée feu de bois et insert tubée (env 30 m²), une cuisine équipée, une\nchambre sur parquet flottant de 10 m², une salle de bain avec baignoire, cabine\nde douche et meuble vasque, wc (tout à l'égout). L'étage, sur dalle béton et\nparquet flottant, est composé de 3 chambres (env 11, 11 et 12 m²), bureau,\ndressing et grenier. Jardin clos avec terrasse. Garage 2 voitures en enfilade\navec grenier au-dessus. Menuiseries bois double vitrage avec persiennes\nChauffage électrique Production d'eau chaude par cumulus Loyer : 750 euros /\nmois Dépôt de garantie : 750 euros Etat des lieux par huissier ou entre les\nparties Frais de bail : env 750 euros / partie\n113 m²\n651 m²\n5\n4\nRéf : E59RE74L\n10 photos\n1 000 €/mois cc\nLocation - maison Cambrai 59400\nMaison de ville à louer de 136 m² environ hyper centre de Cambrai comprenant : -\nUne entrée donnant sur un séjour, salle à manger grande pièce ouverte de 33.50\nM² - Une cuisine ouverte équipée ( four, hotte, lave vaisselle, ) de 12 M² - Une\ncour aménagée - WC au 1er étage : - un palier de 15 M² - 2 chambres (14 et 13\nM²) - Salle de douche à l'italienne de 5 M² au 2éme étage - Une chambre sous\ncomble - Garage Chauffage gaz, double vitrage , Volet électrique, Clim\nréversible. Disponible le 20 février 2027 Loyer 980 € et 20 € de provisions sur\ncharges (taxe d'ordures ménagères)\n136 m²\nRéf : 59083-L1713\n12 photos\n560 €/mois cc\nLocation - maison Bantouzelle 59266\nMaison rénovée comprenant entrée, cuisine en partie équipée aménagée, un séjour,\nWC, salle de douche. A l'étage : 2 chambres mansardées Une cave. Un garage, cour\net beau jardin avec 2 dépendances\n71 m²\n641 m²\n4\n2\nRéf : 59098-L480\n8 photos\n700 €/mois cc\nLocation - maison Ronchin 59790\nIdéal pour jeune couple ou colocation ou société pour y loger ses salariés en\ncentre-ville, à proximité des écoles, lycées Faidherbe et Gaston Berger et\nstation de métro une maison à usage d'habitation de type 3 bis comprenant:: au\nrez-de-chaussée: dégagement, salle de bains avec meuble vasque, baignoire avec\npar douche, W.C, cellier, cuisine équipée niveau n-1: une pièce à l'étage:\npalier, deux chambres chauffage au gaz, pas de cour, pas de jardin, possibilité\nde garer un véhicule Superficie habitable: 71.10 m2 DPE du 09/03/2022: Classe: D\nLibre de suite Loyer: 700 euros + charges: (TOM/Entretien chaudière gaz) Dépôt\nde garantie: 700 euros Frais de rédaction de bail : environ 2/3 d'un loyer Pour\nla visiter, merci de contacter l'Etude au 03.21.74.99.69\n71 m²\n4\n3\nRéf : 62032-L726\n3 photos\n490 €/mois cc\nLocation - maison Ligny-en-Cambrésis 59191\nLIGNY EN CIS (59191) : MAISON comprenant un séjour, une cuisine, une salle de\nbains (douche et wc). A l'étage : un palier, une chambre. Cave, Chauffage\nélectrique. Cour sur le devant et jardin non attenant. HONORAIRES DE LOCATION :\n360,00€ TTC (hors frais d'état des lieux si huissier).\n35 m²\nRéf : 59191-L1016\n5 photos\n780 €/mois cc\nLocation - maison Saint-Hilaire-lez-Cambrai 59292\nST-HILAIRE LEZ CAMBRAI (59) : MAISON DE VILLAGE INDIVIDUELLE comprenant Hall\nd'entrée, Cuisine équipée (plaques), wc, Lingerie, Salle de bains (baignoire),\nSéjour, Bureau, Salle de jeux. Etage : Palier, 2 Chambres, Bureau, Salle de\nbains (Douche et wc). Cave, Chauffage central gaz. Garage. Cour intérieure.\nJardin. PROV ENTRETIEN DE CHAUDIERE : 10,00 €/mois. HONORAIRES DE LOCATION :\n450,00 € TTC (hors frais de caution et d'état des lieux si huissier).\n139 m²\nRéf : 59191-L1036\n7 photos\n880 €/mois cc\nLocation - maison Bailleul 59270\nSur la commune de BAILLEUL (Nord), rue du Près aux chênes, une maison d'une\nsurface de 68m², comprenant : - au rez-de-chaussée : salon-séjour, cuisine, wc -\nau 1er étage : 3 chambres, une salle-de-bains - jardin, grand garage et cave\nLoyer 880,00 EUR + 14,00 EUR charges mensuelles (entretien chaudière gaz)\nDisponible de suite Premier contact par mail UNIQUEMENT\n68 m²\n3\nRéf : 12980/1259\n13 photos\n885 €/mois cc\nLocation - maison Caudry 59540\nPavillon individuel comprenant : hall d'entrée, salon/salle à manger, cuisine\néquipée et aménagée. Un couloir desservant 3 chambres, une salle de bains avec\nbaignoire et cabine de douche, WC. Un sous sol complet pour 2 voitures. Une\nterrasse et pelouse\n110 m²\n411 m²\n4\n3\nRéf : 59098-L594\n6 photos\n800 €/mois cc\nLocation - maison Cambrai 59400\nMaison entièrement rénovée comprenant un hall d'entrée, salon, séjour, cuisine\naménagée et équipée, WC. A l'étage : palier, salle d'eau avec douche et WC\nsanibroyeur, 3 chambres. une cave, garage. jardin\n97 m²\n5\n3\nRéf : 59098-L593\nImmobilier dans le Nord\nAchat appartement dans le Nord - Achat bien agricole dans le Nord - Achat divers dans le Nord - Achat fonds et/ou murs commerciaux dans le Nord - Achat garage et parking dans le Nord - Achat immeuble dans le Nord - Achat maison dans le Nord - Achat propriété dans le Nord - Achat terrain de loisirs, bois, étangs dans le Nord - Achat terrain à bâtir dans le Nord - Location appartement dans le Nord - Location divers dans le Nord - Location fonds et/ou murs commerciaux dans le Nord - Location garage et parking dans le Nord - Location immeuble dans le Nord - Location maison dans le Nord - Viager appartement dans le Nord - Viager maison dans le Nord\n123\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans le Nord\nLocation maison à Beauvois-en-Cambrésis (59157)\n1 biens\nLocation maison à Cambrai (59400)\n6 biens\nLocation maison à Caudry (59540)\n2 biens\nLocation maison à Chapelle-d'Armentières (59930)\n1 biens\nLocation maison à Escaudœuvres (59161)\n1 biens\nLocation maison à Renescure (59173)\n1 biens\nLocation maison à Steenvoorde (59114)\n1 biens\nLocation maison à Wormhout (59470)\n1 biens\nLe département du Nord\nDans le département du Nord, les créations d'entreprises s'élèvent à 16 551. Ce qui s'accompagne d'un bon tissu économique avec 123 689 entreprises au total. Les 593 hypermarchés et supermarchés témoignent de ce dynamisme. Tout cela participe au maintien des services publics avec 398 bureaux de poste, 288 collèges et 194 lycées.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 541 notaires et 205 offices notariaux du département du Nord. Découvrez l'immobilier des notaires dans le Nord.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

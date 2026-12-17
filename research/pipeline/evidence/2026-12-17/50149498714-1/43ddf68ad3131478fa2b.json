@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "pincali.com"
+  ],
+  "region": "MX",
+  "regions": [
+    "MX"
+  ],
+  "source": "pincali.com",
+  "title": "178 casas en preventa en Tuxtla Gutiérrez, CHP",
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-tuxtla-gutierrez-chiapas",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:26:51.335215+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}
