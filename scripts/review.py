@@ -140,7 +140,7 @@ def new_record(evidence,node,offer,price,known,photo_check=check_photo):
     description=entity.get('description') or node.get('description','')
     if re.search(r'leasehold|lease only|business only|opening bid|auction|viager|ejido|communal|Rancho Sequoia|Murder Mountain',description,re.I):
         raise ValueError('ownership, auction or safety exception needs individual review')
-    if not re.search(r'former\s+(?:school|camp|motel|mill|resort|nursery)|old schoolhouse|riverfront|creek frontage|waterfront|private island',description,re.I):
+    if not re.search(r'(?:former|converted|historic|old)\s+(?:school(?:house)?|church|chapel|grange(?: hall)?|fire station|post office|barn|camp|motel|mill|resort|nursery)|ghost town|riverfront|creek frontage|waterfront|private island',description,re.I):
         raise ValueError('distinctive suitability not established')
     identifier=entity.get('identifier') or node.get('identifier')
     if isinstance(identifier,dict):identifier=identifier.get('value')
@@ -243,3 +243,4 @@ if __name__=='__main__':
     parser.add_argument('--existing-only',action='store_true')
     args=parser.parse_args()
     run(args.publish,args.existing_only)
+

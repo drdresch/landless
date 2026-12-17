@@ -6,6 +6,7 @@ is deliberately nonzero unless the configured coverage was demonstrably complete
 import argparse
 import concurrent.futures
 import time
+from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit, parse_qsl, urlencode
 
 from checkpoint import Checkpoints, restore_all
@@ -13,6 +14,7 @@ from discover import PRIVATE, ROOT, is_maine_lead, is_excluded_island_apartment,
 from regions import discover, focused_plan, plan
 from fair_queue import REGION_ORDER, round_robin
 from search_coverage import summarize
+from reach_discovery import read_candidates
 from sources import configured_sources, run as inventories
 
 
@@ -24,7 +26,7 @@ def url_key(url):
                        p.path.rstrip("/") or "/",urlencode(sorted(kept)),""))
 
 
-def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
+def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False, reach=None):
     day=today()
     planner=plan if deep else focused_plan
     profile="deep" if deep else "daily"
@@ -51,6 +53,8 @@ def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
         entry=queue.setdefault(key,dict(row,lanes=[],regions=[]))
         if lane not in entry["lanes"]:
             entry["lanes"].append(lane)
+        if row.get("leadTags"):
+            entry["leadTags"]=list(dict.fromkeys(entry.get("leadTags",[])+row["leadTags"]))
         if row.get("region") and row["region"] not in entry["regions"]:
             entry["regions"].append(row["region"])
 
@@ -60,6 +64,27 @@ def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
         journal.flush()
         return time.monotonic()
 
+    reach_summary={"status":"not configured"}
+    if reach is not None:
+        try:
+            report=read(reach,{})
+            if not isinstance(report,dict) or not isinstance(report.get("attempts"),list) or not isinstance(report.get("leads"),list) or report.get("date")!=str(day):
+                raise ValueError("missing or invalid Reach receipt")
+            rows=read_candidates(report,day)
+            for row in rows:
+                ingest(row,"agent-reach")
+            reach_summary={"status":"searched" if any(isinstance(a,dict) and a.get("status")=="searched" for a in report["attempts"]) else "unavailable",
+                           "attempts":len(report.get("attempts",[])),
+                           "privateLeads":len(report.get("leads",[])),
+                           "candidateLeads":len(rows),"complete":bool(report.get("complete"))}
+            # The report is saved privately, and is not used for publication.
+            if report.get("date")==str(day):
+                reach_path=PRIVATE/f"{day}-{scope}-reach-coverage.json"
+                save(reach_path,report)
+                journal.add(reach_path,report)
+            persist()
+        except (OSError,ValueError,TypeError,KeyError) as exc:
+            reach_summary={"status":"unavailable","error":type(exc).__name__}
     with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
         direct=pool.submit(inventories,scope,workers,sync,deadline)
         try:
@@ -90,7 +115,8 @@ def collect(scope, seconds=240, workers=6, sync=False, max_pages=4, deep=False):
     journal.add(review_path,pending)
     receipt=summarize(PRIVATE,day,scope,configured,planner,job_scope)
     receipt.update(profile=profile,rawLeadCount=len(queue), reviewQueueCount=len(pending), searchErrors=[*faults,*journal.errors],
-                   requestedSeconds=seconds, maxQueryPages=max_pages, reviewQueue=review_path.name)
+                   requestedSeconds=seconds, maxQueryPages=max_pages, reviewQueue=review_path.name,
+                   agentReach=reach_summary)
     if faults or journal.errors:
         receipt["coverageComplete"]=False
     save(report_path,receipt)
@@ -111,6 +137,7 @@ if __name__=="__main__":
     cli.add_argument("--workers",type=int,default=6)
     cli.add_argument("--max-pages",type=int,default=4)
     cli.add_argument("--sync",action="store_true")
+    cli.add_argument("--reach",type=Path,help="Private Agent Reach search receipt")
     cli.add_argument("--deep",action="store_true",help="Use the expanded regional matrix")
     cli.add_argument("--plan",action="store_true",help="Print named sources and all queries without network access")
     args=cli.parse_args()
@@ -120,7 +147,8 @@ if __name__=="__main__":
         print(json.dumps({"sources":configured_sources(args.scope),
                           "queries":list(dict.fromkeys((plan if args.deep else focused_plan)(today(),args.scope)))},ensure_ascii=False))
     else:
-        receipt=collect(args.scope,args.seconds,args.workers,args.sync,args.max_pages,args.deep)
+        receipt=collect(args.scope,args.seconds,args.workers,args.sync,args.max_pages,args.deep,args.reach)
         print(json.dumps({key:receipt[key] for key in ("date","scope","coverageComplete","counts",
                                                         "rawLeadCount","reviewQueueCount","searchErrors")}))
         raise SystemExit(0 if receipt["coverageComplete"] else 2)
+

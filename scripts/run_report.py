@@ -29,6 +29,12 @@ def report():
     text+=['## Photo health',f"Photos decoded: {sum(r.get('status')=='decoded' for r in photos)} of {len(photos)} tested. Decoding alone does not prove identity or browser embedding."]
     for row in photos:
         if row.get('status')!='decoded':text.append(f"- `{row['id']}`: {row.get('error',row.get('status','unverified'))}")
+    reach=coverage.get('agentReach') or {}
+    if reach:
+        text+=['## Agent Reach supplement',
+               f"Status: {reach.get('status','unknown')}; attempted {reach.get('attempts',0)} searches; "
+               f"{reach.get('candidateLeads',0)} unverified review candidates; {reach.get('privateLeads',0)} retained leads.",
+               'Search hits do not establish sale status, value, ownership, or publication eligibility.']
     text+=['## Source coverage','```json',json.dumps(coverage.get('counts',{'error':'coverage receipt missing'}),indent=2),'```',
            'Unverified dates, identity, ownership, currency, status, or photographs keep a candidate private. Raw leads are not validated properties.']
     result='\n\n'.join(text)+'\n'
@@ -39,3 +45,4 @@ def report():
 
 
 if __name__=='__main__':report()
+
