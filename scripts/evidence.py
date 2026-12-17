@@ -91,7 +91,7 @@ def candidates(limit=40):
     queue={url_key(r['url']):dict(r, _lead_day=p.name[:10]) for p in sorted(PRIVATE.glob('*-all-leads.json'))
            for r in read(p,[]) if r.get('url') and not (is_maine_lead(r) or is_excluded_island_apartment(r))
            and url_key(r['url']) not in known}
-    unusual=re.compile(r'camp|resort|mill|moulin|école|school|gare|station|island|isla|molino|aldea|river|creek|brook|waterfront|cabañ|parador|beach|playa|finca|retreat|nursery|hatchery|lodge',re.I)
+    unusual=re.compile(r'camp|resort|mill|moulin|école|school|gare|station|island|isla|molino|aldea|river|creek|brook|waterfront|cabañ|parador|beach|playa|finca|retreat|nursery|hatchery|lodge|church|chapel|grange|ghost.town|post.office|former|barn|off.grid|cabin|motel|cannabis|greenhouse|iglesia|escuela',re.I)
     # Recently attempted unresolved leads stay eligible, but don't repeatedly
     # crowd out other properties when the review budget is finite.
     last_review = {}
@@ -99,26 +99,40 @@ def candidates(limit=40):
         for item in read(p, {}).get("properties", []):
             if item.get("kind") == "discovery" and item.get("url"):
                 last_review[url_key(item["url"])] = p.parent.parent.name
-    distinctive = re.compile(r"camp|resort|mill|moulin|école|school|gare|station|molino|aldea|parador|retreat|nursery|hatchery|lodge|motel|balneario", re.I)
+    distinctive = re.compile(r"camp|resort|mill|moulin|école|school|gare|station|molino|aldea|parador|retreat|nursery|hatchery|lodge|motel|balneario|church|chapel|grange|ghost.town|post.office|former|barn|off.grid|cannabis|greenhouse|iglesia|escuela", re.I)
     dwelling = re.compile(r"cabin|house|home|cottage|bungalow|villa|maison|casa|vivienda|cabañ", re.I)
+    def label(row):
+        # The URL and limited search hints help surface address-only titles.
+        # This is triage, not proof that a property qualifies.
+        return " ".join([row.get("title") or "",urlsplit(row["url"]).path.replace("-"," "),
+                         *[t for t in row.get("leadTags",[]) if isinstance(t,str)]])
     def priority(row):
-        title = row.get("title", "")
+        title = label(row)
         return (bool(last_review.get(url_key(row["url"]))),
-                0 if distinctive.search(title) else 1 if dwelling.search(title) else 2,
+                0 if distinctive.search(title) else 1 if unusual.search(title) else 2 if dwelling.search(title) else 3,
                 last_review.get(url_key(row["url"]), ""),
                 -int(row.get("_lead_day", "0000-00-00").replace("-", "")),
                 row["url"])
     groups=defaultdict(list)
     for row in sorted(queue.values(), key=priority):
         host=urlsplit(row['url']).hostname or ''
-        if not re.search(r'/(?:listing|listings|property|properties|propriete|bien|annonce|annonces|detail-annonce|inmueble|inmuebles|propiedades|homes-for-sale|realestateandhomes-detail|homedetails)/|/(?:home|land)/\d+|/comprar/vivienda/|/ad/ventes_immobilieres/|/propiedad/|/detail-',urlsplit(row['url']).path,re.I):
+        path=urlsplit(row['url']).path
+        if not re.search(r'/(?:listing|listings|property|properties|propriete|bien|annonce|annonces|detail-annonce|inmueble|inmuebles|propiedades|homes-for-sale|commercial-for-sale|realestateandhomes-detail|homedetails)/|/property-search/detail/|/(?:home|land)/\d+|/comprar/vivienda/|/ad/ventes_immobilieres/|/propiedad/|/detail-|/lid-|/pid_[0-9]+|/realestate/details/[0-9]+',path,re.I):
+            continue
+        # Reject obvious inventory indexes and rental searches, but don't require
+        # the property address itself to contain words such as "campground."
+        if re.search(r'/(?:sale|sold|rent|search|location|category|index)(?:/)?$',path,re.I):
+            continue
+        if re.search(r'\b(?:for rent|a louer|en alquiler|en renta|rental listing)\b',row.get('title',''),re.I):
             continue
         price=re.search(r'\$([\d,]+)',row.get('title',''))
         if price and float(price[1].replace(',',''))>250000:continue
-        title = row.get('title', '')
-        island_home = row.get('region') in {'SX', 'VI'} and re.search(
-            r'\b(?:houses?|cottages?|bungalows?|villas?|homes?|townhouses?)\b', title, re.I)
-        if not island_home and not unusual.search(title):continue
+        title=label(row)
+        # Reserve the remaining queue for specific-address ads and credible
+        # inventory links even when the title is just an address.
+        addressish=bool(re.search(r'\d+[- /][a-z]|\b(?:MLS|lot|parcel|carr|calle)\b',title,re.I))
+        direct_id=bool(re.search(r'(?:/\d{5,}|_zpid|/lid-|/pid_|/detail-|/\d{5,}-)',path,re.I))
+        if not (unusual.search(title) or dwelling.search(title) or addressish or direct_id):continue
         groups[(row.get('region','US'),host)].append(row)
     # Balance hosts within each region, then balance regions. Regions with
     # many domains must not receive more first-pass slots than other regions.
@@ -190,3 +204,4 @@ def gather():
 
 
 if __name__=='__main__':gather()
+
