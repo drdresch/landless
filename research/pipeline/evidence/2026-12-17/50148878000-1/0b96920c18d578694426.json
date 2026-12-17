@@ -1,0 +1,114 @@
+{
+  "lanes": [
+    "parkbrokerage.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "parkbrokerage.com",
+  "title": "  In Escrow    Alisal Mobile Home Park   Salinas, CA  94 sites   ",
+  "url": "https://www.parkbrokerage.com/homes-for-sale/alisal-mhp/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:33.259137+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.parkbrokerage.com/homes-for-sale/alisal-mhp/",
+  "canonical": "https://www.parkbrokerage.com/homes-for-sale/alisal-mhp/",
+  "sha256": "119e78729c714af6782943b19f1bb5e5b3a51179b334266a745f9b17faad6fe3",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "robots": "max-snippet:-1,max-image-preview:large,max-video-preview:-1",
+    "og:type": "article",
+    "og:locale": "en_US",
+    "og:site_name": "Park Brokerage",
+    "og:title": "Alisal Mobile Home Park",
+    "og:url": "https://www.parkbrokerage.com/homes-for-sale/alisal-mhp/",
+    "og:image": "https://www.parkbrokerage.com/wp-content/uploads/2026/12/cropped-Lamplighter-2bf054.jpg",
+    "og:image:width": "1920",
+    "og:image:height": "1007",
+    "article:published_time": "2025-04-03T18:57:18+00:00",
+    "article:modified_time": "2025-04-03T18:57:18+00:00",
+    "twitter:card": "summary_large_image",
+    "twitter:title": "Alisal Mobile Home Park",
+    "twitter:image": "https://www.parkbrokerage.com/wp-content/uploads/2026/12/cropped-Lamplighter-2bf054.jpg",
+    "google-site-verification": "NWv7xwMhxFesKinlaJ17j8okuOScGIG2MbIOz3uwxQ4",
+    "msapplication-TileImage": "https://www.parkbrokerage.com/wp-content/uploads/2022/11/Group-46-1.png",
+    "generator": "WP Rocket 3.24.3"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://www.parkbrokerage.com/#/schema/WebSite",
+          "url": "https://www.parkbrokerage.com/",
+          "name": "Park Brokerage",
+          "inLanguage": "en-US",
+          "potentialAction": {
+            "@type": "SearchAction",
+            "target": {
+              "@type": "EntryPoint",
+              "urlTemplate": "https://www.parkbrokerage.com/search/{search_term_string}/"
+            },
+            "query-input": "required name=search_term_string"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://www.parkbrokerage.com/#/schema/Organization",
+            "name": "Park Brokerage",
+            "url": "https://www.parkbrokerage.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.parkbrokerage.com/wp-content/uploads/2022/11/Group-46-1.png",
+              "contentUrl": "https://www.parkbrokerage.com/wp-content/uploads/2022/11/Group-46-1.png",
+              "width": 56,
+              "height": 48,
+              "contentSize": "2045"
+            }
+          }
+        },
+        {
+          "@type": "WebPage",
+          "@id": "https://www.parkbrokerage.com/homes-for-sale/alisal-mhp/",
+          "url": "https://www.parkbrokerage.com/homes-for-sale/alisal-mhp/",
+          "name": "Alisal Mobile Home Park - Park Brokerage",
+          "inLanguage": "en-US",
+          "isPartOf": {
+            "@id": "https://www.parkbrokerage.com/#/schema/WebSite"
+          },
+          "breadcrumb": {
+            "@type": "BreadcrumbList",
+            "@id": "https://www.parkbrokerage.com/#/schema/BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": "https://www.parkbrokerage.com/",
+                "name": "Park Brokerage"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": "https://www.parkbrokerage.com/status/in-escrow/",
+                "name": "In Escrow"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Alisal Mobile Home Park"
+              }
+            ]
+          },
+          "potentialAction": {
+            "@type": "ReadAction",
+            "target": "https://www.parkbrokerage.com/homes-for-sale/alisal-mhp/"
+          },
+          "datePublished": "2025-04-03T18:57:18+00:00",
+          "dateModified": "2025-04-03T18:57:18+00:00"
+        }
+      ]
+    }
+  ],
+  "text": "Alisal Mobile Home Park - Park Brokerage\nSkip to content\nMH For Sale\nRV Parks For Sale\nRecent Sales\nServices\nOur Team\nContact\nSwitch theme\nSwitch theme\nIn Escrow\nAlisal Mobile Home Park\nSalinas, CA\nSites\n94\nStatus\nIn Escrow\nLocation\n1280 Rider Ave\nSalinas, CA 93906\nInquire About This Listing\nInquire About This Listing\nPhone\nThis field is for validation purposes and should be left unchanged.\nFull Name(Required)\nEmail(Required)\nPhone(Required)\nMessage\nCAPTCHA\nSubmit\nΔ\nAll Listings\nNext listingBig Mineral Resort & Marina\nPark Brokerage\nLinkedIn\nHome\nOur Team\nCurrent Listings\nRecent Sales\nServices\nContact\n© 2026 Park Brokerage |\nADA Compliance |\nPrivacy Policy"
+}

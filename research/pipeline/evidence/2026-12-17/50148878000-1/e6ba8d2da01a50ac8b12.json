@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "pincali.com"
+  ],
+  "region": "MX",
+  "regions": [
+    "MX"
+  ],
+  "source": "pincali.com",
+  "title": "109 casas en preventa en Progreso, YUC",
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-progreso-yucatan",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:34.718019+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}

@@ -1,0 +1,363 @@
+{
+  "url": "https://www.coldwellbankerhomes.com/wa/soap-lake/250-road-19-nw/pid_57952668/",
+  "region": "WA",
+  "title": "250 Rd 19 NW, Soap Lake, WA 98851 - MLS 2201255 - Coldwell Banker",
+  "leadTags": [
+    "church",
+    "former"
+  ],
+  "lanes": [
+    "agent-reach"
+  ],
+  "regions": [
+    "WA"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:31.447440+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/wa/soap-lake/250-road-19-nw/pid_57952668/",
+  "canonical": "https://www.coldwellbankerhomes.com/wa/soap-lake/250-road-19-nw/pid_57952668/",
+  "sha256": "c4fd25ce8ee764cdc0cfab79c9195d522ffa8af31b568ab81a973cb4d60b0281",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "Sold - 250 Rd 19 NW, Soap Lake, WA - $135,000. View details, map and photos of this industrial property with 0 bedrooms and 0 total baths. MLS# 2201255.",
+    "keywords": "250 Rd 19 NW, Soap Lake, WA, 98851, industrial, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "250 Rd 19 NW, Soap Lake, WA 98851 - MLS 2201255 - Coldwell Banker",
+    "og:description": "Sold - 250 Rd 19 NW, Soap Lake, WA - $135,000. View details, map and photos of this industrial property with 0 bedrooms and 0 total baths. MLS# 2201255.",
+    "og:image": "https://m.cbhomes.com/p/278/2201255/553d725fDE124d7/original.jpg",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/wa/soap-lake/250-road-19-nw/pid_57952668/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/washington-recent-sales/",
+            "name": "Washington Recent Home Sales"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/grant-county/recent-sales/",
+            "name": "Grant County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/soap-lake/recent-sales/",
+            "name": "Soap Lake"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/98851/recent-sales/",
+            "name": "98851"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "250 Road 19 NW"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/wa/soap-lake/250-road-19-nw/pid_57952668/",
+          "name": "250 Road 19 NW, Soap Lake, WA 98851",
+          "image": [
+            "https://m1.cbhomes.com/p/278/2201255/553d725fDE124d7/full.jpg"
+          ],
+          "description": "Discover the property 250 Road 19 NW, Soap Lake, WA 98851 for sale. Discover a unique opportunity to turn a former Church into a Home!  This distinctive property, formerly a cherished community church, offers a blank canvas for your imagination and creativity.  Spanning 1,500 square feet, this one-of-a-kind property with two well-appointed bathrooms, an expansive stage area, sets the scene for a variety of uses - whether you envision a grand living area, an artist's studio, or an entrepreneur's dream workspace.  The exterior of the property is equally appealing, with beautiful brick exterior, fenced yard that promises privacy and ample room for gardening, entertaining, or simply being.  This property invites you to bring your vision to life in a space where history and potential meet.",
+          "datePosted": "2024-02-16T00:00:00-05:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 135000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/SoldOut",
+            "url": "https://www.coldwellbankerhomes.com/wa/soap-lake/250-road-19-nw/pid_57952668/"
+          },
+          "mainEntity": {
+            "@type": "Place",
+            "yearBuilt": "1968",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": "0",
+              "unitCode": "FTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "250 Road 19 NW",
+              "addressLocality": "Soap Lake",
+              "addressRegion": "WA",
+              "postalCode": "98851",
+              "addressCountry": "US"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 47.36930465698242,
+              "longitude": -119.4957275390625
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Interior Features",
+                "value": "Ceramic Tile, Wall to Wall Carpet"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Flooring",
+                "value": "Ceramic Tile, Carpet"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Uncovered Spaces",
+                "value": "12"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Area",
+                "value": "291 - North Central Grant County"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Grant"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Subdivision",
+                "value": "Soap Lake"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "Go South on Road 19 NW from Highway 28. One block on the left."
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Air Conditioning",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Cooling Type",
+                "value": "Heat Pump"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Type",
+                "value": "Heat Pump"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Sewer",
+                "value": "Septic Tank"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water",
+                "value": "Community"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Structure Type",
+                "value": "Unspecified"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Exterior Const.",
+                "value": "Brick"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Foundation",
+                "value": "Slab"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Roof",
+                "value": "Composition, Metal"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Office",
+                "value": "1, 500 Sq. Ft."
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Year Built",
+                "value": "1968"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "0.2944"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "12, 824"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size Source",
+                "value": "Realist"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Dimensions",
+                "value": "143 x 89 x 132 x 14+91"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Depth",
+                "value": "89"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Topography",
+                "value": "Level"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Zoning",
+                "value": "Multi-Family, Residential"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Amount",
+                "value": "$1, 057"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Year",
+                "value": "2024"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash Out, Owner Financing, Rehab Loan"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Surveyed",
+                "value": "false"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property ID",
+                "value": "81128000"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Block",
+                "value": "2"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Number",
+                "value": "13"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/278/2201255/553d725fDE124d7/original.jpg"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "250 Rd 19 NW, Soap Lake, WA 98851 - MLS 2201255 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Soap Lake\nHomes for Rent in Soap Lake\nCondos & Townhomes in Soap Lake\nOpen Houses in Soap Lake\nRecent Sales in Soap Lake\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Soap Lake\nReal Estate Offices in Soap Lake\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nWashington Recent Home Sales\nGrant County\nSoap Lake\n98851\n250 Road 19 NW\n250 Rd 19 NW Soap Lake, WA 98851\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\n1/1\nSee This Home\nSave This Listing\nShare This Link\nClose\n$135,000\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nSold\nClosed\nIndustrial\nListed and Sold by Kim Randolph Meaney | Keller Williams Columbia Basin | (509) 204-7360\nSave\nHide\nShare\n1 Photo\nMap & Location\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\n1/1\nMap & Location\nView larger map and directions on Google Maps\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nDiscover a unique opportunity to turn a former Church into a Home! This distinctive property, formerly a cherished community church, offers a blank canvas for your imagination and creativity. Spanning 1,500 square feet, this one-of-a-kind property with two well-appointed bathrooms, an expansive stage area, sets the scene for a variety of uses - whether you envision a grand living area, an artist's studio, or an entrepreneur's dream workspace. The exterior of the property is equally appealing, with beautiful brick exterior, fenced yard that promises privacy and ample room for gardening, entertaining, or simply being. This property invites you to bring your vision to life in a space where history and potential meet.\nFull Property Details\nFull Property Details for 250 Rd 19 NW\nGeneral\nSold For: $135,000\nTaxes: $1,057 (2024)\nStatus: Closed\nType: Industrial\nSource: NWMLS\nMLS ID: 2201255\nAdded to Site: 1, 035 day(s) ago\nInterior\nInterior Features: Ceramic Tile, Wall to Wall Carpet\nFlooring: Ceramic Tile, Carpet\nParking\nUncovered Spaces: 12\nLocation\nArea: 291 - North Central Grant County\nCounty: Grant\nSubdivision: Soap Lake\nDriving Directions: Go South on Road 19 NW from Highway 28. One block on the left.\nHeating & Cooling\nAir Conditioning: Yes\nCooling Type: Heat Pump\nHeating Type: Heat Pump\nUtilities\nSewer: Septic Tank\nWater: Community\nStructural Information\nStructure Type: Unspecified\nExterior Const.: Brick\nFoundation: Slab\nRoof: Composition, Metal\nOffice: 1,500 Sq. Ft.\nYear Built: 1968\nLot Features\nLot Size (Acres): 0.2944\nLot Size (Sq. Ft.): 12,824\nLot Size Source: Realist\nLot Dimensions: 143 x 89 x 132 x 14+91\nLot Depth: 89\nTopography: Level\nZoning: Multi-Family, Residential\nFinancial Considerations\nTax Amount: $1,057\nTax Year: 2024\nTerms: Cash Out, Owner Financing, Rehab Loan, See Remarks\nDisclosures and Reports\nSpecial Conditions: None\nSurveyed: false\nProperty ID: 81128000\nBlock: 2\nLot Number: 13\nListed and Sold by Kim Randolph Meaney | Keller Williams Columbia Basin | (509) 204-7360\nWhat's Your Home Worth?\nWhat's Your Home Worth?Close\nWhat's Your Home Worth?\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFor a complimentary comparative market analysis, please contact us so we can discuss your home's value.\nYour Property Information\nAddress optional\nCity *State *\nSelect state\nOregon\nWashington\n───────────────\nAlabama\nArizona\nCalifornia\nColorado\nConnecticut\nDelaware\nDistrict of Columbia\nFlorida\nGeorgia\nHawaii\nIllinois\nIndiana\nKentucky\nMaine\nMaryland\nMassachusetts\nMichigan\nMinnesota\nMissouri\nNevada\nNew Hampshire\nNew Jersey\nNew York\nNorth Carolina\nOhio\nPennsylvania\nRhode Island\nSouth Carolina\nTexas\nUtah\nVirginia\nWest Virginia\nWisconsin\nZip Code optionalYour Contact Information\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Submit, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nSchools\nSchools serving 250 Rd 19 NW\nSchool District:Soap Lake School District\nNameGradesDistance\nSoap Lake Elementary School\n410 Ginkgo Street South, Soap Lake, WA 98851PK-51 mi\nSoap Lake Middle & High School\n527 2nd Avenue Southwest, Soap Lake, WA 988516-121.2 mi\nDisclaimer:\nSchool attendance boundaries provided by ATTOM Data Solutions and are for reference only. Contact the school directly to verify enrollment eligibility.\nPrice & Sales History\nPrice & Sales History for 250 Rd 19 NW\nDate\nDetails\nPrice\nChange\nSource\n3/29/2024\nSold\n$135,000\n-16.92%\nMLS\n2/16/2024\nListed\n$162,500\n—\nMLS\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nListed and Sold by Kim Randolph Meaney | Keller Williams Columbia Basin | (509) 204-7360\n250 Road 19 NW, Soap Lake, WA 98851 (MLS# 2201255) is a\nIndustrial property that was sold at $135,000 on March 29, 2024.\nWant to learn more about 250 Road 19 NW?\nDo you have questions about finding other\nIndustrial\nreal estate for sale\nin Soap Lake?\nYou can browse all Soap Lake real estate or\ncontact a Coldwell Banker agent to request more information.\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nListings courtesy of Northwest MLS as distributed by MLS GRID. Based on information submitted to the MLS GRID as of Dec 16 2026 10:4PM. All data is obtained from various sources and may not have been verified by broker or MLS GRID. Supplied Open House Information is subject to change without notice. All information should be independently reviewed and verified for accuracy. Properties may or may not be listed by the office/agent presenting the information. Listing information is provided for consumers' personal, non-commercial use, solely to identify prospective properties for potential purchase; all other use is strictly prohibited and may violate relevant federal and state law. Information deemed reliable but not guaranteed. Copyright © 2026 MLS GRID. All Rights Reserved.\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Bain and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}

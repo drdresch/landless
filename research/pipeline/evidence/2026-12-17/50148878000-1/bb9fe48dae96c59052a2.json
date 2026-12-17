@@ -1,0 +1,154 @@
+{
+  "lanes": [
+    "realspeicher.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "realspeicher.com",
+  "title": "VIEW PROPERTY",
+  "url": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:32.788269+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830",
+  "canonical": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830",
+  "sha256": "841ff3ba7abe56c9c8632a74d27b18afa2f557f91e032b6454b154edc59b664d",
+  "meta": {
+    "": "ie=edge",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "twitter:card": "summary_large_image",
+    "og:type": "website",
+    "og:title": "13707 Nimshew Rd",
+    "twitter:title": "13707 Nimshew Rd",
+    "description": "Some homes offer a view. This estate makes it the entire experience. Set on over 11 acres along the edge of Butte Creek Canyon in Magalia, this custom Mountain Craftsman estate captures sweeping views across forested ridgelines toward the valley, where sunsets fill the horizon and fog rolls through the canyon below. With over 6,000 square feet across three levels, the home offers a level of craftsmanship, scale and connection to its setting that would be difficult to replicate. Soaring wood ceilings, substantial exposed beams and expansive wood-cased windows create a spectacular gathering space framed by the landscape. Rich custom cherry built-ins, window seating and finely detailed millwork bring warmth and substance to the interior, while a library provides a quiet retreat. The kitchen continues the craftsmanship with extensive custom cabinetry, richly patterned stone countertops, an island and a curved breakfast bar connecting the kitchen to the surrounding living spaces. Radiant",
+    "og:description": "Some homes offer a view. This estate makes it the entire experience. Set on over 11 acres along the edge of Butte Creek Canyon in Magalia, this custom Mountain Craftsman estate captures sweeping views across forested ridgelines toward the valley, where sunsets fill the horizon and fog rolls through the canyon below. With over 6,000 square feet across three levels, the home offers a level of craftsmanship, scale and connection to its setting that would be difficult to replicate. Soaring wood ceilings, substantial exposed beams and expansive wood-cased windows create a spectacular gathering space framed by the landscape. Rich custom cherry built-ins, window seating and finely detailed millwork bring warmth and substance to the interior, while a library provides a quiet retreat. The kitchen continues the craftsmanship with extensive custom cabinetry, richly patterned stone countertops, an island and a curved breakfast bar connecting the kitchen to the surrounding living spaces. Radiant",
+    "twitter:description": "Some homes offer a view. This estate makes it the entire experience. Set on over 11 acres along the edge of Butte Creek Canyon in Magalia, this custom Mountain Craftsman estate captures sweeping views across forested ridgelines toward the valley, where sunsets fill the horizon and fog rolls through the canyon below. With over 6,000 square feet across three levels, the home offers a level of craftsmanship, scale and connection to its setting that would be difficult to replicate. Soaring wood ceilings, substantial exposed beams and expansive wood-cased windows create a spectacular gathering space framed by the landscape. Rich custom cherry built-ins, window seating and finely detailed millwork bring warmth and substance to the interior, while a library provides a quiet retreat. The kitchen continues the craftsmanship with extensive custom cabinetry, richly patterned stone countertops, an island and a curved breakfast bar connecting the kitchen to the surrounding living spaces. Radiant",
+    "og:image": "https://media-production.lp-cdn.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26237830/7108820009667830562.jpg",
+    "twitter:image": "https://media-production.lp-cdn.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26237830/7108820009667830562.jpg",
+    "og:url": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830",
+    "og:site_name": "Doug Speicher"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://realspeicher.com/#website",
+          "url": "https://realspeicher.com/",
+          "name": "Doug Speicher",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://realspeicher.com/#organization"
+          }
+        },
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://realspeicher.com/#organization",
+          "name": "Doug Speicher",
+          "url": "https://realspeicher.com/",
+          "email": "dougspeicherjr@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "6067 Skyway, Ste. B",
+            "addressLocality": "Paradise",
+            "addressRegion": "CA",
+            "postalCode": "95969",
+            "addressCountry": "US"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://realspeicher.com/#logo",
+            "url": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1920/https://media-production.lp-cdn.com/media/9215009b-8df9-40fc-af98-43e82cc0ebf3",
+            "contentUrl": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1920/https://media-production.lp-cdn.com/media/9215009b-8df9-40fc-af98-43e82cc0ebf3"
+          }
+        },
+        {
+          "@type": "RealEstateListing",
+          "@id": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830#listing",
+          "url": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830",
+          "name": "13707 Nimshew Rd",
+          "description": "Some homes offer a view. This estate makes it the entire experience. Set on over 11 acres along the edge of Butte Creek Canyon in Magalia, this custom Mountain Craftsman estate captures sweeping views across forested ridgelines toward the valley, where sunsets fill the horizon and fog rolls through the canyon below. With over 6,000 square feet across three levels, the home offers a level of craftsmanship, scale and connection to its setting that would be difficult to replicate. Soaring wood ceilings, substantial exposed beams and expansive wood-cased windows create a spectacular gathering space framed by the landscape. Rich custom cherry built-ins, window seating and finely detailed millwork bring warmth and substance to the interior, while a library provides a quiet retreat. The kitchen continues the craftsmanship with extensive custom cabinetry, richly patterned stone countertops, an island and a curved breakfast bar connecting the kitchen to the surrounding living spaces. Radiant floor heating throughout the home delivers exceptional comfort, complemented by a wood-burning fireplace and multiple gas fireplaces for evenings at home as the canyon disappears into twilight. A whole-house generator adds convenience to this private mountain setting. Outside the custom gated entrance, several usable, level acres and a pond introduce the property's expansive grounds. Beyond the gate, a generous driveway leads well off the road to ample parking and a distinctive arrival, with stone accents, mature landscaping and a cascading water feature beside the covered front porch. A playhouse and climbing wall add to the outdoor experience. The detached shop offers separate workspaces, an overhead loft and a bathroom, complemented by a 772-square-foot, one-bedroom guest home for visitors or extended stays. Nearby Paradise Lake, rivers, hiking and outdoor recreation put Northern California adventure within easy reach. For those seeking a private Butte County estate, a mountain retreat or room to bring generations together, this remarkable property pairs enduring custom quality with a view that transforms every day.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://realspeicher.com/#website"
+          },
+          "image": "https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26237830/7108820009667830562.jpg",
+          "datePosted": "2026-11-10T00:00:00.000Z",
+          "offers": [
+            {
+              "@type": "Offer",
+              "@id": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830#offer",
+              "availability": "https://schema.org/InStock",
+              "url": "https://realspeicher.com/properties/13707-nimshew-rd-magalia-ca-us-95954-sn26237830",
+              "validFrom": "2026-11-10T00:00:00.000Z",
+              "price": 1250000,
+              "priceCurrency": "USD",
+              "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+              "seller": {
+                "@type": "Person",
+                "name": "Doug Speicher",
+                "jobTitle": "Realtor®",
+                "image": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85/https://media-production.lp-cdn.com/media/e6uqhxd9yrr5agfqhk9t",
+                "description": "As a young home buyer, he gained great insight and knowledge into real estate and is passionate about helping others in their real estate journey.",
+                "email": "doug@realspeicher.com",
+                "telephone": "(530) 680-7659",
+                "hasCredential": {
+                  "@type": "EducationalOccupationalCredential",
+                  "name": "Real Estate License",
+                  "identifier": "01978165"
+                },
+                "worksFor": {
+                  "@id": "https://realspeicher.com/#organization"
+                },
+                "sameAs": [
+                  "https://www.facebook.com/speicherrealestate/",
+                  "https://www.instagram.com/speicherrealestate/?hl=en",
+                  "https://www.linkedin.com/in/doug-speicher-jr-1828aa50/",
+                  "https://www.google.com/search?q=Doug+Speicher&ei=TKXuY-aZIvng4-EPgbeigAc&ved=0ahUKEwjm742Og5v9AhV58DgGHYGbCHAQ4dUDCBA&uact=5&oq=Doug+Speicher&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCC4QgAQQxwEQrwEyBQgAEIAEMgkIABAWEB4Q8QQyCQgAEBYQHhDxBDIJCAAQFhAeEPEEOggIABCiBBCwA0oECEEYAVDoBFjfE2CXFWgCcAB4AIABXogBswGSAQEymAEAoAEByAEBwAEB&sclient=gws-wiz-serp#lrd=0x809cd5c87dd63c25:0xbdcdd68d1844efae,1,,,,",
+                  "https://www.zillow.com/profile/dougspeicher"
+                ]
+              },
+              "itemOffered": {
+                "@type": "SingleFamilyResidence",
+                "name": "13707 Nimshew Rd",
+                "description": "Some homes offer a view. This estate makes it the entire experience. Set on over 11 acres along the edge of Butte Creek Canyon in Magalia, this custom Mountain Craftsman estate captures sweeping views across forested ridgelines toward the valley, where sunsets fill the horizon and fog rolls through the canyon below. With over 6,000 square feet across three levels, the home offers a level of craftsmanship, scale and connection to its setting that would be difficult to replicate. Soaring wood ceilings, substantial exposed beams and expansive wood-cased windows create a spectacular gathering space framed by the landscape. Rich custom cherry built-ins, window seating and finely detailed millwork bring warmth and substance to the interior, while a library provides a quiet retreat. The kitchen continues the craftsmanship with extensive custom cabinetry, richly patterned stone countertops, an island and a curved breakfast bar connecting the kitchen to the surrounding living spaces. Radiant floor heating throughout the home delivers exceptional comfort, complemented by a wood-burning fireplace and multiple gas fireplaces for evenings at home as the canyon disappears into twilight. A whole-house generator adds convenience to this private mountain setting. Outside the custom gated entrance, several usable, level acres and a pond introduce the property's expansive grounds. Beyond the gate, a generous driveway leads well off the road to ample parking and a distinctive arrival, with stone accents, mature landscaping and a cascading water feature beside the covered front porch. A playhouse and climbing wall add to the outdoor experience. The detached shop offers separate workspaces, an overhead loft and a bathroom, complemented by a 772-square-foot, one-bedroom guest home for visitors or extended stays. Nearby Paradise Lake, rivers, hiking and outdoor recreation put Northern California adventure within easy reach. For those seeking a private Butte County estate, a mountain retreat or room to bring generations together, this remarkable property pairs enduring custom quality with a view that transforms every day.",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": "6600",
+                  "unitCode": "FTK",
+                  "unitText": "Sq.Ft."
+                },
+                "numberOfBathroomsTotal": 8,
+                "numberOfBedrooms": 5,
+                "yearBuilt": 2002,
+                "amenityFeature": [
+                  {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Bedroom on Main Level"
+                  }
+                ],
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "13707 Nimshew Rd",
+                  "addressLocality": "Magalia",
+                  "addressRegion": "CA",
+                  "postalCode": "95954",
+                  "addressCountry": "US"
+                },
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": 39.812757,
+                  "longitude": -121.629907
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "13707 Nimshew Rd\nProperties\nFeatured Properties\nPast Transactions\nHome Search\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nLet's Connect\n(530) 680-7659\nHome\nMeet the Team\nFeatured Properties\nPast Transactions\nProperties\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nHome Search\nHome Valuation\nTestimonials\nBlog\nLet's Connect\nMy Search Portal\nSEE ALL PHOTOS\nListed by Douglas Speicher CA DRE# 01978165 with Real Broker 530-680-7659\nFor Sale\n13707 Nimshew Rd\n13707 Nimshew Rd, Magalia, CA 95954\n$1,250,000\nPhotos\nMap\nStreet View\nShare\nFacebook\nTwitter\nVia Email\nSome homes offer a view. This estate makes it the entire experience. Set on over 11 acres along the edge of Butte Creek Canyon in Magalia, this custom Mountain Craftsman estate captures sweeping views across forested ridgelines toward the valley, where sunsets fill the horizon and fog rolls through the canyon below. With over 6,000 square feet across three levels, the home offers a level of craftsmanship, scale and connection to its setting that would be difficult to replicate. Soaring wood ceilings, substantial exposed beams and expansive wood-cased windows create a spectacular gathering space framed by the landscape. Rich custom cherry built-ins, window seating and finely detailed millwork bring warmth and substance to the interior, while a library provides a quiet retreat. The kitchen continues the craftsmanship with extensive custom cabinetry, richly patterned stone countertops, an island and a curved breakfast bar connecting the kitchen to the surrounding living spaces. Radiant floor heating throughout the home delivers exceptional comfort, complemented by a wood-burning fireplace and multiple gas fireplaces for evenings at home as the canyon disappears into twilight. A whole-house generator adds convenience to this private mountain setting. Outside the custom gated entrance, several usable, level acres and a pond introduce the property's expansive grounds. Beyond the gate, a generous driveway leads well off the road to ample parking and a distinctive arrival, with stone accents, mature landscaping and a cascading water feature beside the covered front porch. A playhouse and climbing wall add to the outdoor experience. The detached shop offers separate workspaces, an overhead loft and a bathroom, complemented by a 772-square-foot, one-bedroom guest home for visitors or extended stays. Nearby Paradise Lake, rivers, hiking and outdoor recreation put Northern California adventure within easy reach. For those seeking a private Butte County estate, a mountain retreat or room to bring generations together, this remarkable property pairs enduring custom quality with a view that transforms every day.\n5\nbeds\n8\nbaths\n6,600 Sq.Ft.\nLIVING\nAREA\n11.65\nAcres\nlot\nDoug Speicher\ntitle\nRealtor®\nPHONE\n(530) 680-7659\nEMAIL\n[email protected]\nDRE #\n01978165\nCONTACT AGENT\nFeatures & Amenities\nInterior\ntotal bedrooms5\nTotal bathrooms8\nfull bathrooms6\nhalf bathrooms2\nLaundry room Laundry Room\nFlooring Carpet, Tile, Wood\nFireplace Family Room, Library, Living Room, Primary Bedroom, Propane, Wood Burning\nother interior Features Bedroom on Main Level\nArea & Lot\nStatus For Sale\nLiving Area6,600 Sq.Ft.\nLot Area11.65 Acres\nMLS® IDSN26237830\nTypeResidential\nYEAR BUILT2002\nNeighborhoodMagalia\nView DescriptionBluff, Canyon, Mountain(s), Trees/Woods\nSchool DistrictParadise Unified\nExterior\nSTORIES3\nGarage Space6.0\nwater SourceWell\nPoolNone\nroofComposition\nlot featuresLandscaped\nparkingGarage\nHEAT TYPECentral\nAIR CONDITIONINGCentral Air\nsewerSeptic Tank\nSubstructureSlab\nFinancial\nSales Price$1,250,000\nSchedule a Showing\nI would love to show you my beautiful property. Please select your preferred date and time below. I will be in touch shortly to confirm your appointment.\nChoose a time\nIn Person\nMeeting Type\nVia Video Chat\nNext\nSchedule a Showing\nI would love to show you my beautiful property. Please select your preferred date and time below. I will be in touch shortly to confirm your appointment.\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services. To opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary.\nPrivacy Policy.\nMiddle Name\nSchedule a Tour\nLoading\nThank You!\nThank you for your interest in 13707 Nimshew Rd, Magalia, CA 95954. We are reviewing your request and will be in touch shortly!\nChange time\nMeeting Time\nMortgage Calculator\nEstimate your monthly mortgage payment, including the principal and interest, property taxes, and HOA. Adjust the values to generate a more accurate rate.\nHome Price\nTerm\n10-year fixed\n15-year fixed\n20-year fixed\n25-year fixed\n30-year fixed\nDown Payment\nProperty Tax\nInterest Rate\nHOA Dues\nAll estimates are provided for informational purposes only. Actual amounts may vary.\nReset\n$0,000\nYour Payment\n20\n15\n65\n$0,000\nYour Payment\nPrincipal and Interest\n$0 (0%)\nProperty Taxes\n0 (0%)\nHOA Dues\n$0 (0%)\nShare\nMagalia\nExplore\nWORK WITH SPEICHER TEAM\nOur team has gained great insight and knowledge into real estate and are passionate about helping others in their real estate journey. Contact us today to discuss all your real estate needs.\nLet's Connect\nFollow Doug on Instagram\nFollow Me\nSpeicher Real Estate\nGET IN TOUCH\nEmail\n[email protected]\nPhone Number\n(530) 680-7659\nAddress\n6067 Skyway, Ste. B\nParadise CA 95969\nCA DRE# 01978165\n02022092\nAll information is deemed reliable but not guaranteed and should be independently reviewed and verified.\nReal Estate Website Design by Luxury Presence\nCopyright © 2026\n| Privacy Policy | Sitemap\nContact Details\nSPEICHER REAL ESTATE | CA DRE# 01978165\nPhone\n(530) 680-7659\nEmail\n[email protected]\nAddress\n6067 Skyway, Ste. B\nParadise CA 95969\nSubmit a Message\nMiddle Name\nName\nEmail\nPhone\nMessage\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services. To opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary.\nPrivacy Policy.\nSubmit\nSubmitting\nSubmitted\nMessage sent successfully!\n×\nThanks, please provide more information to help serve you\nEmail\nTrigger Source\nPhone Number\nInterest\nInterested in...\nSelling & Buying\nSelling\nBuying\nRenting\nOther\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services.\nTo opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails.\nMessage and data rates may apply. Message frequency may vary.\n...\nPrivacy Policy.\nRead more\nSubmit"
+}

@@ -1,0 +1,555 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Achat Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:33.130244+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html",
+  "sha256": "19709880389e99863989fe5a4e33d765c1776f162f650fd852a75044c3a7ab2a",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Manche Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Manche avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Manche avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Normandie",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R28/achat-maison-a-vendre-normandie.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Manche (50)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Manche avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Manche Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D50/achat-maison-a-vendre-manche.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Cherbourg-en-Cotentin (50460)",
+                  "description": "CHERBOURG EN COTENTIN, A RAFRAICHIR MAISON 3 CHAMBRES JARDIN NON ATTENANT - VIDEOS DU BIEN DISPONIBLE SUR NOTRE INSTAGRAM : Etude Fontanet Dupont Manquet - RIEN QUE CHEZ NOUS Idéalement située à QUERQUEVILLE, à 5 minutes de la PLAGE à pied, l'ETUDE FONTANET ET DUPONT-MANQUET vous propose cette MAISON A RAFRAICHIR de 94.00m² habitable construite sur sous-sol dans les années 1970 avec ses 3 CHAMBRES et son jardin NON ATTENANT (à une cinquantaine de mètres de la maison). REZ-DE-CHAUSSEE - L'entrée à la maison avec une cuisine aménagée et équipée (8.50m²) exposée SUD, - Une pièce de vie (31.00m²) exposée EST avec cheminée, - Une salle d'eau (7.00m²) avec sanitaire et buanderie, 1er ETAGE - Un palier (8.00m²), - Trois chambres (12.00, 12.30 et 14.50m²), - Un sanitaire indépendant, Sous la pièce de vie, une cave (31.00m²) accessible par la courette, A l'avant, à l'EST, l'accès à la propriété par une courette bétonnée, Situé à une cinquantaine de mètres de la maison, accessible via droit de passage, un premier terrain avec carport suivi d'un jardin (472.00m² au total), Huisseries en PVC double vitrage / chauffage gaz de ville, Consommation en énergie THEORIQUE : 2380 à 3250 € euros / an environ, LOGEMENT ENERGIVORE Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr Suivez-nous sur les réseaux sociaux : - Facebook : Etude Fontanet & Dupont-Manquet - Instagram : Etude Fontanet Dupont Manquet - Classe énergie : E - Classe climat : E - Montant estimé des dépenses annuelles d'énergie pour un usage standard : 2380 à 3250 € (base 2026) - Prix Hon. Négo Inclus : 167 560 € dont 4,73% Hon. Négo TTC charge acq. Prix Hors Hon. Négo :160 000 € - Réf : 045/1791",
+                  "sku": "4000050045146135",
+                  "mpn": "4000050045146135",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/4000050045146135/achat-maison-a-vendre-50460-cherbourg-en-cotentin-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/JPG/50045146135-1/maison-en-vente-cherbourg-en-cotentin-50460-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/4000050045146135/achat-maison-a-vendre-50460-cherbourg-en-cotentin-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "167560",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL B.FONTANET - ML.DUPONT-MANQUET - NOTAIRES ASSOCIES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "4 rue Becquerel",
+                        "postalCode": "50100",
+                        "addressLocality": "Cherbourg-en-Cotentin",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/4000050045146135/achat-maison-a-vendre-50460-cherbourg-en-cotentin-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Jean-des-Champs (50320)",
+                  "description": "SAINT JEAN DES CHAMPS, Un batiment en pierres à restaurer en habitation sur un terrain de 4 197m². Prix Hon. Négo Inclus : 84 800 € dont 6,00% Hon. Négo TTC charge acq. Prix Hors Hon. Négo :80 000 € - Réf : 028/1608",
+                  "sku": "2516297",
+                  "mpn": "2516297",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/2516297/achat-maison-a-vendre-50320-saint-jean-des-champs-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/c4292-b2516297-r8366/maison-en-vente-saint-jean-des-champs-50320-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/2516297/achat-maison-a-vendre-50320-saint-jean-des-champs-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "84800",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Sébastien BEX, Nicolas OUIN-YHUELLO et Alban VIGNERON",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "6 avenue du Mal Leclerc",
+                        "postalCode": "50400",
+                        "addressLocality": "Granville",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/2516297/achat-maison-a-vendre-50320-saint-jean-des-champs-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Montsenelle (50250)",
+                  "description": "Située à Montsenelle - LITHAIRE, cette maison non mitoyenne, sur un terrain d'environ 1 886 m². Avec une surface habitable d'environ 105 m² (DPE), comprenant : au rez-de-chaussée : entrée ave escalier, wc, salon avec cheminée (condamnée), salle d'eau avec wc, cuisine aménagée avec coin repas avec cheminée, arrière-cuisine/lingerie avec cheminée. Etage : palier, 4 chambres; salle de bains avec wc Dépendance attenant à la maison bénéficiant d'un certificat d'urbanisme positif avec prescription pour réhabilitation en maison d'habitation. Autres dépendances : garages Hangar La maison bénéficie d'une exposition sud, de menuiseries en PVC et d'un chauffage au bois. Diagnostic de Performance Énergétique : - Consommation énergétique : E, 290 kWh/m²/an - Émissions de gaz à effet de serre : B, 8 kg CO2/m²/an Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr.",
+                  "sku": "0000012603_50061-3021",
+                  "mpn": "0000012603_50061-3021",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012603_50061-3021/achat-maison-a-vendre-50250-montsenelle-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/d7049b5228ec69ff6b0f2ebb06a19717c496dab2_20261215184722/maison-en-vente-montsenelle-50250-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012603_50061-3021/achat-maison-a-vendre-50250-montsenelle-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "189600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELAS Christelle GOSSELIN, Romaric LEFORESTIER et Anne FAUTRAT",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "23 rue Emile Poirier",
+                        "postalCode": "50250",
+                        "addressLocality": "La Haye",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012603_50061-3021/achat-maison-a-vendre-50250-montsenelle-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Le Ham (50310)",
+                  "description": "A LE HAM, dans un environnement calme et bout d'un chemin sans issue une maison à rénover totalement sauf TOITURE NEUVE édifiée au 16ème siècle, Nombreuses dépendances ( écurie, boulangerie, hangars...) Grande cour devant et jardin sur l'arrière, le tout sur 4368 m².",
+                  "sku": "0000012587_50088-1411",
+                  "mpn": "0000012587_50088-1411",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012587_50088-1411/achat-maison-a-vendre-50310-le-ham-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/6794c15cf4c0a8cb585b2ea07872c3dc989f8159_20261216152624/maison-en-vente-le-ham-50310-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012587_50088-1411/achat-maison-a-vendre-50310-le-ham-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "166600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP ESPIÉ - DUBOST",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 A rue du Palais de Justice",
+                        "postalCode": "50700",
+                        "addressLocality": "Valognes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012587_50088-1411/achat-maison-a-vendre-50310-le-ham-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Laurent-de-Cuves (50670)",
+                  "description": "SAINT-LAURENT-DE-CUVES – ENSEMBLE DE DEUX MAISONS INDIVIDUELLES Ensemble immobilier composé de deux maisons offrant de beaux volumes et de nombreuses possibilités. La première maison, individuelle, comprend au rez-de-chaussée une pièce de vie avec cuisine aménagée et équipée, un WC ainsi qu'un placard de rangement. À l'étage, un palier dessert une chambre, une pièce supplémentaire, une salle d'eau et un WC indépendant. La seconde maison, mitoyenne d'un côté, se compose au rez-de-chaussée d'une pièce de vie avec insert et cuisine ouverte aménagée et équipée, d'une buanderie, d'un WC et d'un débarras. À l'étage, un couloir dessert quatre chambres, une salle d'eau, un WC ainsi qu'un sauna. Au deuxième étage, vous découvrirez une salle de jeux offrant un espace supplémentaire. Un garage indépendant vient compléter l'ensemble. L'ensemble bénéficie également d'une cour et d'un jardin clos. Intéressé par cette propriété ? Contactez dès maintenant l’office notarial SCP Thouroude, Vimond-Ory, Danjou à Granville au 02.33.91.31.61 ou le service négociation au 06.48.68.88.44 pour organiser votre visite. Honoraires à la charge du vendeur. DPE en cours. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : georisques.gouv.fr.",
+                  "sku": "0000012560_VM4141",
+                  "mpn": "0000012560_VM4141",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012560_VM4141/achat-maison-a-vendre-50670-saint-laurent-de-cuves-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/1797440974_VM4141_4_original/maison-en-vente-saint-laurent-de-cuves-50670-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012560_VM4141/achat-maison-a-vendre-50670-saint-laurent-de-cuves-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "197600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Maxime THOUROUDE, Julie VIMOND-ORY et Bertille DANJOU",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "9 rue Clément Desmaisons",
+                        "postalCode": "50400",
+                        "addressLocality": "Granville",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012560_VM4141/achat-maison-a-vendre-50670-saint-laurent-de-cuves-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Donville-les-Bains (50350)",
+                  "description": "A proximité des commodités et de la plage, Maison sur sous-sol construite en 1968 comprenant : au sous-sol : double garage, atelier, wc et chaufferie. au rez-de-chaussée surélevé : entrée, cuisine avec cheminée-insert, séjour-salon, chambre, wc, salle d'eau, buanderie/dressing. au 1er étage : palier, trois chambres, grenier, wc, pièce avec point d'eau. Abris de jardin, cour, terrasse et jardin. Vue mer.",
+                  "sku": "0000012606_50038-2814",
+                  "mpn": "0000012606_50038-2814",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2814/achat-maison-a-vendre-50350-donville-les-bains-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/c30c343c96244b9ddd6637059c703a0b02a493a7_20261215170715/maison-en-vente-donville-les-bains-50350-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2814/achat-maison-a-vendre-50350-donville-les-bains-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "363990",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "OFFICE NOTARIAL DE LA BAIE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "45 rue de la Hervière",
+                        "postalCode": "50800",
+                        "addressLocality": "La Colombe",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2814/achat-maison-a-vendre-50350-donville-les-bains-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Flottemanville (50700)",
+                  "description": "Située sur la commune de Flottemanville, à moins de 6 km de Valognes et à seulement 4 km de la RN13, cette maison construite en 1998 offre de beaux volumes et un cadre de vie idéal pour accueillir toute la famille. Dès l'entrée, vous découvrirez une agréable pièce de vie de 43 m² avec cuisine aménagée ouverte, offrant un bel espace de convivialité. Le rez-de-chaussée se compose également de deux chambres, d'une salle d'eau, d'une buanderie et d'un WC indépendant. À l'étage, un grand palier dessert trois chambres supplémentaires, un dressing ainsi qu'un WC, offrant ainsi de nombreuses possibilités d'aménagement et un espace nuit confortable pour toute la famille. Côté extérieur et stationnement, un garage ainsi qu'un carport viennent compléter les prestations de ce bien. Avec ses cinq chambres, ses beaux volumes et sa situation géographique privilégiée, cette maison réunit de nombreux atouts pour un projet de vie familial, à proximité de Valognes et des axes routiers. Une visite s'impose pour découvrir tout son potentiel !",
+                  "sku": "l800244082",
+                  "mpn": "l800244082",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/l800244082/achat-maison-a-vendre-50700-flottemanville-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/l800244082_1797445585885_16/maison-en-vente-flottemanville-50700-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/l800244082/achat-maison-a-vendre-50700-flottemanville-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "248900",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Fabien LANGLOIS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 Place du Chateau",
+                        "postalCode": "50700",
+                        "addressLocality": "Valognes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/l800244082/achat-maison-a-vendre-50700-flottemanville-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Le Mesnil-Herman (50750)",
+                  "description": "En campagne, à 15mins de St-Lô, Maison d'habitation construite en 1980 sur sous-sol comprenant : au sous-sol : garage, buanderie, cave. au rez-de-chaussée : cuisine aménagée/équipée, séjour avec cheminée-insert, dégagement, chambre, salle d'eau, bureau, au 1er étage sous combles : palier, wc avec lavabo, bureau, chambre et grenier. Dépendance à usage d'atelier de 100m² avec eau et électricité, garage, cour et jardin. Portail électrique.",
+                  "sku": "0000012606_50038-2812",
+                  "mpn": "0000012606_50038-2812",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2812/achat-maison-a-vendre-50750-le-mesnil-herman-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/f4dfc88c5c702f369ba08bc6a8ee5912a68c0e49_20261208094951/maison-en-vente-le-mesnil-herman-50750-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2812/achat-maison-a-vendre-50750-le-mesnil-herman-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "164270",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "OFFICE NOTARIAL DE LA BAIE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "45 rue de la Hervière",
+                        "postalCode": "50800",
+                        "addressLocality": "La Colombe",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2812/achat-maison-a-vendre-50750-le-mesnil-herman-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Équeurdreville-Hainneville (50120)",
+                  "description": "Maison individuelle dans un quartier résidentiel comprenant : - Cave sur sous-sol partiel (avec coin buanderie/chaufferie) et vide sanitaire sur le restant. - Au rez-de-chaussée : entrée, séjour/salon avec cheminée et escalier (accès combles), cuisine, dégagement, WC, salle de bains, deux belles chambres. - Au-dessus : palier, une chambre mansardée, grenier aménageable sur le surplus. Jardin. Grand garage attenant (belle hauteur de 3.5m). Maison des années 1970 restée dans son état (travaux à prévoir : isolation, prise à la terre, entretien général, raccordement au tout à l'égout).",
+                  "sku": "0000012598_50108-4832",
+                  "mpn": "0000012598_50108-4832",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012598_50108-4832/achat-maison-a-vendre-50120-equeurdreville-hainneville-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/8626e93970ee45e90be2082bbd26aa4b45cbd3a7_20261022145508/maison-en-vente-equeurdreville-hainneville-50120-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012598_50108-4832/achat-maison-a-vendre-50120-equeurdreville-hainneville-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "209600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS ETUDE CHANTEREYNE, NOTAIRES ASSOCIÉS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "30 rue François La Vieille",
+                        "postalCode": "50100",
+                        "addressLocality": "Cherbourg-en-Cotentin",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012598_50108-4832/achat-maison-a-vendre-50120-equeurdreville-hainneville-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Quettehou (50630)",
+                  "description": "A QUETTEHOU (proche du centre-ville),  Cette maison située au calme avec une autonomie de plain-pied, se compose comme suit : - Au rez-de-chaussée : entrée avec dégagement, une pièce principale avec son espace salle à manger et son coin salon et cheminée, à la suite une cuisine aménagée et équipée, une arrière cuisine, un toilette et une chambre avec sa salle de bains privative. - Au 1er étage: palier desservant trois chambres, un bureau, un ancien grenier utilisé en chambre et une salle d'eau avec toilette. Cour goudronnée, terrasse et jardin autour avec garage, le tout sur 1004 m². La maison est chauffée grâce à une chaudière électrique et sa taxe foncière est de 1242 €.",
+                  "sku": "0000012587_50088-1410",
+                  "mpn": "0000012587_50088-1410",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012587_50088-1410/achat-maison-a-vendre-50630-quettehou-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/0be98c9b3cc00c4dd0df90ea29d1ff573f6b63fe_20261215174337/maison-en-vente-quettehou-50630-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012587_50088-1410/achat-maison-a-vendre-50630-quettehou-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "310800",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP ESPIÉ - DUBOST",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 A rue du Palais de Justice",
+                        "postalCode": "50700",
+                        "addressLocality": "Valognes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012587_50088-1410/achat-maison-a-vendre-50630-quettehou-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Créances (50710)",
+                  "description": "CREANCES, Maison ancienne à restaurer - - Classe énergie : Non requis - Classe climat : Non requis - Prix Hon. Négo Inclus : 37 310 € dont 6,60% Hon. Négo TTC charge acq. Prix Hors Hon. Négo :35 000 € - Réf : 063/600",
+                  "sku": "4000000500631293",
+                  "mpn": "4000000500631293",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/4000000500631293/achat-maison-a-vendre-50710-creances-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/JPG/500631293-1/maison-en-vente-creances-50710-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/4000000500631293/achat-maison-a-vendre-50710-creances-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "37310",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "LEONARD NOTAIRE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "42 Espace Fernand Finel",
+                        "postalCode": "50430",
+                        "addressLocality": "Lessay",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/4000000500631293/achat-maison-a-vendre-50710-creances-manche.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Villedieu-les-Poêles-Rouffigny (50800)",
+                  "description": "Proche centre ville et à proximité des commerces, Maison, comprenant : - Sous-sol : chaufferie, atelier, garage, cave, buanderie ; - Rez-de-chaussée : entrée desservant séjour salon avec insert, cuisine aménagée et équipée, arrière-cuisine, dégagement avec placards, une chambre, salle d'eau, WC ; - Etage : palier desservant trois chambres dont une avec placard, salle de bains, WC. Grenier. Cour et jardin autour.",
+                  "sku": "0000012606_50038-2683",
+                  "mpn": "0000012606_50038-2683",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2683/achat-maison-a-vendre-50800-villedieu-les-poeles-rouffigny-manche.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/f48329a37922f38cbe0c1c671b134fece7268e22_20251203113115/maison-en-vente-villedieu-les-poeles-rouffigny-50800-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2683/achat-maison-a-vendre-50800-villedieu-les-poeles-rouffigny-manche.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "132650",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "OFFICE NOTARIAL DE LA BAIE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "45 rue de la Hervière",
+                        "postalCode": "50800",
+                        "addressLocality": "La Colombe",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012606_50038-2683/achat-maison-a-vendre-50800-villedieu-les-poeles-rouffigny-manche.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Manche Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n461 Annonces immobilières\nde notaires de maison à vendre dans la Manche\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nManche (50)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n15 photos\n167 560 €\nAchat - maison Cherbourg-en-Cotentin 50460\nCHERBOURG EN COTENTIN, A RAFRAICHIR MAISON 3 CHAMBRES JARDIN NON ATTENANT -\nVIDEOS DU BIEN DISPONIBLE SUR NOTRE INSTAGRAM : Etude Fontanet Dupont Manquet -\nRIEN QUE CHEZ NOUS Idéalement située à QUERQUEVILLE, à 5 minutes de la PLAGE à\npied, l'ETUDE FONTANET ET DUPONT-MANQUET vous propose cette MAISON A RAFRAICHIR\nde 94.00m² habitable construite sur sous-sol dans les années 1970 avec ses 3\nCHAMBRES et son jardin NON ATTENANT (à une cinquantaine de mètres de la maison).\nREZ-DE-CHAUSSEE - L'entrée à la maison avec une cuisine aménagée et équipée\n(8.50m²) exposée SUD, - Une pièce de vie (31.00m²) exposée EST avec cheminée, -\nUne salle d'eau (7.00m²) avec sanitaire et buanderie, 1er ETAGE - Un palier\n(8.00m²), - Trois chambres (12.00, 12.30 et 14.50m²), - Un sanitaire\nindépendant, Sous la pièce de vie, une cave (31.00m²) accessible par la\ncourette, A l'avant, à l'EST, l'accès à la propriété par une courette bétonnée,\nSitué à une cinquantaine de mètres de la maison, accessible via droit de\npassage, un premier terrain avec carport suivi d'un jardin (472.00m² au total),\nHuisseries en PVC double vitrage / chauffage gaz de ville, Consommation en\nénergie THEORIQUE : 2380 à 3250 € euros / an environ, LOGEMENT ENERGIVORE Les\ninformations sur les risques auxquels ce bien est exposé sont disponibles sur le\nsite Géorisques : www.georisques.gouv.fr Suivez-nous sur les réseaux sociaux : -\nFacebook : Etude Fontanet & Dupont-Manquet - Instagram : Etude Fontanet Dupont\nManquet - Classe énergie : E - Classe climat : E - Montant estimé des dépenses\nannuelles d'énergie pour un usage standard : 2380 à 3250 € (base 2026) - Prix\nHon. Négo Inclus : 167 560 € dont 4,73% Hon. Négo TTC charge acq. Prix Hors Hon.\nNégo :160 000 € - Réf : 045/1791\n94 m²\n547 m²\n5\n3\nRéf : 045/1791\n10 photos\n84 800 €\nAchat - maison Saint-Jean-des-Champs 50320\nSAINT JEAN DES CHAMPS, Un batiment en pierres à restaurer en habitation sur un\nterrain de 4 197m². Prix Hon. Négo Inclus : 84 800 € dont 6,00% Hon. Négo TTC\ncharge acq. Prix Hors Hon. Négo :80 000 € - Réf : 028/1608\n91 m²\n4 197 m²\n1\nRéf : 028-1608\n15 photos\n189 600 €\nAchat - maison Montsenelle 50250\nSituée à Montsenelle - LITHAIRE, cette maison non mitoyenne, sur un terrain\nd'environ 1 886 m². Avec une surface habitable d'environ 105 m² (DPE),\ncomprenant : au rez-de-chaussée : entrée ave escalier, wc, salon avec cheminée\n(condamnée), salle d'eau avec wc, cuisine aménagée avec coin repas avec\ncheminée, arrière-cuisine/lingerie avec cheminée. Etage : palier, 4 chambres;\nsalle de bains avec wc Dépendance attenant à la maison bénéficiant d'un\ncertificat d'urbanisme positif avec prescription pour réhabilitation en maison\nd'habitation. Autres dépendances : garages Hangar La maison bénéficie d'une\nexposition sud, de menuiseries en PVC et d'un chauffage au bois. Diagnostic de\nPerformance Énergétique : - Consommation énergétique : E, 290 kWh/m²/an -\nÉmissions de gaz à effet de serre : B, 8 kg CO2/m²/an Les informations sur les\nrisques auxquels ce bien est exposé sont disponibles sur le site Géorisques :\nwww.georisques.gouv.fr.\n105 m²\n1 886 m²\n6\n4\nRéf : 50061-3021\n18 photos\n166 600 €\nAchat - maison Le Ham 50310\nA LE HAM, dans un environnement calme et bout d'un chemin sans issue une maison\nà rénover totalement sauf TOITURE NEUVE édifiée au 16ème siècle, Nombreuses\ndépendances ( écurie, boulangerie, hangars...) Grande cour devant et jardin sur\nl'arrière, le tout sur 4368 m².\n100 m²\n4 368 m²\n5\nRéf : 50088-1411\n7 photos\n197 600 €\nAchat - maison Saint-Laurent-de-Cuves 50670\nSAINT-LAURENT-DE-CUVES – ENSEMBLE DE DEUX MAISONS INDIVIDUELLES Ensemble\nimmobilier composé de deux maisons offrant de beaux volumes et de nombreuses\npossibilités. La première maison, individuelle, comprend au rez-de-chaussée une\npièce de vie avec cuisine aménagée et équipée, un WC ainsi qu'un placard de\nrangement. À l'étage, un palier dessert une chambre, une pièce supplémentaire,\nune salle d'eau et un WC indépendant. La seconde maison, mitoyenne d'un côté, se\ncompose au rez-de-chaussée d'une pièce de vie avec insert et cuisine ouverte\naménagée et équipée, d'une buanderie, d'un WC et d'un débarras. À l'étage, un\ncouloir dessert quatre chambres, une salle d'eau, un WC ainsi qu'un sauna. Au\ndeuxième étage, vous découvrirez une salle de jeux offrant un espace\nsupplémentaire. Un garage indépendant vient compléter l'ensemble. L'ensemble\nbénéficie également d'une cour et d'un jardin clos. Intéressé par cette\npropriété ? Contactez dès maintenant l’office notarial SCP Thouroude,\nVimond-Ory, Danjou à Granville au 02.33.91.31.61 ou le service négociation au\n06.48.68.88.44 pour organiser votre visite. Honoraires à la charge du vendeur.\nDPE en cours. Les informations sur les risques auxquels ce bien est exposé sont\ndisponibles sur le site Géorisques : georisques.gouv.fr.\n200 m²\n438 m²\n10\n5\nRéf : VM4141-50026\n13 photos\n363 990 €\nAchat - maison Donville-les-Bains 50350\nA proximité des commodités et de la plage, Maison sur sous-sol construite en\n1968 comprenant : au sous-sol : double garage, atelier, wc et chaufferie. au\nrez-de-chaussée surélevé : entrée, cuisine avec cheminée-insert, séjour-salon,\nchambre, wc, salle d'eau, buanderie/dressing. au 1er étage : palier, trois\nchambres, grenier, wc, pièce avec point d'eau. Abris de jardin, cour, terrasse\net jardin. Vue mer.\n127 m²\n706 m²\n6\n4\nRéf : 50038-2814\n15 photos\n248 900 €\nAchat - maison Flottemanville 50700\nSituée sur la commune de Flottemanville, à moins de 6 km de Valognes et à\nseulement 4 km de la RN13, cette maison construite en 1998 offre de beaux\nvolumes et un cadre de vie idéal pour accueillir toute la famille. Dès l'entrée,\nvous découvrirez une agréable pièce de vie de 43 m² avec cuisine aménagée\nouverte, offrant un bel espace de convivialité. Le rez-de-chaussée se compose\négalement de deux chambres, d'une salle d'eau, d'une buanderie et d'un WC\nindépendant. À l'étage, un grand palier dessert trois chambres supplémentaires,\nun dressing ainsi qu'un WC, offrant ainsi de nombreuses possibilités\nd'aménagement et un espace nuit confortable pour toute la famille. Côté\nextérieur et stationnement, un garage ainsi qu'un carport viennent compléter les\nprestations de ce bien. Avec ses cinq chambres, ses beaux volumes et sa\nsituation géographique privilégiée, cette maison réunit de nombreux atouts pour\nun projet de vie familial, à proximité de Valognes et des axes routiers. Une\nvisite s'impose pour découvrir tout son potentiel !\n150 m²\n1 500 m²\n6\n5\nRéf : 459\n12 photos\n164 270 €\nAchat - maison Le Mesnil-Herman 50750\nEn campagne, à 15mins de St-Lô, Maison d'habitation construite en 1980 sur\nsous-sol comprenant : au sous-sol : garage, buanderie, cave. au rez-de-chaussée\n: cuisine aménagée/équipée, séjour avec cheminée-insert, dégagement, chambre,\nsalle d'eau, bureau, au 1er étage sous combles : palier, wc avec lavabo, bureau,\nchambre et grenier. Dépendance à usage d'atelier de 100m² avec eau et\nélectricité, garage, cour et jardin. Portail électrique.\n85 m²\n2 033 m²\n5\n2\nRéf : 50038-2812\n35 photos\n209 600 €\nAchat - maison Équeurdreville-Hainneville 50120\nMaison individuelle dans un quartier résidentiel comprenant : - Cave sur\nsous-sol partiel (avec coin buanderie/chaufferie) et vide sanitaire sur le\nrestant. - Au rez-de-chaussée : entrée, séjour/salon avec cheminée et escalier\n(accès combles), cuisine, dégagement, WC, salle de bains, deux belles chambres.\n- Au-dessus : palier, une chambre mansardée, grenier aménageable sur le surplus.\nJardin. Grand garage attenant (belle hauteur de 3.5m). Maison des années 1970\nrestée dans son état (travaux à prévoir : isolation, prise à la terre, entretien\ngénéral, raccordement au tout à l'égout).\n95 m²\n500 m²\n4\n3\nRéf : 50108-4832\n20 photos\n310 800 €\nAchat - maison Quettehou 50630\nA QUETTEHOU (proche du centre-ville), Cette maison située au calme avec une\nautonomie de plain-pied, se compose comme suit : - Au rez-de-chaussée : entrée\navec dégagement, une pièce principale avec son espace salle à manger et son coin\nsalon et cheminée, à la suite une cuisine aménagée et équipée, une arrière\ncuisine, un toilette et une chambre avec sa salle de bains privative. - Au 1er\nétage: palier desservant trois chambres, un bureau, un ancien grenier utilisé en\nchambre et une salle d'eau avec toilette. Cour goudronnée, terrasse et jardin\nautour avec garage, le tout sur 1004 m². La maison est chauffée grâce à une\nchaudière électrique et sa taxe foncière est de 1242 €.\n168 m²\n1 004 m²\n6\n4\nRéf : 50088-1410\n2 photos\n37 310 €\nAchat - maison Créances 50710\nCREANCES, Maison ancienne à restaurer - - Classe énergie : Non requis - Classe\nclimat : Non requis - Prix Hon. Négo Inclus : 37 310 € dont 6,60% Hon. Négo TTC\ncharge acq. Prix Hors Hon. Négo :35 000 € - Réf : 063/600\n24 m²\n24 m²\n2\nRéf : 063/600\n21 photos\n132 650 €\nAchat - maison Villedieu-les-Poêles-Rouffigny 50800\nProche centre ville et à proximité des commerces, Maison, comprenant : -\nSous-sol : chaufferie, atelier, garage, cave, buanderie ; - Rez-de-chaussée :\nentrée desservant séjour salon avec insert, cuisine aménagée et équipée,\narrière-cuisine, dégagement avec placards, une chambre, salle d'eau, WC ; -\nEtage : palier desservant trois chambres dont une avec placard, salle de bains,\nWC. Grenier. Cour et jardin autour.\n146 m²\n512 m²\n5\n4\nRéf : 50038-2683\nImmobilier dans la Manche\nAchat appartement dans la Manche - Achat bien agricole dans la Manche - Achat divers dans la Manche - Achat fonds et/ou murs commerciaux dans la Manche - Achat garage et parking dans la Manche - Achat immeuble dans la Manche - Achat maison dans la Manche - Achat propriété dans la Manche - Achat terrain de loisirs, bois, étangs dans la Manche - Achat terrain à bâtir dans la Manche - Location appartement dans la Manche - Location bien agricole dans la Manche - Location fonds et/ou murs commerciaux dans la Manche - Location garage et parking dans la Manche - Location maison dans la Manche\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans la Manche\nAchat maison à Agon-Coutainville (50230)\n11 biens\nAchat maison à Granville (50400)\n11 biens\nAchat maison à Haye (50250)\n19 biens\nAchat maison à Quettehou (50630)\n9 biens\nAchat maison à Saint-Hilaire-du-Harcouët (50600)\n18 biens\nAchat maison à Valognes (50700)\n10 biens\nAchat maison à Villedieu-les-Poêles-Rouffigny (50800)\n8 biens\nAchat maison à Équeurdreville-Hainneville (50120)\n9 biens\nLe département de la Manche\nDans le département de la Manche, les créations d'entreprises s'élèvent à 2 176. Ce qui s'accompagne d'un bon tissu économique avec 23 090 entreprises au total. Les 125 hypermarchés et supermarchés témoignent de ce dynamisme. Tout cela participe au maintien des services publics avec 158 bureaux de poste, 75 collèges et 51 lycées.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 118 notaires et 68 offices notariaux du département de la Manche. Découvrez l'immobilier des notaires dans la Manche.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

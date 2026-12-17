@@ -1,0 +1,111 @@
+{
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "region": "CA",
+  "regions": [
+    "CA"
+  ],
+  "source": "westcoastrealestateandappraisal.com",
+  "title": "            $105,000      3 Beds ⋅    2 Baths ⋅    20261367 MLS    This Beautiful, bright and airy, meticulous 3 bed, 2 full bathroom home is available and move in ready for its next owner! Features include spacious vaulted living room with slider door leading to expansive wood deck with built in seating: New composition roof in 2024 including roof on shed (has power on slab) and carport with gutters & downspouts. Exterior painted in 2024. Kitchen has custom maple cabinets, garden window, double sink, upgraded range/oven, refrigerator: Dining room has lovely decorative built in mirrored & glass front cabinets for display of your treasures. Huge primary bedroom has generous closet & en suite bath with separate tub & shower. An oversized Laundry Room has lots of space for storage & second bathroom is connected to both laundry room and two bedrooms - all at opposite end of home from primary bedroom - split floor plan. Circular paritally covered driveway makes parking entry and exit a breeze - located across from the community pool and recreation building. Make your arrangements to see this wonderful home today. You won't be disappointed! Approved park application required - available in docs tab.   1934 S Old Stage Rd, Mount Shasta                 Listing courtesy of John L Scott Siskiyou - South.     ",
+  "url": "https://www.westcoastrealestateandappraisal.com/property/20261367/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:34.144632+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/20261367/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/20261367/",
+  "sha256": "c867dedb0398cb707faf48cea49999bb2ed043e52dee22f5d4579d07d4d01f93",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 1934 S Old Stage Rd, Mount Shasta, 96067 has 3 bedrooms, 2 bathrooms with 1560 square feet.",
+    "keywords": "1934 S Old Stage Rd, Mount Shasta, 96067, MLS® Number 20261367",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/20261367/",
+    "og:type": "website",
+    "og:title": "1934 S Old Stage Rd, Mount Shasta, 96067",
+    "og:image": "https://property-images.realgeeks.com/casiskiyou/a53605bf2085c2ab73d9407c2e5f2e65.jpg",
+    "og:description": "Property 1934 S Old Stage Rd, Mount Shasta, 96067 has 3 bedrooms, 2 bathrooms with 1560 square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "1934 S Old Stage Rd",
+    "og:locality": "Mount Shasta",
+    "og:postal-code": "96067",
+    "og:latitude": "41.284629",
+    "og:longitude": "-122.309602",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b1b66a6389ea97eb1a833d2"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/20261367/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261367/",
+      "name": "1934 S Old Stage Rd, Mount Shasta",
+      "description": "This Beautiful, bright and airy, meticulous 3 bed, 2 full bathroom home is available and move in ready for its next owner! Features include spacious vaulted living room with slider door leading to expansive wood deck with built in seating: New composition roof in 2024 including roof on shed (has power on slab) and carport with gutters & downspouts. Exterior painted in 2024. Kitchen has custom maple cabinets, garden window, double sink, upgraded range/oven, refrigerator: Dining room has lovely decorative built in mirrored & glass front cabinets for display of your treasures. Huge primary bedroom has generous closet & en suite bath with separate tub & shower. An oversized Laundry Room has lots of space for storage & second bathroom is connected to both laundry room and two bedrooms - all at opposite end of home from primary bedroom - split floor plan. Circular paritally covered driveway makes parking entry and exit a breeze - located across from the community pool and recreation building. Make your arrangements to see this wonderful home today. You won't be disappointed! Approved park application required - available in docs tab.",
+      "image": [
+        "https://property-images.realgeeks.com/casiskiyou/a53605bf2085c2ab73d9407c2e5f2e65.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/0ca664ba42e2dd5a63aeb684b7c92197.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/3ba5d9d6a049c28f6836434992655761.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/34a4b0154dad315f04f2221fe68517b1.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/3f98c58c64641684c77cfa8ffad8c8de.jpg"
+      ],
+      "datePosted": "2026-12-10",
+      "mainEntity": {
+        "@type": "Residence",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "1934 S Old Stage Rd",
+          "addressLocality": "Mount Shasta",
+          "addressRegion": "CA",
+          "postalCode": "96067"
+        },
+        "numberOfBedrooms": 3,
+        "numberOfBathroomsTotal": 2,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 41.284629,
+          "longitude": -122.309602
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 1560,
+          "unitText": "square feet"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 105000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "1934 S Old Stage Rd, Mount Shasta, 96067\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n1934 S Old Stage Rd, Mount Shasta, CA 96067\n$105,000\n3\nBD\n2\nBA\n1,560\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView Virtual Tour\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$105,000\nStatus\nACTIVE\nDays on Market\n7\nMLS#\n20261367\nSubtype\nManufacturedInPark\nStyle\nContemporary, Traditional\nYear Built\n1979\nBedrooms\n3\nBathrooms\n2\nLiving Area\n1,560\nSubdivision\nShadow Mountain\nMLS Area Major\nMt Shasta\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nThis Beautiful, bright and airy, meticulous 3 bed, 2 full bathroom home is available and move in ready for its next owner! Features include spacious vaulted living room with slider door leading to expansive wood deck with built in seating: New composition roof in 2024 including roof on shed (has power on slab) and carport with gutters & downspouts. Exterior painted in 2024. Kitchen has custom maple cabinets, garden window, double sink, upgraded range/oven, refrigerator: Dining room has lovely decorative built in mirrored & glass front cabinets for display of your treasures. Huge primary bedroom has generous closet & en suite bath with separate tub & shower. An oversized Laundry Room has lots of space for storage & second bathroom is connected to both laundry room and two bedrooms - all at opposite end of home from primary bedroom - split floor plan. Circular paritally covered driveway makes parking entry and exit a breeze - located across from the community pool and recreation building. Make your arrangements to see this wonderful home today. You won't be disappointed! Approved park application required - available in docs tab.\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nInterior Features\nCustom Cabinets, Shower Stall, Tub Shower, Vaulted/Cathedral Ceilings, Window Treatments\nExterior Features\nConcrete Driveway, Deck, Landscaping, Porch, Storage, Shed, Skirting\nProperty Description\nContemporary, Traditional\nFlooring\nCarpet, Laminate, Vinyl\nAppliances\nDishwasher, Electric Oven, Electric Range, Disposal, Refrigerator\nHeating\nElectric\nAir Conditioning\nHeat Pump\nStories\n1\nLevels\nOne\nRoof\nComposition\nFoundation\nOther\nPool\nYes\nParking Features\nAttached\nView\nMountain(s), Trees/Woods\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of John L Scott Siskiyou - South.\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

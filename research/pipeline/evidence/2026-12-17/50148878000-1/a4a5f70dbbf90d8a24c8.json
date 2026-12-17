@@ -1,0 +1,85 @@
+{
+  "kind": "existing",
+  "id": "or-mapleton-siuslaw-258306983",
+  "url": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+  "checkedAt": "2026-12-17T20:23:30.898895+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+  "canonical": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+  "sha256": "430d581f5f6e26270364e4e89c2cf9072adfce1fd74d6dbd9f62681f6ec5c5c6",
+  "meta": {
+    "format-detection": "telephone=no",
+    "": "https://www.zillowstatic.com/static/images/social/share_thumbnail.png",
+    "referrer": "always",
+    "viewport": "width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0",
+    "msapplication-TileColor": "#3366b8",
+    "msapplication-TileImage": "https://www.zillowstatic.com/static/images/logos/zillow-logo-win8-tile.png",
+    "msapplication-config": "none",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
+    "fb:app_id": "172285552816089",
+    "google-translate-customization": "691f1bfccade71b5-c065751219a379dd-g64cedb67f5ea020a-a",
+    "google-signin-clientid": "238648973530.apps.googleusercontent.com",
+    "google-signin-scope": "openid profile email",
+    "google-signin-cookiepolicy": "single_host_origin",
+    "og:site_name": "Zillow",
+    "description": "E Mapleton Rd #1100, Mapleton, OR 97453 is currently not for sale. The vacant lot last sold on -- for $--, with a recorded lot size of 0 acres (0 sq. ft.). View more property details, sales history, and Zestimate data on Zillow.",
+    "author": "Zillow, Inc.",
+    "Copyright": "Copyright (c) 2006-2026 Zillow, Inc.",
+    "ROBOTS": "ALL",
+    "og:type": "zillow_fb:home",
+    "og:zillow_fb:address": "E Mapleton Rd #1100",
+    "zillow_fb:beds": "0",
+    "zillow_fb:baths": "0",
+    "zillow_fb:description": "E Mapleton Rd #1100, Mapleton OR, is a Vacant Land home.\n \n",
+    "og:title": "E Mapleton Rd #1100, Mapleton, OR 97453 | Zillow",
+    "og:url": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+    "og:image": "https://photos.zillowstatic.com/fp/ee70f4a52e04043f190a9f0cc83e0a57-cc_ft_1536.jpg",
+    "og:description": "E Mapleton Rd #1100, Mapleton OR, is a Vacant Land home.\n \n",
+    "next-head-count": "59",
+    "pod-group-name": "web-platform-render-not-for-sale-page-sub-app"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "RealEstateListing",
+        "Product"
+      ],
+      "@id": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+      "name": "E Mapleton Rd #1100, Mapleton, OR 97453",
+      "url": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/ee70f4a52e04043f190a9f0cc83e0a57-p_d.jpg",
+      "description": "This is a vacant land. This home is located at E Mapleton Rd #1100, Mapleton, OR 97453.",
+      "inLanguage": "en-US",
+      "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "itemOffered": {
+          "@context": "https://schema.org",
+          "@type": "Place",
+          "name": "E Mapleton Rd #1100, Mapleton, OR 97453",
+          "address": {
+            "@context": "https://schema.org",
+            "@type": "PostalAddress",
+            "streetAddress": "E Mapleton Rd #1100",
+            "addressLocality": "Mapleton",
+            "addressRegion": "OR",
+            "postalCode": "97453"
+          },
+          "geo": {
+            "@context": "https://schema.org",
+            "@type": "GeoCoordinates",
+            "latitude": 44.074883,
+            "longitude": -123.87285
+          },
+          "url": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/"
+        },
+        "price": 0,
+        "priceCurrency": "USD",
+        "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+        "availability": "https://schema.org/SoldOut"
+      }
+    }
+  ],
+  "text": "E Mapleton Rd #1100, Mapleton, OR 97453 | Zillow\nBack to searchZillow logo\nSave\nShare\nMore\nOff marketSee all 10 photos\nSource: RMLS (OR)\nPrice Unknown\nE Mapleton Rd #1100, Mapleton, OR 97453\n--beds\n--baths\n--sqft\nLoading\nVacantLand\nBuilt in ----\n-- sqft lot\n$-- Zestimate®\n$--/sqft\n$-- Rent Zestimate®\nHome value\nZestimate®\nNot available\nEstimated sales range\nNot available\nRent Zestimate®\nNot available\nHelp make your Zestimate® more accurateEdit home facts\nZestimate® history\nHome valuesRent ZestimateTax paid\nClaim home"
+}

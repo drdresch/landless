@@ -1,0 +1,15 @@
+{
+  "lanes": [
+    "regional search"
+  ],
+  "region": "MX",
+  "regions": [
+    "MX"
+  ],
+  "title": "13200 Mallard Cove Blvd, Orlando, FL 32837 - realtor.com",
+  "url": "https://www.realtor.com/realestateandhomes-detail/13200-Mallard-Cove-Blvd_Orlando_FL_32837_M58374-81537",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:32.126369+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 429: Too Many Requests"
+}

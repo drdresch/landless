@@ -1,0 +1,177 @@
+{
+  "lanes": [
+    "finditpr.com"
+  ],
+  "region": "PR",
+  "regions": [
+    "PR"
+  ],
+  "source": "finditpr.com",
+  "title": "Bo playa salinas, Salinas",
+  "url": "https://www.finditpr.com/propiedad/Bo-playa-salinas-Salinas-PR-00751/65705",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:33.892275+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/Bo-playa-salinas-Salinas-PR-00751/65705",
+  "canonical": "https://www.finditpr.com/propiedad/Bo-playa-salinas-Salinas-PR-00751/65705",
+  "sha256": "68c501bf853d263de339412998090492694af8640e422f76d52e8954a0ab370d",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "Perfecta para Airbnb y generar ingresos por la excelente ubicación. A pasos de la playa y del mejor ambiente de Salinas, restaurantes, hotel, zona de buen ",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Salinas,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "205000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "205000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "Bo playa salinas, Salinas - Casa en Venta | Findit",
+    "og:description": "Perfecta para Airbnb y generar ingresos por la excelente ubicación. A pasos de la playa y del mejor ambiente de Salinas, restaurantes, hotel, zona de buen ",
+    "og:url": "https://www.finditpr.com/propiedad/Bo-playa-salinas-Salinas-PR-00751/65705",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://images.finditpr.com/listings-images/9fda7cf3c0a57cd44f2e0c28172c0612.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Salinas",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "Bo playa salinas, Salinas - Casa en Venta",
+    "twitter:description": "Perfecta para Airbnb y generar ingresos por la excelente ubicación. A pasos de la playa y del mejor ambiente de Salinas, restaurantes, hotel, zona de buen ",
+    "twitter:image": "https://images.finditpr.com/listings-images/7a89be0e0f1a9526dee5207950c7482e.jpg",
+    "sentry-trace": "05334db01ba845a8b8f8c6a0f6332dd1-8a37ce837762ae3b-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=05334db01ba845a8b8f8c6a0f6332dd1,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.8022065280844556,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "Bo playa salinas, Salinas",
+      "description": "Perfecta para Airbnb y generar ingresos por la excelente ubicación. A pasos de la playa y del mejor ambiente de Salinas, restaurantes, hotel, zona de buen ambiente. Si tiene embarcación la propiedad cuenta con espacio en patio trasero. La casa tiene 3 habitaciones, 1 baño, espacio de cocina, comedor y sala. Llame para mayor información y coordinar cita. D, Figueroa c-17907 al 787-648-6638",
+      "url": "https://www.finditpr.com/propiedad/Bo-playa-salinas-Salinas-PR-00751/65705",
+      "image": [
+        "https://images.finditpr.com/listings-images/7a89be0e0f1a9526dee5207950c7482e.jpg",
+        "https://images.finditpr.com/listings-images/a1351e55752c6e8263d4f6c3fd89673a.jpg",
+        "https://images.finditpr.com/listings-images/dcb6f030858423baecba7e5b8efc10b3.jpg",
+        "https://images.finditpr.com/listings-images/9fda7cf3c0a57cd44f2e0c28172c0612.jpg",
+        "https://images.finditpr.com/listings-images/ca0938f230435c17293be2616ea29f2d.jpg",
+        "https://images.finditpr.com/listings-images/d890cac6c9f930cf785660a1596b0d8c.jpg",
+        "https://images.finditpr.com/listings-images/b76413da507acc6630cfacd30c3ebd02.jpg",
+        "https://images.finditpr.com/listings-images/50550b1b7cceed223a42db1c21a2d5a9.jpg",
+        "https://images.finditpr.com/listings-images/80259a3f8dd094845c24be4c8db170b6.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Bo playa salinas",
+        "addressLocality": "Salinas",
+        "addressRegion": "PR",
+        "postalCode": "00751",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.9639052,
+        "longitude": -66.3006793
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "205000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 3,
+      "numberOfBathroomsTotal": 1,
+      "additionalType": "https://schema.org/House",
+      "provider": {
+        "@type": "Organization",
+        "name": "finditpr.com"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Salinas",
+          "item": "https://www.finditpr.com/salinas/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Bo playa salinas",
+          "item": "https://www.finditpr.com/propiedad/Bo-playa-salinas-Salinas-PR-00751/65705"
+        }
+      ]
+    }
+  ],
+  "text": "Bo playa salinas, Salinas - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nSalinas\n/\nBo playa salinas\nBo playa salinas\nSalinas, PR 00751\nGuardarCompartirReportarDestacar\nDestacar\n9 fotos\nBo playa salinas\nSalinas, PR 00751\n$205,000\nPrecio inicial $220,000\nCasa en venta\n3 cuartos\n1 baño\n-- ft2\nFindit ID: 65705\nPublicado hace 49 días\n$205,000\nPrecio inicial $220,000\nFindit ID: 65705\nPublicado hace 49 días\nCasa en venta\n3 cuartos\n1 baño\n-- ft2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nPerfecta para Airbnb y generar ingresos por la excelente ubicación. A pasos de la playa y del mejor ambiente de Salinas, restaurantes, hotel, zona de buen ambiente. Si tiene embarcación la propiedad cuenta con espacio en patio trasero. La casa tiene 3 habitaciones, 1 baño, espacio de cocina, comedor y sala. Llame para mayor información y coordinar cita. D, Figueroa c-17907 al 787-648-6638\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: --\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 17.96391, -66.30068\nInterior\nCuartos: 3\nAire Acondicionado: Split\nBaños Completos: 1\nMedios Baños: 0\nEspacios de estacionamientos: --\nTipo de estacionamiento: --\nPiso: --\nExterior\nÁrea exterior: --\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Denise Figueroa Agosto(787) •••-••••Mostrar\nLicencia C-17907\nDFA Realty Visitar perfil\nInformación de la fuente\nListado publicado manualmente en finditpr.com\nÚltima actualización:7 dic 2026, 6:25 PM\nExplora más en Salinas\nCasas en venta en Salinas\nCasas en venta en 00751\nCasas baratas en venta en Salinas\nCasas en venta en Aguirre\nCasas en venta en Pueblo de Salinas\nCasas en venta en Lapa\nCasas en venta en Quebrada Yeguas\nPropiedades Similares\nA-95, Calle A, Salinas\n$392,000\nA-95, Calle A\nSalinas 00704 PR\n3 cuartos\n2 baños\n6,846 ft2\nCasa en venta\nJT REALTY SOLUTIONS\nPublicado hace 1 día\n12 A Sect Brisas De Playita Pr180 Bo Playita, Salinas\n$225,000\n12 A Sect Brisas De Playita Pr180 Bo Playita\nSalinas 00751 PR\n1 cuarto\n1 baño\n300 m2\nCasa en venta\nKW Puerto Rico\nPublicado hace 1 día\nBo Playitas, Salinas\n$260,000\nBo Playitas\nSalinas 00704 PR\n4 cuartos\n2 baños\n200 m2\nCasa en venta\nREAL HOME OF AMERICA\nPublicado hace 1 día\nPueblos Cercanos\nSanta Isabel\nCoamo\nGuayama\nAibonito\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

@@ -1,0 +1,280 @@
+{
+  "kind": "existing",
+  "id": "mi-hesperia-rollaway-mud-26062446",
+  "url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+  "checkedAt": "2026-12-17T20:23:29.045166+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+  "canonical": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+  "sha256": "4b104310dd10b81088aa082c6ef0ab471e570c895994fc6ed6d574f1f5d0fd2c",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "For Sale - 4595 Stone Rd #Parcel B, Hesperia, MI - $89,900. View details, map and photos of this acreage property with 0 bedrooms and 0 total baths. MLS# 26062446.",
+    "keywords": "4595 Stone Rd #Parcel B, Hesperia, MI, 49421, acreage, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "4595 Stone Rd #Parcel B, Hesperia, MI 49421 - MLS 26062446 - Coldwell Banker",
+    "og:description": "For Sale - 4595 Stone Rd #Parcel B, Hesperia, MI - $89,900. View details, map and photos of this acreage property with 0 bedrooms and 0 total baths. MLS# 26062446.",
+    "og:image": "https://m.cbhomes.com/p/240/26062446/cf395eB1749641f/original.webp",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/michigan-real-estate/",
+            "name": "Michigan Real Estate"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/mi/newaygo-county/",
+            "name": "Newaygo County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/mi/hesperia/",
+            "name": "Hesperia"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/mi/49421/",
+            "name": "49421"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "4595 Stone Road #Parcel B"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+          "name": "4595 Stone Road #Parcel B, Hesperia, MI 49421",
+          "image": [
+            "https://m.cbhomes.com/p/240/26062446/cf395eB1749641f/full.webp",
+            "https://m1.cbhomes.com/p/240/26062446/561BEA0A016545F/full.webp",
+            "https://m.cbhomes.com/p/240/26062446/14869916655046C/full.webp",
+            "https://m1.cbhomes.com/p/240/26062446/d7dF5e6a3B5148f/full.webp",
+            "https://m.cbhomes.com/p/240/26062446/8c2F28E2Cf38455/full.webp",
+            "https://m1.cbhomes.com/p/240/26062446/1E085E240530490/full.webp",
+            "https://m.cbhomes.com/p/240/26062446/439d4cA779a241e/full.webp",
+            "https://m1.cbhomes.com/p/240/26062446/273c7499846F43A/full.webp",
+            "https://m.cbhomes.com/p/240/26062446/cC866c3f9cC2470/full.webp",
+            "https://m1.cbhomes.com/p/240/26062446/E96F2E3F4b3F405/full.webp"
+          ],
+          "description": "Discover the property 4595 Stone Road #Parcel B, Hesperia, MI 49421 for sale. Rare Opportunity! This 3.57-acre parcel fronts both Rollaway Lake and Mud Lake. Enjoy stunning panoramic water views from this pristine, high-and-dry parcel. This property offers endless outdoor recreation! Great for duck hunting and fishing or kayaking across the lake through Martin Creek for deer hunting in the 50 thousand acres of the Manistee National Forest. Build your dream cabin or bring your camper for an easy getaway. Parcel B is one of only three parcels being offered. Buy all three parcels (8 acres total) for $200,000 and enjoy ultimate privacy. Private road maintained by seller; $500 annual maintenance fee. Power available at road entrance. Please, no trespassing-property is gated-call agent for a showing. Buyer to verify all information herein. Parcel is located in Denver Twp. A small section on North end is Beaver Twp. There will be 2 tax bills.",
+          "datePosted": "2026-12-03T00:00:00-05:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 89900,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/"
+          },
+          "mainEntity": {
+            "@type": "Place",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "4595 Stone Road #Parcel B",
+              "addressLocality": "Hesperia",
+              "addressRegion": "MI",
+              "postalCode": "49421",
+              "addressCountry": "US"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 43.63691329956055,
+              "longitude": -85.96936798095703
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Newaygo"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Cross Streets",
+                "value": "5 Mile & Dead End"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "M-20 East to N Green Ave North. Then East on 5 Mile Rd, then North on Stone Rd to Gate on Left Side."
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Association",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Assoc. Fees Include",
+                "value": "Other"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Utility Description",
+                "value": "Electricity Available"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "3.57"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "155, 509"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Dimensions",
+                "value": "361 x 897 x 163 x 720"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Features",
+                "value": "Adj to Public Land, Buildable"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front Desc.",
+                "value": "Lake, Stream/Creek"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lake Front",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Association Fee",
+                "value": "$500"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Assoc  Fee Freq.",
+                "value": "Annually"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash, Conventional"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Legal Description",
+                "value": "On File - See documents for Survey Certificate"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/240/26062446/cf395eB1749641f/original.webp"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "4595 Stone Rd #Parcel B, Hesperia, MI 49421 - MLS 26062446 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying & Selling Your HomeAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Hesperia\nHomes for Rent in Hesperia\nCondos & Townhomes in Hesperia\nOpen Houses in Hesperia\nForeclosures in Hesperia\nNew Homes in Hesperia\nRecent Sales in Hesperia\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nRecent Sales\nSubdivision\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Hesperia\nReal Estate Offices in Hesperia\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nMichigan Real Estate\nNewaygo County\nHesperia\n49421\n4595 Stone Road #Parcel B\n4595 Stone Rd #Parcel B Hesperia, MI 49421\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/10\nSee This Home\nSave This Listing\nShare This Link\nClose\nView All Photos\n$89,900\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nFor Sale\nActive\nAcreage\n3.57 Acres\nUpdated 13 days ago\nSave\nHide\nContact\nShare\n10 Photos\nMap & Location\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/10\nMap & Location\nView larger map and directions on Google Maps\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nRare Opportunity! This 3.57-acre parcel fronts both Rollaway Lake and Mud Lake. Enjoy stunning panoramic water views from this pristine, high-and-dry parcel. This property offers endless outdoor recreation! Great for duck hunting and fishing or kayaking across the lake through Martin Creek for deer hunting in the 50 thousand acres of the Manistee National Forest. Build your dream cabin or bring your camper for an easy getaway. Parcel B is one of only three parcels being offered. Buy all three parcels (8 acres total) for $200,000 and enjoy ultimate privacy. Private road maintained by seller; $500 annual maintenance fee. Power available at road entrance. Please, no trespassing-property is gated-call agent for a showing. Buyer to verify all information herein. Parcel is located in Denver Twp. A small section on North end is Beaver Twp. There will be 2 tax bills.\nVirtual Tour\nFull Property Details\nFull Property Details for 4595 Stone Rd #Parcel B\nGeneral\nPrice: $89,900\nHOA FEE: $42/month\nHOA FEE FREQ.: Annually\nStatus: Active\nType: Acreage\nSource: SWMRIC_MLS\nMLS ID: 26062446\nUpdated: 12/4/2026\nAdded to Site: 14 day(s) ago\nLocation\nCounty: Newaygo\nCross Streets: 5 Mile & Dead End\nDriving Directions: M-20 East to N Green Ave North. Then East on 5 Mile Rd, then North on Stone Rd to Gate on Left Side.\nCommunity\nAssociation: Yes\nAssoc. Fees Include: Other\nUtilities\nUtility Description: Electricity Available, None\nLot Features\nLot Size (Acres): 3.57\nLot Size (Sq. Ft.): 155,509\nLot Dimensions: 361 x 897 x 163 x 720\nLot Features: Adj to Public Land, Buildable\nWater Features\nWater Front: Yes\nWater Front Desc.: Lake, Stream/Creek\nLake Front: Yes\nFinancial Considerations\nAssociation Fee: $500\nAssoc Fee Freq.: Annually\nTerms: Cash, Conventional\nDisclosures and Reports\nLegal Description: On File - See documents for Survey Certificate\nProperty ID: TBD\nQuickly Find Out More\nListed by Greenridge Realty Muskegon, Kristina M Genson\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nSee This Home\nSee This HomeClose\nSee This Home\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nComment optional\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nListing agentMeet the Listing agent\n— 4595 Stone Rd #Parcel B —\nKristina M Genson\nGreenridge Realty Muskegon\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nSchools\nSchools serving 4595 Stone Rd #Parcel B\nSchool District:Hesperia Community Schools\nNameGradesDistance\nHesperia St. Clair Elementary School\n96 South Division Street, Hesperia, MI 49421PK-55.9 mi\nHesperia High School\n96 South Division Street, Hesperia, MI 494219-125.9 mi\nDisclaimer:\nSchool attendance boundaries provided by ATTOM Data Solutions and are for reference only. Contact the school directly to verify enrollment eligibility.\nPrice & Sales History\nPrice & Sales History for 4595 Stone Rd #Parcel B\nGet Price Alerts and Save Property\nDate\nDetails\nPrice\nChange\nSource\n12/03/2026\nListed\n$89,900\n—\nMLS\nGet Price Alerts and Save Property\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nTax History\nTax History for 4595 Stone Rd #Parcel B\nYear\nProperty Taxes\nChange\nTax Assessment\nChange\n2025\n$2,423\n3%\n$166,800\n14%\n2024\n$2,344\n5%\n$146,600\n14%\n2023\n$2,237\n5%\n$128,800\n12%\n2022\n$2,130\n2%\n$115,400\n19%\n2021\n$2,080\n-2%\n$96,900\n3%\n2020\n$2,113\n—\n$93,800\n—\nDisclaimer: Historical tax information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nEstimate the Cost\nEstimate the Cost for 4595 Stone Rd #Parcel B\nPurchase Price\n$\nDown Payment\nPercentage\n%\n$ Amount\n$\nInterest Rate\n%\nLoan Type\n30 Year Fixed15 Year Fixed5/1 ARM\nInsurance (Yearly)\n$\nProperty Tax (Yearly)\n$\nAssoc. Fee (per month)\n$\nUpdate\n*These costs are estimates, and the interest rates assume exceptional credit standing.\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nListed by Greenridge Realty Muskegon, Kristina M Genson\n4595 Stone Road #Parcel B, Hesperia, MI 49421 (MLS# 26062446) is a\nAcreage property with a lot size of 3.57 acres.\n4595 Stone Road #Parcel B is currently listed for $89,900 and was received on December 03, 2026.\nWant to learn more about 4595 Stone Road #Parcel B?\nDo you have questions about finding other\nAcreage\nreal estate for sale\nin Hesperia?\nYou can browse all Hesperia real estate or\ncontact a Coldwell Banker agent to request more information.\nTour this property\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nStay Updated\nFacebook\nYoutube\nBlogger\nInstagram\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nDate last updated: Dec 16 2026 10:13PM. Information Deemed Reliable But Not Guaranteed. The properties on this Web site come in part from the Broker Reciprocity Program of the Member MLS's of the Michigan Regional Information Center. Copyright 2026 MichRIC, LLC. All rights reserved.\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Realty and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}

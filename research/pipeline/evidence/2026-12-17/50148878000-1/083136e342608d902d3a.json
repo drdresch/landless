@@ -1,0 +1,155 @@
+{
+  "url": "https://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california",
+  "title": "Your California Mountain Retreat Awaits",
+  "region": "US",
+  "source": "landflip.com",
+  "lanes": [
+    "landflip.com"
+  ],
+  "regions": [
+    "US"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:32.380789+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california",
+  "canonical": "https://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california",
+  "sha256": "e7fb93e3ffcd6319f2210040a4630ebd90c5839a40f9394553142cb962349b59",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "theme-color": "#318603",
+    "description": "1.1 acres for sale in Mountain Center, Riverside County, California. Your California Mountain Retreat Awaits. Asking $16,995. Power available. View property details on LANDFLIP.",
+    "twitter:domain": "landflip.com",
+    "fb:app_id": "724629387558007",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "LANDFLIP",
+    "apple-mobile-web-app-status-bar-style": "black",
+    "og:title": "Your California Mountain Retreat Awaits - For Sale - Riverside County, CA",
+    "og:description": "1.1 acres for sale in Mountain Center, Riverside County, California. Your California Mountain Retreat Awaits. Asking $16,995. Power available. View property details on LANDFLIP.",
+    "og:url": "https://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california",
+    "og:site_name": "LANDFLIP",
+    "og:image": "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-rridkncp_detail.jpg",
+    "og:image:alt": "Your California Mountain Retreat Awaits, Mountain Center, Riverside County, California",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@landflip",
+    "twitter:creator": "@landflip",
+    "twitter:title": "Your California Mountain Retreat Awaits - For Sale - Riverside County, CA",
+    "twitter:description": "1.1 acres for sale in Mountain Center, Riverside County, California. Your California Mountain Retreat Awaits. Asking $16,995. Power available. View property details on LANDFLIP.",
+    "twitter:image": "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-rridkncp_detail.jpg",
+    "twitter:image:alt": "Your California Mountain Retreat Awaits, Mountain Center, Riverside County, California",
+    "sentry-trace": "90a6e5d53f954d15b65a76ed9d4a28f7-bc4b9cf95b94bd3c-0",
+    "baggage": "sentry-trace_id=90a6e5d53f954d15b65a76ed9d4a28f7,sentry-environment=production,sentry-release=0ee877d,sentry-public_key=e38e49453492bf7dd4e4e13d3c073294,sentry-org_id=4511870289707008,sentry-transaction=middleware%20GET,sentry-sampled=false,sentry-sample_rand=0.36770867710201705,sentry-sample_rate=0.001"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Land for Sale by Owner",
+          "item": "https://www.landflip.com/land-fsbo"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "California",
+          "item": "https://www.landflip.com/land-for-sale/california"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Riverside County",
+          "item": "https://www.landflip.com/land-for-sale/california/riverside-county"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Mountain Center",
+          "item": "https://www.landflip.com/land-for-sale/california/mountain-center-city"
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california",
+      "url": "https://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california",
+      "name": "Your California Mountain Retreat Awaits",
+      "description": "Your No. 1 Source for Wholesale Land! Claim This Deal Before It’s Gone! Cash Only Deal – Our Steepest Discounts Yet. Perfect for Quick Flips, Strong Margins, and Immediate Equity Gains. One-Time Cash Offer – No Terms, No Financing. Your mountain escape starts here in Mountain Center, California!…",
+      "image": [
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-rridkncp_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-fbfxfjvg_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-toclzjkh_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-jkagwgxh_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-pomrdxft_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-lhbtzfup_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-yisankox_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-qdlmsjvw_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-iljddqyj_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-ldxlzawe_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-hmpgwisf_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-ntekzooy_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-omnifikr_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-zwoeagjr_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-xjjplwfh_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-huqrqbav_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-hhqlltce_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-hedagezv_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-cxrgbzhf_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-fbdfziwz_detail.webp",
+        "https://cdn.landflip.com/listings/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california-hpofywfi_detail.webp"
+      ],
+      "datePosted": "2026-11-04T21:37:05.624Z",
+      "dateModified": "2026-12-03T18:40:09.192Z",
+      "mainEntity": {
+        "@type": "Place",
+        "name": "Your California Mountain Retreat Awaits",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Pinesmoke Rd",
+          "postalCode": "92561",
+          "addressLocality": "Mountain Center",
+          "addressRegion": "CA",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 33.59852,
+          "longitude": -116.46425
+        },
+        "additionalProperty": [
+          {
+            "@type": "PropertyValue",
+            "name": "Acreage",
+            "value": 1.1,
+            "unitCode": "ACR"
+          }
+        ]
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 16995,
+        "priceCurrency": "USD",
+        "url": "https://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california",
+        "availability": "https://schema.org/InStock",
+        "validFrom": "2026-11-04T21:37:05.624Z",
+        "seller": {
+          "@type": "RealEstateAgent",
+          "name": "Landspot",
+          "url": "https://www.landflip.com/seller/16821/landspot",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Los Angeles",
+            "addressRegion": "CA",
+            "addressCountry": "US"
+          },
+          "telephone": "213-772-6720"
+        }
+      }
+    }
+  ],
+  "text": "Your California Mountain Retreat Awaits - For Sale - Riverside County, CA | LANDFLIP\nSkip to content\nCookies on this site\nEssential cookies keep the site working. Analytics and advertising follow regional defaults and your choices. Select Essential Only to turn both off, or Manage to review your settings. Details in the Cookie Policy.\nAccept AllEssential OnlyManage\nMenuSearch LandLand Pros\nAISearchSearch or describe landSearch or describe20 acres in TN20 acres with a creek20 acres with a creek in Tennessee under $200,000Hunting in TXHunting land in TexasHunting land in Texas under $500,000Land in GALand with a pond in GAWooded land in Georgia with a pond and a cabinSearchSearch or describe landSearch or describe\nUse My Location\nList Your Land\nJoin\nSign In\nLand for Sale by Owner/\nCalifornia/\nRiverside County/\nMountain Center\nSaveShareHideReport\nhttps://www.landflip.com/land/1000541/your-california-mountain-retreat-awaits-indian-wells-riverside-county-california·Listing #1000541·Printed from a listing updated Dec 3, 2026\nPhotosVideoMapLand id\n1 / 21\n1 / 21\nPhoto 1 of 21.\nLoading map\nPlay the video tour for Your California Mountain Retreat Awaits\nOpen the Land id parcel map\nYour California Mountain Retreat Awaits\nPinesmoke Rd, Mountain Center, CA 92561\n$16,995\n1.1 Acres\nAbout this land\nYour No. 1 Source for Wholesale Land! Claim This Deal Before It’s Gone!\nAttention Investors, Flippers, and Wholesalers:\nCash Only Deal – Our Steepest Discounts Yet.\nPerfect for Quick Flips, Strong Margins, and Immediate Equity Gains.\nOne-Time Cash Offer – No Terms, No Financing.\nYour mountain escape starts here in Mountain Center, California! Imagine creating your own mountain retreat on this 1.10-acre property in Mountain Center, Riverside County, California, where scenic surroundings offer a refreshing setting for your future plans. Permitted uses include one-family dwellings, field crops, flower and vegetable gardening, tree crops, and greenhouse use for propagation and cultivation, while mobilehomes may also be allowed with an approved conditional use permit. Power lines are present nearby, and dirt road access provides a route to the property, while water would need to come from alternative sources.\nLocated near the scenic communities of Idyllwild and Palm Desert, this property places you within reach of mountain adventures, local attractions, and the beautiful landscapes of the San Jacinto Mountains. Explore outdoor recreation at Mount San Jacinto State Park, visit nearby Lake Hemet, or take a scenic drive along the Palms to Pines Scenic Byway. Take the next step today and make this California property part of your future plans!\nCall now OR text US for availability!\n• Easy roll-on, roll-off access.\n• Zoned for Residential Use.\n• Electricity: YES – Power Lines are There.\n• Primary Road: Dirt Road Access.\n• Water: Would be from Alternative Sources.\nCALL US NOW!\nProperty details\nProperty\nType\nLand\nAcreage\n1.1 Acres\nAnnual taxes\n$133.52\nCountry\nUnited States\nState\nCalifornia\nCounty\nRiverside County\nCity\nMountain Center\nZIP code\n92561\nStreet address\nPinesmoke Rd\nZoning\nResidential\nParcel number (APN)\n635-285-009\nListing ID\n1000541Terrain and access\nTerrain\nLevel Land · Mountain\nRoad access\nDirt Road\nRoad frontage\n169 ftUtilities and services\nUtilities\nPower Available\nMaps & documents\nSoil Map\nDirections\nCenter of Lot, GPS Coordinates: 33.598520, -116.464250\nGPS Coordinates for Corners of the Property:\nNW: 33.598639, -116.464784\nNE: 33.598822, -116.463915\nSE1: 33.598328, -116.463859\nSE2: 33.598280, -116.464151\nSW: 33.598170, -116.464451\n33.59852, -116.46425Get Directions\nTags\nCropland\nDirt roads\nGreenhouse\nLevel land\nMountain\nPower available\nRecreational\nRoad frontage\nListing history\nListing history\nDateEventPrice\nNov 4, 2026Listed$16,995\nPayment estimate\nEstimated monthly payment\n$110/mo\nEstimate only. Assumes 20% down ($3,399), 7.5% interest and a 20-year term. Excludes property taxes, insurance and closing costs, and is not an offer of credit.\n20% down is the friendly end of what land lenders ask. Many want 30–50% on raw acreage.\nUpdated Dec 3, 2026·Listing #1000541\nCreate a free buyer profile\nSave listings, get an email when a price drops and keep your messages to sellers in one place.Join\nAsk about this landRules\nSend Landspot a question. Replies go to the email address you provide.\nHave an account? Sign InFirst and last nameEmailPhoneMessageI'd like more information about \"Your California Mountain Retreat Awaits.\" Is it still available?\nLeave this empty\nWant new listings by email? Choose your filters in search results and select Save Search and Get Alerts.Send Message\nBy sending, you agree to our terms and Privacy Policy. We send your inquiry to the seller or their team. We do not sell inquiries to lenders or third parties.\nListed by\nLandspot234 More Listings\nPatrick Elder\nLos Angeles, CA\nShow Phone\n213-772-6720landspot.comFollow\nEverything on this listing comes from the seller: features, description, directions, sales history, photos, maps, boundaries and files. LANDFLIP and its advertisers publish it as is and make no guarantee, warranty or representation about it, express or implied. It is subject to errors, omissions, prior sale and withdrawal, so do your own due diligence before you buy. LANDFLIP is not a party to any part of a transaction between a buyer and a seller on this site. Questions about this property go to the seller, through the form on this page.\nMore from LandspotView This Seller\nFeature\n0.31 Acre·$26,995\n3 Parcels, One Great Investment Opportunity\nBarstow, San Bernardino County, CA\n20 Acres·$49,995\nPrime High Desert Investment in CA\nTwentynine Palms, San Bernardino County, CA\n0.56 Acre·$25,000\nPrime Location Lot\nWestminster, Carroll County, Maryland\n0.23 Acre·$8,500\nJust $356.11/Mo, Convenient Land\nCalifornia City, Kern County, California\n0.23 Acre·$9,995\nEasy Access Lot\nSt. Louis, St. Louis city, Missouri\n0.1 Acre·$3,995\nAccess It All\nSt. Louis, St. Louis city, Missouri\n0.19 Acre·$3,995\nAttractions & Comfort\nRoswell, Chaves County, New Mexico\n0.2 Acre·$3,995\nYour Wise Investment\nRoswell, Chaves County, New Mexico\nGet Land Smart\nFrom LANDTHINKBLM Finalizes Grazing Rule Giving Western Ranchers More Flexibility\nBy Leo JohnsWhy Banks Say No to Raw Land, and What Gets a Yes\nFrom LANDTHINKFamily Offices Look to Farmland as Mill Closures Complicate Timberland Pricing\nFrom LANDTHINKFarm Loan Repayments Weaken Across Five Fed Districts as Cropland Values Rise\nBy Owen TrimbleBuying Overgrown Land? 7 Things to Check Before You Clear It\nBy Pat PorterHandling a Land Deal When the Other Agent Is Hard to Trust\nAnswer the December 2026 Pulse · LANDTHINK\nWhich issue should newly elected lawmakers make their top priority for landowners and buyers in 2027?\nLower property taxesProtect property rightsLower inflation and interest ratesLimit foreign land ownershipImprove rural roads, internet and powerProtect water rights\nVote\nVote to see the results so far.\nWant your company here? Sponsor the Pulse\nLand for Sale by Owner/\nCalifornia/\nRiverside County/\nMountain Center\nExplore More\nBrowse Land\nLand for Sale by Owner\nLand Auctions\nLand for Lease\nPro Buyer\nSell Land\nAdvertise\nContact Us\nPolicies\nLANDFLIP Network\nFARMFLIPFarms for Sale\nRANCHFLIPRanches for Sale\nLOTFLIPLots of 20 Acres or Less\nAUCTIONFLIPLand Auctions\nCOMMERCIALFLIPCommercial Property\nLANDTHINKGet Land Smart\nSubscribe to the LANDFLIP newsletter\nLeave this emptySubscribe\nUnsubscribe at any time.\n© 2026 LANDFLIP, Inc. LANDFLIP® is a registered trademark.\nTerms of Use\n·Privacy Policy\n·Buying Land Safely\n·Cookie Preferences\n·Do Not Sell or Share My Personal Information\n$16,995\nLandspotAsk a Question"
+}

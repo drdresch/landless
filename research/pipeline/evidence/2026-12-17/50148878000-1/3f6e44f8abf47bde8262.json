@@ -1,0 +1,345 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Location Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:32.318496+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html",
+  "sha256": "49e20d65d2233178076c51cb3fcf9111782e59e1e8fc0fe463b6918e66ae3f68",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Location maison Maine-et-Loire Immonot",
+    "description": "Trouvez la location idéale maison en Maine-et-Loire. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:description": "Trouvez la location idéale maison en Maine-et-Loire. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Location immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-immobilier-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à louer",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-maison-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Pays de la Loire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R52/location-maison-a-louer-pays-de-la-loire.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Maine-et-Loire (49)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Trouvez la location idéale maison en Maine-et-Loire. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+          "name": "Location maison Maine-et-Loire Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D49/location-maison-a-louer-maine-et-loire.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 6,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Doué-en-Anjou (49700)",
+                  "description": "À LOUER - MAISON 3 CHAMBRES À LOURESSE-ROCHEMENIER Située sur la commune de Louresse-Rochemenier, cette agréable maison offre un cadre de vie confortable et de beaux espaces de vie. Au rez-de-chaussée, vous découvrirez une entrée desservant une lingerie, un WC, une belle pièce de vie comprenant un salon et une salle à manger, ainsi qu'une cuisine ouverte. Un couloir mène à une salle d'eau et à une première chambre. À l'étage, l'espace nuit se compose de deux chambres supplémentaires, d'une salle de bains avec WC ainsi que d'une mezzanine pouvant être aménagée selon vos envies : espace de jeux, coin bureau ou espace détente. À l'extérieur, vous profiterez d'une cour close avec terrasse, idéale pour les beaux jours. La maison bénéficie également d'un excellent classement énergétique avec un DPE A. Maison disponible début janvier.",
+                  "sku": "0000012470_677_61875017",
+                  "mpn": "0000012470_677_61875017",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012470_677_61875017/location-maison-49700-doue-en-anjou-maine-et-loire.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/61875017a/maison-en-location-doue-en-anjou-49700-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012470_677_61875017/location-maison-49700-doue-en-anjou-maine-et-loire.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "969",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Frédéric VARIN et Claudia VARIN",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Rue des plantes",
+                        "postalCode": "49400",
+                        "addressLocality": "Distré",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012470_677_61875017/location-maison-49700-doue-en-anjou-maine-et-loire.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Chalonnes-sur-Loire (49290)",
+                  "description": "5 MIN CHALONNES MAISON A LOUER Maison située à Ardennay, entre Chalonnes et Rochefort, une cuisine, une pièce de vie avec poêle à granules; WC, à l'étage 3 chambres, WC, SDB, terrain, jardin, petite dépendance en parfait état.",
+                  "sku": "0000012516__w16636920628644512",
+                  "mpn": "0000012516__w16636920628644512",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012516__w16636920628644512/location-maison-49290-chalonnes-sur-loire-maine-et-loire.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w16636920628644512_1663692462614/maison-en-location-chalonnes-sur-loire-49290-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012516__w16636920628644512/location-maison-49290-chalonnes-sur-loire-maine-et-loire.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "805",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS FAMILIA NOTAIRES CONSEILS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "8 allée des Treilles",
+                        "postalCode": "49290",
+                        "addressLocality": "Chalonnes-sur-Loire",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012516__w16636920628644512/location-maison-49290-chalonnes-sur-loire-maine-et-loire.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Le May-sur-Èvre (49122)",
+                  "description": "- Réf. 923 - Notre service expertise/négociation vous propose cette maison à louer au MAY-SUR-EVRE (49122). Maison ancienne rénovée proposant, au rez-de-chaussée, entrée sur séjour, cuisine aménagée, dégagement et W.C. puis, à l'étage, palier, deux chambres et salle-de-bain. Cave sous partie. Jardin avec dépendance et terrasse. Chauffage électrique (radiateurs à détecteurs de présence). Logement disponible. Loyer : 750€/mois + charges ordures ménagères 10 €/mois. Logement éligible à la nouvelle réglementation du DPE : CLASSE ENERGIE D (203 kWh/m²/an) - GES B (7 kg CO²/m²/an). Renseignements et prise de rendez-vous uniquement par téléphone au 02.41.49.14.16.",
+                  "sku": "0000012491_49058-L923",
+                  "mpn": "0000012491_49058-L923",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012491_49058-L923/location-maison-49122-le-may-sur-evre-maine-et-loire.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/2acf42880b302bd49dc3245065ebff54069a3720_20261209173815/maison-en-location-le-may-sur-evre-49122-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012491_49058-L923/location-maison-49122-le-may-sur-evre-maine-et-loire.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "760",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELAS GM CHOLET NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "67 place Travot",
+                        "postalCode": "49300",
+                        "addressLocality": "Cholet",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012491_49058-L923/location-maison-49122-le-may-sur-evre-maine-et-loire.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Avrillé (49240)",
+                  "description": "Maison à louer 3 chambres. Elle se compose d'une entrée, un séjour avec insert, une cuisine aménagé, deux chambres . A l'entresol : une chambre avec fenêtre, une grande buanderie, et un spacieux garage. Jardin.",
+                  "sku": "0000012504_49005-L149",
+                  "mpn": "0000012504_49005-L149",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012504_49005-L149/location-maison-49240-avrille-maine-et-loire.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/d95513ab300c716e777b6e283ed1599a1fb15332_20261028164839/maison-en-location-avrille-49240-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012504_49005-L149/location-maison-49240-avrille-maine-et-loire.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1100",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "A&S Notaires",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "29 bd Georges Clémenceau",
+                        "postalCode": "49000",
+                        "addressLocality": "Angers",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012504_49005-L149/location-maison-49240-avrille-maine-et-loire.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Tiercé (49125)",
+                  "description": "Maison familiale, fonctionnelle et lumineuse à louer à Tiercé, chemin du Haut des 4 Bornes, d'une surface habitable d'environ 116 m² comprenant : - Au rez-de-chaussée : une entrée avec un placard, un salon séjour avec un poêle à bois, une cuisine aménagée (meubles hauts et bas) et équipée (plaque de cuisson, hotte, four), une chambre avec salle d'eau privative créée en 2026, une buanderie avec de très grands placards. - A l'étage : un palier, deux chambres, un bureau, une salle d'eau. - En extérieur : terrain d'environ 880 m² agrémenté d'un préau et d'une terrasse. Chauffage pompe à chaleur. Loyer de 1200,00€/ mois Il faudra prévoir un abonnement à un fournisseur d'électricité et d'eau en supplément Garants exigés Disponible pour début novembre 2026 Frais de bail + dépôt de garantie à l'entrée Contact à l'étude de FENEU, Anaïs ROBIN 06.07.84.56.29",
+                  "sku": "0000012461_49031-L99",
+                  "mpn": "0000012461_49031-L99",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012461_49031-L99/location-maison-49125-tierce-maine-et-loire.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/54d2a6703f19bdd2e0c7b52da881c44814b6e450_20261123105251/maison-en-location-tierce-49125-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012461_49031-L99/location-maison-49125-tierce-maine-et-loire.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1200",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "ANJOU LOIRE NOTAIRES - Me Matthieu COURTOIS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2 bis rue de Longchamp",
+                        "postalCode": "49125",
+                        "addressLocality": "Tiercé",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012461_49031-L99/location-maison-49125-tierce-maine-et-loire.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Baracé (49430)",
+                  "description": "A louer à Baracé (49430) maison de bourg entièrement rénovée, lumineuse et fonctionnelle comprenant : - Au rez-de-chaussée : un salon séjour avec une cheminée décorative et un espace de rangement sous l'escalier, une cuisine aménagée et équipée (plaques induction, four, réfrigérateur), un bureau pouvant faire office de chambre, une salle d'eau avec un WC. - Au 1er étage : une grande chambre avec une salle de bains privative avec WC. En extérieur : un jardin clos d'environ 200 m². Deux dépendances : une buanderie donnant accès à une cave enterrée voutée, un local de stockage. Pas de garage ou de place de stationnement privative. Loyer : 700,00€ Il faudra prévoir un abonnement à un fournisseur d'électricité et d'eau ainsi que le paiement du ramassage des déchets ménagers. Disponible. Contact ANJOU LOIRE NOTAIRES, Anaïs ROBIN 06.07.84.56.29",
+                  "sku": "0000012461_49031-L172",
+                  "mpn": "0000012461_49031-L172",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012461_49031-L172/location-maison-49430-barace-maine-et-loire.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/3fe588e1af3ed0b80d61a36d09def6d57be61250_20261117133856/maison-en-location-barace-49430-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012461_49031-L172/location-maison-49430-barace-maine-et-loire.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "700",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "ANJOU LOIRE NOTAIRES - Me Matthieu COURTOIS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2 bis rue de Longchamp",
+                        "postalCode": "49125",
+                        "addressLocality": "Tiercé",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012461_49031-L172/location-maison-49430-barace-maine-et-loire.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Location maison Maine-et-Loire Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n6 Annonces immobilières\nde notaires de location de maison en Maine-et-Loire\nType de transaction\nLocation\nType de bien\nMaison\nLocalisation\nMaine-et-Loire (49)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n1\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n11 photos\n969 €/mois cc\nLocation - maison Doué-en-Anjou 49700\nÀ LOUER - MAISON 3 CHAMBRES À LOURESSE-ROCHEMENIER Située sur la commune de\nLouresse-Rochemenier, cette agréable maison offre un cadre de vie confortable et\nde beaux espaces de vie. Au rez-de-chaussée, vous découvrirez une entrée\ndesservant une lingerie, un WC, une belle pièce de vie comprenant un salon et\nune salle à manger, ainsi qu'une cuisine ouverte. Un couloir mène à une salle\nd'eau et à une première chambre. À l'étage, l'espace nuit se compose de deux\nchambres supplémentaires, d'une salle de bains avec WC ainsi que d'une mezzanine\npouvant être aménagée selon vos envies : espace de jeux, coin bureau ou espace\ndétente. À l'extérieur, vous profiterez d'une cour close avec terrasse, idéale\npour les beaux jours. La maison bénéficie également d'un excellent classement\nénergétique avec un DPE A. Maison disponible début janvier.\n123 m²\n150 m²\n5\n3\nRéf : 677\n6 photos\n805 €/mois cc\nLocation - maison Chalonnes-sur-Loire 49290\n5 MIN CHALONNES MAISON A LOUER Maison située à Ardennay, entre Chalonnes et\nRochefort, une cuisine, une pièce de vie avec poêle à granules; WC, à l'étage 3\nchambres, WC, SDB, terrain, jardin, petite dépendance en parfait état.\n119 m²\n789 m²\n5\n3\nRéf : 12516/970\n9 photos\n760 €/mois cc\nLocation - maison Le May-sur-Èvre 49122\n- Réf. 923 - Notre service expertise/négociation vous propose cette maison à\nlouer au MAY-SUR-EVRE (49122). Maison ancienne rénovée proposant, au\nrez-de-chaussée, entrée sur séjour, cuisine aménagée, dégagement et W.C. puis, à\nl'étage, palier, deux chambres et salle-de-bain. Cave sous partie. Jardin avec\ndépendance et terrasse. Chauffage électrique (radiateurs à détecteurs de\nprésence). Logement disponible. Loyer : 750€/mois + charges ordures ménagères 10\n€/mois. Logement éligible à la nouvelle réglementation du DPE : CLASSE ENERGIE D\n(203 kWh/m²/an) - GES B (7 kg CO²/m²/an). Renseignements et prise de rendez-vous\nuniquement par téléphone au 02.41.49.14.16.\n52 m²\n255 m²\n3\n2\nRéf : 49058-L923\n12 photos\n1 100 €/mois cc\nLocation - maison Avrillé 49240\nMaison à louer 3 chambres. Elle se compose d'une entrée, un séjour avec insert,\nune cuisine aménagé, deux chambres . A l'entresol : une chambre avec fenêtre,\nune grande buanderie, et un spacieux garage. Jardin.\n99 m²\n794 m²\n4\n3\nRéf : 49005-L149\n10 photos\n1 200 €/mois cc\nLocation - maison Tiercé 49125\nMaison familiale, fonctionnelle et lumineuse à louer à Tiercé, chemin du Haut\ndes 4 Bornes, d'une surface habitable d'environ 116 m² comprenant : - Au\nrez-de-chaussée : une entrée avec un placard, un salon séjour avec un poêle à\nbois, une cuisine aménagée (meubles hauts et bas) et équipée (plaque de cuisson,\nhotte, four), une chambre avec salle d'eau privative créée en 2026, une\nbuanderie avec de très grands placards. - A l'étage : un palier, deux chambres,\nun bureau, une salle d'eau. - En extérieur : terrain d'environ 880 m² agrémenté\nd'un préau et d'une terrasse. Chauffage pompe à chaleur. Loyer de 1200,00€/ mois\nIl faudra prévoir un abonnement à un fournisseur d'électricité et d'eau en\nsupplément Garants exigés Disponible pour début novembre 2026 Frais de bail +\ndépôt de garantie à l'entrée Contact à l'étude de FENEU, Anaïs ROBIN\n06.07.84.56.29\n116 m²\n880 m²\n5\n3\nRéf : 49031-L99\n9 photos\n700 €/mois cc\nLocation - maison Baracé 49430\nA louer à Baracé (49430) maison de bourg entièrement rénovée, lumineuse et\nfonctionnelle comprenant : - Au rez-de-chaussée : un salon séjour avec une\ncheminée décorative et un espace de rangement sous l'escalier, une cuisine\naménagée et équipée (plaques induction, four, réfrigérateur), un bureau pouvant\nfaire office de chambre, une salle d'eau avec un WC. - Au 1er étage : une grande\nchambre avec une salle de bains privative avec WC. En extérieur : un jardin clos\nd'environ 200 m². Deux dépendances : une buanderie donnant accès à une cave\nenterrée voutée, un local de stockage. Pas de garage ou de place de\nstationnement privative. Loyer : 700,00€ Il faudra prévoir un abonnement à un\nfournisseur d'électricité et d'eau ainsi que le paiement du ramassage des\ndéchets ménagers. Disponible. Contact ANJOU LOIRE NOTAIRES, Anaïs ROBIN\n06.07.84.56.29\n61 m²\n3\n2\nRéf : 49031-L172\nImmobilier en Maine-et-Loire\nAchat appartement en Maine-et-Loire - Achat bien agricole en Maine-et-Loire - Achat divers en Maine-et-Loire - Achat fonds et/ou murs commerciaux en Maine-et-Loire - Achat garage et parking en Maine-et-Loire - Achat immeuble en Maine-et-Loire - Achat maison en Maine-et-Loire - Achat propriété en Maine-et-Loire - Achat terrain de loisirs, bois, étangs en Maine-et-Loire - Achat terrain à bâtir en Maine-et-Loire - Location appartement en Maine-et-Loire - Location fonds et/ou murs commerciaux en Maine-et-Loire - Location maison en Maine-et-Loire - Viager maison en Maine-et-Loire\n1\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières en Maine-et-Loire\nLocation maison au May-sur-Èvre (49122)\n1 biens\nLocation maison à Avrillé (49240)\n1 biens\nLocation maison à Baracé (49430)\n1 biens\nLocation maison à Chalonnes-sur-Loire (49290)\n1 biens\nLocation maison à Doué-en-Anjou (49700)\n1 biens\nLocation maison à Tiercé (49125)\n1 biens\nLe département de Maine-et-Loire\nLe département du Maine et Loire fait partie de la région Pays de la Loire. Le taux d'activité est de 75,2 % pour un taux de chômage annuel moyen de 8,5 % (8,3 % pour les hommes et 8,8 % pour les femmes). Les salaires nets horaire moyens sont de 12,62 euros. Le département du Maine et Loire compte 39 011 entreprises et les créations d'entreprises sont estimées à 4 317.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 160 notaires et 77 offices notariaux du département du Maine et Loire. Découvrez l'immobilier des notaires en Maine-et-Loire.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

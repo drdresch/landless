@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "pincali.com"
+  ],
+  "region": "MX",
+  "regions": [
+    "MX"
+  ],
+  "source": "pincali.com",
+  "title": "2,331 casas en preventa en Mérida, YUC",
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-merida-yucatan",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:33.526569+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}

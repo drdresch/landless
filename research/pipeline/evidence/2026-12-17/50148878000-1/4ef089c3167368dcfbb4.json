@@ -1,0 +1,186 @@
+{
+  "lanes": [
+    "finditpr.com"
+  ],
+  "region": "PR",
+  "regions": [
+    "PR"
+  ],
+  "source": "finditpr.com",
+  "title": "44, Bda Rivera Calle Joaquin Poupart, Las Piedras",
+  "url": "https://www.finditpr.com/propiedad/44-Bda-Rivera-Calle-Joaquin-Poupart-Las-Piedras-PR-00771/66371",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:31.900491+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/44-Bda-Rivera-Calle-Joaquin-Poupart-Las-Piedras-PR-00771/66371",
+  "canonical": "https://www.finditpr.com/propiedad/44-Bda-Rivera-Calle-Joaquin-Poupart-Las-Piedras-PR-00771/66371",
+  "sha256": "a12248231bc57dbf23d0dfa97e1205247268bee733d89519450078e075d1c74a",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "Located in Bo. Collores, Bda. Rivera, Las Piedras, this property features 2 bedrooms (convertible to 3; there is a 10x8 utility room on the upper level), 1",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Las Piedras,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "114500.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "114500.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "44, Bda Rivera Calle Joaquin Poupart, Las Piedras - Casa en Venta | Findit",
+    "og:description": "Located in Bo. Collores, Bda. Rivera, Las Piedras, this property features 2 bedrooms (convertible to 3; there is a 10x8 utility room on the upper level), 1",
+    "og:url": "https://www.finditpr.com/propiedad/44-Bda-Rivera-Calle-Joaquin-Poupart-Las-Piedras-PR-00771/66371",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/83a3a6d6-f891-4467-8c30-69ea47fe5a4b.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Las Piedras",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "44, Bda Rivera Calle Joaquin Poupart, Las Piedras - Casa en Venta",
+    "twitter:description": "Located in Bo. Collores, Bda. Rivera, Las Piedras, this property features 2 bedrooms (convertible to 3; there is a 10x8 utility room on the upper level), 1",
+    "twitter:image": "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/523c42d4-1907-495b-b0e2-af6f61692250.jpg",
+    "sentry-trace": "dfe9ec806c654f36877df7aa9d5d094b-8be4cdf963e5e930-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=dfe9ec806c654f36877df7aa9d5d094b,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.7473560843814147,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "44, Bda Rivera Calle Joaquin Poupart, Las Piedras",
+      "description": "Located in Bo. Collores, Bda. Rivera, Las Piedras, this property features 2 bedrooms (convertible to 3; there is a 10x8 utility room on the upper level), 1 bathroom, a living room, dining room, kitchen, and laundry area. It spans 116.72 m² and includes a terrace with a Galvalume roof. The sale includes a stove, a 500-gallon water cistern, and 2 air conditioning units. Offered at $114,500 (or best offer). Call to schedule an appointment; we can assist you in securing the best financing.----\n\nBo Collores, Bda Rivera, Las Piedras, consta de 2 habitaciones convertibles a 3 (tiene un utility room en el parte de arriba 10x8), 1 baño, sala, comedor, cocina, loundry, cuenta con 116.72m2 y terraza con techo galvalum, incluye, estufa, cisterna de 500 galones, 2 consolas de aire, precio $114,500 OMO, llama para citas le ayudamos a obtener el mejor financiamiento. ",
+      "url": "https://www.finditpr.com/propiedad/44-Bda-Rivera-Calle-Joaquin-Poupart-Las-Piedras-PR-00771/66371",
+      "image": [
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/523c42d4-1907-495b-b0e2-af6f61692250.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/6ab4d6c6-bf2a-40e0-8880-335ac3ca4a91.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/9e083a1b-372b-4908-9aff-fdf9e6e0953d.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/83a3a6d6-f891-4467-8c30-69ea47fe5a4b.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/8d8287b5-04b0-433b-ad00-ec7a17c56c8e.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/d9d478f7-636d-4c4b-912a-8ec4d8380e7b.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/eb47a076-adad-4dcf-9baa-ad9aec0b7c88.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/ba90cddc-3e2b-4f1b-8d34-a27aeed3e74e.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/51c379e7-d536-4547-9c4c-24bf834fb3cc.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/a3f28e2a-3063-4316-915b-e88fdeee9abb.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/3d615346-9108-41e5-a272-24b1283fba72.jpg",
+        "https://amplia-images.s3.us-east-1.amazonaws.com/property/vwq6OPipPMx7I8xJLfW1YPyTzIQmCKIY/86bc0f4f-9b4f-4214-92b1-df959c6bb98e.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "44, Bda Rivera Calle Joaquin Poupart",
+        "addressLocality": "Las Piedras",
+        "addressRegion": "PR",
+        "postalCode": "00771",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.183334,
+        "longitude": -65.863351
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "114500.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 3,
+      "numberOfBathroomsTotal": 1,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 782,
+        "unitCode": "FTK"
+      },
+      "additionalType": "https://schema.org/House",
+      "yearBuilt": 1978,
+      "provider": {
+        "@type": "Organization",
+        "name": "Amplia MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Las Piedras",
+          "item": "https://www.finditpr.com/las-piedras/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "44, Bda Rivera Calle Joaquin Poupart",
+          "item": "https://www.finditpr.com/propiedad/44-Bda-Rivera-Calle-Joaquin-Poupart-Las-Piedras-PR-00771/66371"
+        }
+      ]
+    }
+  ],
+  "text": "44, Bda Rivera Calle Joaquin Poupart, Las Piedras - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nLas Piedras\n/\n44, Bda Rivera Calle Joaquin Poupart\n44, Bda Rivera Calle Joaquin Poupart\nLas Piedras, PR 00771\nGuardarCompartirReportarDestacar\nDestacar\n12 fotos\n44, Bda Rivera Calle Joaquin Poupart\nLas Piedras, PR 00771\n$114,500\nCasa en venta\n3 cuartos\n1 baño\n782 ft2\nFindit ID: 66371\nPublicado hace 30 días\n$114,500\nFindit ID: 66371\nPublicado hace 30 días\nCasa en venta\n3 cuartos\n1 baño\n782 ft2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nLocated in Bo. Collores, Bda. Rivera, Las Piedras, this property features 2 bedrooms (convertible to 3; there is a 10x8 utility room on the upper level), 1 bathroom, a living room, dining room, kitchen, and laundry area. It spans 116.72 m² and includes a terrace with a Galvalume roof. The sale includes a stove, a 500-gallon water cistern, and 2 air conditioning units. Offered at $114,500 (or best offer). Call to schedule an appointment; we can assist you in securing the best financing.----\nBo Collores, Bda Rivera, Las Piedras, consta de 2 habitaciones convertibles a 3 (tiene un utility room en el parte de arriba 10x8), 1 baño, sala, comedor, cocina, loundry, cuenta con 116.72m2 y terraza con techo galvalum, incluye, estufa, cisterna de 500 galones, 2 consolas de aire, precio $114,500 OMO, llama para citas le ayudamos a obtener el mejor financiamiento.\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: 1978\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 18.18333, -65.86335\nInterior\nCuartos: 3\nAire Acondicionado: --\nBaños Completos: 1\nMedios Baños: --\nEspacios de estacionamientos: --\nTipo de estacionamiento: Garage\nPiso: --\nExterior\nÁrea exterior: 116 m2\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Irving Guzman(787) •••-••••Mostrar\nJK REALTY(787) •••-••••Mostrar\nInformación de la fuente\nMLS: Amplia MLSMLS ID: PRE892DE\nÚltima actualización:17 nov 2026, 8:44 AM\nCopyright, Red Ventures Coqui LLC.. La información se considera confiable pero no está garantizada. La información proporcionada es exclusivamente para el uso personal y no comercial de los consumidores. Se puede utilizar solo con el propósito de identificar posibles propiedades que los consumidores puedan estar interesado en comprar o alquilar.\nExplora más en Las Piedras\nCasas en venta en Las Piedras\nCasas en venta en 00771\nCasas baratas en venta en Las Piedras\nCasas en venta en Boqueron\nCasas en venta en Collores\nCasas en venta en Quebrada Arenas\nCasas en venta en Pueblo de Las Piedras\nPropiedades Similares\nPr 917, Km 1.8, Las Piedras\n$190,000\nPr 917, Km 1.8\nLas Piedras 00771 PR\n2 cuartos\n2 baños\n1,344 ft2\nCasa en venta\nRE/MAX REAL REALTY\nPublicado hace 1 día\n#50, Olympic Hills, Las Piedras\nOpcionada\n$279,900\n#50, Olympic Hills\nLas Piedras 00771 PR\n3 cuartos\n2 baños\n342.998 m2\nCasa en venta\nPREMIER PROPERTIES\nPublicado hace 1 día\nPr 922, Km 0.4 Bo. Collores, Las Piedras\n$245,000\nPr 922, Km 0.4 Bo. Collores\nLas Piedras 00771 PR\n3 cuartos\n3 baños\n975.017 m2\nCasa en venta\nEXP REALTY PUERTO RICO\nPublicado hace 1 día\nPueblos Cercanos\nHumacao\nJuncos\nNaguabo\nSan Lorenzo\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

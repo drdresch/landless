@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "pincali.com"
+  ],
+  "region": "MX",
+  "regions": [
+    "MX"
+  ],
+  "source": "pincali.com",
+  "title": "133 casas en preventa en El Marqués, QRO",
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-el-marques-queretaro",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:32.646710+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}

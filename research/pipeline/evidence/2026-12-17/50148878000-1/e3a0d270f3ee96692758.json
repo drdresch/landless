@@ -1,0 +1,555 @@
+{
+  "lanes": [
+    "immonot.com"
+  ],
+  "region": "FR",
+  "regions": [
+    "FR"
+  ],
+  "source": "immonot.com",
+  "title": "Achat Maison",
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:34.292396+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html",
+  "sha256": "eef7b76fb6e74b695dcda402a75f39c212919f4f219bf663b9df6593728fb07c",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Morbihan Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Morbihan avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Morbihan avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Bretagne",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R53/achat-maison-a-vendre-bretagne.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Morbihan (56)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Morbihan avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Morbihan Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D56/achat-maison-a-vendre-morbihan.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Les Fougerêts (56200)",
+                  "description": "Centre Bourg, et prox. de LA GACILLY (-10mns), pavillon neuf de plain pied, orienté sud comprenant Entrée, séjour salon avec conduit (chem./Poele), cuisine aménagée et équipée, ouvrant sur terrasse d'env. 60 m² (partie couverte), chambre parentale avec dressing, et salle d'eau privative, ainsi que W.C. avec lave-mains, buanderie, coin nuit desservant 3 chambres avec placard, salle de bains et W.C. avec lave-mains. Garage attenant avec cellier. Autre garage attenant en ossature bois. Autre terrasse au Nord. jardin clos et aménagé de 1466 m².",
+                  "sku": "0000012873__w17968105047587346",
+                  "mpn": "0000012873__w17968105047587346",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012873__w17968105047587346/achat-maison-a-vendre-56200-les-fougerets-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17968105047587346_1796811183762/maison-en-vente-les-fougerets-56200-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012873__w17968105047587346/achat-maison-a-vendre-56200-les-fougerets-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "336320",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP DOUETTÉ - DOUETTÉ-ROBIC - Notaires associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "20 quai Surcouf",
+                        "postalCode": "35600",
+                        "addressLocality": "Redon",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012873__w17968105047587346/achat-maison-a-vendre-56200-les-fougerets-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Le Faouët (56320)",
+                  "description": "Nouveau , petite maison de type longère offrant une vie de plain pied, possédant le tout à l'égout et chauffage électrique et poêle à bois. Elle se compose: entré dans la pièce de vie, salle/salon avec poêle à bois , une chambre , cuisine, salle de bain avec wc et coin buanderie ; étage 1 : dgt desservant 2 chambres, wc et lave main .",
+                  "sku": "0000015191_56081-2599",
+                  "mpn": "0000015191_56081-2599",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000015191_56081-2599/achat-maison-a-vendre-56320-le-faouet-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/d6d1831af2f60ba487141aed7e9d144276e0c94c_20260430170414/maison-en-vente-le-faouet-56320-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000015191_56081-2599/achat-maison-a-vendre-56320-le-faouet-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "104992",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "LAW-RIANT, Notaires Associés",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Siège social",
+                        "postalCode": "56100",
+                        "addressLocality": "Lorient",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000015191_56081-2599/achat-maison-a-vendre-56320-le-faouet-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Hennebont (56700)",
+                  "description": "Edifiée sur un terrain de 311m², maison de 125m²au calme, beaux volumes, elle comprend, une entrée, cuisine AE, salon ou chambre donnant sur la terrasse, salle d'eau, WC. A L'étage, une cuisine AE, un grand séjour salon avec balcon, deux chambres, une salle d'eau, bureau placard WC. Un grand garage, des combles aménageables.",
+                  "sku": "0000012878_56029-1415",
+                  "mpn": "0000012878_56029-1415",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012878_56029-1415/achat-maison-a-vendre-56700-hennebont-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/aec6dffbc2224f7fd5fd39f1196dec2c9ec2caa3_20261211170045/maison-en-vente-hennebont-56700-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012878_56029-1415/achat-maison-a-vendre-56700-hennebont-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "293560",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES BLAVET OCEAN",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 place du Général de Gaulle",
+                        "postalCode": "56700",
+                        "addressLocality": "Hennebont",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012878_56029-1415/achat-maison-a-vendre-56700-hennebont-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Vannes (56000)",
+                  "description": ". VANNES Casernes/Hôpital, maison très soignée comprenant : . rdc : hall d'entrée avec placard et débarras, petit garage/motos vélos, chaufferie gaz + ballon d'eau chaude solaire, 1 grande chambre avec accès extérieur, salle d'eau et WC suspendu (possibilité locatif étudiant) . à l'étage : palier desservant séjour-salon avec cheminée et insert le tout donnant sur belle terrasse avec store banne et accès jardin, cuisine ouverte équipée, 1 chambre, WC avec lave-mains, . 2ème étage : salle d'eau avec WC, débarras, 3 chambres, . grenier sur toute la maison avec escalier escamotable . jardin 630 m² avec 2 accès possibles, carport avec abri de jardin attenant",
+                  "sku": "0000012858_56003-1455",
+                  "mpn": "0000012858_56003-1455",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012858_56003-1455/achat-maison-a-vendre-56000-vannes-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/d312a2b47ccdb95dd88eb8ad975deb6e2cb31c1b_20261210171309/maison-en-vente-vannes-56000-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012858_56003-1455/achat-maison-a-vendre-56000-vannes-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "520000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "ETUDE GRANDJEAN, LE PORT, WATREMEZ, BELLEC et De BOERDERE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "5 place de la Libération",
+                        "postalCode": "56000",
+                        "addressLocality": "Vannes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012858_56003-1455/achat-maison-a-vendre-56000-vannes-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Nivillac (56130)",
+                  "description": "A découvrir cette maison composée au rez-de-chaussée, d'un salon séjour constituant un espace de vie agréable, une cuisine indépendante, une chambre, ainsi qu'une salle d'eau avec WC. À l'étage, un palier dessert une chambre, une salle de bains, un WC indépendant et un grenier, offrant un espace de rangement supplémentaire ou un potentiel d'aménagement selon vos projets (bureau, chambre, dressing...). Implantée sur un terrain d'environ 450 m², cette maison permet de profiter d'un extérieur appréciable. Idéale premier achat ou investissement.",
+                  "sku": "0000012823_56014-775",
+                  "mpn": "0000012823_56014-775",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012823_56014-775/achat-maison-a-vendre-56130-nivillac-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/e8989051c37076cee25bd6a579fdcfc686bfca05_20261208135846/maison-en-vente-nivillac-56130-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012823_56014-775/achat-maison-a-vendre-56130-nivillac-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "173250",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Line LEGOFF et Tangui LE CALVEZ BERTHELEME",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "56-58 rue de Nantes",
+                        "postalCode": "56130",
+                        "addressLocality": "La Roche-Bernard",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012823_56014-775/achat-maison-a-vendre-56130-nivillac-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Évriguet (56490)",
+                  "description": "IDEAL INVESTISSEMENT ou PREMIER ACHAT, dans hameau, en impasse, MAISON d'HABITATION mitoyenne sur un côté, ayant : - RDC : pièce de vie avec coin cuisine, insert bois, chambre, cellier, salle d'eau et wc. Grand grenier sur toute la surface de la maison. Jardin de 614m². Assainissement non conforme. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques: www.georisques.gouv.fr - Classe énergie : G - Classe climat : C - Montant estimé des dépenses annuelles d'énergie pour un usage standard : 1250 à 1710 € (base 2022) - Prix Hon. Négo Inclus : 48 950 € dont 8,78% Hon. Négo TTC charge acq. Prix Hors Hon. Négo :45 000 € - Réf : 05910 - Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques: www.georisques.gouv.fr",
+                  "sku": "4000000056051391",
+                  "mpn": "4000000056051391",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/4000000056051391/achat-maison-a-vendre-56490-evriguet-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/JPG/56051391-1/maison-en-vente-evriguet-56490-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/4000000056051391/achat-maison-a-vendre-56490-evriguet-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "48950",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOT'TERRES DE BROCELIANDE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "4 rue Ville en Bois",
+                        "postalCode": "56430",
+                        "addressLocality": "Mauron",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/4000000056051391/achat-maison-a-vendre-56490-evriguet-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Le Faouët (56320)",
+                  "description": "LE FAOUET (#Morbihan56) - Idéalement situé en plein centre du Faouët, cet immeuble à usage mixte d'habitation et de commerce offre un potentiel exceptionnel pour un projet professionnel et/ou résidentiel. Description de l'immeuble : - Rez-de-chaussée : Un spacieux local commercial composé de trois pièces lumineuses avec sanitaires. Ce local offre une grande flexibilité d'aménagement et convient parfaitement à tout type de commerce. - 1er et 2ème étages : Un appartement en duplex comprenant une cuisine aménagée et équipée ouverte sur un salon chaleureux, deux chambres confortables et deux salles d'eau avec WC.  - Extérieurs : Une agréable cour à l'arrière de l'immeuble abrite une ancienne habitation à rénover. Ce bâtiment annexe représente une opportunité rare pour agrandir l'espace habitable ou créer un espace professionnel supplémentaire. Atouts majeurs : Emplacement stratégique au centre-ville du Faouët, garantissant visibilité et attractivité commerciale. Possibilité d'exploiter le rez-de-chaussée pour tout type de commerce. Logement indépendant, offrant la possibilité d'un revenu locatif. Potentiel d'extension ou de création grâce à l'annexe à rénover. Environnement agréable et dynamique, propice au développement d'une activité commerciale. Ne manquez pas cette belle opportunité d'investir dans un immeuble au fort potentiel, alliant charme de l'ancien et perspectives de valorisation. Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www. georisques. gouv. fr",
+                  "sku": "0000012862_56071-2748",
+                  "mpn": "0000012862_56071-2748",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012862_56071-2748/achat-maison-a-vendre-56320-le-faouet-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/142acc5716be32d14de8509c670b5cdae6b94aa7_20261216090934/maison-en-vente-le-faouet-56320-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012862_56071-2748/achat-maison-a-vendre-56320-le-faouet-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "262940",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRE PARTENAIRE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "15 place Stenfort",
+                        "postalCode": "56110",
+                        "addressLocality": "Gourin",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012862_56071-2748/achat-maison-a-vendre-56320-le-faouet-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Locmalo (56160)",
+                  "description": "A 2 pas de GUEMENE-SUR-SCORFF et de ses commodités; maison de 5 pièces principales. A rénover; elle propose: salon/séjour, cuisine/salle à manger, 3 chambres, salle d'eau, wc; garage. Grenier complet, sur dalle béton, au-dessus. Le tout sur un beau terrain d'environ 1066 m². A vite venir visiter... Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr \"ENGLISH VERSION\": Nearby GUEMENE-SUR-SCORFF and its amenities, house with 5 main rooms. To renovate; it offers: living room, kitchen/dining room, 3 bedrooms, shower room, wc; garage. Full attic, on concrete slab, above. Beautiful garden of approx 1066 square meters. Come and visit quickly... Information on the risks to which this property is exposed is available on the Geohazards website: www.georisquess.gouv.fr",
+                  "sku": "0000012825_56075-2558",
+                  "mpn": "0000012825_56075-2558",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2558/achat-maison-a-vendre-56160-locmalo-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/6b4f633ba52b118dcd61a9710157cc67617cffa0_20261215125645/maison-en-vente-locmalo-56160-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2558/achat-maison-a-vendre-56160-locmalo-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "69180",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Olivier ARENS, Danièle PERON, Arnaud LEDAN et Laetitia GUILLOUCHE - POUDELET",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 rue Fortune",
+                        "postalCode": "56160",
+                        "addressLocality": "Guémené-sur-Scorff",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2558/achat-maison-a-vendre-56160-locmalo-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Guémené-sur-Scorff (56160)",
+                  "description": "Centre bourg; à proximité directe des commodités; maison en pierres de 4 pièces principales. Avec quelques travaux à prévoir; elle propose: séjour avec cheminée (insert), salle à manger, cuisine, wc. Et, à l'étage: 2 chambres, salle de bains/wc. Grenier complet au-dessus. Aussi, une dépendance en pierres. Le tout sur un terrain d'environ 310 m². A venir découvrir... Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr ENGLISH VERSION\": Located in the town center, in the immediate vicinity of amenities, this stone house comprises 4 main rooms. While some renovation work is required, the property offers a living room with a fireplace (fitted with an insert), a dining room, a kitchen, and a WC. Upstairs, there are 2 bedrooms and a bathroom with a WC. There is also a full attic above, as well as a stone outbuilding. The property is set on a plot of approximately 310 m². Well worth a visit! Information on the risks to which this property is exposed is available on the Geohazards website: www.georisquess.gouv.fr",
+                  "sku": "0000012825_56075-2542",
+                  "mpn": "0000012825_56075-2542",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2542/achat-maison-a-vendre-56160-guemene-sur-scorff-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/36720a51ebd4859c890feb2d970439ecf776e366_20261215162801/maison-en-vente-guemene-sur-scorff-56160-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2542/achat-maison-a-vendre-56160-guemene-sur-scorff-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "53300",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Olivier ARENS, Danièle PERON, Arnaud LEDAN et Laetitia GUILLOUCHE - POUDELET",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 rue Fortune",
+                        "postalCode": "56160",
+                        "addressLocality": "Guémené-sur-Scorff",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2542/achat-maison-a-vendre-56160-guemene-sur-scorff-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Guémené-sur-Scorff (56160)",
+                  "description": "Centre bourg, à proximité directe de toutes les commodités; Maison en pierres de 4 pièces principales. A rafraîchir; elle propose: cuisine aménage/salle à manger. A l'étage: salon/séjour, wc, salle d'eau, chambre. Au second: chambre et grenier. Aussi, une courette à l'arrière de la maison. Belle opportunité... A venir découvrir... Les informations sur les risques auxquels ce bien est exposé sont disponibles sur le site Géorisques : www.georisques.gouv.fr \"ENGLISH VERSION\": Town centre, close to all amenities; Stone house with 4 main rooms. To refresh; it offers: fitted kitchen/dining room. Upstairs: lounge/living room, toilet, shower room, bedroom. On the second floor: bedroom and attic. Also, a small courtyard at the back of the house. Great opportunity... Come and discover... Information on the risks to which this property is exposed is available on the Geohazards website: www.georisquess.gouv.fr",
+                  "sku": "0000012825_56075-2269",
+                  "mpn": "0000012825_56075-2269",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2269/achat-maison-a-vendre-56160-guemene-sur-scorff-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/6a6c4073f5ae4508e3bfc0be50b1b14012135d4b_20261119114651/maison-en-vente-guemene-sur-scorff-56160-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2269/achat-maison-a-vendre-56160-guemene-sur-scorff-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "39975",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Olivier ARENS, Danièle PERON, Arnaud LEDAN et Laetitia GUILLOUCHE - POUDELET",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 rue Fortune",
+                        "postalCode": "56160",
+                        "addressLocality": "Guémené-sur-Scorff",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012825_56075-2269/achat-maison-a-vendre-56160-guemene-sur-scorff-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Lanester (56600)",
+                  "description": "Idéal première acquisition ou investissement locatif, maison de type 4 avec 3 chambres , cuisine aménagée, séjour donnant sur jardin clos de 330 m2 Garage en dépendance . A visiter",
+                  "sku": "0000015189_56083-1175",
+                  "mpn": "0000015189_56083-1175",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000015189_56083-1175/achat-maison-a-vendre-56600-lanester-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/33983b55b237438384418bd6ceb7aa377fae5cd1_20261215164652/maison-en-vente-lanester-56600-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000015189_56083-1175/achat-maison-a-vendre-56600-lanester-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "187896",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS RABASTE LE BELLER PARCHEMINER, Notaires",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "158 rue Jean Jaurès",
+                        "postalCode": "56600",
+                        "addressLocality": "Lanester",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000015189_56083-1175/achat-maison-a-vendre-56600-lanester-morbihan.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Gonnery (56920)",
+                  "description": "Maison située en hyper centre de la commune de Saint-Gonnery avec vie de plain pied, proche écoles et commerces, composée de : - Au sous-sol : garage, buanderie, ancienne chaufferie, - Au rez-de-chaussée : entrée, cuisine aménagée et équipée (four, plaque, hotte) ouverte sur séjour-salon avec poêle à bois, couloir, deux chambres avec placard, salle d'eau, wc, - Au-dessus : grenier, Parking enrobé et jardin avec portillon donnant accès au plan d'eau communal. Prestations : ouvertures PVC double vitrage, poêle à bois, radiateurs électriques récents,..",
+                  "sku": "0000012869_56062-2391",
+                  "mpn": "0000012869_56062-2391",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012869_56062-2391/achat-maison-a-vendre-56920-saint-gonnery-morbihan.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/7248750d3650ea3ae0767d749dac54467df4ecf5_20261215152121/maison-en-vente-saint-gonnery-56920-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012869_56062-2391/achat-maison-a-vendre-56920-saint-gonnery-morbihan.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "127300",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Stéphane PENGAM et Sandra GUILLO",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "89 rue Nationale",
+                        "postalCode": "56300",
+                        "addressLocality": "Pontivy",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012869_56062-2391/achat-maison-a-vendre-56920-saint-gonnery-morbihan.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Morbihan Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n1 288 Annonces immobilières\nde notaires de maison à vendre dans le Morbihan\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nMorbihan (56)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n14 photos\n336 320 €\nAchat - maison Les Fougerêts 56200\nCentre Bourg, et prox. de LA GACILLY (-10mns), pavillon neuf de plain pied,\norienté sud comprenant Entrée, séjour salon avec conduit (chem./Poele), cuisine\naménagée et équipée, ouvrant sur terrasse d'env. 60 m² (partie couverte),\nchambre parentale avec dressing, et salle d'eau privative, ainsi que W.C. avec\nlave-mains, buanderie, coin nuit desservant 3 chambres avec placard, salle de\nbains et W.C. avec lave-mains. Garage attenant avec cellier. Autre garage\nattenant en ossature bois. Autre terrasse au Nord. jardin clos et aménagé de\n1466 m².\n126 m²\n1 466 m²\n6\n4\nRéf : 143/307M\n8 photos\n104 992 €\nAchat - maison Le Faouët 56320\nNouveau , petite maison de type longère offrant une vie de plain pied, possédant\nle tout à l'égout et chauffage électrique et poêle à bois. Elle se compose:\nentré dans la pièce de vie, salle/salon avec poêle à bois , une chambre ,\ncuisine, salle de bain avec wc et coin buanderie ; étage 1 : dgt desservant 2\nchambres, wc et lave main .\n84 m²\n151 m²\n4\n3\nRéf : 56081-2599\n11 photos\n293 561 €\nAchat - maison Hennebont 56700\nEdifiée sur un terrain de 311m², maison de 125m²au calme, beaux volumes, elle\ncomprend, une entrée, cuisine AE, salon ou chambre donnant sur la terrasse,\nsalle d'eau, WC. A L'étage, une cuisine AE, un grand séjour salon avec balcon,\ndeux chambres, une salle d'eau, bureau placard WC. Un grand garage, des combles\naménageables.\n125 m²\n311 m²\n6\n3\nRéf : 56029-1415\n26 photos\n520 000 €\nAchat - maison Vannes 56000\n. VANNES Casernes/Hôpital, maison très soignée comprenant : . rdc : hall\nd'entrée avec placard et débarras, petit garage/motos vélos, chaufferie gaz +\nballon d'eau chaude solaire, 1 grande chambre avec accès extérieur, salle d'eau\net WC suspendu (possibilité locatif étudiant) . à l'étage : palier desservant\nséjour-salon avec cheminée et insert le tout donnant sur belle terrasse avec\nstore banne et accès jardin, cuisine ouverte équipée, 1 chambre, WC avec\nlave-mains, . 2ème étage : salle d'eau avec WC, débarras, 3 chambres, . grenier\nsur toute la maison avec escalier escamotable . jardin 630 m² avec 2 accès\npossibles, carport avec abri de jardin attenant\n146 m²\n630 m²\nRéf : 56003-1455\n15 photos\n173 250 €\nAchat - maison Nivillac 56130\nA découvrir cette maison composée au rez-de-chaussée, d'un salon séjour\nconstituant un espace de vie agréable, une cuisine indépendante, une chambre,\nainsi qu'une salle d'eau avec WC. À l'étage, un palier dessert une chambre, une\nsalle de bains, un WC indépendant et un grenier, offrant un espace de rangement\nsupplémentaire ou un potentiel d'aménagement selon vos projets (bureau, chambre,\ndressing...). Implantée sur un terrain d'environ 450 m², cette maison permet de\nprofiter d'un extérieur appréciable. Idéale premier achat ou investissement.\n76 m²\n450 m²\n3\n2\nRéf : 56014-775\n9 photos\n48 950 €\nAchat - maison Évriguet 56490\nIDEAL INVESTISSEMENT ou PREMIER ACHAT, dans hameau, en impasse, MAISON\nd'HABITATION mitoyenne sur un côté, ayant : - RDC : pièce de vie avec coin\ncuisine, insert bois, chambre, cellier, salle d'eau et wc. Grand grenier sur\ntoute la surface de la maison. Jardin de 614m². Assainissement non conforme. Les\ninformations sur les risques auxquels ce bien est exposé sont disponibles sur le\nsite Géorisques: www.georisques.gouv.fr - Classe énergie : G - Classe climat : C\n- Montant estimé des dépenses annuelles d'énergie pour un usage standard : 1250\nà 1710 € (base 2022) - Prix Hon. Négo Inclus : 48 950 € dont 8,78% Hon. Négo TTC\ncharge acq. Prix Hors Hon. Négo :45 000 € - Réf : 05910 - Les informations sur\nles risques auxquels ce bien est exposé sont disponibles sur le site Géorisques:\nwww.georisques.gouv.fr\n61 m²\n614 m²\n2\n1\nRéf : 05910\n15 photos\n262 940 €\nAchat - maison Le Faouët 56320\nLE FAOUET (#Morbihan56) - Idéalement situé en plein centre du Faouët, cet\nimmeuble à usage mixte d'habitation et de commerce offre un potentiel\nexceptionnel pour un projet professionnel et/ou résidentiel. Description de\nl'immeuble : - Rez-de-chaussée : Un spacieux local commercial composé de trois\npièces lumineuses avec sanitaires. Ce local offre une grande flexibilité\nd'aménagement et convient parfaitement à tout type de commerce. - 1er et 2ème\nétages : Un appartement en duplex comprenant une cuisine aménagée et équipée\nouverte sur un salon chaleureux, deux chambres confortables et deux salles d'eau\navec WC. - Extérieurs : Une agréable cour à l'arrière de l'immeuble abrite une\nancienne habitation à rénover. Ce bâtiment annexe représente une opportunité\nrare pour agrandir l'espace habitable ou créer un espace professionnel\nsupplémentaire. Atouts majeurs : Emplacement stratégique au centre-ville du\nFaouët, garantissant visibilité et attractivité commerciale. Possibilité\nd'exploiter le rez-de-chaussée pour tout type de commerce. Logement indépendant,\noffrant la possibilité d'un revenu locatif. Potentiel d'extension ou de création\ngrâce à l'annexe à rénover. Environnement agréable et dynamique, propice au\ndéveloppement d'une activité commerciale. Ne manquez pas cette belle opportunité\nd'investir dans un immeuble au fort potentiel, alliant charme de l'ancien et\nperspectives de valorisation. Les informations sur les risques auxquels ce bien\nest exposé sont disponibles sur le site Géorisques : www. georisques. gouv. fr\n192 m²\n276 m²\n6\n2\nRéf : 56071-2748\n16 photos\n69 180 €\nAchat - maison Locmalo 56160\nA 2 pas de GUEMENE-SUR-SCORFF et de ses commodités; maison de 5 pièces\nprincipales. A rénover; elle propose: salon/séjour, cuisine/salle à manger, 3\nchambres, salle d'eau, wc; garage. Grenier complet, sur dalle béton, au-dessus.\nLe tout sur un beau terrain d'environ 1066 m². A vite venir visiter... Les\ninformations sur les risques auxquels ce bien est exposé sont disponibles sur le\nsite Géorisques : www.georisques.gouv.fr \"ENGLISH VERSION\": Nearby\nGUEMENE-SUR-SCORFF and its amenities, house with 5 main rooms. To renovate; it\noffers: living room, kitchen/dining room, 3 bedrooms, shower room, wc; garage.\nFull attic, on concrete slab, above. Beautiful garden of approx 1066 square\nmeters. Come and visit quickly... Information on the risks to which this\nproperty is exposed is available on the Geohazards website:\nwww.georisquess.gouv.fr\n80 m²\n1 066 m²\n5\n3\nRéf : 56075-2558\n13 photos\n53 300 €\nAchat - maison Guémené-sur-Scorff 56160\nCentre bourg; à proximité directe des commodités; maison en pierres de 4 pièces\nprincipales. Avec quelques travaux à prévoir; elle propose: séjour avec cheminée\n(insert), salle à manger, cuisine, wc. Et, à l'étage: 2 chambres, salle de\nbains/wc. Grenier complet au-dessus. Aussi, une dépendance en pierres. Le tout\nsur un terrain d'environ 310 m². A venir découvrir... Les informations sur les\nrisques auxquels ce bien est exposé sont disponibles sur le site Géorisques :\nwww.georisques.gouv.fr ENGLISH VERSION\": Located in the town center, in the\nimmediate vicinity of amenities, this stone house comprises 4 main rooms. While\nsome renovation work is required, the property offers a living room with a\nfireplace (fitted with an insert), a dining room, a kitchen, and a WC. Upstairs,\nthere are 2 bedrooms and a bathroom with a WC. There is also a full attic above,\nas well as a stone outbuilding. The property is set on a plot of approximately\n310 m². Well worth a visit! Information on the risks to which this property is\nexposed is available on the Geohazards website: www.georisquess.gouv.fr\n88 m²\n313 m²\n4\n2\nRéf : 56075-2542\n11 photos\n39 975 €\nAchat - maison Guémené-sur-Scorff 56160\nCentre bourg, à proximité directe de toutes les commodités; Maison en pierres de\n4 pièces principales. A rafraîchir; elle propose: cuisine aménage/salle à\nmanger. A l'étage: salon/séjour, wc, salle d'eau, chambre. Au second: chambre et\ngrenier. Aussi, une courette à l'arrière de la maison. Belle opportunité... A\nvenir découvrir... Les informations sur les risques auxquels ce bien est exposé\nsont disponibles sur le site Géorisques : www.georisques.gouv.fr \"ENGLISH\nVERSION\": Town centre, close to all amenities; Stone house with 4 main rooms. To\nrefresh; it offers: fitted kitchen/dining room. Upstairs: lounge/living room,\ntoilet, shower room, bedroom. On the second floor: bedroom and attic. Also, a\nsmall courtyard at the back of the house. Great opportunity... Come and\ndiscover... Information on the risks to which this property is exposed is\navailable on the Geohazards website: www.georisquess.gouv.fr\n72 m²\n35 m²\n4\n2\nRéf : 56075-2269\n10 photos\n187 896 €\nAchat - maison Lanester 56600\nIdéal première acquisition ou investissement locatif, maison de type 4 avec 3\nchambres , cuisine aménagée, séjour donnant sur jardin clos de 330 m2 Garage en\ndépendance . A visiter\n79 m²\n330 m²\n4\n3\nRéf : 56083-1175\n15 photos\n127 300 €\nAchat - maison Saint-Gonnery 56920\nMaison située en hyper centre de la commune de Saint-Gonnery avec vie de plain\npied, proche écoles et commerces, composée de : - Au sous-sol : garage,\nbuanderie, ancienne chaufferie, - Au rez-de-chaussée : entrée, cuisine aménagée\net équipée (four, plaque, hotte) ouverte sur séjour-salon avec poêle à bois,\ncouloir, deux chambres avec placard, salle d'eau, wc, - Au-dessus : grenier,\nParking enrobé et jardin avec portillon donnant accès au plan d'eau communal.\nPrestations : ouvertures PVC double vitrage, poêle à bois, radiateurs\nélectriques récents,..\n70 m²\n1 203 m²\n3\n2\nRéf : 56062-2391\nImmobilier dans le Morbihan\nAchat appartement dans le Morbihan - Achat bien agricole dans le Morbihan - Achat divers dans le Morbihan - Achat fonds et/ou murs commerciaux dans le Morbihan - Achat garage et parking dans le Morbihan - Achat immeuble dans le Morbihan - Achat maison dans le Morbihan - Achat propriété dans le Morbihan - Achat terrain de loisirs, bois, étangs dans le Morbihan - Achat terrain à bâtir dans le Morbihan - Location appartement dans le Morbihan - Location fonds et/ou murs commerciaux dans le Morbihan - Location garage et parking dans le Morbihan - Location maison dans le Morbihan - Vente interactive appartement dans le Morbihan - Vente interactive maison dans le Morbihan - Viager appartement dans le Morbihan - Viager maison dans le Morbihan\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans le Morbihan\nAchat maison au Faouët (56320)\n20 biens\nAchat maison à Gourin (56110)\n33 biens\nAchat maison à Guidel (56520)\n20 biens\nAchat maison à Lorient (56100)\n35 biens\nAchat maison à Ploemeur (56270)\n29 biens\nAchat maison à Ploërdut (56160)\n20 biens\nAchat maison à Pontivy (56300)\n39 biens\nAchat maison à Vannes (56000)\n33 biens\nLe département du Morbihan\nDans le département du Morbihan, les créations d'entreprises s'élèvent à 4 493. Ce qui s'accompagne d'un bon tissu économique avec 42 493 entreprises au total. Les 177 hypermarchés et supermarchés témoignent de ce dynamisme. Tout cela participe au maintien des services publics avec 207 bureaux de poste, 91 collèges et 57 lycées.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 184 notaires et 96 offices notariaux du département du Morbihan. Découvrez l'immobilier des notaires dans le Morbihan.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

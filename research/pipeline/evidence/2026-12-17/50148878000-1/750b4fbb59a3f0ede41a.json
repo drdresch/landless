@@ -1,0 +1,433 @@
+{
+  "lanes": [
+    "agent-reach"
+  ],
+  "leadTags": [
+    "grange",
+    "lodge",
+    "school"
+  ],
+  "region": "OR",
+  "regions": [
+    "OR"
+  ],
+  "title": "13651 NE River Rd, Gervais, OR 97026 - MLS 474515134 - Coldwell Banker",
+  "url": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:31.410794+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/",
+  "canonical": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/",
+  "sha256": "6385b84c7444c78e7d0c8e8dde4eb52e977287f9ea986d7d97ea4db9229fe0ee",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "For Sale - 13651 NE River Rd, Gervais, OR - $299,000. View details, map and photos of this single family property with 0 bedrooms and 1 total baths. MLS# 474515134.",
+    "keywords": "13651 NE River Rd, Gervais, OR, 97026, single family, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "13651 NE River Rd, Gervais, OR 97026 - MLS 474515134 - Coldwell Banker",
+    "og:description": "For Sale - 13651 NE River Rd, Gervais, OR - $299,000. View details, map and photos of this single family property with 0 bedrooms and 1 total baths. MLS# 474515134.",
+    "og:image": "https://m.cbhomes.com/p/283/474515134/430DF58bBaa0489/original.webp",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/oregon-real-estate/",
+            "name": "Oregon Real Estate"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/marion-county/",
+            "name": "Marion County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/gervais/",
+            "name": "Gervais"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/or/97026/",
+            "name": "97026"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "13651 NE River Rd"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/",
+          "name": "13651 NE River Rd, Gervais, OR 97026",
+          "image": [
+            "https://m1.cbhomes.com/p/283/474515134/430DF58bBaa0489/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/5460FA17cf504a1/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/6399714669aD400/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/13482bc59Bd849C/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/458655670525404/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/e2140F8D642B4ad/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/3c48DA1F13E04B2/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/E5083B3fb05d42D/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/6a66A9Ec51794eD/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/C604aaEc5D764A1/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/bfF3E56dab2C41E/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/2176C84D0E374D1/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/aFf80c5B4442488/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/5A1f6e601f5B4BA/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/a8C6E99F5B1d492/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/adc032EAF53B4fd/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/E2eeF4A7ba1b41A/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/7f452D27792A42E/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/B5b90B3EC9A04fd/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/9527213eAcE44F7/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/C8DBC296C7A0461/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/3F3d31C524014ec/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/f398591C36274b0/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/910F5D987BE647D/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/05213Ec5bD13418/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/Bb0294d58ce9445/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/3c82206B1cb94d4/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/0FB9BA89A6c2474/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/09E07f536ACd459/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/4E2a83BF6EA144D/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/A7dE301c84844b1/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/1728FB2ea6A64AB/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/85f4aAdcDb644Cd/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/B0EFc195053D433/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/15c1A499A75e43F/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/FB430696edf040f/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/aBD137eC54d349D/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/c13ccA5f4f29474/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/e8a07c1420e04f4/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/166Fe8001C29468/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/2464538BD1E14f9/full.webp",
+            "https://m1.cbhomes.com/p/283/474515134/C22fEb9223C54ED/full.webp",
+            "https://m.cbhomes.com/p/283/474515134/833F274D5ADd4B0/full.webp"
+          ],
+          "description": "Discover the property 13651 NE River Rd, Gervais, OR 97026 for sale. Unique opportunity to own a piece of Willamette Valley history. Currently operated as an antique collective. This one acre property is zoned EFU, buyer to do due diligence on acceptable uses. The bones are solid on the building that was once the Fairfield grange hall. Updated electrical panel, remodeled bathroom, recent roof repair and chimney work done. Well inspected and septic tank pumped in 2026.",
+          "datePosted": "2026-08-29T00:00:00-04:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 299000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/"
+          },
+          "mainEntity": {
+            "@type": "SingleFamilyResidence",
+            "numberOfBathroomsTotal": 1,
+            "numberOfFullBathrooms": 1,
+            "yearBuilt": "1927",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": "1800",
+              "unitCode": "FTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "13651 NE River Rd",
+              "addressLocality": "Gervais",
+              "addressRegion": "OR",
+              "postalCode": "97026",
+              "addressCountry": "US"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 45.1158332824707,
+              "longitude": -122.97755432128906
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Interior Features",
+                "value": "Hardwood Floors"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Full Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Main - Full Baths",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Primary Bedroom",
+                "value": "Main"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Exterior Features",
+                "value": "Public Road, Yard"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Parking Features",
+                "value": "Off Street, RV Access/Parking"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Marion"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "W on River RD from French Prairie RD, On the South Side of the Street."
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Elementary School",
+                "value": "Gervais"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Middle School",
+                "value": "Gervais"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "High School",
+                "value": "Gervais"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Community Name",
+                "value": "170 - Marion Co: Except Salem and Keizer"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Type",
+                "value": "Wood Stove"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Fuel",
+                "value": "Electricity"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Sewer",
+                "value": "Septic Tank"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water",
+                "value": "Well"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Well",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Detached",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Architectural Style",
+                "value": "Lodge, Other"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Basement Desc.",
+                "value": "Full Basement"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Roof",
+                "value": "Metal"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Windows",
+                "value": "Vinyl Frames"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Stories/Levels",
+                "value": "2"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Square Feet",
+                "value": "1, 800"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Year Built",
+                "value": "1927"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Condition",
+                "value": "Resale"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "43, 560"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size",
+                "value": "1 to 2.99 Acres"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Frontage",
+                "value": "Paved"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Features",
+                "value": "Level, Public Road"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Year",
+                "value": "2025"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash, Conventional"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Legal Description",
+                "value": "ACRES 1.00"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Disclosures/Reports",
+                "value": "Disclosure"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property ID",
+                "value": "514876"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/283/474515134/430DF58bBaa0489/original.webp"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "13651 NE River Rd, Gervais, OR 97026 - MLS 474515134 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Gervais\nHomes for Rent in Gervais\nCondos & Townhomes in Gervais\nOpen Houses in Gervais\nRecent Sales in Gervais\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Gervais\nReal Estate Offices in Gervais\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nOregon Real Estate\nMarion County\nGervais\n97026\n13651 NE River Rd\n13651 NE River Rd Gervais, OR 97026\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/43\nSee This Home\nSave This Listing\nShare This Link\nClose\nView All Photos\n$299,000\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nFor Sale\nActive\nSingle Family\n1 Full Bath\n1,800 Sq. Ft.\nSave\nHide\nContact\nShare\n43 Photos\nMap & Location\nStreet View\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/43\nMap & Location\nView larger map and directions on Google Maps\nStreet View\nSorry, Street View is not available for this address.\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nUnique opportunity to own a piece of Willamette Valley history. Currently operated as an antique collective. This one acre property is zoned EFU, buyer to do due diligence on acceptable uses. The bones are solid on the building that was once the Fairfield grange hall. Updated electrical panel, remodeled bathroom, recent roof repair and chimney work done. Well inspected and septic tank pumped in 2026.\nFull Property Details\nFull Property Details for 13651 NE River Rd\nGeneral\nPrice: $299,000\nTaxes: (2025)\nStatus: Active\nType: Single Family\nSource: RWMLS\nMLS ID: 474515134\nUpdated: 11/13/2026\nAdded to Site: 110 day(s) ago\nInterior\nInterior Features: Hardwood Floors\nRooms\nBathrooms\nTotal Bathrooms: 1\nFull Bathrooms: 1\nMain - Full Baths: 1\nBedrooms\nPrimary Bedroom: Main\nExterior\nExterior Features: Public Road, Yard\nParking\nParking Features: Off Street, RV Access/Parking\nLocation\nCounty: Marion\nDriving Directions: W on River RD from French Prairie RD, On the South Side of the Street.\nSchool Information\nElementary School: Gervais\nMiddle School: Gervais\nHigh School: Gervais\nCommunity\nCommunity Name: 170 - Marion Co: Except Salem and Keizer\nHeating & Cooling\nHeating Type: Wood Stove\nHeating Fuel: Electricity\nUtilities\nSewer: Septic Tank\nWater: Well\nWell: Yes\nStructural Information\nProperty Detached: Yes\nArchitectural Style: Lodge, Other\nBasement Desc.: Full Basement\nRoof: Metal\nWindows: Vinyl Frames\nStories/Levels: 2\nSquare Feet: 1,800\nYear Built: 1927\nProperty Condition: Resale\nLot Features\nLot Size (Acres): 1\nLot Size (Sq. Ft.): 43,560\nLot Size: 1 to 2.99 Acres\nFrontage: Paved\nLot Features: Level, Public Road\nFinancial Considerations\nTax Year: 2025\nTerms: Cash, Conventional\nDisclosures and Reports\nLegal Description: ACRES 1.00\nDisclosures/Reports: Disclosure\nProperty ID: 514876\nQuickly Find Out More\nListed by eXp Realty, LLC (888) 814-9613, Natasha Stille (503) 453-4879\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nSee This Home\nSee This HomeClose\nSee This Home\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nComment optional\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nListing agentMeet the Listing agent\n— 13651 NE River Rd —\nNatasha Stille\neXp Realty, LLC\n888-814-9613\n503-453-4879\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nSchools\nSchools serving 13651 NE River Rd\nSchool District:Gervais School District 1\nNameGradesDistance\nBrooks Elementary School\n150 Douglas Avenue Northeast, Gervais, OR 97026K-54 mi\nGervais Middle School\n300 Douglas Avenue Northeast, Gervais, OR 970266-84.1 mi\nGervais High School\n300 E Douglas St, Gervais, OR 970269-124.2 mi\nDisclaimer:\nSchool attendance boundaries provided by ATTOM Data Solutions and are for reference only. Contact the school directly to verify enrollment eligibility.\nPrice & Sales History\nPrice & Sales History for 13651 NE River Rd\nGet Price Alerts and Save Property\nDate\nDetails\nPrice\nChange\nSource\n11/13/2026\nPrice Reduced\n$299,000\n-6.27%\nMLS\n10/07/2026\nPrice Reduced\n$319,000\n-1.85%\nMLS\n8/29/2026\nListed\n$325,000\n225%\nMLS\n11/06/2025\nSold\n$100,000\n—\nPublic Record\nGet Price Alerts and Save Property\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nTax History\nTax History for 13651 NE River Rd\nYear\nProperty Taxes\nChange\nTax Assessment\nChange\n2025\n100%\n$166,680\n100%\n2025\n100%\n100%\n2024\n100%\n100%\n2023\n100%\n100%\n2022\n100%\n100%\n2021\n100%\n100%\n2020\n—\n—\nDisclaimer: Historical tax information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nEstimate the Cost\nEstimate the Cost for 13651 NE River Rd\nPurchase Price\n$\nDown Payment\nPercentage\n%\n$ Amount\n$\nInterest Rate\n%\nLoan Type\n30 Year Fixed15 Year Fixed5/1 ARM\nInsurance (Yearly)\n$\nProperty Tax (Yearly)\n$\nUpdate\n*These costs are estimates, and the interest rates assume exceptional credit standing.\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nListed by eXp Realty, LLC (888) 814-9613, Natasha Stille (503) 453-4879\n13651 NE River Rd, Gervais, OR 97026 (MLS# 474515134) is a\nSingle Family property with 0 bedrooms and 1 full bathroom.\n13651 NE River Rd is currently listed for $299,000 and was received on August 29, 2026.\nWant to learn more about 13651 NE River Rd?\nDo you have questions about finding other\nSingle Family\nreal estate for sale\nin Gervais?\nYou can browse all Gervais real estate or\ncontact a Coldwell Banker agent to request more information.\nTour this property\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nAll information provided is deemed reliable but is not guaranteed and should be independently verified. The content relating to real estate for sale on this web site comes in part from the IDX program of the RMLS of Portland Oregon. Real estate listings held by brokerage firms other than Coldwell Banker Bain are marked with the RMLS logo and detailed information about these properties includes the names of the listing brokers. Copyright © 2026 RMLS, Portland, Oregon. Last updated: Dec 16 2026 10:13PM\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Bain and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}

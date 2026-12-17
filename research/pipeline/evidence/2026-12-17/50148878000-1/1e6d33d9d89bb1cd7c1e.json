@@ -1,0 +1,161 @@
+{
+  "lanes": [
+    "circaoldhouses.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "circaoldhouses.com",
+  "title": "",
+  "url": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:31.865265+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/",
+  "canonical": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/",
+  "sha256": "c27ff6e704c9970c296a3def12ed0f017161ff5934fc688db1933f55362fd014",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0",
+    "format-detection": "telephone=no",
+    "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+    "og:locale": "en_US",
+    "og:type": "article",
+    "og:title": "The Wiley Daniel House: Private Retreat With Guest Accommodations on 78+ Acres",
+    "og:description": "THE WILEY DANIEL HOUSE. Private retreat with guest accommodations, historic ties to Jack Daniel (his brother Wiley built this farm, they shared many porch moments). Located only 30 miles from Huntsville, and a scenic drive of just over an hour to Nashville and Chattanooga. Bring the family, the horses and your favorite farm animals. The […]",
+    "og:url": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/",
+    "og:site_name": "CIRCA Old Houses",
+    "article:publisher": "https://www.facebook.com/CircaHouses",
+    "og:image": "https://circaoldhouses.com/wp-content/uploads/2026/12/9-Back-St-Mulberry-TN-37359-1.jpeg",
+    "og:image:width": "2048",
+    "og:image:height": "1365",
+    "og:image:type": "image/jpeg",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@circahouses",
+    "twitter:label1": "Est. reading time",
+    "twitter:data1": "2 minutes",
+    "generator": "Powered by Slider Revolution 6.7.34 - responsive, Mobile-Friendly Slider Plugin for WordPress with comfortable drag and drop interface.",
+    "fo-verify": "8a1d886a-f49f-44fd-83c4-0758de8c2af3",
+    "msapplication-TileImage": "https://circaoldhouses.com/wp-content/uploads/2024/10/cropped-circafavicon-270x270.png"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/",
+          "url": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/",
+          "name": "The Wiley Daniel House: Private Retreat With Guest Accommodations on 78+ Acres - CIRCA Old Houses",
+          "isPartOf": {
+            "@id": "https://circaoldhouses.com/#website"
+          },
+          "primaryImageOfPage": {
+            "@id": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/#primaryimage"
+          },
+          "image": {
+            "@id": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/#primaryimage"
+          },
+          "thumbnailUrl": "https://circaoldhouses.com/wp-content/uploads/2026/12/9-Back-St-Mulberry-TN-37359-1.jpeg",
+          "datePublished": "2026-12-14T15:01:34+00:00",
+          "breadcrumb": {
+            "@id": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/#breadcrumb"
+          },
+          "inLanguage": "en-US",
+          "potentialAction": [
+            {
+              "@type": "ReadAction",
+              "target": [
+                "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/"
+              ]
+            }
+          ]
+        },
+        {
+          "@type": "ImageObject",
+          "inLanguage": "en-US",
+          "@id": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/#primaryimage",
+          "url": "https://circaoldhouses.com/wp-content/uploads/2026/12/9-Back-St-Mulberry-TN-37359-1.jpeg",
+          "contentUrl": "https://circaoldhouses.com/wp-content/uploads/2026/12/9-Back-St-Mulberry-TN-37359-1.jpeg",
+          "width": 2048,
+          "height": 1365
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://circaoldhouses.com/property/the-wiley-daniel-house-private-retreat-with-guest-accommodations-on-78-acres/#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": "https://circaoldhouses.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Properties",
+              "item": "https://circaoldhouses.com/property/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "The Wiley Daniel House: Private Retreat With Guest Accommodations on 78+ Acres"
+            }
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://circaoldhouses.com/#website",
+          "url": "https://circaoldhouses.com/",
+          "name": "CIRCA Old Houses",
+          "description": "Old Houses For Sale and Historic Real Estate Listings",
+          "publisher": {
+            "@id": "https://circaoldhouses.com/#organization"
+          },
+          "potentialAction": [
+            {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://circaoldhouses.com/?s={search_term_string}"
+              },
+              "query-input": {
+                "@type": "PropertyValueSpecification",
+                "valueRequired": true,
+                "valueName": "search_term_string"
+              }
+            }
+          ],
+          "inLanguage": "en-US"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://circaoldhouses.com/#organization",
+          "name": "CIRCA Old Houses",
+          "url": "https://circaoldhouses.com/",
+          "logo": {
+            "@type": "ImageObject",
+            "inLanguage": "en-US",
+            "@id": "https://circaoldhouses.com/#/schema/logo/image/",
+            "url": "https://circaoldhouses.com/wp-content/uploads/2024/10/cropped-circafavicon.png",
+            "contentUrl": "https://circaoldhouses.com/wp-content/uploads/2024/10/cropped-circafavicon.png",
+            "width": 512,
+            "height": 512,
+            "caption": "CIRCA Old Houses"
+          },
+          "image": {
+            "@id": "https://circaoldhouses.com/#/schema/logo/image/"
+          },
+          "sameAs": [
+            "https://www.facebook.com/CircaHouses",
+            "https://x.com/circahouses",
+            "http://instagram.com/circahouses",
+            "http://www.pinterest.com/circahouses",
+            "https://www.youtube.com/channel/UCckFIPWwiZhSc1cqrqPq7Bg"
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "The Wiley Daniel House: Private Retreat With Guest Accommodations on 78+ Acres - CIRCA Old Houses\nLogin\nRegister\nFavorites 0\nOLD HOUSES FOR SALE\nSearch for an Old House\nListings By State\nOld Houses For Sale Map\nNational Trust for Historic Preservation Houses\nLISTINGS WE LOVE\nSearch Old Houses for Sale by State\nInns and Bed + Breakfasts for Sale\nFarmhouses for Sale\nFixer-Uppers for Sale\nHouses For Sale By Famous Architects\nLuxury Historic Houses for Sale\nConverted Houses for Sale\nMid-Century Modern Houses for Sale\nHouses for Sale on the National Register of Historic Places\nBOOK\nTHE MAGAZINE\nTRUSTED PROS\nAgent & Broker Directory\nSUBMIT YOUR BUSINESS\nAntiques\nArchitectural Photography\nArchitectural Salvage\nDesign Professionals\nHardware & Metalwork\nLighting\nTile\nPaint & Plaster\nPreservation Consultants\nWallpaper\nWindows\nWoodwork\nLIST A HOUSE\nSubmit a Listing\nBenefits of Listing on CIRCA\nTestimonials + Press\nFrequently Asked Questions\nMenu\nOLD HOUSES FOR SALE\nSearch for an Old House\nListings By State\nOld Houses For Sale Map\nNational Trust for Historic Preservation Houses\nLISTINGS WE LOVE\nSearch Old Houses for Sale by State\nInns and Bed + Breakfasts for Sale\nFarmhouses for Sale\nFixer-Uppers for Sale\nHouses For Sale By Famous Architects\nLuxury Historic Houses for Sale\nConverted Houses for Sale\nMid-Century Modern Houses for Sale\nHouses for Sale on the National Register of Historic Places\nBOOK\nTHE MAGAZINE\nTRUSTED PROS\nAgent & Broker Directory\nSUBMIT YOUR BUSINESS\nAntiques\nArchitectural Photography\nArchitectural Salvage\nDesign Professionals\nHardware & Metalwork\nLighting\nTile\nPaint & Plaster\nPreservation Consultants\nWallpaper\nWindows\nWoodwork\nLIST A HOUSE\nSubmit a Listing\nBenefits of Listing on CIRCA\nTestimonials + Press\nFrequently Asked Questions\nAccount\nCreate a Listing\nLogin\nRegister\nFavorites\n0\nAll StatesArkansasAlabamaAlaskaArizonaCaliforniaColoradoConnecticutDelawareFloridaGeorgiaHawaiiIdahoIllinoisIndianaIowaKansasKentuckyLouisianaMaineMarylandMassachusettsMichiganMinnesotaMississippiMissouriMontanaNebraskaNevadaNew HampshireNew JerseyNew MexicoNew YorkNorth CarolinaNorth DakotaOhioOklahomaOregonPennsylvaniaRhode IslandSouth CarolinaSouth DakotaTennesseeTexasUtahVermontVirginiaWashingtonWest VirginiaWisconsinWyomingDistrict of ColumbiaAlbertaLabradorNew BrunswickNova ScotiaNorth West TerritoriesPrince Edward IslandSaskatchewanBritish ColumbiaManitobaNewfoundlandNunavutOntarioQuebecYukonYucatánPuerto RicoBavariaBerlinBrandenburgBremenHamburgHesseLower SaxonyMecklenburg-VorpommernNorth Rhine-WestphaliaRhineland-PalatinateSaarlandSaxonySaxony-AnhaltSchleswig-HolsteinThuringiaGersIstriaGaliciaTasmaniaQueenslandPorto District\nAll CountriesUnited StatesCanadaSwitzerlandUnited KingdomMexicoGermanyColombiaLuxembourgFranceCroatiaSpainAustraliaPortugalBulgaria\nClear\nSearch\nAny$1,000$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000\nMin. Price\nAny$500$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000\nAny$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000$20,000,000\nMax. Price\nAny$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000$150,000\nStyle\nAdobeArt Deco / ModerneArts & CraftsBarnCapeCarriage House / StableCharleston SingleChateauesqueChurchCoastal CottageColonialColonial RevivalContemporaryCreole CottageDutch ColonialEarly Classical RevivalEastlakeEclecticEnglish ManorFederalFolk VictorianFoursquareFrench NormandyFrench CountryGeorgianGothic RevivalGreek RevivalItalianateKit HouseLog CabinMediterraneanMid-Century ModernMillNeoclassicalOtherPrairieQueen AnneRomanesque RevivalRomantic RevivalSaltboxSecond EmpireShingle StyleShotgunSpanish ColonialSteamboat GothicStick StyleTudor\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nSearch\nAll StatesArkansasAlabamaAlaskaArizonaCaliforniaColoradoConnecticutDelawareFloridaGeorgiaHawaiiIdahoIllinoisIndianaIowaKansasKentuckyLouisianaMaineMarylandMassachusettsMichiganMinnesotaMississippiMissouriMontanaNebraskaNevadaNew HampshireNew JerseyNew MexicoNew YorkNorth CarolinaNorth DakotaOhioOklahomaOregonPennsylvaniaRhode IslandSouth CarolinaSouth DakotaTennesseeTexasUtahVermontVirginiaWashingtonWest VirginiaWisconsinWyomingDistrict of ColumbiaAlbertaLabradorNew BrunswickNova ScotiaNorth West TerritoriesPrince Edward IslandSaskatchewanBritish ColumbiaManitobaNewfoundlandNunavutOntarioQuebecYukonYucatánPuerto RicoBavariaBerlinBrandenburgBremenHamburgHesseLower SaxonyMecklenburg-VorpommernNorth Rhine-WestphaliaRhineland-PalatinateSaarlandSaxonySaxony-AnhaltSchleswig-HolsteinThuringiaGersIstriaGaliciaTasmaniaQueenslandPorto District\nAll CountriesUnited StatesCanadaSwitzerlandUnited KingdomMexicoGermanyColombiaLuxembourgFranceCroatiaSpainAustraliaPortugalBulgaria\nAny$1,000$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000\nMin. Price\nAny$500$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000\nAny$5,000$10,000$50,000$75,000$100,000$150,000$200,000$250,000$300,000$350,000$400,000$450,000$500,000$550,000$600,000$650,000$700,000$750,000$800,000$850,000$900,000$950,000$1,000,000$1,500,000$2,000,000$2,500,000$3,000,000$4,000,000$5,000,000$7,500,000$10,000,000$15,000,000$20,000,000\nMax. Price\nAny$1,000$2,000$3,000$4,000$5,000$7,500$10,000$15,000$20,000$25,000$30,000$40,000$50,000$75,000$100,000$150,000\nStyle\nAdobeArt Deco / ModerneArts & CraftsBarnCapeCarriage House / StableCharleston SingleChateauesqueChurchCoastal CottageColonialColonial RevivalContemporaryCreole CottageDutch ColonialEarly Classical RevivalEastlakeEclecticEnglish ManorFederalFolk VictorianFoursquareFrench NormandyFrench CountryGeorgianGothic RevivalGreek RevivalItalianateKit HouseLog CabinMediterraneanMid-Century ModernMillNeoclassicalOtherPrairieQueen AnneRomanesque RevivalRomantic RevivalSaltboxSecond EmpireShingle StyleShotgunSpanish ColonialSteamboat GothicStick StyleTudor\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nAny0.25 acres0.5 acres0.75 acres1 acres2 acres5 acres10 acres20 acres50 acres100 acres\nOther Features\nStone HouseNational Trust for Historic PreservationHas a Mansard RoofCraftsman BungalowMid-Century ModernGreek RevivalLuxury5+ Acres\"Painted Lady\" VictorianCastle or ChateauLocated in an Urban AreaBuilt by a Famous ArchitectBuilt Before 1830Rustic CabinFixer-UpperA House Converted From Something Else (a Church, Lighthouse, Mill, etc.)Inn / Bed + BreakfastLocated in New York's Hudson ValleyHas a Barn on the Premises\"Jewel Box\" (Under 1500 sqft)Has a Large Porch\nSearch\nSave Search\nClear\nHome\nFor Sale\nSingle-Family\nThe Wiley Daniel House: Private Retreat With Guest Accommodations on 78+ Acres\nShare on:\nWhatsApp\nPinterest\nFacebook\nX\nLinkedIn\nEmail\nThe Wiley Daniel House: Private Retreat With Guest Accommodations on 78+ Acres\n9 Back Street, Mulberry, Lincoln County, Middle Tennessee, Tennessee, 37359, United States\nFeatured\nFor Sale\n$1,923,600\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nBy submitting this image to Realtracs Inc, the User grants to Realtracs Inc an unrestricted license to use the image in compilations of properties and in other ways authorized by the Board of Directors.\nShare on:\nWhatsApp\nPinterest\nFacebook\nX\nLinkedIn\nEmail\nFeatured\nFor Sale\nThe Wiley Daniel House: Private Retreat With Guest Accommodations on 78+ Acres\n9 Back Street, Mulberry, Lincoln County, Middle Tennessee, Tennessee, 37359, United States\n$1,923,600\nDescription\nTHE WILEY DANIEL HOUSE. Private retreat with guest accommodations, historic ties to Jack Daniel (his brother Wiley built this farm, they shared many porch moments). Located only 30 miles from Huntsville, and a scenic drive of just over an hour to Nashville and Chattanooga. Bring the family, the horses and your favorite farm animals. The setting is private and level, sit on your porch to take in the magnificent sunrise and sunset! Are you looking for a sustainable independent lifestyle? Enjoy multiple sources of water, including county water, a year-round creek, pond, well, and seasonal springs. Watch the Deer and Wild Turkeys. Birdwatching is a treat. The all organic pastures provide excellent grazing and hay. Take your favorite horse for a ride on the forest trails and the open pastures The rock-bottom creek borders the property 3000ft, accessible for recreation and fishing. It flows to the Elk River and you can paddle it all year. The historic home is currently in use as B&B, as well as a separate guest cottage with excellent reviews. All visitors really love the historic value of the home, its story, and the authentic decorations. As well as the Peacocks, Scottish Highland Cattle, Sheep, Chickens, Geese, Horses and Donkeys, and although these animals do not convey, it shows you all the life this beautiful estate sustains.. Minutes to Jack Daniel’s Distillery in Lynchburg and Fayetteville, there is always something fun to do nearby. Lots of incredible musicians make their home in these Tennessee hollows, you never know who you may run into in these friendly communities. Close enough to Nashville, it offers great space for your recording studio, and no worries about your drum solo in the middle of the night. There’s music in them hills, and you can feel it within these walls too!\nDetails\nProperty ID 933942\n4\nBedrooms\n4.1\nBathrooms\nSquare Footage 3685\nLot Size 78.9\nYear Built 1900\nStyleFolk Victorian\nProperty Website\nUpdated on December 14, 2026 at 3:01 pm\n+ 38\nAddress\nAddress: 9 Back St.\nCity: Mulberry\nState: Tennessee\nZip/Postal Code: 37359\nCountry: United States\nContact Agent\nRyan Kent\nAccess Realty\n[email protected](931) 625-6007\nSimilar Listings\nFor Sale\n$3,300,000\nArkland: Main House, Smokehouse, Cabin & More on Over 11 Hilltop Acres\n3348 Williamsport Pike, Middle Tennessee, Tennessee, 38487, United States\nBeds: 4\nBaths: 4\n4959\nSingle-Family\nBobby Johnson & Cynthia Lindsey\n1 day ago\nFor Sale\nNational Register of Historic Places\n$569,000\nBeautifully Preserved c. 1885 Shingle Style Home\n1212 Chickasaw Road, Chickasaw Heights, Paris, Henry County, West Tennessee, Tennessee, 38242, United States\nBeds: 4\nBaths: 4\n3942\nSingle-Family\nLauraWoodruff\n1 week ago\nFor Sale\n$400,000\nBeautiful Restored Victorian Farmhouse\n204 Nine Mile Cross Rd E, Pikeville, TN 37367\nBeds: 4\nBaths: 2\n2944\nSingle-Family\nJohn Rigg\n3 weeks ago\nFor Sale\nNational Register of Historic Places\n$1,895,000\nWalnut Grove | 1792 Limestone and Brick Estate on 6.74 Acres\n924 Laura Street, Gallatin, Sumner County, Middle Tennessee, Tennessee, 37066, United States\nBeds: 4\nBaths: 3\n5224\nSingle-Family\naaronwalker\n3 weeks ago\nRyan Kent\nContact me\nCIRCA is a curated historic house marketplace showcasing the most beautiful old homes for sale all across the country. Go ahead: Browse. Indulge. Find your dream home.\nSEARCH OLD HOUSES FOR SALE\nCHEAP OLD HOUSES\nHGTV\nSUBMIT A LISTING\n[email protected]\nCIRCA AVERAGES 2 MILLION PAGE VIEWS EACH MONTH.\nListing on CIRCA exposes your property to a large niche group of people who are specifically looking to purchase an old house. Your listing will be promoted to hundreds of thousands of old-house lovers.\nPRIVACY POLICY\nTERMS AND CONDITIONS\nCompare listings\nCompare\nClose\nLogin\nRegister\n×\nRemember me\nLost your password?\nLogin\nI agree with your Terms & Conditions\nRegister\nForgot Password\n×\nPlease enter your username or email address. You will receive a link to create a new password via email.\nSubmit\nHave the most beautiful old houses on the market\ndelivered to your inbox every single week!\nEnter your email below to receive our latest listings,\nfeatured favorites and more !\nSUBSCRIBE\nHave the most beautiful old houses on the market\ndelivered to your inbox every single week!\nEnter your email below to receive our latest listings,\nfeatured favorites and more !\nSUBSCRIBE"
+}

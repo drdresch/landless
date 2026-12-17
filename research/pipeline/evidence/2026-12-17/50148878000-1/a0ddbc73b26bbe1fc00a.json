@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "redfin.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "redfin.com",
+  "title": "9300 Old Georgetown Rd, Bethesda, MD 20814",
+  "url": "https://www.redfin.com/MD/Bethesda/9300-Old-Georgetown-Rd-20814/home/10636909",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T20:23:33.848274+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 405: Not Allowed"
+}
