@@ -1,0 +1,91 @@
+{
+  "kind": "existing",
+  "id": "or-days-creek-tiller-trail-303852569",
+  "url": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+  "checkedAt": "2026-12-17T19:45:54.947564+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+  "canonical": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+  "sha256": "326d26c0ddff6902c8f810d145329fe62b7fb14dec78095653db931024263ad1",
+  "meta": {
+    "format-detection": "telephone=no",
+    "": "https://www.zillowstatic.com/static/images/social/share_thumbnail.png",
+    "referrer": "always",
+    "viewport": "width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0",
+    "msapplication-TileColor": "#3366b8",
+    "msapplication-TileImage": "https://www.zillowstatic.com/static/images/logos/zillow-logo-win8-tile.png",
+    "msapplication-config": "none",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
+    "fb:app_id": "172285552816089",
+    "google-translate-customization": "691f1bfccade71b5-c065751219a379dd-g64cedb67f5ea020a-a",
+    "google-signin-clientid": "238648973530.apps.googleusercontent.com",
+    "google-signin-scope": "openid profile email",
+    "google-signin-cookiepolicy": "single_host_origin",
+    "og:site_name": "Zillow",
+    "description": "Zillow has 16 photos of this $119,900 3 beds, 1 bath, 924 sqft manufactured home located at 22210 Tiller Trail Hwy, Days Creek, OR 97429 MLS #303852569.",
+    "author": "Zillow, Inc.",
+    "Copyright": "Copyright (c) 2006-2026 Zillow, Inc.",
+    "ROBOTS": "ALL",
+    "og:type": "zillow_fb:home",
+    "og:zillow_fb:address": "22210 Tiller Trail Hwy",
+    "zillow_fb:beds": "3",
+    "zillow_fb:baths": "1",
+    "zillow_fb:description": "This 924 square feet Mobile / Manufactured home has 3 bedrooms and 1 bathroom. It is located at 22210 Tiller Trail Hwy, Days Creek, OR.",
+    "og:title": "22210 Tiller Trail Hwy, Days Creek, OR 97429 | MLS #303852569 | Zillow",
+    "og:url": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+    "og:image": "https://photos.zillowstatic.com/fp/5545067e9f695f1adf6a2741c6c45488-cc_ft_1536.jpg",
+    "og:description": "This 924 square feet Mobile / Manufactured home has 3 bedrooms and 1 bathroom. It is located at 22210 Tiller Trail Hwy, Days Creek, OR.",
+    "next-head-count": "57",
+    "pod-group-name": "web-platform-render-for-sale-page-sub-app"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "RealEstateListing",
+        "Product"
+      ],
+      "@id": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+      "name": "22210 Tiller Trail Hwy, Days Creek, OR 97429",
+      "url": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/5545067e9f695f1adf6a2741c6c45488-p_d.jpg",
+      "description": "New price! South Umpqua River frontage on 1.03 acres in Days Creek. This 1979 single-wide manufactured home offers 3 bedrooms, 1.5 baths and 924 square feet, all on one level, with a metal roof and forced-air heat. The home site is in FEMA Zone X, an area of minimal flood hazard. The shared well has been serviced by Gilbert Pump & Well, and Sims Electrical recently completed electrical work on the well system. There's room for hobbies and projects, RV parking off the driveway, and views of the river, valley and mountains. Enjoy coffee on the front porch in the morning and afternoons down by the water. The home is ready for updates and your own personal style. Days Creek Charter School (K-12) serves the area. Bring your ideas and make this piece of Southern Oregon your own.",
+      "inLanguage": "en-US",
+      "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "itemOffered": {
+          "@context": "https://schema.org",
+          "@type": "SingleFamilyResidence",
+          "name": "22210 Tiller Trail Hwy, Days Creek, OR 97429",
+          "floorSize": {
+            "@context": "https://schema.org",
+            "@type": "QuantitativeValue",
+            "value": 924
+          },
+          "numberOfBedrooms": 3,
+          "address": {
+            "@context": "https://schema.org",
+            "@type": "PostalAddress",
+            "streetAddress": "22210 Tiller Trail Hwy",
+            "addressLocality": "Days Creek",
+            "addressRegion": "OR",
+            "postalCode": "97429"
+          },
+          "geo": {
+            "@context": "https://schema.org",
+            "@type": "GeoCoordinates",
+            "latitude": 42.94091,
+            "longitude": -123.03169
+          },
+          "url": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/"
+        },
+        "price": 119900,
+        "priceCurrency": "USD",
+        "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ],
+  "text": "22210 Tiller Trail Hwy, Days Creek, OR 97429 | MLS #303852569 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 16 photos\n$119,900\n22210 Tiller Trail Hwy, Days Creek, OR 97429\n3beds\n1baths\n924sqft\nResidential, Manufactured Home\nBuilt in 1979\n1.03 Acres Lot\n$119,600 Zestimate®\n$130/sqft\n$-- HOA\nWhat's special\nAll on one levelSouth umpqua river frontageForced-air heatFema zone xMetal roofShared wellFront porch\nNew price! South Umpqua River frontage on 1.03 acres in Days Creek. This 1979 single-wide manufactured home offers 3 bedrooms, 1.5 baths and 924 square feet, all on one level, with a metal roof and forced-air heat. The home site is in FEMA Zone X, an area of minimal flood hazard. The shared well has been serviced by Gilbert Pump & Well, and Sims Electrical recently completed electrical work on the well system. There's room for hobbies and projects, RV parking off the driveway, and views of the river, valley and mountains. Enjoy coffee on the front porch in the morning and afternoons down by the water. The home is ready for updates and your own personal style. Days Creek Charter School (K-12) serves the area. Bring your ideas and make this piece of Southern Oregon your own.Show more\n5 days\non Zillow\n321\nviews\n21\nsaves\nLikely to sell faster than 97 % nearby\nMonthly payment\nEstimated monthly payment$1,822\nPrincipal & interest$1,547\nMortgage insurance$0\nProperty taxes$170\nHome insurance$105\nHOA fees$0\nUtilitiesNot included\nAll calculations are estimates and provided by Zillow, Inc. for informational purposes only. Actual amounts may vary.\nHOA fees may include property taxes on listings classified as Co-Ops. Contact the listing agent and/or owner for fee details.\nSee how much you could borrow to make a competitive offer.\nGet pre-qualified\nContact agentLoading"
+}

@@ -1,0 +1,16 @@
+{
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-condominio-en-desarrollo-en-merida-yucatan",
+  "title": "Casas en condominio en preventa",
+  "region": "MX",
+  "source": "pincali.com",
+  "lanes": [
+    "pincali.com"
+  ],
+  "regions": [
+    "MX"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:56.756296+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}

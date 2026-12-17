@@ -1,0 +1,490 @@
+{
+  "kind": "existing",
+  "id": "wa-port-angeles-sol-duc-area-2605836",
+  "url": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/",
+  "checkedAt": "2026-12-17T19:45:54.149601+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/",
+  "canonical": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/",
+  "sha256": "cd83602904a7898beef2b021066b031b7cae1ae899b9c9977a1d78c7f84af72a",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "For Sale - 999999 W Hwy, Port Angeles, WA - $225,000. View details, map and photos of this single family property with 3 bedrooms and 1 total baths. MLS# 2605836.",
+    "keywords": "999999 W Hwy, Port Angeles, WA, 98363, single family, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "999999 W Hwy, Port Angeles, WA 98363 - MLS 2605836 - Coldwell Banker",
+    "og:description": "For Sale - 999999 W Hwy, Port Angeles, WA - $225,000. View details, map and photos of this single family property with 3 bedrooms and 1 total baths. MLS# 2605836.",
+    "og:image": "https://m.cbhomes.com/p/277/2605836/0B045e9728f748B/original.webp",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/washington-real-estate/",
+            "name": "Washington Real Estate"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/clallam-county/",
+            "name": "Clallam County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/port-angeles/",
+            "name": "Port Angeles"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/98363/",
+            "name": "98363"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "999999 W Highway"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/",
+          "name": "999999 W Highway, Port Angeles, WA 98363",
+          "image": [
+            "https://m.cbhomes.com/p/277/2605836/0B045e9728f748B/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/31cBc2220db74cf/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/E9EBb25F54b643b/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/189a48E6aB87410/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/97f90BFf167D41D/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/5ACB58BC2AE8483/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/e49DBb71EdEe482/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/cD7912aa0b824F3/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/6E0fB7DC3acB44c/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/61e2cA03b5c24E7/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/83FFfb77B659468/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/0a283ae150Cd43b/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/E99BF7Ea9Df34aF/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/7c149D27631d483/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/4c6f844d877C4C7/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/DD18241a3030463/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/6640e1b5870A412/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/1F104c0566104a7/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/2DFa931fd1dE4ff/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/BD5b9F15fAA3450/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/572FDF98A67D476/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/4FC796418a9F4F9/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/eb77e7665EB24e0/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/42e385D4fd50494/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/8b99708BF3194a1/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/E22e07a36E954d2/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/d32AdC76C84b470/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/f3908a1A6eBd4C0/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/86432Ae80dbB4C5/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/45Fb645FB6A7457/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/82f7A4a6e9AB4FB/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/E49086799F904a3/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/6CF6999E002e4C1/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/51E95a3d29DF4BB/full.webp",
+            "https://m.cbhomes.com/p/277/2605836/9110aeff5131437/full.webp",
+            "https://m1.cbhomes.com/p/277/2605836/Df5fDEaF08b7499/full.webp"
+          ],
+          "description": "Discover the property 999999 W Highway, Port Angeles, WA 98363 for sale. Escape to your own private retreat on 1.79 acres tucked away near the beautiful Sol Duc River & surrounded by established evergreens, this peaceful property offers a charming off-grid cabin equipped for simple, self-sufficient living. Features include a water catchment system, solar panels, generator hookup, cozy wood stove, wood-burning cook stove, propane cooktop, and propane on-demand hot water. With several established garden areas and plenty of room to expand your homesteading dreams, this property is ideal for those seeking privacy, tranquility, and a connection to nature. Whether you're looking for a weekend getaway, recreational retreat, or off-grid homestead, this little slice of the Pacific Northwest offers endless possibilities!",
+          "datePosted": "2026-12-04T00:00:00-05:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 225000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/"
+          },
+          "mainEntity": {
+            "@type": "SingleFamilyResidence",
+            "numberOfBathroomsTotal": 1,
+            "numberOfPartialBathrooms": 1,
+            "numberOfBedrooms": 3,
+            "yearBuilt": "1993",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": "1200",
+              "unitCode": "FTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "999999 W Highway",
+              "addressLocality": "Port Angeles",
+              "addressRegion": "WA",
+              "postalCode": "98363",
+              "addressCountry": "US"
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Interior Features",
+                "value": "Fireplace, Vaulted Ceiling(s), Water Heater, Wired for Generator"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Fireplace",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Number of Fireplaces",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Fireplace(s)",
+                "value": "Wood Burning"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Appliances",
+                "value": "Stove(s)/Range(s)"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Flooring",
+                "value": "Laminate"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "3/4 Bathrooms",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Main Floor Baths",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Main - 3/4 Baths",
+                "value": "1"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Total Bedrooms",
+                "value": "3"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Bedrooms Main",
+                "value": "3"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Amenities",
+                "value": "Deck, Gated Entry, Outbuildings, Propane"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Security/Safety",
+                "value": "Security Gate"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Parking Features",
+                "value": "Off Street"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Area",
+                "value": "928 - Southwest Clallam"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Clallam"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Subdivision",
+                "value": "Beaver"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Building Name",
+                "value": "Klahn short plat"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "From PA head west 11M after Fairholm, Look for realty sign on south side of the road, easement through the turn off to subject property, follow down to the right to the gate. From Sappho 6.3 miles east"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Direction Faces",
+                "value": "South"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "High School District",
+                "value": "Quillayute"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Elementary School",
+                "value": "Forks Elem"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Middle School",
+                "value": "Forks Mid"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "High School",
+                "value": "Forks High"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Type",
+                "value": "Stove/Free Standing"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Heater",
+                "value": "Propane-On Demand"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Sewer",
+                "value": "Septic Tank"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water",
+                "value": "Water Catchment System"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Architectural Style",
+                "value": "Cabin"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Structure Type",
+                "value": "House"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Exterior Const.",
+                "value": "Wood"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Foundation",
+                "value": "Pillar/Post/Pier"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Roof",
+                "value": "Metal"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Entry Location",
+                "value": "Lower"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Square Feet",
+                "value": "1, 200"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Finished Total",
+                "value": "1, 200 Sq. Ft."
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Year Built",
+                "value": "1993"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property Condition",
+                "value": "Good"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property View",
+                "value": "Territorial"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "1.79"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "77, 972"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size Source",
+                "value": "Public Records"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Topography",
+                "value": "Level"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Features",
+                "value": "Dead End Street, Dirt Road, Secluded, Value In Land"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Trees/Vegetation",
+                "value": "Fruit Trees, Garden Space"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Water Front",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Amount",
+                "value": "$909"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Tax Year",
+                "value": "2026"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash, Conventional"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Inclusions",
+                "value": "Stove(s)/Range(s)"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property ID",
+                "value": "1130294490100000"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Number",
+                "value": "1"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/277/2605836/0B045e9728f748B/original.webp"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "999999 W Hwy, Port Angeles, WA 98363 - MLS 2605836 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Port Angeles\nHomes for Rent in Port Angeles\nCondos & Townhomes in Port Angeles\nOpen Houses in Port Angeles\nRecent Sales in Port Angeles\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Port Angeles\nReal Estate Offices in Port Angeles\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nWashington Real Estate\nClallam County\nPort Angeles\n98363\n999999 W Highway\n999999 W Hwy Port Angeles, WA 98363\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/36\nSee This Home\nSave This Listing\nShare This Link\nClose\nView All Photos\n$225,000\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nFor Sale\nActive\nSingle Family\n3 Beds\n1 Partial Bath\n1,200 Sq. Ft.\nUpdated 13 days ago\nListed by Rachel Breed | Ideal Real Estate | (360) 614-5160\nSave\nHide\nContact\nShare\n36 Photos\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/36\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nEscape to your own private retreat on 1.79 acres tucked away near the beautiful Sol Duc River & surrounded by established evergreens, this peaceful property offers a charming off-grid cabin equipped for simple, self-sufficient living. Features include a water catchment system, solar panels, generator hookup, cozy wood stove, wood-burning cook stove, propane cooktop, and propane on-demand hot water. With several established garden areas and plenty of room to expand your homesteading dreams, this property is ideal for those seeking privacy, tranquility, and a connection to nature. Whether you're looking for a weekend getaway, recreational retreat, or off-grid homestead, this little slice of the Pacific Northwest offers endless possibilities!\nFull Property Details\nFull Property Details for 999999 W Hwy\nGeneral\nPrice: $225,000\nTaxes: $909 (2026)\nStatus: Active\nType: Single Family\nSource: NWMLS\nMLS ID: 2605836\nUpdated: 12/4/2026\nAdded to Site: 13 day(s) ago\nInterior\nInterior Features: Fireplace, Vaulted Ceiling(s), Water Heater, Wired for Generator\nFireplace: Yes\nNumber of Fireplaces: 1\nFireplace(s): Wood Burning\nAppliances: Stove(s)/Range(s)\nFlooring: Laminate\nRooms\nBathrooms\nTotal Bathrooms: 1\n3/4 Bathrooms: 1\nMain Floor Baths: 1\nMain - 3/4 Baths: 1\nBedrooms\nTotal Bedrooms: 3\nBedrooms Main: 3\nAdditional Information\nAmenities: Deck, Gated Entry, Outbuildings, Propane\nSecurity/Safety: Security Gate\nParking\nParking Features: Off Street\nLocation\nArea: 928 - Southwest Clallam\nCounty: Clallam\nSubdivision: Beaver\nBuilding Name: Klahn short plat\nDriving Directions: From PA head west 11M after Fairholm, Look for realty sign on south side of the road, easement through the turn off to subject property, follow down to the right to the gate. From Sappho 6.3 miles east\nDirection Faces: South\nSchool Information\nHigh School District: Quillayute\nElementary School: Forks Elem\nMiddle School: Forks Mid\nHigh School: Forks High\nHeating & Cooling\nCooling Type: None\nHeating Type: Stove/Free Standing\nWater Heater: Propane-On Demand\nUtilities\nSewer: Septic Tank\nWater: Water Catchment System\nStructural Information\nArchitectural Style: Cabin\nStructure Type: House\nExterior Const.: Wood\nBasement Desc.: None\nFoundation: Pillar/Post/Pier\nRoof: Metal\nEntry Location: Lower\nSquare Feet: 1,200\nFinished Total: 1,200 Sq. Ft.\nYear Built: 1993\nProperty Condition: Good\nLot Features\nProperty View: Territorial\nLot Size (Acres): 1.79\nLot Size (Sq. Ft.): 77,972\nLot Size Source: Public Records\nTopography: Level\nLot Features: Dead End Street, Dirt Road, Secluded, Value In Land\nTrees/Vegetation: Fruit Trees, Garden Space\nWater Features\nWater Front: Yes\nFinancial Considerations\nTax Amount: $909\nTax Year: 2026\nTerms: Cash, Conventional\nDisclosures and Reports\nSpecial Conditions: None\nInclusions: Stove(s)/Range(s)\nProperty ID: 1130294490100000\nLot Number: 1\nQuickly Find Out More\nListed by Rachel Breed | Ideal Real Estate | (360) 614-5160\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nSee This Home\nSee This HomeClose\nSee This Home\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nComment optional\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nPrice & Sales History\nPrice & Sales History for 999999 W Hwy\nGet Price Alerts and Save Property\nDate\nDetails\nPrice\nChange\nSource\n12/04/2026\nListed\n$225,000\n—\nMLS\nGet Price Alerts and Save Property\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nEstimate the Cost\nEstimate the Cost for 999999 W Hwy\nPurchase Price\n$\nDown Payment\nPercentage\n%\n$ Amount\n$\nInterest Rate\n%\nLoan Type\n30 Year Fixed15 Year Fixed5/1 ARM\nInsurance (Yearly)\n$\nProperty Tax (Yearly)\n$\nUpdate\n*These costs are estimates, and the interest rates assume exceptional credit standing.\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nListed by Rachel Breed | Ideal Real Estate | (360) 614-5160\n999999 W Highway, Port Angeles, WA 98363 (MLS# 2605836) is a\nSingle Family property with 3 bedrooms, 0 full bathrooms and 1 partial bathroom.\n999999 W Highway is currently listed for $225,000 and was received on December 04, 2026.\nWant to learn more about 999999 W Highway?\nDo you have questions about finding other\nSingle Family\nreal estate for sale\nin Port Angeles?\nYou can browse all Port Angeles real estate or\ncontact a Coldwell Banker agent to request more information.\nTour this property\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nListings courtesy of Northwest MLS as distributed by MLS GRID. Based on information submitted to the MLS GRID as of Dec 16 2026 10:4PM. All data is obtained from various sources and may not have been verified by broker or MLS GRID. Supplied Open House Information is subject to change without notice. All information should be independently reviewed and verified for accuracy. Properties may or may not be listed by the office/agent presenting the information. Listing information is provided for consumers' personal, non-commercial use, solely to identify prospective properties for potential purchase; all other use is strictly prohibited and may violate relevant federal and state law. Information deemed reliable but not guaranteed. Copyright © 2026 MLS GRID. All Rights Reserved.\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Bain and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}

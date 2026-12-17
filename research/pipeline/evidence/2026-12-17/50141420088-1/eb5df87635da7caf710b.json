@@ -1,0 +1,184 @@
+{
+  "url": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646",
+  "title": "44, Ave Emerito Estrada Rivera, San Sebastian",
+  "region": "PR",
+  "source": "finditpr.com",
+  "lanes": [
+    "finditpr.com"
+  ],
+  "regions": [
+    "PR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:57.721272+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646",
+  "canonical": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646",
+  "sha256": "36250895a80565854617cdd3729287ccefb0938c6c4dc5002159604bfa76125c",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "STRATEGICALLY LOCATED RESIDENCE WITH A SPACIOUS LAYOUT, JUST STEPS AWAY FROM RESTAURANTS, PHARMACIES, SCHOOLS, AND MORE.\r\nFEATURES A LARGE BACKYARD.\r\n2 LEV",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,San Sebastian,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "248000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "248000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "44, Ave Emerito Estrada Rivera, San Sebastian - Casa en Venta | Findit",
+    "og:description": "STRATEGICALLY LOCATED RESIDENCE WITH A SPACIOUS LAYOUT, JUST STEPS AWAY FROM RESTAURANTS, PHARMACIES, SCHOOLS, AND MORE.\r\nFEATURES A LARGE BACKYARD.\r\n2 LEV",
+    "og:url": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://images.finditpr.com/stellar/PR9125725/4-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m4-8db5e94f5d.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en San Sebastian",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "44, Ave Emerito Estrada Rivera, San Sebastian - Casa en Venta",
+    "twitter:description": "STRATEGICALLY LOCATED RESIDENCE WITH A SPACIOUS LAYOUT, JUST STEPS AWAY FROM RESTAURANTS, PHARMACIES, SCHOOLS, AND MORE.\r\nFEATURES A LARGE BACKYARD.\r\n2 LEV",
+    "twitter:image": "https://images.finditpr.com/stellar/PR9125725/1-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m1-89a88bbb97.jpg",
+    "sentry-trace": "006b3f4ef0d04474b71f33c817f4df88-a10fe762ddd89023-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=006b3f4ef0d04474b71f33c817f4df88,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.9146719325389828,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "44, Ave Emerito Estrada Rivera, San Sebastian",
+      "description": "STRATEGICALLY LOCATED RESIDENCE WITH A SPACIOUS LAYOUT, JUST STEPS AWAY FROM RESTAURANTS, PHARMACIES, SCHOOLS, AND MORE.\r\nFEATURES A LARGE BACKYARD.\r\n2 LEVELS.\r\nUPPER LEVEL: 3 BEDROOMS, 1 BATHROOM.\r\nLOWER LEVEL: 1 BEDROOM, 1 BATHROOM.\r\nSPACIOUS LAYOUT WITH OVER 2,000 SQUARE FEET OF BUILT AREA.\r\nMODERN ITALIAN-STYLE KITCHEN.\r\n2 BATHROOMS.\r\n4 BEDROOMS, AND MORE…\r\nTAKE ADVANTAGE OF THIS OPPORTUNITY!",
+      "url": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646",
+      "image": [
+        "https://images.finditpr.com/stellar/PR9125725/1-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m1-89a88bbb97.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/2-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m2-3ee9955e19.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/3-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m3-b2201a2a9f.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/4-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m4-8db5e94f5d.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/5-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m5-d936e9cf0b.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/6-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m6-48c356dc2c.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/7-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m7-0a2045c75a.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/8-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m8-105bf2464b.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/9-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m9-d7a3d8018e.jpg",
+        "https://images.finditpr.com/stellar/PR9125725/10-3adf6e4bb4840fd2dea1a1e9e8dd4caa-m10-0fa6a20b4d.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "44, Ave Emerito Estrada Rivera",
+        "addressLocality": "San Sebastian",
+        "addressRegion": "PR",
+        "postalCode": "00685",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 18.334059,
+        "longitude": -66.981051
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "248000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 7,
+      "numberOfBathroomsTotal": 4,
+      "floorSize": {
+        "@type": "QuantitativeValue",
+        "value": 1305,
+        "unitCode": "FTK"
+      },
+      "additionalType": "https://schema.org/House",
+      "yearBuilt": 1976,
+      "provider": {
+        "@type": "Organization",
+        "name": "Stellar MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en San Sebastian",
+          "item": "https://www.finditpr.com/san-sebastian/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "44, Ave Emerito Estrada Rivera",
+          "item": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646"
+        }
+      ]
+    }
+  ],
+  "text": "44, Ave Emerito Estrada Rivera, San Sebastian - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nSan Sebastian\n/\n44, Ave Emerito Estrada Rivera\n44, Ave Emerito Estrada Rivera\nSan Sebastian, PR 00685\nGuardarCompartirReportarDestacar\nDestacar\nOpcionada\n10 fotos\n44, Ave Emerito Estrada Rivera\nSan Sebastian, PR 00685\n$248,000\nCasa en venta\n7 cuartos\n4 baños\n1,305 ft2\nFindit ID: 66646\nPublicado hace 23 días\n$248,000\nFindit ID: 66646\nPublicado hace 23 días\nCasa en venta\n7 cuartos\n4 baños\n1,305 ft2\nUbicaciónDirección en Google MapsStreet view\nDescripción\nSTRATEGICALLY LOCATED RESIDENCE WITH A SPACIOUS LAYOUT, JUST STEPS AWAY FROM RESTAURANTS, PHARMACIES, SCHOOLS, AND MORE.\nFEATURES A LARGE BACKYARD.\n2 LEVELS.\nUPPER LEVEL: 3 BEDROOMS, 1 BATHROOM.\nLOWER LEVEL: 1 BEDROOM, 1 BATHROOM.\nSPACIOUS LAYOUT WITH OVER 2,000 SQUARE FEET OF BUILT AREA.\nMODERN ITALIAN-STYLE KITCHEN.\n2 BATHROOMS.\n4 BEDROOMS, AND MORE…\nTAKE ADVANTAGE OF THIS OPPORTUNITY!\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: 1976\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 18.33406, -66.98105\nInterior\nCuartos: 7\nAire Acondicionado: --\nBaños Completos: 3\nMedios Baños: 1\nEspacios de estacionamientos: --\nTipo de estacionamiento: --\nPiso: Loza Italiana\nExterior\nÁrea exterior: 758.646 m2\nElectrodomésticos\nNone\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Sugey Martinez(787) •••-••••Mostrar\nMARTINEZ & ASOCIADOS REAL ESTATE(787) •••-••••Mostrar\nInformación de la fuente\nMLS: Stellar MLSMLS ID: PR9125725\nÚltima actualización:25 nov 2026, 7:50 AM\nLa información del IDX de Stellar MLS se proporciona exclusivamente para uso personal y no comercial, y no puede utilizarse para ningún otro propósito que no sea identificar posibles propiedades en las que los consumidores puedan estar interesados en comprar. La información se considera fiable pero no está garantizada.\nInformación de las propiedades presentada por la agencia MLS local: Bluepath Group LLC - contact@finditpr.com\nExplora más en San Sebastian\nCasas en venta en San Sebastian\nCasas en venta en 00685\nCasas baratas en venta en San Sebastian\nCasas en venta en Aibonito\nCasas en venta en Bahomamey\nCasas en venta en Culebrinas\nCasas en venta en Cibao\nPropiedades Similares\nBo Piedra Blanca, Urb Olivencia, San Sebastian\nOpcionada\n$170,000\nBo Piedra Blanca, Urb Olivencia\nSan Sebastian 00685 PR\n2 cuartos\n2 baños\n1,062 ft2\nCasa en venta\nMARTINEZ & ASOCIADOS REAL ESTATE\nPublicado hace 1 día\n119, Carr 119 Bo Pozas, San Sebastian\nOpcionada\n$415,000\n119, Carr 119 Bo Pozas\nSan Sebastian 00685 PR\n2 cuartos\n3 baños\n1,200 ft2\nCasa en venta\nIRMARY ORAMA\nPublicado hace 1 día\nCarr. 119 Km 31.9, Bo. Hoyamala, Sector Lechuza, San Sebastian\n$425,000\nCarr. 119 Km 31.9, Bo. Hoyamala, Sector Lechuza\nSan Sebastian 00685 PR\n3 cuartos\n5 baños\n2,616 ft2\nCasa en venta\nTropical Coast Properties LLC\nPublicado hace 1 día\nPueblos Cercanos\nIsabela\nMoca\nLas Marias\nAnasco\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

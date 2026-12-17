@@ -1,0 +1,94 @@
+{
+  "url": "https://www.grupocountryhomes.com/propiedad/2390-casa-rustica-con-gran-finca-piscina-climatizada-y-capilla-en-cospeito",
+  "title": "Casa rústica con piscina cubierta, bodega y capilla en Cospeito",
+  "region": "ES",
+  "source": "grupocountryhomes.com",
+  "lanes": [
+    "grupocountryhomes.com"
+  ],
+  "regions": [
+    "ES"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:58.505198+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.grupocountryhomes.com/propiedad/2390-casa-rustica-con-gran-finca-piscina-climatizada-y-capilla-en-cospeito",
+  "canonical": "https://www.grupocountryhomes.com/propiedad/2390-casa-rustica-con-gran-finca-piscina-climatizada-y-capilla-en-cospeito",
+  "sha256": "eae4ea5087c6f70b1cae152efa8f334cb0ae838615d392818e4432d8641f9220",
+  "meta": {
+    "": "IE=edge",
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Finca excepcional en Cospeito con casa de piedra, piscina cubierta, capilla, bodega subterránea y más de 6.000 m² de terreno. En Lugo, Galicia.",
+    "author": "Galician Country Homes",
+    "og:type": "article",
+    "og:locale": "es_ES",
+    "og:locale:alternate": "de_DE",
+    "og:url": "https://www.grupocountryhomes.com/propiedad/2390-casa-rustica-con-gran-finca-piscina-climatizada-y-capilla-en-cospeito",
+    "og:title": "Casa rústica en venta en Cospeito con finca y piscina cubierta",
+    "og:description": "Finca excepcional en Cospeito con casa de piedra, piscina cubierta, capilla, bodega subterránea y más de 6.000 m² de terreno. En Lugo, Galicia.",
+    "og:image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2390/imagenes/17-2390-68792b5a02c6e.jpg",
+    "og:image:secure_url": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2390/imagenes/17-2390-68792b5a02c6e.jpg",
+    "og:image:type": "image/jpeg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@",
+    "twitter:creator": "@",
+    "twitter:title": "Casa rústica en venta en Cospeito con finca y piscina cubierta - Galician Country Homes",
+    "twitter:description": "Finca excepcional en Cospeito con casa de piedra, piscina cubierta, capilla, bodega subterránea y más de 6.000 m² de terreno. En Lugo, Galicia.",
+    "twitter:image:src": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2390/imagenes/17-2390-68792b5a02c6e.jpg"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateListing",
+          "name": "Casa rústica con piscina cubierta, bodega y capilla en Cospeito",
+          "description": "Esta propiedad rústica con más de 1.000 m² construidos conforma un hogar rural de lujo en el corazón de la Terra Chá. Enmarcada en una gran finca con amplios jardines, piscina cubierta, bodega subterránea, capilla, dos merenderos y pozo propio, esta casa en Cospeito ofrece una experiencia de vida en el campo exclusiva y confortable.",
+          "url": "https://www.grupocountryhomes.com/propiedad/2390-casa-rustica-con-gran-finca-piscina-climatizada-y-capilla-en-cospeito",
+          "inLanguage": "es-ES",
+          "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2390/imagenes/17-2390-68792b5a02c6e.jpg",
+          "price": 675000,
+          "priceCurrency": "EUR",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Cospeito",
+            "addressRegion": "Lugo",
+            "addressCountry": "ES"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 43.245651,
+            "longitude": -7.608397
+          },
+          "numberOfRooms": 3,
+          "numberOfBathroomsTotal": 3
+        },
+        {
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Inicio",
+              "item": "https://www.grupocountryhomes.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Propiedades",
+              "item": "https://www.grupocountryhomes.com/comprar/1"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Casa rústica con piscina cubierta, bodega y capilla en Cospeito"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "Casa rústica en venta en Cospeito con finca y piscina cubierta\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea de propietarios\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea propietarios\nVer fotos (40)\nCasa rústica con piscina cubierta, bodega y capilla en Cospeito\nID: 2390\nCospeito - Lugo | Casa rústica\nGalician Rustic\nLugo\nCountry Gold\n675.000 €\nInformación general\nEsta propiedad rústica con más de 1.000 m² construidos conforma un hogar rural de lujo en el corazón de la Terra Chá. Enmarcada en una gran finca con amplios jardines, piscina cubierta, bodega subterránea, capilla, dos merenderos y pozo propio, esta casa en Cospeito ofrece una experiencia de vida en el campo exclusiva y confortable.\nLista para habitar\nPiscina\nGimnasio\nBodega\nCapilla\nEdificable\nFinca grande\nPozo\nVarias edificaciones\nGran casa\nVer más información\nCasa con finca en Cospeito, hogar de lujo con alma rural\nEsta extraordinaria propiedad se encuentra en el corazón de la Terra Chá, a escasos 10 km de Villalba. Situada en el extremo de una pequeña aldea, la propiedad ofrece cercanía a servicios urbanos en un entorno natural rodeado de bosques y prados verdes. El conjunto se asienta sobre un terreno de más de 6.000 m², completamente cerrado por un muro de piedra y setos que garantiza privacidad y seguridad.\nLa finca, bien conectada por pistas asfaltadas, cuenta con dos accesos. En el interior, un amplio camino de piedra conduce hasta la vivienda, dibujando una plaza circular presidida por una fuente ornamental que da la bienvenida al visitante y facilita el flujo de vehículos. La propiedad destaca por sus excelentes acabados, la calidad de los materiales y el estado impecable de todos los espacios, tanto interiores como exteriores.\nUn universo de espacios para una experiencia completa\nEl conjunto arquitectónico suma 1.031 m² construidos distribuidos en múltiples construcciones que se reparten estratégicamente por la finca. Cada edificación mantiene la misma estética de piedra natural, madera y pizarra, creando un conjunto uniforme y armonioso.\nCasa principal con espacios familiares y acabados de lujo\nLa vivienda principal es una gran construcción de dos alturas que destaca por su arquitectura de estilo rústico con acabados de piedra natural, carpintería de madera y tejado de pizarra.\nLa planta baja alberga un recibidor que conduce hacia los diferentes ambientes: un acogedor salón con chimenea de piedra y vigas de madera vista, un cuarto de baño completo y una cocina de grandes dimensiones que actúa como corazón de la vivienda. Este espacio integra comedor y zona de estar con una gran chimenea tipo 'lareira', y cuenta con acceso a zonas auxiliares como lavandería, almacén y barbacoa con horno de leña. La planta baja se completa con un porche cubierto con grandes ventanales, que sirve de transición entre los espacios interiores y exteriores.\nLa planta superior se distribuye en 3 grandes habitaciones. Una de ellas cuenta con acceso a una terraza-galería con vistas a la finca, mientras que otra dispone de cuarto de baño en suite. Un cuarto de baño completo adicional completa esta planta, y ambos baños cuentan con bañera de hidromasaje.\nPiscina cubierta con baño propio y gimnasio\nUna de las joyas de la finca es su piscina cubierta, ubicada en una construcción independiente bajo una espectacular cubierta y con grandes ventanales que conectan con el jardín. Además, este espacio incluye un cuarto de baño completo y un pequeño gimnasio, configurando una zona de bienestar integral.\nUna finca con capilla propia y una bodega singular\nJunto a la entrada principal se erige una pequeña capilla de piedra cuyo interior está perfectamente cuidado. Destaca su retablo con acabados dorados, sus bancos de madera y las vidrieras bajo arcos de medio punto, así como el techo de madera con vigas vistas.\nLa finca también esconde una fantástica bodega subterránea, cuyo singular acceso se encuentra bajo el tronco de un árbol. En su interior, dos imponentes arcos de piedra dividen la estancia en dos zonas diferenciadas: un amplio almacén para botellas de vino y una zona para degustaciones, equipada con una barra con fregadero de piedra y una mesa de madera.\nUna variedad de espacios para disfrutar al aire libre\nEn el exterior, repartidos entre jardines y zonas de césped, se encuentran el resto de espacios: dos merenderos – uno abierto y otro cerrado –, una pista de tenis-frontón, una construcción con barbacoa y horno de leña, un pequeño estanque y un pozo de agua equipado con una fuente que facilita la extracción de agua.\nComprar casa rústica en Lugo, refugio exclusivo en la Terra Chá\nLa ubicación en Cospeito sitúa esta propiedad en el corazón de la Terra Chá, la llanura más extensa de Galicia que forma parte de la Reserva de la Biosfera Terras do Miño. Este entorno natural protegido por la UNESCO conserva ecosistemas únicos con bosques autóctonos, humedales y una rica biodiversidad que ofrece infinidad de rutas de senderismo y actividades en la naturaleza.\nVillalba, a 10 km, es un núcleo urbano con todos los servicios que conserva importantes testimonios patrimoniales como la Torre de los Andrade del siglo XIV, y cuenta con aguas termales de uso público. A Feira do Monte es el pueblo más cercano, a solo 8 minutos de la propiedad, ofreciendo acceso inmediato a servicios básicos. La proximidad a Lugo capital (32 km), declarada Patrimonio de la Humanidad por su muralla romana, proporciona acceso a una amplia oferta cultural, gastronómica y de servicios.\nEsta propiedad conforma un hogar rural completo donde cada construcción aporta funcionalidad y confort, diseñados para disfrutar de cada momento. Con acabados de primera calidad y espacios cuidados con esmero, ofrece a la familia un hogar rural excepcional conectado con la naturaleza, escondido en el corazón de la Galicia interior.\n* Publicación con fines informativos, no vinculantes o contractuales. Puede contener errores o estar sujeto a variaciones.\nDetalles de la propiedad\nSuperficie total\n6.223 m²\nSuperficie construida\n1.031 m²\nBaños\n3\nDormitorios\n3\nOrientación\nTodas\nAmueblado\nA negociar\nConsumo de energía\nE 251 kWh m² / año\nEmisiones\nE 64 kg CO₂ m² / año\nVer etiqueta calificación energética\n251\n64\nA destacar de esta propiedad\nCasa principal de grandes dimensiones\nMás de 6.000 m² de terreno completamente cerrado\nEspacios cuidados con acabados de alta calidad\nPiscina cubierta con gimnasio\nCapilla, merenderos, pista deportiva y bodega subterránea\nEntorno rural bien conectado con servicios urbanos\nVideo de la propiedad\nPropiedades relacionadas\nEntorno fluvial\nGalician Rustic\nID: 2066\nChalet eficiente con piscina, junto al río y cerca de Lugo\nAira ·\nLugo\n650.000 €\nID: 2168\nCasa de piedra restaurada con 3 hectáreas de terreno en Vilalba\nVillalba ·\nLugo\n300.000 €\nPor seguridad, se muestra una ubicación aproximada.\nSolicita más información:\n¿Estás interesado en esta propiedad? Consultanos tus dudas y nos pondremos en contacto contigo lo antes posible.\nTu solicitud se ha enviado correctamente.\n×\nNombre*:\nApellidos*:\nEmail *:\nTeléfono *:\n¿Tienes WhatsApp en ese teléfono?\nLo recomendamos para ofrecerte una atención más rápida y personalizada.\nSí\nNo\nAñade tus comentarios *:\nEstoy interesado en recibir más información sobreCasa rústica con piscina cubierta, bodega y capilla en Cospeito (ID: 2390)\nAcepto las condiciones de uso, la información básica de Protección de Datos y darme de alta en Grupo Country Homes.\nSolicitar información\nReferencia de la propiedad: 2390\nPropiedades relacionadas\nEntorno fluvial\nGalician Rustic\nID: 2066\nChalet eficiente con piscina, junto al río y cerca de Lugo\nAira ·\nLugo\n650.000 €\nID: 2168\nCasa de piedra restaurada con 3 hectáreas de terreno en Vilalba\nVillalba ·\nLugo\n300.000 €\nHonramos el legado de nuestra gente y de nuestra tierra, que se nos confía mediante sus propiedades en venta, para encontrar dignos herederos de esta historia viva.\nSíguenos\nEnlaces de interés\nSobre nosotros\nServicios\nGalician Rustic\nCountry Gold\nPropiedades\nVender una propiedad\nBlog\nContacto\nPropiedades\nCasas rurales en Lugo\nCasas rurales A Coruña\nCasas rurales Pontevedra\nCasas rurales Ourense\nCasas rurarles Asturias\nCasas rurales en España\nContacto\nC/ Jose Pardo, 25 27370 Rábade (Lugo) España\ninfo@gch.com.es\nAtención telefónica\n+34 982 390 959\nLunes a Viernes: 9.00 - 16.00\n(GMT+1: Madrid)\nCambiar idioma\nSuscríbete a la newsletter\nEntérate de todas nuestras novedades directamente en tu correo electrónico.\nQuiero inscribirme\nPrivacidad\nCookies\nAviso Legal\nCanal de información\nPrensa\n© 2026 Todos los derechos reservados."
+}

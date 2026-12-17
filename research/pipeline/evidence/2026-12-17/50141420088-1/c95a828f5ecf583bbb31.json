@@ -1,0 +1,154 @@
+{
+  "url": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+  "title": "VIEW PROPERTY",
+  "region": "CA",
+  "source": "realspeicher.com",
+  "lanes": [
+    "realspeicher.com"
+  ],
+  "regions": [
+    "CA"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:57.088025+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+  "canonical": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+  "sha256": "33a835178ca4954cbb60f6581aade0f097448acb57c198905851c5603b93f376",
+  "meta": {
+    "": "ie=edge",
+    "viewport": "width=device-width, initial-scale=1.0",
+    "twitter:card": "summary_large_image",
+    "og:type": "website",
+    "og:title": "1239 Bennett",
+    "twitter:title": "1239 Bennett",
+    "description": "Set on over an acre in a peaceful country setting in lower Paradise, this brand-new custom home will offer approximately 2,000 square feet, four bedrooms, two bathrooms, and a spacious three-car garage. The thoughtfully designed open-concept floor plan features generous living areas and a striking box-beam ceiling that adds warmth and architectural character to the main living space. The kitchen will serve as the heart of the home, offering abundant workspace and a seamless flow into the dining and living areas. From the front of the property, enjoy expansive views toward the valley and beautiful sunset skies. With plenty of room for outdoor living, RV parking, gardening, or additional improvements, this to-be-built home combines modern comfort, quality construction, and the relaxed rural lifestyle Paradise is known for.",
+    "og:description": "Set on over an acre in a peaceful country setting in lower Paradise, this brand-new custom home will offer approximately 2,000 square feet, four bedrooms, two bathrooms, and a spacious three-car garage. The thoughtfully designed open-concept floor plan features generous living areas and a striking box-beam ceiling that adds warmth and architectural character to the main living space. The kitchen will serve as the heart of the home, offering abundant workspace and a seamless flow into the dining and living areas. From the front of the property, enjoy expansive views toward the valley and beautiful sunset skies. With plenty of room for outdoor living, RV parking, gardening, or additional improvements, this to-be-built home combines modern comfort, quality construction, and the relaxed rural lifestyle Paradise is known for.",
+    "twitter:description": "Set on over an acre in a peaceful country setting in lower Paradise, this brand-new custom home will offer approximately 2,000 square feet, four bedrooms, two bathrooms, and a spacious three-car garage. The thoughtfully designed open-concept floor plan features generous living areas and a striking box-beam ceiling that adds warmth and architectural character to the main living space. The kitchen will serve as the heart of the home, offering abundant workspace and a seamless flow into the dining and living areas. From the front of the property, enjoy expansive views toward the valley and beautiful sunset skies. With plenty of room for outdoor living, RV parking, gardening, or additional improvements, this to-be-built home combines modern comfort, quality construction, and the relaxed rural lifestyle Paradise is known for.",
+    "og:image": "https://media-production.lp-cdn.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26191700/7450281408299333955.jpg",
+    "twitter:image": "https://media-production.lp-cdn.com/cdn-cgi/image/width=1200,quality=85,format=jpeg/https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26191700/7450281408299333955.jpg",
+    "og:url": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+    "og:site_name": "Doug Speicher"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://realspeicher.com/#website",
+          "url": "https://realspeicher.com/",
+          "name": "Doug Speicher",
+          "inLanguage": "en",
+          "publisher": {
+            "@id": "https://realspeicher.com/#organization"
+          }
+        },
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://realspeicher.com/#organization",
+          "name": "Doug Speicher",
+          "url": "https://realspeicher.com/",
+          "email": "dougspeicherjr@gmail.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "6067 Skyway, Ste. B",
+            "addressLocality": "Paradise",
+            "addressRegion": "CA",
+            "postalCode": "95969",
+            "addressCountry": "US"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "@id": "https://realspeicher.com/#logo",
+            "url": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1920/https://media-production.lp-cdn.com/media/9215009b-8df9-40fc-af98-43e82cc0ebf3",
+            "contentUrl": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85,fit=scale-down,width=1920/https://media-production.lp-cdn.com/media/9215009b-8df9-40fc-af98-43e82cc0ebf3"
+          }
+        },
+        {
+          "@type": "RealEstateListing",
+          "@id": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700#listing",
+          "url": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+          "name": "1239 Bennett",
+          "description": "Set on over an acre in a peaceful country setting in lower Paradise, this brand-new custom home will offer approximately 2,000 square feet, four bedrooms, two bathrooms, and a spacious three-car garage. The thoughtfully designed open-concept floor plan features generous living areas and a striking box-beam ceiling that adds warmth and architectural character to the main living space. The kitchen will serve as the heart of the home, offering abundant workspace and a seamless flow into the dining and living areas. From the front of the property, enjoy expansive views toward the valley and beautiful sunset skies. With plenty of room for outdoor living, RV parking, gardening, or additional improvements, this to-be-built home combines modern comfort, quality construction, and the relaxed rural lifestyle Paradise is known for.",
+          "inLanguage": "en",
+          "isPartOf": {
+            "@id": "https://realspeicher.com/#website"
+          },
+          "image": "https://dlajgvw9htjpb.cloudfront.net/cms/41c2b4c4-f019-4d36-a8c9-6eb1567b77ef/SN26191700/7450281408299333955.jpg",
+          "datePosted": "2026-08-31T00:00:00.000Z",
+          "offers": [
+            {
+              "@type": "Offer",
+              "@id": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700#offer",
+              "availability": "https://schema.org/LimitedAvailability",
+              "url": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+              "validFrom": "2026-08-31T00:00:00.000Z",
+              "price": 625000,
+              "priceCurrency": "USD",
+              "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+              "seller": {
+                "@type": "Person",
+                "name": "Doug Speicher",
+                "jobTitle": "Realtor®",
+                "image": "https://media-production.lp-cdn.com/cdn-cgi/image/format=auto,quality=85/https://media-production.lp-cdn.com/media/e6uqhxd9yrr5agfqhk9t",
+                "description": "As a young home buyer, he gained great insight and knowledge into real estate and is passionate about helping others in their real estate journey.",
+                "email": "doug@realspeicher.com",
+                "telephone": "(530) 680-7659",
+                "hasCredential": {
+                  "@type": "EducationalOccupationalCredential",
+                  "name": "Real Estate License",
+                  "identifier": "01978165"
+                },
+                "worksFor": {
+                  "@id": "https://realspeicher.com/#organization"
+                },
+                "sameAs": [
+                  "https://www.facebook.com/speicherrealestate/",
+                  "https://www.instagram.com/speicherrealestate/?hl=en",
+                  "https://www.linkedin.com/in/doug-speicher-jr-1828aa50/",
+                  "https://www.google.com/search?q=Doug+Speicher&ei=TKXuY-aZIvng4-EPgbeigAc&ved=0ahUKEwjm742Og5v9AhV58DgGHYGbCHAQ4dUDCBA&uact=5&oq=Doug+Speicher&gs_lcp=Cgxnd3Mtd2l6LXNlcnAQAzILCC4QgAQQxwEQrwEyBQgAEIAEMgkIABAWEB4Q8QQyCQgAEBYQHhDxBDIJCAAQFhAeEPEEOggIABCiBBCwA0oECEEYAVDoBFjfE2CXFWgCcAB4AIABXogBswGSAQEymAEAoAEByAEBwAEB&sclient=gws-wiz-serp#lrd=0x809cd5c87dd63c25:0xbdcdd68d1844efae,1,,,,",
+                  "https://www.zillow.com/profile/dougspeicher"
+                ]
+              },
+              "itemOffered": {
+                "@type": "SingleFamilyResidence",
+                "name": "1239 Bennett",
+                "description": "Set on over an acre in a peaceful country setting in lower Paradise, this brand-new custom home will offer approximately 2,000 square feet, four bedrooms, two bathrooms, and a spacious three-car garage. The thoughtfully designed open-concept floor plan features generous living areas and a striking box-beam ceiling that adds warmth and architectural character to the main living space. The kitchen will serve as the heart of the home, offering abundant workspace and a seamless flow into the dining and living areas. From the front of the property, enjoy expansive views toward the valley and beautiful sunset skies. With plenty of room for outdoor living, RV parking, gardening, or additional improvements, this to-be-built home combines modern comfort, quality construction, and the relaxed rural lifestyle Paradise is known for.",
+                "floorSize": {
+                  "@type": "QuantitativeValue",
+                  "value": "2000",
+                  "unitCode": "FTK",
+                  "unitText": "Sq.Ft."
+                },
+                "numberOfBathroomsTotal": 2,
+                "numberOfBedrooms": 4,
+                "yearBuilt": 2026,
+                "amenityFeature": [
+                  {
+                    "@type": "LocationFeatureSpecification",
+                    "name": "Primary Suite"
+                  }
+                ],
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "1239 Bennett",
+                  "addressLocality": "Paradise",
+                  "addressRegion": "CA",
+                  "postalCode": "95969",
+                  "addressCountry": "US"
+                },
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": 39.739718,
+                  "longitude": -121.600198
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "text": "1239 Bennett\nProperties\nFeatured Properties\nPast Transactions\nHome Search\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nLet's Connect\n(530) 680-7659\nHome\nMeet the Team\nFeatured Properties\nPast Transactions\nProperties\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nHome Search\nHome Valuation\nTestimonials\nBlog\nLet's Connect\nMy Search Portal\nSEE ALL PHOTOS\nListed by Douglas Speicher CA DRE# 01978165 with Real Broker Technologies 530-680-7659\nPending\n1239 Bennett\n1239 Bennett, Paradise, CA 95969\n$625,000\nPhotos\nMap\nStreet View\nShare\nFacebook\nTwitter\nVia Email\nSet on over an acre in a peaceful country setting in lower Paradise, this brand-new custom home will offer approximately 2,000 square feet, four bedrooms, two bathrooms, and a spacious three-car garage. The thoughtfully designed open-concept floor plan features generous living areas and a striking box-beam ceiling that adds warmth and architectural character to the main living space. The kitchen will serve as the heart of the home, offering abundant workspace and a seamless flow into the dining and living areas. From the front of the property, enjoy expansive views toward the valley and beautiful sunset skies. With plenty of room for outdoor living, RV parking, gardening, or additional improvements, this to-be-built home combines modern comfort, quality construction, and the relaxed rural lifestyle Paradise is known for.\n4\nbeds\n2\nbaths\n2,000 Sq.Ft.\nLIVING\nAREA\n1.1\nAcres\nlot\nDoug Speicher\ntitle\nRealtor®\nPHONE\n(530) 680-7659\nEMAIL\n[email protected]\nDRE #\n01978165\nCONTACT AGENT\nFeatures & Amenities\nInterior\ntotal bedrooms4\nTotal bathrooms2\nfull bathrooms2\nLaundry room Laundry Room\nFlooring Laminate\nFireplace Electric, Living Room\nother interior Features Primary Suite\nArea & Lot\nStatus Pending\nLiving Area2,000 Sq.Ft.\nLot Area1.1 Acres\nMLS® IDSN26191700\nTypeResidential\nYEAR BUILT2026\nNeighborhoodParadise\nView DescriptionMountain(s), Valley\nSchool DistrictParadise Unified\nExterior\nSTORIES1\nGarage Space3.0\nwater SourcePublic\nPoolNone\nroofComposition\nlot featuresGentle Sloping\nHEAT TYPECentral\nAIR CONDITIONINGCentral Air\nsewerSeptic Tank\nSubstructureSlab\nFinancial\nSales Price$625,000\nZoning AR1\nSchedule a Showing\nI would love to show you my beautiful property. Please select your preferred date and time below. I will be in touch shortly to confirm your appointment.\nChoose a time\nIn Person\nMeeting Type\nVia Video Chat\nNext\nSchedule a Showing\nI would love to show you my beautiful property. Please select your preferred date and time below. I will be in touch shortly to confirm your appointment.\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services. To opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary.\nPrivacy Policy.\nMiddle Name\nSchedule a Tour\nLoading\nThank You!\nThank you for your interest in 1239 Bennett, Paradise, CA 95969. We are reviewing your request and will be in touch shortly!\nChange time\nMeeting Time\nMortgage Calculator\nEstimate your monthly mortgage payment, including the principal and interest, property taxes, and HOA. Adjust the values to generate a more accurate rate.\nHome Price\nTerm\n10-year fixed\n15-year fixed\n20-year fixed\n25-year fixed\n30-year fixed\nDown Payment\nProperty Tax\nInterest Rate\nHOA Dues\nAll estimates are provided for informational purposes only. Actual amounts may vary.\nReset\n$0,000\nYour Payment\n20\n15\n65\n$0,000\nYour Payment\nPrincipal and Interest\n$0 (0%)\nProperty Taxes\n0 (0%)\nHOA Dues\n$0 (0%)\nShare\nParadise\nExplore\nWORK WITH SPEICHER TEAM\nOur team has gained great insight and knowledge into real estate and are passionate about helping others in their real estate journey. Contact us today to discuss all your real estate needs.\nLet's Connect\nFollow Doug on Instagram\nFollow Me\nSpeicher Real Estate\nGET IN TOUCH\nEmail\n[email protected]\nPhone Number\n(530) 680-7659\nAddress\n6067 Skyway, Ste. B\nParadise CA 95969\nCA DRE# 01978165\n02022092\nAll information is deemed reliable but not guaranteed and should be independently reviewed and verified.\nReal Estate Website Design by Luxury Presence\nCopyright © 2026\n| Privacy Policy | Sitemap\nContact Details\nSPEICHER REAL ESTATE | CA DRE# 01978165\nPhone\n(530) 680-7659\nEmail\n[email protected]\nAddress\n6067 Skyway, Ste. B\nParadise CA 95969\nSubmit a Message\nMiddle Name\nName\nEmail\nPhone\nMessage\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services. To opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails. Message and data rates may apply. Message frequency may vary.\nPrivacy Policy.\nSubmit\nSubmitting\nSubmitted\nMessage sent successfully!\n×\nThanks, please provide more information to help serve you\nEmail\nTrigger Source\nPhone Number\nInterest\nInterested in...\nSelling & Buying\nSelling\nBuying\nRenting\nOther\nOpt In/Disclaimer Consent:\nI agree to be contacted by\nDoug Speicher\nvia call, email, and text for real estate services.\nTo opt out, you can reply 'stop' at any time or reply 'help' for assistance.\nYou can also click the unsubscribe link in the emails.\nMessage and data rates may apply. Message frequency may vary.\n...\nPrivacy Policy.\nRead more\nSubmit"
+}

@@ -1,0 +1,311 @@
+{
+  "url": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/",
+  "region": "WA",
+  "title": "1300 Foster Ave, Bridgeport, WA 98813 - MLS 2557092 - Coldwell Banker",
+  "leadTags": [
+    "church",
+    "former"
+  ],
+  "lanes": [
+    "agent-reach"
+  ],
+  "regions": [
+    "WA"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:55.660729+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/",
+  "canonical": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/",
+  "sha256": "06dc9a52ac16661466c9151d1283ee4f6dfc8ad9bbadd499b13123a0c2eea0e5",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, minimal-ui",
+    "robots": "index,follow",
+    "description": "For Sale - 1300 Foster Ave, Bridgeport, WA - $330,000. View details, map and photos of this industrial property with 0 bedrooms and 0 total baths. MLS# 2557092.",
+    "keywords": "1300 Foster Ave, Bridgeport, WA, 98813, industrial, real estate, homes for sale, houses, home, sell, rent, buy",
+    "og:title": "1300 Foster Ave, Bridgeport, WA 98813 - MLS 2557092 - Coldwell Banker",
+    "og:description": "For Sale - 1300 Foster Ave, Bridgeport, WA - $330,000. View details, map and photos of this industrial property with 0 bedrooms and 0 total baths. MLS# 2557092.",
+    "og:image": "https://m.cbhomes.com/p/277/2557092/059EF64249dD4a3/original.webp",
+    "og:type": "website",
+    "og:site_name": "ColdwellBankerHomes.com",
+    "og:url": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/",
+    "fb:app_id": "301091753410135",
+    "facebook-domain-verification": "rriiljzsha2ay9osrfq6293bseo9k9",
+    "msvalidate.01": "B7950B2DC583D99F257C62CBC4DCE8C7",
+    "format-detection": "telephone=no",
+    "theme-color": "#5778a4"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/",
+            "name": "Home"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/sitemap/washington-real-estate/",
+            "name": "Washington Real Estate"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/douglas-county/",
+            "name": "Douglas County"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/bridgeport/",
+            "name": "Bridgeport"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@id": "https://www.coldwellbankerhomes.com/wa/98813/",
+            "name": "98813"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "name": "1300 Foster Avenue"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": [
+            "Product",
+            "RealEstateListing"
+          ],
+          "url": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/",
+          "name": "1300 Foster Avenue, Bridgeport, WA 98813",
+          "image": [
+            "https://m.cbhomes.com/p/277/2557092/059EF64249dD4a3/full.webp",
+            "https://m1.cbhomes.com/p/277/2557092/BFb835eE6025434/full.webp",
+            "https://m.cbhomes.com/p/277/2557092/46919B0078a84B6/full.webp",
+            "https://m1.cbhomes.com/p/277/2557092/8a8ceBE26B234Ab/full.webp",
+            "https://m.cbhomes.com/p/277/2557092/03D1d72Bdf2644c/full.webp",
+            "https://m1.cbhomes.com/p/277/2557092/CF629f3EC48E4B3/full.webp",
+            "https://m.cbhomes.com/p/277/2557092/fFfa883Eed8D4eE/full.webp",
+            "https://m1.cbhomes.com/p/277/2557092/BeAcAd0Ed34648A/full.webp",
+            "https://m.cbhomes.com/p/277/2557092/6139Cb97F92741a/full.webp",
+            "https://m1.cbhomes.com/p/277/2557092/40367A23930740A/full.webp",
+            "https://m.cbhomes.com/p/277/2557092/8e942f68d9ce4BC/full.webp",
+            "https://m1.cbhomes.com/p/277/2557092/1A7d2B8a0D8E481/full.webp",
+            "https://m.cbhomes.com/p/277/2557092/aa683766a6384fc/full.webp",
+            "https://m1.cbhomes.com/p/277/2557092/f445f6dC84874c9/full.webp",
+            "https://m.cbhomes.com/p/277/2557092/1e8175a3d0D047c/full.webp"
+          ],
+          "description": "Discover the property 1300 Foster Avenue, Bridgeport, WA 98813 for sale. Over 9,000 sq. ft. of building on 1+ acre, this former church is commercially zoned and priced to sell. Solid structure with large gathering areas, classrooms, offices & fellowship hall offers a flexible layout for redevelopment. Ideal for conversion to apartments, assisted living, retreat center, event venue, or other commercial uses. At $435,000, this property offers exceptional value per SF compared to new construction. Investors will appreciate the rare price-per-square-foot advantage, while visionaries will see the chance to create something unique that seldom offers such square footage at this price point. The lot provides ample room for parking, expansion, or additional improvements. Parcel #'s 00205100100,02100600001,00205600501",
+          "datePosted": "2026-07-16T00:00:00-04:00",
+          "offers": {
+            "@type": "Offer",
+            "price": 330000,
+            "priceCurrency": "USD",
+            "availability": "https://schema.org/InStock",
+            "url": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/"
+          },
+          "mainEntity": {
+            "@type": "Place",
+            "floorSize": {
+              "@type": "QuantitativeValue",
+              "value": "0",
+              "unitCode": "FTK"
+            },
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "1300 Foster Avenue",
+              "addressLocality": "Bridgeport",
+              "addressRegion": "WA",
+              "postalCode": "98813",
+              "addressCountry": "US"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": 48.008216857910156,
+              "longitude": -119.6742172241211
+            },
+            "amenityFeature": [
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Complex Features",
+                "value": "Storage"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Flooring",
+                "value": "Laminate"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Area",
+                "value": "968 - Bridgeport"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "County",
+                "value": "Douglas"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Subdivision",
+                "value": "Bridgeport"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Driving Directions",
+                "value": "From Brewster go over bridge to hwy 173, turn left to Bridgeport. Stay on hwy 173 till you arrive in Bridgeport, turn  right on foster. Look for sign."
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Air Conditioning",
+                "value": "Yes"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Cooling Type",
+                "value": "Heat Pump"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Heating Type",
+                "value": "Forced Air"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Sewer",
+                "value": "Available"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Structure Type",
+                "value": "Unspecified"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Exterior Const.",
+                "value": "Cement/Concrete"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Acres)",
+                "value": "1.02"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size (Sq. Ft.)",
+                "value": "44, 432"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Size Source",
+                "value": "DCA"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Lot Dimensions",
+                "value": "1Acre +/-"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Zoning",
+                "value": "Commercial"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Terms",
+                "value": "Cash"
+              },
+              {
+                "@type": "LocationFeatureSpecification",
+                "name": "Property ID",
+                "value": "205100100"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "url": "https://www.coldwellbankerhomes.com/",
+      "isPartOf": {
+        "@type": "WebSite",
+        "url": "https://www.coldwellbankerhomes.com/",
+        "publisher": {
+          "@type": "Organization",
+          "url": "https://www.coldwellbankerhomes.com/",
+          "name": "Coldwell Banker Realty",
+          "alternateName": "Coldwell Banker",
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://m.cbhomes.com/p/277/2557092/059EF64249dD4a3/original.webp"
+          },
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "175 Park Ave",
+            "addressLocality": "Madison",
+            "addressRegion": "NJ",
+            "postalCode": "07940",
+            "addressCountry": "US"
+          },
+          "sameAs": [
+            "https://www.linkedin.com/company/cbrealty",
+            "https://www.youtube.com/@ColdwellBankerRealty"
+          ],
+          "parentOrganization": {
+            "@type": "Corporation",
+            "@id": "https://www.compass.com/about/",
+            "name": "Compass",
+            "legalName": "Compass International Holdings",
+            "url": "https://www.compass.com",
+            "tickerSymbol": "COMP",
+            "logo": "https://www.compass.com/ucfe-assets/public-media/compass_logo.svg",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "110 Fifth Avenue, 3rd Floor",
+              "addressLocality": "New York",
+              "addressRegion": "NY",
+              "postalCode": "10011",
+              "addressCountry": "US"
+            },
+            "contactPoint": [
+              {
+                "@type": "ContactPoint",
+                "telephone": "+1-212-913-9058",
+                "contactType": "customer service"
+              }
+            ],
+            "sameAs": [
+              "https://www.facebook.com/compass",
+              "https://twitter.com/compass",
+              "https://www.instagram.com/compass/"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "text": "1300 Foster Ave, Bridgeport, WA 98813 - MLS 2557092 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Bridgeport\nHomes for Rent in Bridgeport\nCondos & Townhomes in Bridgeport\nOpen Houses in Bridgeport\nRecent Sales in Bridgeport\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agents in Bridgeport\nReal Estate Offices in Bridgeport\nAll Agents\nAll Offices\nGet a Mortgage\nGet Pre-Approved\nRecently Viewed Properties\nRecently viewed\nSign In\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nCompleted!\nOops! An error occurred.\nRecently Viewed Properties\nCollapse Recently Viewed Properties\nHome\nWashington Real Estate\nDouglas County\nBridgeport\n98813\n1300 Foster Avenue\n1300 Foster Ave Bridgeport, WA 98813\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/15\nSee This Home\nSave This Listing\nShare This Link\nClose\nView All Photos\n$330,000\nSave\nHide\nContact\nPrint\nShare\nClick to hide this property\nClick to share this property\nFor Sale\nActive\nIndustrial\nListed by Anna Marie Dalbey | Keller Williams Realty Spokane | (509) 458-4000\nSave\nHide\nContact\nShare\n15 Photos\nMap & Location\nStreet View\nThis is a carousel with tiles that activate property listing cards. Use the previous and next buttons to navigate.\nSee This Home\nSave This Listing\nShare This Link\nClose\n1/15\nMap & Location\nView larger map and directions on Google Maps\nStreet View\nSorry, Street View is not available for this address.\nSee This Home\nSave This Home\nShare This Link\nSee This Home\nSave This Home\nShare This Link\nProperty Description\nOver 9,000 sq. ft. of building on 1+ acre, this former church is commercially zoned and priced to sell. Solid structure with large gathering areas, classrooms, offices & fellowship hall offers a flexible layout for redevelopment. Ideal for conversion to apartments, assisted living, retreat center, event venue, or other commercial uses. At $435,000, this property offers exceptional value per SF compared to new construction. Investors will appreciate the rare price-per-square-foot advantage, while visionaries will see the chance to create something unique that seldom offers such square footage at this price point. The lot provides ample room for parking, expansion, or additional improvements. Parcel #'s 00205100100,02100600001,00205600501\nFull Property Details\nFull Property Details for 1300 Foster Ave\nGeneral\nPrice: $330,000\nStatus: Active\nType: Industrial\nSource: NWMLS\nMLS ID: 2557092\nUpdated: 11/24/2026\nAdded to Site: 154 day(s) ago\nRental Information\nComplex Features: Storage\nInterior\nFlooring: Laminate\nLocation\nArea: 968 - Bridgeport\nCounty: Douglas\nSubdivision: Bridgeport\nDriving Directions: From Brewster go over bridge to hwy 173, turn left to Bridgeport. Stay on hwy 173 till you arrive in Bridgeport, turn right on foster. Look for sign.\nHeating & Cooling\nAir Conditioning: Yes\nCooling Type: Heat Pump\nHeating Type: Forced Air\nUtilities\nSewer: Available\nStructural Information\nStructure Type: Unspecified\nExterior Const.: Cement/Concrete\nLot Features\nLot Size (Acres): 1.02\nLot Size (Sq. Ft.): 44,432\nLot Size Source: DCA\nLot Dimensions: 1Acre +/-\nZoning: Commercial\nFinancial Considerations\nTerms: Cash\nDisclosures and Reports\nSpecial Conditions: None\nProperty ID: 205100100\nQuickly Find Out More\nListed by Anna Marie Dalbey | Keller Williams Realty Spokane | (509) 458-4000\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nQuickly Find Out More\nQuickly Find Out MoreClose\nQuickly Find Out More\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nComment optional\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nYes, I would like more information. Please use and/or share my information with a Coldwell Banker ® affiliated agent to contact me about my real estate needs. By clicking Send Message, I request to be contacted by phone or text message and consent to being contacted by automated means. I understand that my consent to receive calls or texts is not a condition of purchasing any property, goods, or services. Alternatively, I understand that I can access real estate services by email or I can contact the agent myself.\nIf an Coldwell Banker affiliated agent is not available in the area where I need assistance, I agree to be contacted by a real estate agent affiliated with another brand owned or licensed by Anywhere Real Estate (BHGRE®, CENTURY 21®, Corcoran®, ERA®, or Sotheby’s International Realty®).\nI acknowledge that I have read and agree to the Terms of Use and Privacy Notice.\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nSee This Home\nSee This HomeClose\nSee This Home\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFull Name *\nEmail Address *\nMobile Phone Number *\nSee this property in person\nDate optional\nTime optional\nAny\nMorning\nAfternoon\nEvening\nComment optional\nYour message has been sent!\nGet notified if the price changes\nWe Value Your Privacy\nContact Me\nContact MeClose\nContact Me\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nContact Us\nContact UsClose\nContact Us\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nFirst Name *Last Name *\nEmail Address *\nPhone Number *\nComment *\nYour message has been sent!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nGet Pre-Approved Today\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nGet a Great Insurance Rate\nFind the right home insurance for your new home!\nwith our affiliated in-house agency\nRequest a Quote\nSave up to an additional 20% by bundling your home and auto together!\nSchools\nSchools serving 1300 Foster Ave\nSchool District:Bridgeport School District\nNameGradesDistance\nBridgeport Elementary School, Bridgeport, WA\n1400 Tacoma Avenue, Bridgeport, WA 98813PK-50.2 mi\nBridgeport Middle School\n1300 Douglas Avenue, Bridgeport, WA 988136-80.1 mi\nBridgeport High School\n1220 Kryger Ave, Bridgeport, WA 988139-120.1 mi\nDisclaimer:\nSchool attendance boundaries provided by ATTOM Data Solutions and are for reference only. Contact the school directly to verify enrollment eligibility.\nPrice & Sales History\nPrice & Sales History for 1300 Foster Ave\nGet Price Alerts and Save Property\nDate\nDetails\nPrice\nChange\nSource\n8/31/2026\nPrice Reduced\n$330,000\n-5.71%\nMLS\n7/16/2026\nListed\n$350,000\n—\nMLS\nGet Price Alerts and Save Property\nDisclaimer: Historical sales information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nTax History\nTax History for 1300 Foster Ave\nYear\nProperty Taxes\nChange\nTax Assessment\nChange\n2024\n100%\n$187,200\n—\n2023\n100%\n$187,200\n—\n2021\n—\n$186,400\n—\nDisclaimer: Historical tax information is derived from public records provided by the county offices. Information is not guaranteed and should be independently verified.\nEstimate the Cost\nEstimate the Cost for 1300 Foster Ave\nPurchase Price\n$\nDown Payment\nPercentage\n%\n$ Amount\n$\nInterest Rate\n%\nLoan Type\n30 Year Fixed15 Year Fixed5/1 ARM\nInsurance (Yearly)\n$\nProperty Tax (Yearly)\n$\nUpdate\n*These costs are estimates, and the interest rates assume exceptional credit standing.\nBe ready to buy your new home!\nwith our affiliated lender\nNMLS#: 1598647\nGet Pre-Approved\nListed by Anna Marie Dalbey | Keller Williams Realty Spokane | (509) 458-4000\n1300 Foster Avenue, Bridgeport, WA 98813 (MLS# 2557092) is a\nIndustrial property.\n1300 Foster Avenue is currently listed for $330,000 and was received on July 16, 2026.\nWant to learn more about 1300 Foster Avenue?\nDo you have questions about finding other\nIndustrial\nreal estate for sale\nin Bridgeport?\nYou can browse all Bridgeport real estate or\ncontact a Coldwell Banker agent to request more information.\nTour this property\nShare this PropertyClose\nShare the Url\nCan't copy, use Ctrl+C!\nCopy URL\nShare on Social Media\nQuick Links\nAll Homes for Sale\nAll Real Estate Agents\nNeed Help?\nFeedback\nContact Us\nAbout Us\nCareers\nPrivacy Policy\nDo Not Sell or Share My Personal Information\nTerms & Conditions\nAccessibility Statement\nDMCA Notice\nFair Housing Pledge\nWebsite FeedbackClose\nGeneral form error. This error applies to the full form.\n* Indicates a required field\nWe'd love to hear your feedback about ColdwellBankerHomes.com\nIf you have feedback about an individual agent or office, please locate the office and contact the manager.\nSubject\nWebsite Compliment\nWebsite Suggestion\nWebsite Problem\nMessage *\nName optional\nEmail optional\nThank you for your feedback!\nListings courtesy of Northwest MLS as distributed by MLS GRID. Based on information submitted to the MLS GRID as of Dec 16 2026 10:4PM. All data is obtained from various sources and may not have been verified by broker or MLS GRID. Supplied Open House Information is subject to change without notice. All information should be independently reviewed and verified for accuracy. Properties may or may not be listed by the office/agent presenting the information. Listing information is provided for consumers' personal, non-commercial use, solely to identify prospective properties for potential purchase; all other use is strictly prohibited and may violate relevant federal and state law. Information deemed reliable but not guaranteed. Copyright © 2026 MLS GRID. All Rights Reserved.\nProtect your home and budget from life’s surprises with an Assurant Home Warranty, backed by a partner that supports you through every step of homeownership. Explore Plans\nColdwell Banker Bain and Guaranteed Rate Affinity, LLC share common ownership and because of this relationship the brokerage may receive a financial or other benefit. You are not required to use Guaranteed Rate Affinity, LLC as a condition of purchase or sale of any real estate. Operating in the state of New York as GR Affinity, LLC in lieu of the legal name Guaranteed Rate Affinity, LLC.\nReal estate agents affiliated with Coldwell Banker are independent contractor sales associates and are not employees of Coldwell Banker.\n© 2026 Coldwell Banker. All Rights Reserved. Coldwell Banker and the Coldwell Banker logos are trademarks of Coldwell Banker Real Estate LLC. The Coldwell Banker® System is comprised of company owned offices which are owned by a subsidiary of Anywhere Advisors LLC and franchised offices which are independently owned and operated. The Coldwell Banker System fully supports the principles of the Fair Housing Act and the Equal Opportunity Act.\nSign inClose\nSign in with Facebook.or\nSign in below\nThe email or password you entered is incorrect.\n* Indicates a required field\nEmail\nPassword\nStay signed in on this computer\nForgot your password?\nNot a member yet?\nSign up now\nSelect LanguageClose\nEnglish\nBengali\nChinese (Simplified)\nChinese (Traditional)\nFrench\nGerman\nHindi\nJapanese\nKorean\nPortuguese\nRussian\nSpanish\nVietnamese"
+}

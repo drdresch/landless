@@ -1,0 +1,111 @@
+{
+  "url": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+  "title": "            $85,000      1 Beds ⋅    1 Baths ⋅    20261381 MLS    Your Own Riverside Fishing Retreat on the Klamath River!   Unlock the potential of this unique riverside property and create your own private getaway! Nestled against the foothills, this property offers beautiful views of the Klamath River and surrounding hills, making it an ideal setting for a peaceful fishing retreat or year-round escape.  The one-bedroom home is ready for someone with vision to bring it back to life. Whether you're looking for a seasonal getaway or a place to call home year-round, this property offers plenty of opportunity to make it your own. A charming additional cabin provides extra space for guests, hobbies, or storage.  Enjoy the beauty of the river, the surrounding natural landscape, and the opportunity to create your own special place along the Klamath. Bring your ideas and imagination and turn this riverside property into the retreat you've been dreaming of!  Property is serviced by a private septic system - Buyer is advised to verify system type and condition   15516 Klamathon Rd, Hornbrook                 Listing courtesy of Heritage Properties.     ",
+  "region": "CA",
+  "source": "westcoastrealestateandappraisal.com",
+  "lanes": [
+    "westcoastrealestateandappraisal.com"
+  ],
+  "regions": [
+    "CA"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:56.267762+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+  "canonical": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+  "sha256": "bbcdca6869232287deff18e3840a4f6fc11ac0c8c948d7218fa472a3d7b01770",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1.0, user-scalable=yes",
+    "description": "Property 15516 Klamathon Rd, Hornbrook, 96044 has 1 bedrooms, 1 bathrooms with 656 square feet.",
+    "keywords": "15516 Klamathon Rd, Hornbrook, 96044, MLS® Number 20261381",
+    "robots": "noindex",
+    "": "IE=edge",
+    "rg-static-dist": "https://cdn.realgeeks.com/static/dist/",
+    "google-maps-api-key": "[redacted-public-map-key]",
+    "og:url": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+    "og:type": "website",
+    "og:title": "15516 Klamathon Rd, Hornbrook, 96044",
+    "og:image": "https://property-images.realgeeks.com/casiskiyou/7dbf9fac014939afeae8643f45dda425.jpg",
+    "og:description": "Property 15516 Klamathon Rd, Hornbrook, 96044 has 1 bedrooms, 1 bathrooms with 656 square feet.",
+    "og:site_name": "West Coast Real Estate",
+    "og:street-address": "15516 Klamathon Rd",
+    "og:locality": "Hornbrook",
+    "og:postal-code": "96044",
+    "og:latitude": "41.89419",
+    "og:longitude": "-122.52191",
+    "google-site-verification": "04qhYgnFAzxq5DcAqFEoDLEpBBJuutMk8KprE73rLMA",
+    "data-property-id": "6b235f60ad849ee8d6e1d62f"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#organization",
+          "name": "West Coast Real Estate",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "telephone": "+15309254439",
+          "logo": "https://u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg"
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.westcoastrealestateandappraisal.com/#website",
+          "url": "https://www.westcoastrealestateandappraisal.com/",
+          "name": "West Coast Real Estate",
+          "publisher": {
+            "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "@id": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+      "name": "15516 Klamathon Rd, Hornbrook",
+      "description": "Your Own Riverside Fishing Retreat on the Klamath River!   Unlock the potential of this unique riverside property and create your own private getaway! Nestled against the foothills, this property offers beautiful views of the Klamath River and surrounding hills, making it an ideal setting for a peaceful fishing retreat or year-round escape.  The one-bedroom home is ready for someone with vision to bring it back to life. Whether you're looking for a seasonal getaway or a place to call home year-round, this property offers plenty of opportunity to make it your own. A charming additional cabin provides extra space for guests, hobbies, or storage.  Enjoy the beauty of the river, the surrounding natural landscape, and the opportunity to create your own special place along the Klamath. Bring your ideas and imagination and turn this riverside property into the retreat you've been dreaming of!  Property is serviced by a private septic system - Buyer is advised to verify system type and condition",
+      "image": [
+        "https://property-images.realgeeks.com/casiskiyou/7dbf9fac014939afeae8643f45dda425.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/10adc4e2cfd09477eea7679102e27016.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/7a9aa785f58da5da9e236e616a93ac84.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/0b64ce5a46c1e1fb286ffc31717a0599.jpg",
+        "https://property-images.realgeeks.com/casiskiyou/dd8d2a48f1973abe23706caef9ee1581.jpg"
+      ],
+      "datePosted": "2026-12-12",
+      "mainEntity": {
+        "@type": "SingleFamilyResidence",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "15516 Klamathon Rd",
+          "addressLocality": "Hornbrook",
+          "addressRegion": "CA",
+          "postalCode": "96044"
+        },
+        "numberOfBedrooms": 1,
+        "numberOfBathroomsTotal": 1,
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 41.89419,
+          "longitude": -122.52191
+        },
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 656,
+          "unitText": "square feet"
+        }
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": 85000,
+        "priceCurrency": "USD"
+      },
+      "provider": {
+        "@id": "https://www.westcoastrealestateandappraisal.com/#organization"
+      }
+    }
+  ],
+  "text": "15516 Klamathon Rd, Hornbrook, 96044\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n15516 Klamathon Rd, Hornbrook, CA 96044\n$85,000\n1\nBD\n1\nBA\n656\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd to Favorites\nSchedule Showing\nList Price\n$85,000\nStatus\nACTIVE\nDays on Market\n5\nMLS#\n20261381\nSubtype\nResidential\nStyle\nCabin\nYear Built\n1935\nBedrooms\n1\nBathrooms\n1\nLiving Area\n656\nAcres\n0.70\nMLS Area Major\nHornbrook\nContact Us\nView on Map\nShare\nNew Search\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nProperty Description\nYour Own Riverside Fishing Retreat on the Klamath River! Unlock the potential of this unique riverside property and create your own private getaway! Nestled against the foothills, this property offers beautiful views of the Klamath River and surrounding hills, making it an ideal setting for a peaceful fishing retreat or year-round escape. The one-bedroom home is ready for someone with vision to bring it back to life. Whether you're looking for a seasonal getaway or a place to call home year-round, this property offers plenty of opportunity to make it your own. A charming additional cabin provides extra space for guests, hobbies, or storage. Enjoy the beauty of the river, the surrounding natural landscape, and the opportunity to create your own special place along the Klamath. Bring your ideas and imagination and turn this riverside property into the retreat you've been dreaming of! Property is serviced by a private septic system - Buyer is advised to verify system type and condition\nContact Us\nSchedule Showing\nSearch All Properties\nShare\nShare by Email\nShare on Facebook\nShare on X (Twitter)\nShare on Pinterest\nShare on LinkedIn\nAdditional Information\nInterior Features\nShower Stall\nExterior Features\nGarden, Other, Shed\nProperty Description\nCabin\nHeating\nWood Stove, Kerosene\nAir Conditioning\nWindow/Wall\nStories\n1\nLevels\nOne\nRoof\nMetal\nFoundation\nSlab\nParking Features\nNone, No Driveway\nView\nMountain(s), River, Trees/Woods\nRequest Info\nSchedule Showing\nAdd to Favorites\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nHow much is your home worth?\n...get instant property value now!\nSubmit\nMortgage Calculator\nAmount of Loan\nAnnual Interest Rate\n%\nTerm of Loan\nYears\nCalculate\nDoes not include any taxes or fees.\nPlease consult a financial professional.\nCalculator source: Real Geeks\nListing courtesy of Heritage Properties.\nOpen footer navigation menu\nHome\nAdvanced Search\nSelling\nBuying\nAbout Us\nWest Coast Real Estate\nPO Box 1058, Mount Shasta, CA 96067\n258 A St Suite 1-104, Ashland, OR 97520\n+15309254439\nDRE#: #01801980\n© All Rights Reserved\nRedding\nMount Shasta\nRed Bluff\nYreka\nWeed\nAnderson\nFort Jones County\nGreenview County\nSeiad Valley County\nDunsmuir County\nLake Shastina County\nMcCloud County\nGazelle County\nCastella County\nKlamath Falls\nMedford\nAshland\nGrants Pass\nIDX Site Powered by\nAccessibility\nTerms\nPrivacy\nTestimonial Disclaimer\nhttps://t2.realgeeks.media/thumbnail/9YLTKtHfzBhrIBs_V_g85ZQnGT0=/fit-in/200x43/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nhttps://t2.realgeeks.media/thumbnail/_Z0N1jDbMhAr9RCQgQy9YQJz1Z4=/fit-in/400x86/filters:format(png)/u.realgeeks.media/westcoastrealestateandappraisal/854390cd97f5-2382097_normal.jpg\nBy continuing to use this site, you consent to our use of\ntechnologies that analyze and monitor activity on our website, may record your activity on this site, and\nsometimes provide you with tailored advertising. You also consent to our\nPrivacy Policy and Terms & Conditions\nOK"
+}

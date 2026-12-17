@@ -1,0 +1,240 @@
+{
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+  "title": "Location Maison",
+  "region": "FR",
+  "source": "immonot.com",
+  "lanes": [
+    "immonot.com"
+  ],
+  "regions": [
+    "FR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:57.490721+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+  "sha256": "528b8b4c3aaf16496aaf4d95187e62824cf0614e54eda7ca8617b2dfb86154a4",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Location maison Finistère Immonot",
+    "description": "Trouvez la location idéale maison en Finistère. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:description": "Trouvez la location idéale maison en Finistère. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Location immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-immobilier-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à louer",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/location-maison-a-louer.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Bretagne",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R53/location-maison-a-louer-bretagne.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Finistère (29)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Trouvez la location idéale maison en Finistère. Profitez de notre large sélection et de l'accompagnement des notaires pour votre location",
+          "name": "Location maison Finistère Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 3,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Scrignac (29640)",
+                  "description": "SCRIGNAC, à l'orée de la forêt (randos) au coeur des Monts d'Arrée dans le parc d'Armorique, très jolie demeure de caractère en pierres. Belle propriété à 10 mns de HUELGOAT dans un site exceptionnel. Maison d'habitation comprenant : - Au rez-de-chaussée : Pièce de vie avec séjour (poêle à bois) et cuisine aménagée et équipée, chambre, salle d'eau, WC. - A l'étage : Palier (rangement), 2 chambres. Grand jardin attenant, terrasse et garage. La maison est A LOUER MEUBLEE. 800 € (eau compris).",
+                  "sku": "0000011342_29066-L61",
+                  "mpn": "0000011342_29066-L61",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011342_29066-L61/location-maison-29640-scrignac-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/abaaa92a944ceb2127ad0e8d95e27b528bb84056_20260910114130/maison-en-location-scrignac-29640-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011342_29066-L61/location-maison-29640-scrignac-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "800",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LES NOTAIRES DU POHER",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 Avenue Victor Hugo",
+                        "postalCode": "29270",
+                        "addressLocality": "Carhaix-Plouguer",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011342_29066-L61/location-maison-29640-scrignac-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Pencran (29800)",
+                  "description": "Maison à louer - PENCRAN - Située à 10 min de LANDERNEAU, maison neuve composée d'une pièce à vivre avec une cuisine ouverte aménagée et équipée, TROIS chambres, une salle de bains avec une douche et une baignoire, un WC séparé. Un jardin. Disponible immédiatement.",
+                  "sku": "0000011327__w17937835291743784",
+                  "mpn": "0000011327__w17937835291743784",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011327__w17937835291743784/location-maison-29800-pencran-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17937835291743784_1793784787350/maison-en-location-pencran-29800-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011327__w17937835291743784/location-maison-29800-pencran-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1117",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LEGONOT",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "6 rue Raymond Poulidor",
+                        "postalCode": "29400",
+                        "addressLocality": "Landivisiau",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011327__w17937835291743784/location-maison-29800-pencran-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en location Lesneven (29260)",
+                  "description": "LOUER - Maison neuve avec jardin et garage Découvrez cette maison neuve à usage d'habitation, offrant de beaux volumes et un agencement fonctionnel, idéale pour une famille à la recherche de confort et de modernité. Description du bien : Au rez-de-chaussée, vous trouverez un sas d'entrée, une cuisine, une salle de bains, un dégagement ainsi qu'une chambre avec dressing et un WC indépendant. À l'étage, la maison dispose d'un dégagement desservant deux chambres supplémentaires, un bureau, une salle de bains et un WC indépendant. Les atouts du bien : Maison neuve 3 chambres Un bureau, idéal pour le télétravail Deux salles de bains Deux WC indépendants Un garage Un jardin privatif Loyer mensuel : 1 140 EUR hors charges. Cette maison offre un cadre de vie agréable et des espaces adaptés à la vie familiale. Pour plus d'informations ou pour organiser une visite, n'hésitez pas à nous contacter.",
+                  "sku": "0000016652__w17924904467731069",
+                  "mpn": "0000016652__w17924904467731069",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000016652__w17924904467731069/location-maison-29260-lesneven-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17924904467731069_1792491071003/maison-en-location-lesneven-29260-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000016652__w17924904467731069/location-maison-29260-lesneven-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#LeaseOut",
+                    "price": "1140",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Nolwenn PERRON notaire",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "8 rue du Maréchal Leclerc",
+                        "postalCode": "29860",
+                        "addressLocality": "Plabennec",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "RentAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000016652__w17924904467731069/location-maison-29260-lesneven-finistere.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Location maison Finistère Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n3 Annonces immobilières\nde notaires de location de maison dans le Finistère\nType de transaction\nLocation\nType de bien\nMaison\nLocalisation\nFinistère (29)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n1\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n31 photos\n800 €/mois cc\nLocation - maison Scrignac 29640\nSCRIGNAC, à l'orée de la forêt (randos) au coeur des Monts d'Arrée dans le parc\nd'Armorique, très jolie demeure de caractère en pierres. Belle propriété à 10\nmns de HUELGOAT dans un site exceptionnel. Maison d'habitation comprenant : - Au\nrez-de-chaussée : Pièce de vie avec séjour (poêle à bois) et cuisine aménagée et\néquipée, chambre, salle d'eau, WC. - A l'étage : Palier (rangement), 2 chambres.\nGrand jardin attenant, terrasse et garage. La maison est A LOUER MEUBLEE. 800 €\n(eau compris).\n188 m²\n2 055 m²\n8\n5\nRéf : 29066-L61\n8 photos\n1 117 €/mois cc\nLocation - maison Pencran 29800\nMaison à louer - PENCRAN - Située à 10 min de LANDERNEAU, maison neuve composée\nd'une pièce à vivre avec une cuisine ouverte aménagée et équipée, TROIS\nchambres, une salle de bains avec une douche et une baignoire, un WC séparé. Un\njardin. Disponible immédiatement.\n86 m²\n540 m²\n4\n3\nRéf : 4162\n14 photos\n1 140 €/mois cc\nLocation - maison Lesneven 29260\nLOUER - Maison neuve avec jardin et garage Découvrez cette maison neuve à usage\nd'habitation, offrant de beaux volumes et un agencement fonctionnel, idéale pour\nune famille à la recherche de confort et de modernité. Description du bien : Au\nrez-de-chaussée, vous trouverez un sas d'entrée, une cuisine, une salle de\nbains, un dégagement ainsi qu'une chambre avec dressing et un WC indépendant. À\nl'étage, la maison dispose d'un dégagement desservant deux chambres\nsupplémentaires, un bureau, une salle de bains et un WC indépendant. Les atouts\ndu bien : Maison neuve 3 chambres Un bureau, idéal pour le télétravail Deux\nsalles de bains Deux WC indépendants Un garage Un jardin privatif Loyer mensuel\n: 1 140 EUR hors charges. Cette maison offre un cadre de vie agréable et des\nespaces adaptés à la vie familiale. Pour plus d'informations ou pour organiser\nune visite, n'hésitez pas à nous contacter.\n107 m²\n282 m²\n4\n3\nRéf : 29162/82\nImmobilier dans le Finistère\nAchat appartement dans le Finistère - Achat bien agricole dans le Finistère - Achat divers dans le Finistère - Achat fonds et/ou murs commerciaux dans le Finistère - Achat garage et parking dans le Finistère - Achat immeuble dans le Finistère - Achat maison dans le Finistère - Achat propriété dans le Finistère - Achat terrain de loisirs, bois, étangs dans le Finistère - Achat terrain à bâtir dans le Finistère - Location appartement dans le Finistère - Location fonds et/ou murs commerciaux dans le Finistère - Location immeuble dans le Finistère - Location maison dans le Finistère - Vente interactive maison dans le Finistère - Vente interactive terrain à bâtir dans le Finistère - Viager maison dans le Finistère\n1\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans le Finistère\nLocation maison à Lesneven (29260)\n1 biens\nLocation maison à Pencran (29800)\n1 biens\nLocation maison à Scrignac (29640)\n1 biens\nLe département du Finistère\nLe département du Finistère fait partie de la région Bretagne. Le taux d'activité est de 72,4 % pour un taux de chômage annuel moyen de 8,2 % (8,3 % pour les hommes et 8,1 % pour les femmes). Les salaires nets horaire moyens sont de 12,7 euros. Le département du Finistère compte 45 318 entreprises et les créations d'entreprises sont estimées à 4 634.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 223 notaires et 112 offices notariaux du département du Finistère. Découvrez l'immobilier des notaires dans le Finistère.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

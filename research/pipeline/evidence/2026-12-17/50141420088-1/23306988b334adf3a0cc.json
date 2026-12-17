@@ -1,0 +1,555 @@
+{
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+  "title": "Achat Maison",
+  "region": "FR",
+  "source": "immonot.com",
+  "lanes": [
+    "immonot.com"
+  ],
+  "regions": [
+    "FR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:58.201312+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+  "sha256": "db6a15c5a12c16bdca9bfeb2233817cf1b57f42d7e7acd493c8023865d1acb34",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Ille-et-Vilaine Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Ille-et-Vilaine avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Ille-et-Vilaine avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Bretagne",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R53/achat-maison-a-vendre-bretagne.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Ille-et-Vilaine (35)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Ille-et-Vilaine avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Ille-et-Vilaine Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Vitré (35500)",
+                  "description": "Maison à vendre à Vitré (35500) en Ille-et-Vilaine (35) À Vitré, cette maison en vente offre une surface habitable d'environ 90 m² sur un terrain de 500 m². Construite sur sous-sol, le rez-de-chaussée surélevé comprend une entrée, une cuisine, un séjour, trois chambres, wc, une salle d'eau et un dégagement avec placard. Beau jardin à l'arrière exposé Sud. Contactez notre office notarial au 02.99.75.43.97 pour obtenir de plus amples renseignements.",
+                  "sku": "0000011797__w17975233474003683",
+                  "mpn": "0000011797__w17975233474003683",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011797__w17975233474003683/achat-maison-a-vendre-35500-vitre-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17975233474003683_1797523347431/maison-en-vente-vitre-35500-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011797__w17975233474003683/achat-maison-a-vendre-35500-vitre-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "208000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELAS DE GIGOU VEYRIER-LEBRETON DAVY",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "17 rue Notre Dame",
+                        "postalCode": "35500",
+                        "addressLocality": "Vitré",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011797__w17975233474003683/achat-maison-a-vendre-35500-vitre-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Balazé (35500)",
+                  "description": "A VENDRE : sur la commune de Balazé, à 7 minutes du bourg et à 15 minutes de Vitré, venez découvrir cette belle maison d'environ 130 m² ! Le rez-de-chaussée vous offre un hall d'entrée, un salon séjour lumineux avec cheminée, une cuisine ouverte aménagée/équipée, une chambre, un bureau, une salle de bains et un WC. A l'étage, vous bénéficiez de 3 chambres spacieuses, d'une salle d'eau avec WC, et d'un grenier vous permettant de créer une pièce supplémentaire selon vos besoins. Le sous-sol comprend une partie arrière-cuisine, un garage et une cave. Le tout sur un beau terrain arboré de 2600 m², avec une vue dégagée sur la campagne, que vous pourrez apprécier depuis votre terrasse exposée plein sud ! Atouts supplémentaires : assainissement autonome conforme / combles isolés / VMC double-flux Pour plus de renseignements, contactez l'étude au 02.99.75.28.00",
+                  "sku": "0000015408__w17944936130422848",
+                  "mpn": "0000015408__w17944936130422848",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000015408__w17944936130422848/achat-maison-a-vendre-35500-balaze-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17944936130422848_1795525904520/maison-en-vente-balaze-35500-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000015408__w17944936130422848/achat-maison-a-vendre-35500-balaze-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "240350",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL KCP NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "4 route de Redon",
+                        "postalCode": "35500",
+                        "addressLocality": "Vitré",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000015408__w17944936130422848/achat-maison-a-vendre-35500-balaze-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Montauban-de-Bretagne (35360)",
+                  "description": "Située en plein coeur du centre-ville, cette maison des années 70 offre de beaux volumes et un cadre de vie agréable, avec un fort potentiel d'aménagement. Elle se compose au rez-de-chaussée d'une entrée desservant un agréable salon-séjour agrémenté d'une cheminée avec insert, un second salon, ainsi qu'une cuisine ouvrant sur une véranda, idéale pour profiter du jardin en toute saison. Un couloir dessert également une salle de bains et un WC indépendant. À l'étage, un palier distribue deux chambres, un WC avec lave-mains ainsi que des espaces de rangement avec placards. Un sous-sol complet comprenant un garage, une buanderie, une chaufferie et une cave, offrant de nombreux espaces de stockage et de rangement. À l'extérieur, vous profiterez d'un terrain clos de 665 m², idéal pour les moments de détente en famille. SAS PINSON EON Notaires Montauban de Bretagne - Rennes",
+                  "sku": "0000011789_35056-1734",
+                  "mpn": "0000011789_35056-1734",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011789_35056-1734/achat-maison-a-vendre-35360-montauban-de-bretagne-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/e78c49b723c7b2c85be6b5ddb58628f9ddfdda8d_20261215172034/maison-en-vente-montauban-de-bretagne-35360-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011789_35056-1734/achat-maison-a-vendre-35360-montauban-de-bretagne-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "230032",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SAS PINSON - EON",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "1 rue de Rennes",
+                        "postalCode": "35360",
+                        "addressLocality": "Montauban-de-Bretagne",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011789_35056-1734/achat-maison-a-vendre-35360-montauban-de-bretagne-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-M'Hervé (35500)",
+                  "description": "A VENDRE CHEZ Me PAUMARD - Maison + grange à rénover à Saint-M'Hervé (35500) Un beau potentiel à révéler à 15 minutes en voiture de la gare de Vitré. Ce bien réunit une maison en pierres à rénover ainsi qu'une grange possible à transformer en habitation , le tout sur un terrain de 5 049 m². La maison en pierres, à rénover comprend : - Cuisine - 3 chambres - Salle d'eau - WC La grange de 84 m² est transformable en habitation, avec un certificat d'urbanisme opérationnel (CUb) positif. Vous pouvez ainsi créer un second logement, un gîte ou un espace de vie supplémentaire. Le terrain contient 5 049 m² (avec la possibilité d'acquérir 1,3 ha supplémentaire) Un projet idéal pour les amoureux de la pierre et de la campagne. Prix : 109 500 EUR (frais d'agence inclus) Pour tout renseignement ou pour organiser une visite, contactez l'office notarial de Me Paumard au 02.99.75.01.34.",
+                  "sku": "0000011798__w17921634149557308",
+                  "mpn": "0000011798__w17921634149557308",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011798__w17921634149557308/achat-maison-a-vendre-35500-saint-m-herve-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17921634149557308_1797437173813/maison-en-vente-saint-m-herve-35500-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011798__w17921634149557308/achat-maison-a-vendre-35500-saint-m-herve-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "109500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES OFFICE - Me Adeline PAUMARD",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "7 Bld Pierre Landais",
+                        "postalCode": "35500",
+                        "addressLocality": "Vitré",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011798__w17921634149557308/achat-maison-a-vendre-35500-saint-m-herve-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Cancale (35260)",
+                  "description": "Maison située à 700 mètres du centre de Cancale comprenant au rez-de-chaussée, une entrée, salon-séjour, deux chambres, salle d'eau, cuisine aménagée et équipée, wc, A l'étage, un couloir desservant deux chambres et deux greniers, Au rez-de-jardin : un appartement avec accès indépendant, comprenant : cuisine, chambre, salle d'eau avec wc. Cuisine d'été, garage. Le tout sur une parcelle de 869 m².",
+                  "sku": "0000011785__w17974069072465651",
+                  "mpn": "0000011785__w17974069072465651",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011785__w17974069072465651/achat-maison-a-vendre-35260-cancale-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17974069072465651_1797505047522/maison-en-vente-cancale-35260-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011785__w17974069072465651/achat-maison-a-vendre-35260-cancale-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "442850",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Jean-Christophe MACÉ",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2 avenue du Général de Gaulle",
+                        "postalCode": "35260",
+                        "addressLocality": "Cancale",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011785__w17974069072465651/achat-maison-a-vendre-35260-cancale-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Rennes (35700)",
+                  "description": "MAISON - THABOR : Située entre le boulevard Duchesse et le boulevard de Metz, Maison de 85m² sur un beau Terrain OUEST de 324m² avec garage. Vous disposerez au rez-de-chaussée d'un sous-sol de 45m² et un garage de 31m² avec une hauteur sous plafond de 1m70. Au premier étage, une entrée desservira un Séjour salon de 36m² Ouest sur le Jardin, une cuisine séparée, deux chambres, une salle de bains avec wc. Sous les combles, accessible par un échelle escamotable un grand grenier.",
+                  "sku": "2520459",
+                  "mpn": "2520459",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/2520459/achat-maison-a-vendre-35700-rennes-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/c4272-b2520459-r5815/maison-en-vente-rennes-35700-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/2520459/achat-maison-a-vendre-35700-rennes-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "482080",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SARL NOTAIRES DES LICES - Antoine MORIN, Laurence SOURDAINE, Jean-Baptiste HIGNARD et Claire CHERDRONNET",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 rue Rallier du Baty",
+                        "postalCode": "35000",
+                        "addressLocality": "Rennes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/2520459/achat-maison-a-vendre-35700-rennes-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Rennes (35200)",
+                  "description": "RENNES - LA POTERIE / HAUTES OURMES : Située en face du groupe scolaire de \"la Volga\" et à 400m du métro du Blosne, rue du Lac Onega, Maison de plain-pied 3 chambres de 91m² sur un terrain EST-OUEST de 247m². Vous disposerez d'une véranda de 14m², puis l'entrée avec rangement, cuisine séparée, Séjour de 26m² avec cheminée. Jardin devant et Jardin derrière. Dans la partie nuit, couloir, 3 chambres, buanderie, salle de bains, wc. Accès au grenier dans de rangement par échelle escamotable. Garage de 16m².",
+                  "sku": "2520458",
+                  "mpn": "2520458",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/2520458/achat-maison-a-vendre-35200-rennes-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/c4272-b2520458-r9950/maison-en-vente-rennes-35200-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/2520458/achat-maison-a-vendre-35200-rennes-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "293440",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SARL NOTAIRES DES LICES - Antoine MORIN, Laurence SOURDAINE, Jean-Baptiste HIGNARD et Claire CHERDRONNET",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 rue Rallier du Baty",
+                        "postalCode": "35000",
+                        "addressLocality": "Rennes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/2520458/achat-maison-a-vendre-35200-rennes-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Betton (35830)",
+                  "description": "BETTON - LA RENAUDAIS : Située allée de Stockholm, Maison construite en 2013 sur un terrain EST de 352m², d'une superficie 86m² composée de 4 chambres. Au rez-de-chaussée vous disposerez d'une entrée avec placard, cuisine aménagée de 14m², un Séjour de 11m² car une quatrième chambre de 10m² a été créée à côté mais cela peut se retransformer, et une salle d'eau avec wc. A l'étage un palier desservira, 3 chambres dont 2 avec placard, une salle de bains et un wc séparé. Garage de 20m² et deux stationnements privatifs. Taxe foncière : 222€",
+                  "sku": "2520457",
+                  "mpn": "2520457",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/2520457/achat-maison-a-vendre-35830-betton-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/c4272-b2520457-r5594/maison-en-vente-betton-35830-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/2520457/achat-maison-a-vendre-35830-betton-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "299728",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SARL NOTAIRES DES LICES - Antoine MORIN, Laurence SOURDAINE, Jean-Baptiste HIGNARD et Claire CHERDRONNET",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "11 rue Rallier du Baty",
+                        "postalCode": "35000",
+                        "addressLocality": "Rennes",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/2520457/achat-maison-a-vendre-35830-betton-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente L'Hermitage (35590)",
+                  "description": "L'Hermitage - Rennes Métropole - Maison néo-bretonne familiale de 228 m² avec vie de plain-pied sur terrain de 1 600 m² Maison traditionnelle néo-bretonne séduit par ses volumes remarquables (228 m²) et son fort potentiel après rénovation. Implantée sur un vaste terrain arboré d'environ 1 600 m², elle offre un cadre de vie paisible aux portes de Rennes. elle se compose : Au rez-de-chaussée : Une vaste entrée dessert une pièce de vie lumineuse de 53 m², idéale pour recevoir, ainsi qu'une chambre avec salle d'eau privative, permettant une véritable vie de plain-pied. À l'étage : Trois belles chambres supplémentaires et une salle de bains complètent l'espace nuit pour toute la famille. En sous-sol : Un grand sous-sol complet bénéficiant d'une hauteur sous plafond exceptionnelle de 3 mètres, comprenant une cave, une buanderie et de larges espaces de stationnement ou de stockage (idéal pour artisans, bricoleurs ou collectionneurs). Travaux à prévoir : Des travaux de modernisation et de rafraîchissement sont à prévoir, menuiseries La maison profite d'un environnement dynamique offrant tous les services du quotidien à proximité immédiate : Transports & Mobilité : Accès rapide à Rennes grâce à la gare SNCF (L'Hermitage - Mordelles) 9 minutes de Rennes seulement en TER, complétée par le réseau de bus STAR (ligne 53) et un accès aisé aux axes routiers (RN12 / rocade rennaise). Éducation & Enfance : Écoles maternelles et primaires sur la commune, structures d'accueil petite enfance et ramassage scolaire vers les collèges et lycées du secteur. Commerces & Services : Centre-bourg animé avec commerces de proximité (boulangeries, supérette, pharmacie, presse), marché hebdomadaire, ainsi que des professionnels de santé (médecins, dentistes, kinésithérapeutes). Loisirs & Cadre de vie : Vie associative riche, équipements sportifs et culturels, et nombreux chemins de randonnée à proximité (forêt de Montfort, vallée de la Flume). Une opportunité sur le secteur pour les familles ou les amateurs de beaux volumes, avec un lieu de vie au calme tout en restant proche de Rennes. PRIX : 311400.00EUR HNI",
+                  "sku": "0000011727__w1797351178198512",
+                  "mpn": "0000011727__w1797351178198512",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011727__w1797351178198512/achat-maison-a-vendre-35590-l-hermitage-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w1797351178198512_1797423052912/maison-en-vente-l-hermitage-35590-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011727__w1797351178198512/achat-maison-a-vendre-35590-l-hermitage-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "311400",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Laurent COUBARD et Catherine COUBARD-LE QUÉRÉ",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "26 rue de Rennes",
+                        "postalCode": "35137",
+                        "addressLocality": "Bédée",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011727__w1797351178198512/achat-maison-a-vendre-35590-l-hermitage-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Malo (35400)",
+                  "description": "SOLIDOR - VUE MER - Idéalement située au coeur du quartier prisé de Solidor, cette belle demeure de caractère bénéficie d'une vue unique sur la mer et a su préserver tout le charme de l'ancien. Édifiée sur plusieurs niveaux, elle propose, au rez-de-chaussée surélevé, un vaste séjour baigné de lumière avec vue sur la mer, ainsi qu'une cuisine aménagée. Les étages accueillent trois chambres, un bureau, une salle de bains et une salle d'eau. À l'extérieur, la propriété dispose d'une agréable terrasse et d'un grand jardin, un atout particulièrement rare dans ce secteur recherché. Elle bénéficie également d'une dépendance aménagée en véritable habitation indépendante, comprenant une pièce de vie avec cuisine, deux chambres, une salle d'eau et des WC. Un espace idéal pour recevoir famille et amis ou envisager un autre projet. Un garage d'environ 60 m², des combles aménageables, une buanderie ainsi qu'un abri de jardin viennent compléter cet ensemble.",
+                  "sku": "0000011747__w17973275545733272",
+                  "mpn": "0000011747__w17973275545733272",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011747__w17973275545733272/achat-maison-a-vendre-35400-saint-malo-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17973275545733272_1797433984583/maison-en-vente-saint-malo-35400-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011747__w17973275545733272/achat-maison-a-vendre-35400-saint-malo-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "947400",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Carole LEFEVRE-LE SOMMER et Aurélie LANGLOIS-CHALANT, Notaires",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "39 rue Le Pomellec",
+                        "postalCode": "35400",
+                        "addressLocality": "Saint-Malo",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011747__w17973275545733272/achat-maison-a-vendre-35400-saint-malo-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Pleumeleuc (35137)",
+                  "description": "À VENDRE - maison contemporaine de 2013 à PLEUMELEUC 15 mn de Rennes Découvrez cette agréable maison offrant de beaux volumes et un cadre de vie idéal pour une famille. Elle se compose d'une belle pièce de vie lumineuse comprenant un séjour-salon convivial et une cuisine aménagée et équipée, L'espace nuit dispose de 5 chambres, ainsi que de 2 salles de bains, Vous bénéficierez également d'un double garage, idéal pour stationner vos véhicules, aménager un espace de rangement ou disposer d'un atelier. Un emplacement pratique au quotidien A proximité des commodités et des services : commerces de proximité, écoles, services de santé, équipements sportifs et services du quotidien. Un emplacement agréable qui facilite la vie de famille et limite les déplacements. Les atouts : Construction récente de 2013 5 chambres Séjour-salon convivial Cuisine aménagée et équipée 2 salles de bains Double garage Proximité des commerces et services Prix : 363 080,00 EUR HNI",
+                  "sku": "0000011727__w17973301408898852",
+                  "mpn": "0000011727__w17973301408898852",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011727__w17973301408898852/achat-maison-a-vendre-35137-pleumeleuc-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17973301408898852_1797332020710/maison-en-vente-pleumeleuc-35137-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011727__w17973301408898852/achat-maison-a-vendre-35137-pleumeleuc-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "363080",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Laurent COUBARD et Catherine COUBARD-LE QUÉRÉ",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "26 rue de Rennes",
+                        "postalCode": "35137",
+                        "addressLocality": "Bédée",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011727__w17973301408898852/achat-maison-a-vendre-35137-pleumeleuc-ille-et-vilaine.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Malo (35400)",
+                  "description": "Saint Malo - Rotheneuf - Maison (1985) individuelle (164.40m²) comprenant : Au rez-de-chaussée sur élevé : le hall d'entrée dessert une lingerie, un séjour avec cheminée (39.30m²), une cuisine indépendante (15.10 m² env.), toilette, une salle de douches, une chambre (16.30 m² env.). A l'étage : le palier dessert une salle de douches, toilette, trois chambres (18.05, 14.4 et 19.1 m²) et un grenier (14.9m²) . Sous-sol complet (99.45m² env.) avec buanderie, garage et cave. Jardin clos et arboré avec terrasse Sud-Ouest (651m²).",
+                  "sku": "0000011791_35084-893",
+                  "mpn": "0000011791_35084-893",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011791_35084-893/achat-maison-a-vendre-35400-saint-malo-ille-et-vilaine.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/8a210269ea7d27c60064a9beedaf9fb0a14ef974_20261215154110/maison-en-vente-saint-malo-35400-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011791_35084-893/achat-maison-a-vendre-35400-saint-malo-ille-et-vilaine.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "910000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Office VAUBAN Notaires - Degano-Cordier-Renoult",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "15 bd de la Tour d'Auvergne",
+                        "postalCode": "35400",
+                        "addressLocality": "Saint-Malo",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011791_35084-893/achat-maison-a-vendre-35400-saint-malo-ille-et-vilaine.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Ille-et-Vilaine Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n1 122 Annonces immobilières\nde notaires de maison à vendre en Ille-et-Vilaine\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nIlle-et-Vilaine (35)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n6 photos\n208 000 €\nAchat - maison Vitré 35500\nMaison à vendre à Vitré (35500) en Ille-et-Vilaine (35) À Vitré, cette maison en\nvente offre une surface habitable d'environ 90 m² sur un terrain de 500 m².\nConstruite sur sous-sol, le rez-de-chaussée surélevé comprend une entrée, une\ncuisine, un séjour, trois chambres, wc, une salle d'eau et un dégagement avec\nplacard. Beau jardin à l'arrière exposé Sud. Contactez notre office notarial au\n02.99.75.43.97 pour obtenir de plus amples renseignements.\n90 m²\n503 m²\n5\n3\nRéf : 35131-420\n9 photos\n240 350 €\nAchat - maison Balazé 35500\nA VENDRE : sur la commune de Balazé, à 7 minutes du bourg et à 15 minutes de\nVitré, venez découvrir cette belle maison d'environ 130 m² ! Le rez-de-chaussée\nvous offre un hall d'entrée, un salon séjour lumineux avec cheminée, une cuisine\nouverte aménagée/équipée, une chambre, un bureau, une salle de bains et un WC. A\nl'étage, vous bénéficiez de 3 chambres spacieuses, d'une salle d'eau avec WC, et\nd'un grenier vous permettant de créer une pièce supplémentaire selon vos\nbesoins. Le sous-sol comprend une partie arrière-cuisine, un garage et une cave.\nLe tout sur un beau terrain arboré de 2600 m², avec une vue dégagée sur la\ncampagne, que vous pourrez apprécier depuis votre terrasse exposée plein sud !\nAtouts supplémentaires : assainissement autonome conforme / combles isolés / VMC\ndouble-flux Pour plus de renseignements, contactez l'étude au 02.99.75.28.00\n132 m²\n2 601 m²\n6\n4\nRéf : 35139/40\n5 photos\n230 032 €\nAchat - maison Montauban-de-Bretagne 35360\nSituée en plein coeur du centre-ville, cette maison des années 70 offre de beaux\nvolumes et un cadre de vie agréable, avec un fort potentiel d'aménagement. Elle\nse compose au rez-de-chaussée d'une entrée desservant un agréable salon-séjour\nagrémenté d'une cheminée avec insert, un second salon, ainsi qu'une cuisine\nouvrant sur une véranda, idéale pour profiter du jardin en toute saison. Un\ncouloir dessert également une salle de bains et un WC indépendant. À l'étage, un\npalier distribue deux chambres, un WC avec lave-mains ainsi que des espaces de\nrangement avec placards. Un sous-sol complet comprenant un garage, une\nbuanderie, une chaufferie et une cave, offrant de nombreux espaces de stockage\net de rangement. À l'extérieur, vous profiterez d'un terrain clos de 665 m²,\nidéal pour les moments de détente en famille. SAS PINSON EON Notaires Montauban\nde Bretagne - Rennes\n119 m²\n665 m²\n3\n2\nRéf : 35056-1734\n8 photos\n109 500 €\nAchat - maison Saint-M'Hervé 35500\nA VENDRE CHEZ Me PAUMARD - Maison + grange à rénover à Saint-M'Hervé (35500) Un\nbeau potentiel à révéler à 15 minutes en voiture de la gare de Vitré. Ce bien\nréunit une maison en pierres à rénover ainsi qu'une grange possible à\ntransformer en habitation , le tout sur un terrain de 5 049 m². La maison en\npierres, à rénover comprend : - Cuisine - 3 chambres - Salle d'eau - WC La\ngrange de 84 m² est transformable en habitation, avec un certificat d'urbanisme\nopérationnel (CUb) positif. Vous pouvez ainsi créer un second logement, un gîte\nou un espace de vie supplémentaire. Le terrain contient 5 049 m² (avec la\npossibilité d'acquérir 1,3 ha supplémentaire) Un projet idéal pour les amoureux\nde la pierre et de la campagne. Prix : 109 500 EUR (frais d'agence inclus) Pour\ntout renseignement ou pour organiser une visite, contactez l'office notarial de\nMe Paumard au 02.99.75.01.34.\n75 m²\n5 000 m²\n4\n3\nRéf : 35142-108\n13 photos\n442 850 €\nAchat - maison Cancale 35260\nMaison située à 700 mètres du centre de Cancale comprenant au rez-de-chaussée,\nune entrée, salon-séjour, deux chambres, salle d'eau, cuisine aménagée et\néquipée, wc, A l'étage, un couloir desservant deux chambres et deux greniers, Au\nrez-de-jardin : un appartement avec accès indépendant, comprenant : cuisine,\nchambre, salle d'eau avec wc. Cuisine d'été, garage. Le tout sur une parcelle de\n869 m².\n136 m²\n869 m²\n7\n5\nRéf : 11785/484\n8 photos\n482 080 €\nAchat - maison Rennes 35700\nMAISON - THABOR : Située entre le boulevard Duchesse et le boulevard de Metz,\nMaison de 85m² sur un beau Terrain OUEST de 324m² avec garage. Vous disposerez\nau rez-de-chaussée d'un sous-sol de 45m² et un garage de 31m² avec une hauteur\nsous plafond de 1m70. Au premier étage, une entrée desservira un Séjour salon de\n36m² Ouest sur le Jardin, une cuisine séparée, deux chambres, une salle de bains\navec wc. Sous les combles, accessible par un échelle escamotable un grand\ngrenier.\n81 m²\n324 m²\n4\n2\nRéf : 007-3681MY\n10 photos\n293 440 €\nAchat - maison Rennes 35200\nRENNES - LA POTERIE / HAUTES OURMES : Située en face du groupe scolaire de \"la\nVolga\" et à 400m du métro du Blosne, rue du Lac Onega, Maison de plain-pied 3\nchambres de 91m² sur un terrain EST-OUEST de 247m². Vous disposerez d'une\nvéranda de 14m², puis l'entrée avec rangement, cuisine séparée, Séjour de 26m²\navec cheminée. Jardin devant et Jardin derrière. Dans la partie nuit, couloir, 3\nchambres, buanderie, salle de bains, wc. Accès au grenier dans de rangement par\néchelle escamotable. Garage de 16m².\n91 m²\n247 m²\n4\n3\nRéf : 007-3687MY\n9 photos\n299 728 €\nAchat - maison Betton 35830\nBETTON - LA RENAUDAIS : Située allée de Stockholm, Maison construite en 2013 sur\nun terrain EST de 352m², d'une superficie 86m² composée de 4 chambres. Au\nrez-de-chaussée vous disposerez d'une entrée avec placard, cuisine aménagée de\n14m², un Séjour de 11m² car une quatrième chambre de 10m² a été créée à côté\nmais cela peut se retransformer, et une salle d'eau avec wc. A l'étage un palier\ndesservira, 3 chambres dont 2 avec placard, une salle de bains et un wc séparé.\nGarage de 20m² et deux stationnements privatifs. Taxe foncière : 222€\n86 m²\n352 m²\n5\n3\nRéf : 007-3683MY\n7 photos\n311 400 €\nAchat - maison L'Hermitage 35590\nL'Hermitage - Rennes Métropole - Maison néo-bretonne familiale de 228 m² avec\nvie de plain-pied sur terrain de 1 600 m² Maison traditionnelle néo-bretonne\nséduit par ses volumes remarquables (228 m²) et son fort potentiel après\nrénovation. Implantée sur un vaste terrain arboré d'environ 1 600 m², elle offre\nun cadre de vie paisible aux portes de Rennes. elle se compose : Au\nrez-de-chaussée : Une vaste entrée dessert une pièce de vie lumineuse de 53 m²,\nidéale pour recevoir, ainsi qu'une chambre avec salle d'eau privative,\npermettant une véritable vie de plain-pied. À l'étage : Trois belles chambres\nsupplémentaires et une salle de bains complètent l'espace nuit pour toute la\nfamille. En sous-sol : Un grand sous-sol complet bénéficiant d'une hauteur sous\nplafond exceptionnelle de 3 mètres, comprenant une cave, une buanderie et de\nlarges espaces de stationnement ou de stockage (idéal pour artisans, bricoleurs\nou collectionneurs). Travaux à prévoir : Des travaux de modernisation et de\nrafraîchissement sont à prévoir, menuiseries La maison profite d'un\nenvironnement dynamique offrant tous les services du quotidien à proximité\nimmédiate : Transports & Mobilité : Accès rapide à Rennes grâce à la gare SNCF\n(L'Hermitage - Mordelles) 9 minutes de Rennes seulement en TER, complétée par le\nréseau de bus STAR (ligne 53) et un accès aisé aux axes routiers (RN12 / rocade\nrennaise). Éducation & Enfance : Écoles maternelles et primaires sur la commune,\nstructures d'accueil petite enfance et ramassage scolaire vers les collèges et\nlycées du secteur. Commerces & Services : Centre-bourg animé avec commerces de\nproximité (boulangeries, supérette, pharmacie, presse), marché hebdomadaire,\nainsi que des professionnels de santé (médecins, dentistes, kinésithérapeutes).\nLoisirs & Cadre de vie : Vie associative riche, équipements sportifs et\nculturels, et nombreux chemins de randonnée à proximité (forêt de Montfort,\nvallée de la Flume). Une opportunité sur le secteur pour les familles ou les\namateurs de beaux volumes, avec un lieu de vie au calme tout en restant proche\nde Rennes. PRIX : 311400.00EUR HNI\n228 m²\n1 600 m²\n6\n4\nRéf : 050/207\n6 photos\n947 400 €\nAchat - maison Saint-Malo 35400\nSOLIDOR - VUE MER - Idéalement située au coeur du quartier prisé de Solidor,\ncette belle demeure de caractère bénéficie d'une vue unique sur la mer et a su\npréserver tout le charme de l'ancien. Édifiée sur plusieurs niveaux, elle\npropose, au rez-de-chaussée surélevé, un vaste séjour baigné de lumière avec vue\nsur la mer, ainsi qu'une cuisine aménagée. Les étages accueillent trois\nchambres, un bureau, une salle de bains et une salle d'eau. À l'extérieur, la\npropriété dispose d'une agréable terrasse et d'un grand jardin, un atout\nparticulièrement rare dans ce secteur recherché. Elle bénéficie également d'une\ndépendance aménagée en véritable habitation indépendante, comprenant une pièce\nde vie avec cuisine, deux chambres, une salle d'eau et des WC. Un espace idéal\npour recevoir famille et amis ou envisager un autre projet. Un garage d'environ\n60 m², des combles aménageables, une buanderie ainsi qu'un abri de jardin\nviennent compléter cet ensemble.\n164 m²\n487 m²\n5\n5\nRéf : 11747/614\n13 photos\n363 080 €\nAchat - maison Pleumeleuc 35137\nÀ VENDRE - maison contemporaine de 2013 à PLEUMELEUC 15 mn de Rennes Découvrez\ncette agréable maison offrant de beaux volumes et un cadre de vie idéal pour une\nfamille. Elle se compose d'une belle pièce de vie lumineuse comprenant un\nséjour-salon convivial et une cuisine aménagée et équipée, L'espace nuit dispose\nde 5 chambres, ainsi que de 2 salles de bains, Vous bénéficierez également d'un\ndouble garage, idéal pour stationner vos véhicules, aménager un espace de\nrangement ou disposer d'un atelier. Un emplacement pratique au quotidien A\nproximité des commodités et des services : commerces de proximité, écoles,\nservices de santé, équipements sportifs et services du quotidien. Un emplacement\nagréable qui facilite la vie de famille et limite les déplacements. Les atouts :\nConstruction récente de 2013 5 chambres Séjour-salon convivial Cuisine aménagée\net équipée 2 salles de bains Double garage Proximité des commerces et services\nPrix : 363 080,00 EUR HNI\n136 m²\n479 m²\n136\n5\nRéf : 050/206\n17 photos\n910 000 €\nAchat - maison Saint-Malo 35400\nSaint Malo - Rotheneuf - Maison (1985) individuelle (164.40m²) comprenant : Au\nrez-de-chaussée sur élevé : le hall d'entrée dessert une lingerie, un séjour\navec cheminée (39.30m²), une cuisine indépendante (15.10 m² env.), toilette, une\nsalle de douches, une chambre (16.30 m² env.). A l'étage : le palier dessert une\nsalle de douches, toilette, trois chambres (18.05, 14.4 et 19.1 m²) et un\ngrenier (14.9m²) . Sous-sol complet (99.45m² env.) avec buanderie, garage et\ncave. Jardin clos et arboré avec terrasse Sud-Ouest (651m²).\n164 m²\n651 m²\n5\n4\nRéf : 35084-893\nImmobilier en Ille-et-Vilaine\nAchat appartement en Ille-et-Vilaine - Achat bien agricole en Ille-et-Vilaine - Achat divers en Ille-et-Vilaine - Achat fonds et/ou murs commerciaux en Ille-et-Vilaine - Achat garage et parking en Ille-et-Vilaine - Achat immeuble en Ille-et-Vilaine - Achat maison en Ille-et-Vilaine - Achat propriété en Ille-et-Vilaine - Achat terrain de loisirs, bois, étangs en Ille-et-Vilaine - Achat terrain à bâtir en Ille-et-Vilaine - Location appartement en Ille-et-Vilaine - Location divers en Ille-et-Vilaine - Location fonds et/ou murs commerciaux en Ille-et-Vilaine - Location garage et parking en Ille-et-Vilaine - Location maison en Ille-et-Vilaine - Vente interactive appartement en Ille-et-Vilaine - Vente interactive fonds et/ou murs commerciaux en Ille-et-Vilaine - Vente interactive maison en Ille-et-Vilaine - Viager appartement en Ille-et-Vilaine - Viager maison en Ille-et-Vilaine\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières en Ille-et-Vilaine\nAchat maison à Bruz (35170)\n19 biens\nAchat maison à Cesson-Sévigné (35510)\n19 biens\nAchat maison à Combourg (35270)\n22 biens\nAchat maison à Dinard (35800)\n17 biens\nAchat maison à Fougères (35300)\n19 biens\nAchat maison à Rennes (35000)\n73 biens\nAchat maison à Saint-Malo (35400)\n44 biens\nAchat maison à Vitré (35500)\n18 biens\nLe département de Ille-et-Vilaine\nLe département de l'Ille et Vilaine fait partie de la région Bretagne. Le taux d'activité est de 74 % pour un taux de chômage annuel moyen de 7,1 % (7,2 % pour les hommes et 7 % pour les femmes). Les salaires nets horaire moyens sont de 13,51 euros. Le département de l'Ille et Vilaine compte 55 090 entreprises et les créations d'entreprises sont estimées à 6 677.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 311 notaires et 140 offices notariaux du département de l'Ille et Vilaine. Découvrez l'immobilier des notaires en Ille-et-Vilaine.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

@@ -1,0 +1,555 @@
+{
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+  "title": "Achat Maison",
+  "region": "FR",
+  "source": "immonot.com",
+  "lanes": [
+    "immonot.com"
+  ],
+  "regions": [
+    "FR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:57.006857+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+  "sha256": "b34ddafe206ddc357d677c6c774720090eea23afb323f0ed5d4b957ce62c6657",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Finistère Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Finistère avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Finistère avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Bretagne",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R53/achat-maison-a-vendre-bretagne.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Finistère (29)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Finistère avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Finistère Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Moëlan-sur-Mer (29350)",
+                  "description": "A vendre maison à MOËLAN-SUR-MER - KERGOULOUET (29) Dans un environnement champêtre, au calme et sans vis à vis, découvrez cette agréable maison contemporaine construite en 1998, offrant environ 156.16 m² habitables. Elle propose de beaux volumes avec 5 chambres, une pièce de vie lumineuse ouvrant sur une terrasse, ainsi qu'un agréable jardin. À l'extérieur, vous profiterez d'un terrain plat, clos et arboré de 1 150 m², idéal pour profiter pleinement du calme de la campagne. Côté pratique : double garage, carport et stationnement complètent l'ensemble. Côté confort, la maison est équipée d'une pompe à chaleur. Un cadre privilégié, à seulement 2 kms des commodités du bourg de Kergroës et les plages et du littoral de Moëlan-sur-Mer à 5 kms. Une maison familiale à découvrir sans tarder !",
+                  "sku": "0000011280__w17962212031232077",
+                  "mpn": "0000011280__w17962212031232077",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011280__w17962212031232077/achat-maison-a-vendre-29350-moelan-sur-mer-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17962212031232077_1797257258686/maison-en-vente-moelan-sur-mer-29350-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011280__w17962212031232077/achat-maison-a-vendre-29350-moelan-sur-mer-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "416000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL VINCENT BOILLOT ET FIONA ROBINO NOTAIRES ASSOCIES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "22 rue Guilly",
+                        "postalCode": "29350",
+                        "addressLocality": "Moëlan-sur-Mer",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011280__w17962212031232077/achat-maison-a-vendre-29350-moelan-sur-mer-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Moëlan-sur-Mer (29350)",
+                  "description": "A vendre MOËLAN-SUR-MER (29) ENSEMBLE EN PIERRE À RÉNOVER Dans un environnement agréable, au coeur du secteur recherché de Langroës, découvrez cet ensemble immobilier de caractère composé d'une longère en pierre de 108.87 m² et d'une maison accolée. Situé idéalement entre le bourg de Moëlan-sur-Mer et le littoral, ce bien offre un beau potentiel de rénovation et de nombreuses possibilités d'aménagement. L'ensemble bénéficie d'un magnifique terrain de 3 179 m², idéal pour profiter d'un cadre de vie verdoyant. Un bien authentique, plein de charme et de potentiel, qui séduira les amateurs de pierre et les passionnés de rénovation. Une belle opportunité à découvrir !",
+                  "sku": "0000011280__w17957920987629982",
+                  "mpn": "0000011280__w17957920987629982",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011280__w17957920987629982/achat-maison-a-vendre-29350-moelan-sur-mer-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17957920987629982_1797352151718/maison-en-vente-moelan-sur-mer-29350-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011280__w17957920987629982/achat-maison-a-vendre-29350-moelan-sur-mer-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "260000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL VINCENT BOILLOT ET FIONA ROBINO NOTAIRES ASSOCIES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "22 rue Guilly",
+                        "postalCode": "29350",
+                        "addressLocality": "Moëlan-sur-Mer",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011280__w17957920987629982/achat-maison-a-vendre-29350-moelan-sur-mer-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plounévézel (29270)",
+                  "description": "PLOUNEVEZEL, grande maison proche du centre-ville de CARHAIX avec grande dépendance à rénover et terrain attenant 1 756 m². Maison comprenant : - Au rez-de-chaussée : Entrée (rangements), cuisine avec éléments, salle à manger, salon, chambre, WC. - A l'étage : Palier, 4 chambres, salle d'eau. Garage en parpaings, ancien bâtiment.",
+                  "sku": "0000011342_29066-3994",
+                  "mpn": "0000011342_29066-3994",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011342_29066-3994/achat-maison-a-vendre-29270-plounevezel-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/e5c34338cf4ed101db6c6f040cdf9cd31290bfa1_20261217110947/maison-en-vente-plounevezel-29270-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011342_29066-3994/achat-maison-a-vendre-29270-plounevezel-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "99750",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LES NOTAIRES DU POHER",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "13 Avenue Victor Hugo",
+                        "postalCode": "29270",
+                        "addressLocality": "Carhaix-Plouguer",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011342_29066-3994/achat-maison-a-vendre-29270-plounevezel-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Kerlouan (29890)",
+                  "description": "A VENDRE KERLOUAN : à mi chemin entre le bourg et les plages : Une maison individuelle de plain-pied datant des années 1930, située dans un environnement calme. L'ensemble des fenêtres a été remplacé par du double vitrage en PVC et le chauffage est assuré par un système central au fioul. Le bien est raccordé au tout-à-l'égout. La maison se compose d'une entrée qui ouvre sur un salon/séjour lumineux, de deux chambres, d'un couloir desservant une pièce supplémentaire, d'une salle d'eau ainsi que d'un WC indépendant. À l'extérieur, le terrain, qui est constructible, comprend également un appentis servant actuellement de chaufferie, offrant de nombreuses possibilités d'aménagement selon vos projets. Cette propriété constitue une belle opportunité pour un projet de rénovation ou d'extension, avec un terrain offrant un potentiel intéressant. Le tout sur un terrain de 1347m², exposition est-ouest.",
+                  "sku": "0000011366_29132-542",
+                  "mpn": "0000011366_29132-542",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011366_29132-542/achat-maison-a-vendre-29890-kerlouan-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/f7a52000a4b41981308e00e2d3a71c20772c9de2_20260702153535/maison-en-vente-kerlouan-29890-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011366_29132-542/achat-maison-a-vendre-29890-kerlouan-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "150740",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Anne Albert Notaire Associée - Office Notarial de la Côte des Légendes",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "15 rue de la Marne",
+                        "postalCode": "29260",
+                        "addressLocality": "Lesneven",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011366_29132-542/achat-maison-a-vendre-29890-kerlouan-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Penmarch (29760)",
+                  "description": "A PENMARCH au calme une maison de 1973 comprenant au RDC: entrée, sas vers WC, salon/séjour donnant sur véranda (de 10,35m² environ), cuisine, bureau, chaufferie et cellier avec douche. A l'étage: palier, lingerie, salle de bains, 4 chambres dont menant au grenier et sas vers WC. Grenier. Terrain clos de 1198m² - 2 Garages - Terrasse - Chauffage par pompe à chaleur - Assainissement individuel",
+                  "sku": "0000011353_29022-2007",
+                  "mpn": "0000011353_29022-2007",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011353_29022-2007/achat-maison-a-vendre-29760-penmarch-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/b555daeeb092485790e703a56911a3884515dd2a_20261216090748/maison-en-vente-penmarch-29760-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011353_29022-2007/achat-maison-a-vendre-29760-penmarch-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "349000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL NOTAIRES PAYS BIGOUDEN LITTORAL SUD",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "4 place du Docteur Guias",
+                        "postalCode": "29120",
+                        "addressLocality": "Pont-l'Abbé",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011353_29022-2007/achat-maison-a-vendre-29760-penmarch-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Penmarch (29760)",
+                  "description": "Seulement chez nous. SAINT GUENOLE. A proximité du Port et de la mer à pieds. Ensemble de deux maisons en pierres. Offrant entrée, cuisine, sdb-w.c., séjour, salon avec poêle et garage attenant au rdc ; Deux chambres, et salle de bains, w.c. d'un côté et deux chambres, salle d'eau et w.c. sanib. de l'autre. Jardin clos. Edifié sur 362 m². - Classe énergie : F - Classe climat : C - Montant estimé des dépenses annuelles d'énergie pour un usage standard : 3980 à 5440 € (base 2026) - Prix Hon. Négo Inclus : 199 500 € dont 5,00% Hon. Négo TTC charge acq. Prix Hors Hon. Négo :190 000 € - Réf : 023/1645",
+                  "sku": "4000000290233180",
+                  "mpn": "4000000290233180",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/4000000290233180/achat-maison-a-vendre-29760-penmarch-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/JPG/290233180-1/maison-en-vente-penmarch-29760-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/4000000290233180/achat-maison-a-vendre-29760-penmarch-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "199500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL CLM NOTAIRES BIGOUDENES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "5 place de la République",
+                        "postalCode": "29120",
+                        "addressLocality": "Pont-l'Abbé",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/4000000290233180/achat-maison-a-vendre-29760-penmarch-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plougastel-Daoulas (29470)",
+                  "description": "Superbe potentiel pour cette maison traditionnelle située à PLOUGASTEL-DAOULAS à deux pas des commodités. Idéale pour une famille ou un premier achat, cette maison solide et lumineuse n'attend que votre touche personnelle et quelques travaux pour révéler tout son cachet. D'une surface d'environ 105m², elle se compose : - Au rez-de-chaussée : d'une entrée accueillante, d'un salon-séjour traversant et baigné de lumière, d'une cuisine, d'une chambre, d'une salle d'eau et d'un WC séparé. - À l'étage : d'un grand palier lumineux qui dessert 2 belles chambres ainsi qu'un point d'eau. Un joli jardin se situe à l'arrière de la maison, parfait pour les moments de détente en famille, complété par un sous-sol complet à usage de garage. La structure est saine et de bonne facture. Une opportunité sur le secteur pour les amoureux de l'authenticité bretonne voulant personnaliser leur futur chez-soi ! Une visite s'impose !",
+                  "sku": "l800243742",
+                  "mpn": "l800243742",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/l800243742/achat-maison-a-vendre-29470-plougastel-daoulas-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/l800243742_1794838380165_12/maison-en-vente-plougastel-daoulas-29470-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/l800243742/achat-maison-a-vendre-29470-plougastel-daoulas-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "262000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Nolwenn MAUDIRE",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "14 rue La Bruyère",
+                        "postalCode": "29200",
+                        "addressLocality": "Brest",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/l800243742/achat-maison-a-vendre-29470-plougastel-daoulas-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plouguerneau (29880)",
+                  "description": "Maison à rénover avec dépendances et hangar - Plouguerneau proximité mer. Située sur la commune de Plouguerneau, cette maison d'habitation à rénover offre un beau potentiel d'aménagement et de valorisation. Elle se compose, au rez-de-chaussée, d'une cuisine, d'un salon, d'un WC ainsi que d'un garage disposant d'une salle d'eau. À l'étage, vous découvrirez quatre chambres et une salle de bain. Des combles aménageables viennent compléter l'ensemble et offrent des possibilités supplémentaires d'aménagement. À l'extérieur, la propriété dispose de deux dépendances d'environ 16 m² et 24 m², ainsi que d'un hangar d'environ 85 m², idéal pour du stockage, ou différents projets. Ici proposition de projet studio dans une dépendance. L'ensemble est implanté sur un terrain situé en zone Uhc, offrant des perspectives à étudier selon les règles d'urbanisme en vigueur. Un bien offrant de nombreuses possibilités, idéal pour les amateurs de rénovation ou les acquéreurs à la recherche d'un projet immobilier avec de beaux volumes annexes. À découvrir sans tarder ! total surface terrain 1702m²",
+                  "sku": "0000011329__w17903292531949921",
+                  "mpn": "0000011329__w17903292531949921",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011329__w17903292531949921/achat-maison-a-vendre-29880-plouguerneau-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17903292531949921_1795507115161/maison-en-vente-plouguerneau-29880-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011329__w17903292531949921/achat-maison-a-vendre-29880-plouguerneau-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "312000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL La côte des Abers",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "9 bis rue du Verger",
+                        "postalCode": "29880",
+                        "addressLocality": "Plouguerneau",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011329__w17903292531949921/achat-maison-a-vendre-29880-plouguerneau-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Poullan-sur-Mer (29100)",
+                  "description": "Située dans le centre-bourg de Poullan-sur-Mer, à une dizaine de minutes de Douarnenez, cette maison de ville de 107 m² offre de belles possibilités pour qui souhaite entreprendre un projet de rénovation complète et façonner un lieu de vie à son image. Derrière ses murs clos, la propriété bénéficie de plusieurs espaces extérieurs et annexes : un petit jardin, une cour privative d'environ 55 m², un atelier de 27 m² ainsi qu'un second espace de 15 m² aménagé dans un ancien garage. La maison s'organise sur plusieurs niveaux. Le rez-de-chaussée accueille une entrée de 12 m² et une cuisine spacieuse de 19 m². À l'étage, le palier dessert deux chambres, un bureau ainsi qu'un WC avec point d'eau. Le dernier niveau propose un second espace comprenant une cuisine de 10 m², une salle d'eau avec douche, une chambre et un grenier. À noter : le bien présente des traces de mérule, un élément important à prendre en considération dans le cadre du projet de rénovation et à intégrer dans l'estimation des travaux à prévoir. Grâce à sa configuration, ses espaces complémentaires et ses différents volumes, cette propriété pourra répondre à différents projets : habitation familiale, création de plusieurs espaces de vie ou encore investissement locatif, sous réserve des aménagements et autorisations nécessaires. Une opportunité pour les amateurs de rénovation à la recherche d'un bien offrant de multiples possibilités, au coeur d'un bourg agréable et à proximité du littoral.",
+                  "sku": "0000011295_29015-662",
+                  "mpn": "0000011295_29015-662",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011295_29015-662/achat-maison-a-vendre-29100-poullan-sur-mer-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/0b27124637536550d907953ab28a281a821c8d32_20261216172147/maison-en-vente-poullan-sur-mer-29100-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011295_29015-662/achat-maison-a-vendre-29100-poullan-sur-mer-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "83500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SARL CONSILIUM NOTAIRES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "2 route de Pouldreuzic",
+                        "postalCode": "29700",
+                        "addressLocality": "Pluguffan",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011295_29015-662/achat-maison-a-vendre-29100-poullan-sur-mer-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Briec (29510)",
+                  "description": "Maison à Vendre à BRIEC, en Finistère Sud (29), en Campagne, Proximité du Bourg, Maison Rurale comprenant Cuisine indépendante, séjour avec Cheminée insert, salon, WC, salle de bains, Buanderie, - A l'étage : Deux chambres, Bureau, - Grenier au-dessus, Garage attenant Jardin Paysagé de 4086 m² Chauffage électrique Classe énergie: E Prix: 147 600 Euros Honoraires inclus, Prévoir Frais de Notaires Réf MAIS/1119 Office Notarial ROLLAND-PIEGUE et OGOR 02 98 57 72 45",
+                  "sku": "0000011277__w17962906535339027",
+                  "mpn": "0000011277__w17962906535339027",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011277__w17962906535339027/achat-maison-a-vendre-29510-briec-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17962906535339027_1797348944188/maison-en-vente-briec-29510-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011277__w17962906535339027/achat-maison-a-vendre-29510-briec-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "147600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL OFFICE NOTARIAL ROLLAND-PIEGUE - OGOR",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "82 rue Général de Gaulle",
+                        "postalCode": "29510",
+                        "addressLocality": "Briec",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011277__w17962906535339027/achat-maison-a-vendre-29510-briec-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Edern (29510)",
+                  "description": "Maison à Vendre à EDERN, en Finistère Sud (29), au Calme dans le Bourg, en EXCLUSIVITE, Maison d'habitation comprenant entrée avec dégagements, Salon Séjour, Cuisine aménagée indépendante, Chambre, Buanderie, WC A l'étage, Palier desservant 3 Chambres, Salle de Bains et WC Garage attenant Jardin autour de 722 m² DPE en cours de réalisation Prix: 199 600 Euros Honoraires inclus, Prévoir Frais de Notaires Réf MAIS/1123 Office Notarial ROLLAND-PIEGUE et OGOR 02 98 57 72 45",
+                  "sku": "0000011277__w17969200196249259",
+                  "mpn": "0000011277__w17969200196249259",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011277__w17969200196249259/achat-maison-a-vendre-29510-edern-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17969200196249259_1797349314090/maison-en-vente-edern-29510-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011277__w17969200196249259/achat-maison-a-vendre-29510-edern-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "199600",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL OFFICE NOTARIAL ROLLAND-PIEGUE - OGOR",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "82 rue Général de Gaulle",
+                        "postalCode": "29510",
+                        "addressLocality": "Briec",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011277__w17969200196249259/achat-maison-a-vendre-29510-edern-finistere.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Cléder (29233)",
+                  "description": "Dans un environnement recherché de Kerfissien, découvrez cette maison bénéficiant d'un emplacement privilégié et d'une agréable vue sur la mer, appréciable depuis le salon-séjour ainsi que depuis certaines chambres à l'étage. Édifiée sur un grand terrain, elle offre une configuration intéressante avec, au rez-de-chaussée, une cuisine, un salon-séjour, une chambre et un espace bureau ou lingerie. À l'étage, trois chambres, une salle de bains ainsi que des espaces annexes sous combles offrant des possibilités d'évolution selon vos projets. Sous-sol total avec grand garage et 1 pièce pouvant servir de chambre supplémentaire. Un emplacement rare et un terrain qui ouvre de belles perspectives : Ce grand terrain offre un potentiel de division et permet d'envisager un autre projet immobilier. Rénovation générale nécessaire : notamment, cuisine, salle de bains, menuiseries, chauffage et rafraîchissement de l'ensemble. L'assainissement est raccordée au tout-à-l'égout. Une opportunité pour les amateurs de projets et de rénovation et les acquéreurs en quête d'un emplacement privilégié, avec jolie vue dégagée sur la mer et gros potentiel d'évolution. Vidéo et visite virtuelle sur demande.",
+                  "sku": "0000011319_29094-1074",
+                  "mpn": "0000011319_29094-1074",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011319_29094-1074/achat-maison-a-vendre-29233-cleder-finistere.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/529297438860717fed9096bde561462537a423e6_20261215102142/maison-en-vente-cleder-29233-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011319_29094-1074/achat-maison-a-vendre-29233-cleder-finistere.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "416000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Emmanuelle CARADEC-VASSEUR et Doriane LE RU-LUCAS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Boulevard de l'Europe",
+                        "postalCode": "29430",
+                        "addressLocality": "Plouescat",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011319_29094-1074/achat-maison-a-vendre-29233-cleder-finistere.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Finistère Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n1 478 Annonces immobilières\nde notaires de maison à vendre dans le Finistère\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nFinistère (29)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n17 photos\n416 000 €\nAchat - maison Moëlan-sur-Mer 29350\nA vendre maison à MOËLAN-SUR-MER - KERGOULOUET (29) Dans un environnement\nchampêtre, au calme et sans vis à vis, découvrez cette agréable maison\ncontemporaine construite en 1998, offrant environ 156.16 m² habitables. Elle\npropose de beaux volumes avec 5 chambres, une pièce de vie lumineuse ouvrant sur\nune terrasse, ainsi qu'un agréable jardin. À l'extérieur, vous profiterez d'un\nterrain plat, clos et arboré de 1 150 m², idéal pour profiter pleinement du\ncalme de la campagne. Côté pratique : double garage, carport et stationnement\ncomplètent l'ensemble. Côté confort, la maison est équipée d'une pompe à\nchaleur. Un cadre privilégié, à seulement 2 kms des commodités du bourg de\nKergroës et les plages et du littoral de Moëlan-sur-Mer à 5 kms. Une maison\nfamiliale à découvrir sans tarder !\n156 m²\n1 150 m²\n6\n4\nRéf : MM535\n14 photos\n260 000 €\nAchat - maison Moëlan-sur-Mer 29350\nA vendre MOËLAN-SUR-MER (29) ENSEMBLE EN PIERRE À RÉNOVER Dans un environnement\nagréable, au coeur du secteur recherché de Langroës, découvrez cet ensemble\nimmobilier de caractère composé d'une longère en pierre de 108.87 m² et d'une\nmaison accolée. Situé idéalement entre le bourg de Moëlan-sur-Mer et le\nlittoral, ce bien offre un beau potentiel de rénovation et de nombreuses\npossibilités d'aménagement. L'ensemble bénéficie d'un magnifique terrain de 3\n179 m², idéal pour profiter d'un cadre de vie verdoyant. Un bien authentique,\nplein de charme et de potentiel, qui séduira les amateurs de pierre et les\npassionnés de rénovation. Une belle opportunité à découvrir !\n108 m²\n3 179 m²\n8\n3\nRéf : MM538\n17 photos\n99 750 €\nAchat - maison Plounévézel 29270\nPLOUNEVEZEL, grande maison proche du centre-ville de CARHAIX avec grande\ndépendance à rénover et terrain attenant 1 756 m². Maison comprenant : - Au\nrez-de-chaussée : Entrée (rangements), cuisine avec éléments, salle à manger,\nsalon, chambre, WC. - A l'étage : Palier, 4 chambres, salle d'eau. Garage en\nparpaings, ancien bâtiment.\n121 m²\n1 756 m²\n7\n5\nRéf : 29066-3994\n9 photos\n150 740 €\nAchat - maison Kerlouan 29890\nA VENDRE KERLOUAN : à mi chemin entre le bourg et les plages : Une maison\nindividuelle de plain-pied datant des années 1930, située dans un environnement\ncalme. L'ensemble des fenêtres a été remplacé par du double vitrage en PVC et le\nchauffage est assuré par un système central au fioul. Le bien est raccordé au\ntout-à-l'égout. La maison se compose d'une entrée qui ouvre sur un salon/séjour\nlumineux, de deux chambres, d'un couloir desservant une pièce supplémentaire,\nd'une salle d'eau ainsi que d'un WC indépendant. À l'extérieur, le terrain, qui\nest constructible, comprend également un appentis servant actuellement de\nchaufferie, offrant de nombreuses possibilités d'aménagement selon vos projets.\nCette propriété constitue une belle opportunité pour un projet de rénovation ou\nd'extension, avec un terrain offrant un potentiel intéressant. Le tout sur un\nterrain de 1347m², exposition est-ouest.\n66 m²\n1 347 m²\n3\n2\nRéf : 29132-542\n10 photos\n349 000 €\nAchat - maison Penmarch 29760\nA PENMARCH au calme une maison de 1973 comprenant au RDC: entrée, sas vers WC,\nsalon/séjour donnant sur véranda (de 10,35m² environ), cuisine, bureau,\nchaufferie et cellier avec douche. A l'étage: palier, lingerie, salle de bains,\n4 chambres dont menant au grenier et sas vers WC. Grenier. Terrain clos de\n1198m² - 2 Garages - Terrasse - Chauffage par pompe à chaleur - Assainissement\nindividuel\n167 m²\n1 198 m²\n5\n4\nRéf : 29022-2007\n14 photos\n199 500 €\nAchat - maison Penmarch 29760\nSeulement chez nous. SAINT GUENOLE. A proximité du Port et de la mer à pieds.\nEnsemble de deux maisons en pierres. Offrant entrée, cuisine, sdb-w.c., séjour,\nsalon avec poêle et garage attenant au rdc ; Deux chambres, et salle de bains,\nw.c. d'un côté et deux chambres, salle d'eau et w.c. sanib. de l'autre. Jardin\nclos. Edifié sur 362 m². - Classe énergie : F - Classe climat : C - Montant\nestimé des dépenses annuelles d'énergie pour un usage standard : 3980 à 5440 €\n(base 2026) - Prix Hon. Négo Inclus : 199 500 € dont 5,00% Hon. Négo TTC charge\nacq. Prix Hors Hon. Négo :190 000 € - Réf : 023/1645\n137 m²\n362 m²\n7\n4\nRéf : 023/1645\n11 photos\n262 000 €\nAchat - maison Plougastel-Daoulas 29470\nSuperbe potentiel pour cette maison traditionnelle située à PLOUGASTEL-DAOULAS à\ndeux pas des commodités. Idéale pour une famille ou un premier achat, cette\nmaison solide et lumineuse n'attend que votre touche personnelle et quelques\ntravaux pour révéler tout son cachet. D'une surface d'environ 105m², elle se\ncompose : - Au rez-de-chaussée : d'une entrée accueillante, d'un salon-séjour\ntraversant et baigné de lumière, d'une cuisine, d'une chambre, d'une salle d'eau\net d'un WC séparé. - À l'étage : d'un grand palier lumineux qui dessert 2 belles\nchambres ainsi qu'un point d'eau. Un joli jardin se situe à l'arrière de la\nmaison, parfait pour les moments de détente en famille, complété par un sous-sol\ncomplet à usage de garage. La structure est saine et de bonne facture. Une\nopportunité sur le secteur pour les amoureux de l'authenticité bretonne voulant\npersonnaliser leur futur chez-soi ! Une visite s'impose !\n105 m²\n343 m²\n5\n3\nRéf : 29147-5\n19 photos\n312 000 €\nAchat - maison Plouguerneau 29880\nMaison à rénover avec dépendances et hangar - Plouguerneau proximité mer. Située\nsur la commune de Plouguerneau, cette maison d'habitation à rénover offre un\nbeau potentiel d'aménagement et de valorisation. Elle se compose, au\nrez-de-chaussée, d'une cuisine, d'un salon, d'un WC ainsi que d'un garage\ndisposant d'une salle d'eau. À l'étage, vous découvrirez quatre chambres et une\nsalle de bain. Des combles aménageables viennent compléter l'ensemble et offrent\ndes possibilités supplémentaires d'aménagement. À l'extérieur, la propriété\ndispose de deux dépendances d'environ 16 m² et 24 m², ainsi que d'un hangar\nd'environ 85 m², idéal pour du stockage, ou différents projets. Ici proposition\nde projet studio dans une dépendance. L'ensemble est implanté sur un terrain\nsitué en zone Uhc, offrant des perspectives à étudier selon les règles\nd'urbanisme en vigueur. Un bien offrant de nombreuses possibilités, idéal pour\nles amateurs de rénovation ou les acquéreurs à la recherche d'un projet\nimmobilier avec de beaux volumes annexes. À découvrir sans tarder ! total\nsurface terrain 1702m²\n80 m²\n1 702 m²\n6\n4\nRéf : 1005414\n2 photos\n83 500 €\nAchat - maison Poullan-sur-Mer 29100\nSituée dans le centre-bourg de Poullan-sur-Mer, à une dizaine de minutes de\nDouarnenez, cette maison de ville de 107 m² offre de belles possibilités pour\nqui souhaite entreprendre un projet de rénovation complète et façonner un lieu\nde vie à son image. Derrière ses murs clos, la propriété bénéficie de plusieurs\nespaces extérieurs et annexes : un petit jardin, une cour privative d'environ 55\nm², un atelier de 27 m² ainsi qu'un second espace de 15 m² aménagé dans un\nancien garage. La maison s'organise sur plusieurs niveaux. Le rez-de-chaussée\naccueille une entrée de 12 m² et une cuisine spacieuse de 19 m². À l'étage, le\npalier dessert deux chambres, un bureau ainsi qu'un WC avec point d'eau. Le\ndernier niveau propose un second espace comprenant une cuisine de 10 m², une\nsalle d'eau avec douche, une chambre et un grenier. À noter : le bien présente\ndes traces de mérule, un élément important à prendre en considération dans le\ncadre du projet de rénovation et à intégrer dans l'estimation des travaux à\nprévoir. Grâce à sa configuration, ses espaces complémentaires et ses différents\nvolumes, cette propriété pourra répondre à différents projets : habitation\nfamiliale, création de plusieurs espaces de vie ou encore investissement\nlocatif, sous réserve des aménagements et autorisations nécessaires. Une\nopportunité pour les amateurs de rénovation à la recherche d'un bien offrant de\nmultiples possibilités, au coeur d'un bourg agréable et à proximité du littoral.\n96 m²\n230 m²\n5\n3\nRéf : 29015-662\n34 photos\n147 600 €\nAchat - maison Briec 29510\nMaison à Vendre à BRIEC, en Finistère Sud (29), en Campagne, Proximité du Bourg,\nMaison Rurale comprenant Cuisine indépendante, séjour avec Cheminée insert,\nsalon, WC, salle de bains, Buanderie, - A l'étage : Deux chambres, Bureau, -\nGrenier au-dessus, Garage attenant Jardin Paysagé de 4086 m² Chauffage\nélectrique Classe énergie: E Prix: 147 600 Euros Honoraires inclus, Prévoir\nFrais de Notaires Réf MAIS/1119 Office Notarial ROLLAND-PIEGUE et OGOR 02 98 57\n72 45\n102 m²\n4 086 m²\n6\n2\nRéf : MAIS/1119\n7 photos\n199 600 €\nAchat - maison Edern 29510\nMaison à Vendre à EDERN, en Finistère Sud (29), au Calme dans le Bourg, en\nEXCLUSIVITE, Maison d'habitation comprenant entrée avec dégagements, Salon\nSéjour, Cuisine aménagée indépendante, Chambre, Buanderie, WC A l'étage, Palier\ndesservant 3 Chambres, Salle de Bains et WC Garage attenant Jardin autour de 722\nm² DPE en cours de réalisation Prix: 199 600 Euros Honoraires inclus, Prévoir\nFrais de Notaires Réf MAIS/1123 Office Notarial ROLLAND-PIEGUE et OGOR 02 98 57\n72 45\n95 m²\n722 m²\n6\n4\nRéf : MAIS/1123\n26 photos\n416 000 €\nAchat - maison Cléder 29233\nDans un environnement recherché de Kerfissien, découvrez cette maison\nbénéficiant d'un emplacement privilégié et d'une agréable vue sur la mer,\nappréciable depuis le salon-séjour ainsi que depuis certaines chambres à\nl'étage. Édifiée sur un grand terrain, elle offre une configuration intéressante\navec, au rez-de-chaussée, une cuisine, un salon-séjour, une chambre et un espace\nbureau ou lingerie. À l'étage, trois chambres, une salle de bains ainsi que des\nespaces annexes sous combles offrant des possibilités d'évolution selon vos\nprojets. Sous-sol total avec grand garage et 1 pièce pouvant servir de chambre\nsupplémentaire. Un emplacement rare et un terrain qui ouvre de belles\nperspectives : Ce grand terrain offre un potentiel de division et permet\nd'envisager un autre projet immobilier. Rénovation générale nécessaire :\nnotamment, cuisine, salle de bains, menuiseries, chauffage et rafraîchissement\nde l'ensemble. L'assainissement est raccordée au tout-à-l'égout. Une opportunité\npour les amateurs de projets et de rénovation et les acquéreurs en quête d'un\nemplacement privilégié, avec jolie vue dégagée sur la mer et gros potentiel\nd'évolution. Vidéo et visite virtuelle sur demande.\n145 m²\n1 148 m²\n6\n4\nRéf : 29094-1074\nImmobilier dans le Finistère\nAchat appartement dans le Finistère - Achat bien agricole dans le Finistère - Achat divers dans le Finistère - Achat fonds et/ou murs commerciaux dans le Finistère - Achat garage et parking dans le Finistère - Achat immeuble dans le Finistère - Achat maison dans le Finistère - Achat propriété dans le Finistère - Achat terrain de loisirs, bois, étangs dans le Finistère - Achat terrain à bâtir dans le Finistère - Location appartement dans le Finistère - Location fonds et/ou murs commerciaux dans le Finistère - Location immeuble dans le Finistère - Location maison dans le Finistère - Vente interactive maison dans le Finistère - Vente interactive terrain à bâtir dans le Finistère - Viager maison dans le Finistère\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans le Finistère\nAchat maison à Audierne (29770)\n27 biens\nAchat maison à Brest (29200)\n35 biens\nAchat maison à Carhaix-Plouguer (29270)\n30 biens\nAchat maison à Concarneau (29900)\n26 biens\nAchat maison à Crozon (29160)\n32 biens\nAchat maison à Morlaix (29600)\n25 biens\nAchat maison à Quimper (29000)\n72 biens\nAchat maison à Trégunc (29910)\n29 biens\nLe département du Finistère\nLe département du Finistère fait partie de la région Bretagne. Le taux d'activité est de 72,4 % pour un taux de chômage annuel moyen de 8,2 % (8,3 % pour les hommes et 8,1 % pour les femmes). Les salaires nets horaire moyens sont de 12,7 euros. Le département du Finistère compte 45 318 entreprises et les créations d'entreprises sont estimées à 4 634.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 223 notaires et 112 offices notariaux du département du Finistère. Découvrez l'immobilier des notaires dans le Finistère.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

@@ -1,0 +1,555 @@
+{
+  "url": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+  "title": "Achat Maison",
+  "region": "FR",
+  "source": "immonot.com",
+  "lanes": [
+    "immonot.com"
+  ],
+  "regions": [
+    "FR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:56.035067+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+  "canonical": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+  "sha256": "b6e20e8bd8237eef31dd9d37106dc83c186569c801944d43af051d4489c28f9d",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1",
+    "revisit-after": "1 day",
+    "author": "Notariat Services",
+    "reply-to": "info@immonot.com",
+    "publisher": "Notariat Services",
+    "copyright": "Notariat Services",
+    "google-site-verification": "86A234BA12F72BB7A8B87BF98C09C1AF",
+    "og:title": "Achat maison à vendre Côtes-d'Armor Immonot",
+    "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Côtes-d'Armor avec l'expertise des notaires.",
+    "og:description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Côtes-d'Armor avec l'expertise des notaires.",
+    "og:type": "product",
+    "og:url": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+    "site_name": "immonot.com",
+    "robots": "index, follow",
+    "robots-noconfig": "index, follow",
+    "identifier-url": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+    "og:image": "/images/annonce/landing/immobilier-notaire-search.webp"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@id": "https://www.immonot.com/#organization",
+          "@type": "Organization",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.47",
+            "ratingCount": "21805"
+          },
+          "logo": {
+            "@type": "ImageObject",
+            "url": "https://www.immonot.com/images/common/logo.webp"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com#/schema/software-application/1",
+          "@type": "SoftwareApplication",
+          "applicationCategory": "Real Estate",
+          "name": "Immonot - L'Immobilier des Notaires",
+          "operatingSystem": "Web-based",
+          "url": "https://www.immonot.com",
+          "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.48",
+            "bestRating": "5",
+            "worstRating": "0",
+            "ratingCount": "17631"
+          },
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "EUR"
+          }
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html#breadcrumb",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Immobilier des notaires, achat maison, location | Immonot.com",
+              "item": "https://www.immonot.com/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Vente immobilière de notaire",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/vente-immobiliere.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Maison à vendre",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/achat-maison-a-vendre.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 4,
+              "name": "Maison Bretagne",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/R53/achat-maison-a-vendre-bretagne.html"
+            },
+            {
+              "@type": "ListItem",
+              "position": 5,
+              "name": "Maison Côtes-d'Armor (22)",
+              "item": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html"
+            }
+          ]
+        },
+        {
+          "@id": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html#webpage",
+          "@type": "CollectionPage",
+          "description": "Explorez les annonces immobilières à vendre sur Immonot. Trouvez votre maison en Côtes-d'Armor avec l'expertise des notaires.",
+          "name": "Achat maison à vendre Côtes-d'Armor Immonot",
+          "url": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+          "breadcrumb": {
+            "@id": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html#breadcrumb"
+          },
+          "mainEntity": {
+            "@type": "ItemList",
+            "numberOfItems": 12,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plourivo (22860)",
+                  "description": "Maison à vendre à Plourivo (22860) en Côtes-d'Armor (22) À Plourivo, dans le département des Côtes-d'Armor, cette maison en vente propose une surface habitable de 145 m² sur un terrain de 3 372 m² avec un hangar de 380m². Le bien est situé dans une commune du secteur de Paimpol, à proximité des accès vers le littoral et des services du secteur. La maison comprend 7 pièces et 5 chambres. Construite en 1976, elle dispose d'un grenier, d'un jardin et d'une terrasse. L'ensemble permet d'envisager une occupation principale ou un projet familial avec plusieurs espaces de vie et de couchage. Le terrain de 3 372 m² offre une surface extérieure importante, avec des possibilités d'aménagement selon les besoins de l'acquéreur. La présence d'un jardin et d'une terrasse complète les espaces disponibles. La commune de Plourivo se situe à proximité de Paimpol et du littoral des Côtes-d'Armor. Le secteur dispose d'établissements scolaires et d'un accès aux commodités de bord de mer. Les environs permettent de rejoindre les services de proximité, les axes de circulation du secteur et les points d'intérêt de la côte bretonne. Prix de vente : 364 700 EUR Contactez notre office notarial pour obtenir de plus amples renseignements sur maison à vendre à Plourivo.",
+                  "sku": "0000010968__w17968175498447266",
+                  "mpn": "0000010968__w17968175498447266",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010968__w17968175498447266/achat-maison-a-vendre-22860-plourivo-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17968175498447266_1797510688142/maison-en-vente-plourivo-22860-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010968__w17968175498447266/achat-maison-a-vendre-22860-plourivo-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "364700",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL LES NOTAIRES DES SEPT ILES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "329 Route de Pleumeur Bodou",
+                        "postalCode": "22700",
+                        "addressLocality": "Perros-Guirec",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010968__w17968175498447266/achat-maison-a-vendre-22860-plourivo-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plouézec (22470)",
+                  "description": "Proche plages Pors PIn et Bréhec, secteur calme, beau volume, Ensemble de deux maison de 150 M2 environ composée de: Maison Principale : au RDC: Cuisine aménagée équipée ouverte sur séjour, arrière cuisine, salon, salle d'eau, WC. Au 1er étage: Palier, deux chambres, salle d'eau avec WC, débarras, grenier. Maison attenante comprenant au RDC: cuisine ouverte sur salon/séjour, salle d'eau, WC, Au 1er étage: chambre, WC, Bureau. (Louée actuellement). Jardin arboré.",
+                  "sku": "0000010953_22023-3565",
+                  "mpn": "0000010953_22023-3565",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010953_22023-3565/achat-maison-a-vendre-22470-plouezec-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/ea8c6926cb07baaaa292382a8dce616126adb13c_20260617143338/maison-en-vente-plouezec-22470-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010953_22023-3565/achat-maison-a-vendre-22470-plouezec-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "340245",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELAS O.N.P",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "12 avenue du Général de Gaulle",
+                        "postalCode": "22500",
+                        "addressLocality": "Paimpol",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010953_22023-3565/achat-maison-a-vendre-22470-plouezec-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Gausson (22150)",
+                  "description": "Belle maison en pierres, indépendante, élevée sur cave et comprenant en Rez de chaussée une cuisine, cellier/buanderie, salle, salon cheminée, wc ; premier étage de deux grandes chambres, salle de bains et wc ; grenier au-dessus. Dépendance à usage de garage et atelier/débarras. Jardin de 572 m2.",
+                  "sku": "0000010915_22115-3701",
+                  "mpn": "0000010915_22115-3701",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3701/achat-maison-a-vendre-22150-gausson-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/b73aecdf072e88fc20664f7012a7d476fc401260_20261208162344/maison-en-vente-gausson-22150-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3701/achat-maison-a-vendre-22150-gausson-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "74500",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL PINCEMIN ET ASSOCIES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "15 rue des Champs Gautier",
+                        "postalCode": "22210",
+                        "addressLocality": "Plémet",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3701/achat-maison-a-vendre-22150-gausson-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Pleslin-Trigavou (22490)",
+                  "description": "Maison à vendre à Pleslin-Trigavou (22490) en Côtes-d'Armor (22) Cette maison de plain pied d'une surface de 84m² rénover sur une parcelle de 343m² comprend : Une verrière à usage de sas d'entrée, une entrée, une cuisine aménagée et équipée, un salon et une salle à manger, un dégagement, wc, une buanderie, un couloir, trois chambres dont deux avec placard, une salle d'eau avec placard. Une seconde verrière accessible par l'intérieur et l'extérieur, un jardin clos et arboré avec une terrasse. Le bien est vendu occupé, avec un bail en cours jusqu'au 25 mai 2027 Contactez notre office notarial pour obtenir de plus amples renseignements sur cette maison à vendre à Pleslin-Trigavou.",
+                  "sku": "0000011802__w17957018008887477",
+                  "mpn": "0000011802__w17957018008887477",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000011802__w17957018008887477/achat-maison-a-vendre-22490-pleslin-trigavou-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17957018008887477_1796822641391/maison-en-vente-pleslin-trigavou-22490-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011802__w17957018008887477/achat-maison-a-vendre-22490-pleslin-trigavou-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "250220",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SCP Bénédicte BODIN-BERTEL et Véronique RABRAIS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "4 rue Ransbach Baumbach",
+                        "postalCode": "35730",
+                        "addressLocality": "Pleurtuit",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000011802__w17957018008887477/achat-maison-a-vendre-22490-pleslin-trigavou-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Belle-Isle-en-Terre (22810)",
+                  "description": "Maison en pierre comprenant, au rez de chaussée, une entrée, un séjour, une cuisine ouverte. A l'étage, un palier desservant deux chambres et une salle d'eau. Au deuxième étage, une autre chambre. Deux cours et un appentis. Bon état général. (Toiture de 2017)",
+                  "sku": "0000010973_22069-1969",
+                  "mpn": "0000010973_22069-1969",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010973_22069-1969/achat-maison-a-vendre-22810-belle-isle-en-terre-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/90157f82ae4f0e3437c95d1fa8c463c4e1f01489_20261118091639/maison-en-vente-belle-isle-en-terre-22810-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010973_22069-1969/achat-maison-a-vendre-22810-belle-isle-en-terre-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "74250",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Ronan de LAMBILLY",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "12 rue du pont Malaben",
+                        "postalCode": "22810",
+                        "addressLocality": "Belle-Isle-en-Terre",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010973_22069-1969/achat-maison-a-vendre-22810-belle-isle-en-terre-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Pédernec (22540)",
+                  "description": "En impasse, Maison en pierre construite dans les années 75 comprenant une entrée desservant un séjour avec poêle à bois, une cuisine, trois chambres, une salle d'eau et un w.c. Grenier aménageable. Cuisine d'été, chaufferie, garage. Maison exposée plein sud. Jardin d'agrément, potager, CHAMP PLAT ATTENANT NON TRAITE DE 2 HECTARES. Le tout sur une surface cadastrale de 20 687m².",
+                  "sku": "0000010973_22069-1954",
+                  "mpn": "0000010973_22069-1954",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010973_22069-1954/achat-maison-a-vendre-22540-pedernec-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/ef9d4d51faf2293c26a5991580f3d5657ebe7556_20260817162243/maison-en-vente-pedernec-22540-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010973_22069-1954/achat-maison-a-vendre-22540-pedernec-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "151200",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "Me Ronan de LAMBILLY",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "12 rue du pont Malaben",
+                        "postalCode": "22810",
+                        "addressLocality": "Belle-Isle-en-Terre",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010973_22069-1954/achat-maison-a-vendre-22540-pedernec-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plémet (22210)",
+                  "description": "Centre bourg, sur 523 m2 de jardin, Pavillon de 160 m2 de surface habitable, spacieux et clair, sur sous-sol complet avec garage , une pièce à usage de buanderie et chaufferie (pompe à chaleur) et une autre à usage de cellier. Au premier étage surélevé, hall d'entrée desservant une cuisine meublée et équipée, salle à manger, beau salon d'environ 35 m² avec cheminée et insert, deux chambres, wc, salle de bains. Étage de deux grandes chambres placards en pignon, salle d'eau et wc. Une grande pièce en sous-sol de l'extension.",
+                  "sku": "0000010915_22115-3705",
+                  "mpn": "0000010915_22115-3705",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3705/achat-maison-a-vendre-22210-plemet-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/1e103b4640e197b647c597ef4fe04ef194583dd6_20261216102830/maison-en-vente-plemet-22210-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3705/achat-maison-a-vendre-22210-plemet-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "149980",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL PINCEMIN ET ASSOCIES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "15 rue des Champs Gautier",
+                        "postalCode": "22210",
+                        "addressLocality": "Plémet",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3705/achat-maison-a-vendre-22210-plemet-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Saint-Gilles-Vieux-Marché (22530)",
+                  "description": "Belle vue dégagée pour cette propriété située dans le bourg de Saint-Gilles-Vieux-Marché, Une maison principale rénovée, composée de : - Rez-de-chaussée : cuisine aménagée et équipée ouverte sur séjour-salon avec poêle à granulés, deux chambres avec placard, wc suspendu, salle d'eau, - Au-dessus : grenier aménageable, Deux dépendances avec les arrivées d'électricité-eau-assainissement avec possibilité de créer des gîtes, Carport pour camping car, Atelier sous tôles, Jardin.",
+                  "sku": "0000012869_56062-2382",
+                  "mpn": "0000012869_56062-2382",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000012869_56062-2382/achat-maison-a-vendre-22530-saint-gilles-vieux-marche-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/483ab8b9af9514c1156e59ee79988c1e202383ad_20261215093656/maison-en-vente-saint-gilles-vieux-marche-22530-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012869_56062-2382/achat-maison-a-vendre-22530-saint-gilles-vieux-marche-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "175000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL Stéphane PENGAM et Sandra GUILLO",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "89 rue Nationale",
+                        "postalCode": "56300",
+                        "addressLocality": "Pontivy",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000012869_56062-2382/achat-maison-a-vendre-22530-saint-gilles-vieux-marche-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 9,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Lanrivain (22480)",
+                  "description": "Venez découvrir cette néo-bretonne pleine de charme située à la campagne. Elle se compose de six chambres, une pièce de vie de 42m², une cuisine, deux salle des bains et un sous-sol complet. Terrain de 15780m² attenant.",
+                  "sku": "0000010938__w1795789512628898",
+                  "mpn": "0000010938__w1795789512628898",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010938__w1795789512628898/achat-maison-a-vendre-22480-lanrivain-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w1795789512628898_1796984287254/maison-en-vente-lanrivain-22480-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010938__w1795789512628898/achat-maison-a-vendre-22480-lanrivain-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "197400",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL COB JURIS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "21 rue de Paule",
+                        "postalCode": "22340",
+                        "addressLocality": "Maël-Carhaix",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010938__w1795789512628898/achat-maison-a-vendre-22480-lanrivain-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 10,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plouha (22580)",
+                  "description": "Maison à Vendre à Plouha (22580) en Côtes-d'Armor (22) A proximité immédiate du centre-bourg, Cette maison très lumineuse avec des volumes généreux comprend 3 chambres avec possibilité d'une quatrième, une salle d'eau au rez-de-chaussée ainsi qu'une salle de bain à l'étage. Une cuisine équipée donnant accès à la véranda pour bénéficier des premiers rayons de soleil du matin. Un salon-séjour, une chambre permettant une vie de plain pied. Cette maison offre un espace de vie adapté à une famille ou à un projet de résidence secondaire. La configuration des pièces permet une circulation fluide, facilitant l'aménagement selon les besoins des occupants. Elle dispose d'un terrain d'une surface de 1348 m² Les espaces extérieurs sont clos, aménagés et arboré. La maison est située à Plouha, une commune côtière reconnue pour ses plages et ses sentiers de randonnée. En outre, Plouha propose des centres d'intérêt tels que la chapelle de Kermaria et le port de Gwin Zégal, ainsi que des commerces de proximité, des services et des écoles. Le prix de vente de ce bien est fixé à 240800 euros. Contactez notre office notarial pour obtenir de plus amples renseignements sur cette maison à vendre à Plouha.",
+                  "sku": "0000010981__w17679781548609916",
+                  "mpn": "0000010981__w17679781548609916",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010981__w17679781548609916/achat-maison-a-vendre-22580-plouha-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17679781548609916_1769672834454/maison-en-vente-plouha-22580-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010981__w17679781548609916/achat-maison-a-vendre-22580-plouha-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "220000",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "NOTAIRES D'ARMOR",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "Rue du 11 Novembre",
+                        "postalCode": "22580",
+                        "addressLocality": "Plouha",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010981__w17679781548609916/achat-maison-a-vendre-22580-plouha-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 11,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Maël-Carhaix (22340)",
+                  "description": "A découvrir au bourg, cette maison en bon état composée de cinq chambres, d'une cuisine, un salon/séjour et d'une salle de bains. Plus de renseignements à l'office notarial.",
+                  "sku": "0000010938__w17937150177599268",
+                  "mpn": "0000010938__w17937150177599268",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010938__w17937150177599268/achat-maison-a-vendre-22340-mael-carhaix-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/w17937150177599268_1797327137478/maison-en-vente-mael-carhaix-22340-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010938__w17937150177599268/achat-maison-a-vendre-22340-mael-carhaix-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "121900",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL COB JURIS",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "21 rue de Paule",
+                        "postalCode": "22340",
+                        "addressLocality": "Maël-Carhaix",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010938__w17937150177599268/achat-maison-a-vendre-22340-mael-carhaix-cotes-d-armor.html"
+                  }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 12,
+                "item": {
+                  "@type": "Product",
+                  "name": "Maison en vente Plémet (22210)",
+                  "description": "Sur terrain d'environ 150 m2 (en cours de délimitation par géomètre), immeuble en pierre sous ardoises sur deux niveaux et mitoyen des deux côtés. Le rez-de-chaussée comprend un appartement de 94 m2 (entrée placard, salle/salon, cuisine, wc, salle de bains, deux chambres) et l'étage deux appartements en duplex de 65 m2 (Cuisine/salle/salon, wc et étage d'une chambre et salle d'eau) et 98 m2 (idem avec deux chambres). Les logements sont occupés.",
+                  "sku": "0000010915_22115-3629",
+                  "mpn": "0000010915_22115-3629",
+                  "url": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3629/achat-maison-a-vendre-22210-plemet-cotes-d-armor.html",
+                  "image": "https://cdn.notariat.services/immonot/photo/jpg/c92b9077dd525321339236649ecdf7a8a00114dc_20260929112455/maison-en-vente-plemet-22210-001.webp",
+                  "offers": {
+                    "@type": "Offer",
+                    "url": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3629/achat-maison-a-vendre-22210-plemet-cotes-d-armor.html",
+                    "priceCurrency": "EUR",
+                    "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+                    "price": "161480",
+                    "seller": {
+                      "@type": "Organization",
+                      "name": "SELARL PINCEMIN ET ASSOCIES",
+                      "address": {
+                        "@type": "PostalAddress",
+                        "streetAddress": "15 rue des Champs Gautier",
+                        "postalCode": "22210",
+                        "addressLocality": "Plémet",
+                        "addressCountry": "FR"
+                      }
+                    }
+                  },
+                  "potentialAction": {
+                    "@type": "BuyAction",
+                    "target": "https://www.immonot.com/immobilier-notaire/detail/0000010915_22115-3629/achat-maison-a-vendre-22210-plemet-cotes-d-armor.html"
+                  }
+                }
+              }
+            ]
+          },
+          "publisher": {
+            "@id": "https://www.immonot.com/#organization"
+          }
+        }
+      ]
+    }
+  ],
+  "text": "Achat maison à vendre Côtes-d'Armor Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n646 Annonces immobilières\nde notaires de maison à vendre dans les Côtes-d'Armor\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nCôtes-d'Armor (22)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n19 photos\n364 700 €\nAchat - maison Plourivo 22860\nMaison à vendre à Plourivo (22860) en Côtes-d'Armor (22) À Plourivo, dans le\ndépartement des Côtes-d'Armor, cette maison en vente propose une surface\nhabitable de 145 m² sur un terrain de 3 372 m² avec un hangar de 380m². Le bien\nest situé dans une commune du secteur de Paimpol, à proximité des accès vers le\nlittoral et des services du secteur. La maison comprend 7 pièces et 5 chambres.\nConstruite en 1976, elle dispose d'un grenier, d'un jardin et d'une terrasse.\nL'ensemble permet d'envisager une occupation principale ou un projet familial\navec plusieurs espaces de vie et de couchage. Le terrain de 3 372 m² offre une\nsurface extérieure importante, avec des possibilités d'aménagement selon les\nbesoins de l'acquéreur. La présence d'un jardin et d'une terrasse complète les\nespaces disponibles. La commune de Plourivo se situe à proximité de Paimpol et\ndu littoral des Côtes-d'Armor. Le secteur dispose d'établissements scolaires et\nd'un accès aux commodités de bord de mer. Les environs permettent de rejoindre\nles services de proximité, les axes de circulation du secteur et les points\nd'intérêt de la côte bretonne. Prix de vente : 364 700 EUR Contactez notre\noffice notarial pour obtenir de plus amples renseignements sur maison à vendre à\nPlourivo.\n145 m²\n3 372 m²\n7\n5\nRéf : 487\n29 photos\n340 245 €\nAchat - maison Plouézec 22470\nProche plages Pors PIn et Bréhec, secteur calme, beau volume, Ensemble de deux\nmaison de 150 M2 environ composée de: Maison Principale : au RDC: Cuisine\naménagée équipée ouverte sur séjour, arrière cuisine, salon, salle d'eau, WC. Au\n1er étage: Palier, deux chambres, salle d'eau avec WC, débarras, grenier. Maison\nattenante comprenant au RDC: cuisine ouverte sur salon/séjour, salle d'eau, WC,\nAu 1er étage: chambre, WC, Bureau. (Louée actuellement). Jardin arboré.\n150 m²\n1 657 m²\n6\n3\nRéf : 22023-3565\n10 photos\n74 500 €\nAchat - maison Gausson 22150\nBelle maison en pierres, indépendante, élevée sur cave et comprenant en Rez de\nchaussée une cuisine, cellier/buanderie, salle, salon cheminée, wc ; premier\nétage de deux grandes chambres, salle de bains et wc ; grenier au-dessus.\nDépendance à usage de garage et atelier/débarras. Jardin de 572 m2.\n109 m²\n572 m²\n5\n2\nRéf : 22115-3701\n8 photos\n250 220 €\nAchat - maison Pleslin-Trigavou 22490\nMaison à vendre à Pleslin-Trigavou (22490) en Côtes-d'Armor (22) Cette maison de\nplain pied d'une surface de 84m² rénover sur une parcelle de 343m² comprend :\nUne verrière à usage de sas d'entrée, une entrée, une cuisine aménagée et\néquipée, un salon et une salle à manger, un dégagement, wc, une buanderie, un\ncouloir, trois chambres dont deux avec placard, une salle d'eau avec placard.\nUne seconde verrière accessible par l'intérieur et l'extérieur, un jardin clos\net arboré avec une terrasse. Le bien est vendu occupé, avec un bail en cours\njusqu'au 25 mai 2027 Contactez notre office notarial pour obtenir de plus amples\nrenseignements sur cette maison à vendre à Pleslin-Trigavou.\n84 m²\n343 m²\n4\n3\nRéf : 355MO\n14 photos\n74 250 €\nAchat - maison Belle-Isle-en-Terre 22810\nMaison en pierre comprenant, au rez de chaussée, une entrée, un séjour, une\ncuisine ouverte. A l'étage, un palier desservant deux chambres et une salle\nd'eau. Au deuxième étage, une autre chambre. Deux cours et un appentis. Bon état\ngénéral. (Toiture de 2017)\n61 m²\n103 m²\n4\n3\nRéf : 22069-1969\n15 photos\n151 200 €\nAchat - maison Pédernec 22540\nEn impasse, Maison en pierre construite dans les années 75 comprenant une entrée\ndesservant un séjour avec poêle à bois, une cuisine, trois chambres, une salle\nd'eau et un w.c. Grenier aménageable. Cuisine d'été, chaufferie, garage. Maison\nexposée plein sud. Jardin d'agrément, potager, CHAMP PLAT ATTENANT NON TRAITE DE\n2 HECTARES. Le tout sur une surface cadastrale de 20 687m².\n94 m²\n20 687 m²\n5\n3\nRéf : 22069-1954\n15 photos\n149 980 €\nAchat - maison Plémet 22210\nCentre bourg, sur 523 m2 de jardin, Pavillon de 160 m2 de surface habitable,\nspacieux et clair, sur sous-sol complet avec garage , une pièce à usage de\nbuanderie et chaufferie (pompe à chaleur) et une autre à usage de cellier. Au\npremier étage surélevé, hall d'entrée desservant une cuisine meublée et équipée,\nsalle à manger, beau salon d'environ 35 m² avec cheminée et insert, deux\nchambres, wc, salle de bains. Étage de deux grandes chambres placards en pignon,\nsalle d'eau et wc. Une grande pièce en sous-sol de l'extension.\n160 m²\n523 m²\n6\n4\nRéf : 22115-3705\n14 photos\n175 000 €\nAchat - maison Saint-Gilles-Vieux-Marché 22530\nBelle vue dégagée pour cette propriété située dans le bourg de\nSaint-Gilles-Vieux-Marché, Une maison principale rénovée, composée de : -\nRez-de-chaussée : cuisine aménagée et équipée ouverte sur séjour-salon avec\npoêle à granulés, deux chambres avec placard, wc suspendu, salle d'eau, -\nAu-dessus : grenier aménageable, Deux dépendances avec les arrivées\nd'électricité-eau-assainissement avec possibilité de créer des gîtes, Carport\npour camping car, Atelier sous tôles, Jardin.\n60 m²\n1 818 m²\n3\n2\nRéf : 56062-2382\n12 photos\n197 400 €\nAchat - maison Lanrivain 22480\nVenez découvrir cette néo-bretonne pleine de charme située à la campagne. Elle\nse compose de six chambres, une pièce de vie de 42m², une cuisine, deux salle\ndes bains et un sous-sol complet. Terrain de 15780m² attenant.\n203 m²\n15 780 m²\n8\n6\nRéf : 22075/MAIS1719\n28 photos\n220 000 €\nAchat - maison Plouha 22580\nMaison à Vendre à Plouha (22580) en Côtes-d'Armor (22) A proximité immédiate du\ncentre-bourg, Cette maison très lumineuse avec des volumes généreux comprend 3\nchambres avec possibilité d'une quatrième, une salle d'eau au rez-de-chaussée\nainsi qu'une salle de bain à l'étage. Une cuisine équipée donnant accès à la\nvéranda pour bénéficier des premiers rayons de soleil du matin. Un salon-séjour,\nune chambre permettant une vie de plain pied. Cette maison offre un espace de\nvie adapté à une famille ou à un projet de résidence secondaire. La\nconfiguration des pièces permet une circulation fluide, facilitant l'aménagement\nselon les besoins des occupants. Elle dispose d'un terrain d'une surface de 1348\nm² Les espaces extérieurs sont clos, aménagés et arboré. La maison est située à\nPlouha, une commune côtière reconnue pour ses plages et ses sentiers de\nrandonnée. En outre, Plouha propose des centres d'intérêt tels que la chapelle\nde Kermaria et le port de Gwin Zégal, ainsi que des commerces de proximité, des\nservices et des écoles. Le prix de vente de ce bien est fixé à 240800 euros.\nContactez notre office notarial pour obtenir de plus amples renseignements sur\ncette maison à vendre à Plouha.\n119 m²\n1 348 m²\n6\n3\nRéf : MAIS-319\n11 photos\n121 900 €\nAchat - maison Maël-Carhaix 22340\nA découvrir au bourg, cette maison en bon état composée de cinq chambres, d'une\ncuisine, un salon/séjour et d'une salle de bains. Plus de renseignements à\nl'office notarial.\n131 m²\n610 m²\n6\n5\nRéf : 22075/MAIS1714\n10 photos\n161 480 €\nAchat - maison Plémet 22210\nSur terrain d'environ 150 m2 (en cours de délimitation par géomètre), immeuble\nen pierre sous ardoises sur deux niveaux et mitoyen des deux côtés. Le\nrez-de-chaussée comprend un appartement de 94 m2 (entrée placard, salle/salon,\ncuisine, wc, salle de bains, deux chambres) et l'étage deux appartements en\nduplex de 65 m2 (Cuisine/salle/salon, wc et étage d'une chambre et salle d'eau)\net 98 m2 (idem avec deux chambres). Les logements sont occupés.\n257 m²\n150 m²\nRéf : 22115-3629\nImmobilier dans les Côtes-d'Armor\nAchat appartement dans les Côtes-d'Armor - Achat bien agricole dans les Côtes-d'Armor - Achat divers dans les Côtes-d'Armor - Achat fonds et/ou murs commerciaux dans les Côtes-d'Armor - Achat garage et parking dans les Côtes-d'Armor - Achat immeuble dans les Côtes-d'Armor - Achat maison dans les Côtes-d'Armor - Achat propriété dans les Côtes-d'Armor - Achat terrain de loisirs, bois, étangs dans les Côtes-d'Armor - Achat terrain à bâtir dans les Côtes-d'Armor - Location appartement dans les Côtes-d'Armor - Location fonds et/ou murs commerciaux dans les Côtes-d'Armor - Location garage et parking dans les Côtes-d'Armor - Location maison dans les Côtes-d'Armor - Vente interactive appartement dans les Côtes-d'Armor - Vente interactive propriété dans les Côtes-d'Armor - Viager maison dans les Côtes-d'Armor\n12345 Suivant Page suivanteDernière page\nCréer mon alerte\nLes prix et les surfaces indiqués dans les annonces ne valent pas pollicitation. Ils sont donnés à titre indicatif.\nAnnonces immobilières dans les Côtes-d'Armor\nAchat maison à Callac (22160)\n13 biens\nAchat maison à Lannion (22300)\n15 biens\nAchat maison à Loudéac (22600)\n15 biens\nAchat maison à Maël-Carhaix (22340)\n11 biens\nAchat maison à Paimpol (22500)\n26 biens\nAchat maison à Perros-Guirec (22700)\n14 biens\nAchat maison à Plouézec (22470)\n12 biens\nAchat maison à Plémet (22210)\n19 biens\nLe département des Côtes-d'Armor\nFort de ses 598 715 habitants, le département des Côtes d'Armor voit les 25 à 59 ans représenter 40,4 % de sa population. Les 272 256 ménages bénéficient des 31 398 entreprises et le taux de chômage annuel moyen s'élève à 8,3 %. Au plan de la fécondité, le taux de natalité atteint 9 % pour 1 000 Habitants.\nRetrouvez tout l'immobilier des notaires et les annonces immobilières des 148 notaires et 82 offices notariaux du département des Côtes d'Armor. Découvrez l'immobilier des notaires dans les Côtes-d'Armor.\nCalculettes\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nEstimer gratuitement\nvotre bien immobilier\nCombien vaut mon bien ?\nMagazine des Notaires\nDes magazines d'informations et d'annonces pour tous !\nConsulter\nImmobilier Neuf\nTrouvez votre futur logement\nTrouver un programme\nVotre maison avec Buldi !\nDonnez vie à vos rêves de construction et d'extension\nLancez votre projet\nSuivez-nous\nSauvegarder Critères (2)\nServices & Calculettes\nSimulation de prêt\nFrais de notaire\nCapacité d'emprunt\nMontant des mensualités\nEstimer un bien\nPrix des ventes immobilières\nSuivez-nous\nFacebookInstagramXLinkedInYouTube\nApplications\nAppli Iphone / IpadAppli Android\nNewsletter\nS'inscrire à la newsletter d'immonot\nS'inscrire\nImmonot est noté 4,48 / 5 selon 17 631 avis clients Trusted Shops\nQui sommes-nous\nEspace presse\nLexique immobilier et juridique\nContactez-nous\nAffiliations\nSites des Notaires\nTout l'immobilier\nMentions légales\nGestion des cookies\nPolitique de protection des données personnelles\nGroupe Notariat Services, 13 Rue du Bois vert, 19230 Pompadourinfo@immonot.com\nGroupe Notariat Services SA à Conseil d'Administration au capital de 143 448 € - RC BRIVE 676 720 212 - SIRET 676 720 212 000 15 - Code APE 5814Z - TVA Intracommunautaire FR 21676720212"
+}

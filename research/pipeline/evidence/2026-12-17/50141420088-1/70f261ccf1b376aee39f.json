@@ -1,0 +1,16 @@
+{
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo",
+  "title": "Casas en preventa",
+  "region": "MX",
+  "source": "pincali.com",
+  "lanes": [
+    "pincali.com"
+  ],
+  "regions": [
+    "MX"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:57.079793+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}

@@ -1,0 +1,1129 @@
+{
+  "date": "2026-12-17",
+  "batch": "50141420088-1",
+  "properties": [
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/7dbd7b50ebc8ea6f6184.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.redfin.com/WA/Goldendale/England-Dr-98620/home/146515328",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/e86c95c6f14104602e2d.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://castlerealtyhumboldt.com/homes-for-sale/57-Acres-Ridge-Road-Mad-River-CA-95526-438710520",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/0b382dd0181c2e9bfd4c.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/1800-Road-B-Rd-Redway-CA-95560/18831472_zpid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/6106d1d97970281a1ff3.json",
+      "structuredTypes": [
+        "['RealEstateListing', 'Product']"
+      ],
+      "preview": "1800 Road B Rd, Redway, CA 95560 | MLS #273569 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nFor saleSee all 24 photos\n$165,000\n1800 Road B Rd, Redway, CA 95560\n1beds\n1baths\n540sqft\nEst.:\n$1,211/moGet pre-qualified\nSingle Family Residence\nBuilt in 1970\n37.87 Acres Lot\n$-- Zestimate®\n$306/sqft\n$-- HOA\nWhat's special\nLarge led tvWasher and dryerPropane or wood heat\nCome check out this cute mountain si"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/45c5b816c836b7434598.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/750-Ferguson-Ln-Days-Creek-OR-97429/206548512_zpid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/9dc6caa9a7887f42c48a.json",
+      "structuredTypes": [
+        "['RealEstateListing', 'Product']"
+      ],
+      "preview": "750 Ferguson Ln, Days Creek, OR 97429 | MLS #781356577 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 31 photos\n$189,000\n750 Ferguson Ln, Days Creek, OR 97429\n--beds\n0baths\n34.02Acres\nUnimproved Land\nBuilt in ----\n34.02 Acres Lot\n$-- Zestimate®\n$--/sqft\n$-- HOA\nWhat's special\nFresh country airRiverfront property offering privacySpectacular mountain viewsTranquility of nature\nNOT A DRIVE"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Timber/Northforkgalescreek-97144/home/206644456",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/10e468043b9209f3a994.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/alpine-way-shingletown-ca-96088/5659176",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/1e83735bce4e447b9e78.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/120-state-highway-3-hayfork-ca-96041/5683391",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/5e16908ca7ac23f4bf96.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5250-15-n-05-rd-clearlake-oaks-ca-95423/5643740",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/91b6dad9a7630957bb52.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/a9eb4818615ade6e6af3.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/clatskanie-or-97016/5694421",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/867e32ac3386e2388dc5.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.byowner.com/homes/moclips/51-fifth-street-wa-98562-nwm2591250",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/7f1cd362dd5677f269be.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/1-private-dr-1752-chama-nm-87520/5557434",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/dbc3b57a87cc81011fdb.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.redfin.com/OR/Mapleton/Bernhardt-Creek-Rd-97453/home/62219465",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/005ad5f52fbb08813cda.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/425-bill-ln-wolf-creek-or-97497/5695923",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/af84b007aec3e5d97ee2.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/lake-creek-mountain-rd-deadwood-or-97430/5693674",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/2cfb0f1bb07156f408b7.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.unitedcountry.com/properties/or/eastern-oregon-commercial-redevelopment-opportunity-in-burns/1155475/",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 404: Not Found",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/efca68078fd1a262f69a.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://caboforsale.mx/properties/el-sargento-la-paz-2/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/659316863710d370adab.json",
+      "structuredTypes": [
+        "None",
+        "FAQPage"
+      ],
+      "preview": "1BR Home for Sale in El Sargento, La Paz | $225K\nSkip to main content\nSearch\nCommunities\nCabo San Lucas\nPedregal\nThe Saddles & Sunset Beach Road\nCabo San Lucas North-West\nUptown Cabo San Lucas\nCabo San Lucas North-East\nView all 10 →\nTourist Corridor – Cabo side\nEl Tezal\nCabo del Sol\nCabo Real / Las Ventanas\nChileno Bay / Montage\nCabo Bello\nView all 8 →\nTourist Corridor – San José side\nPalmilla\nQuerencia\nEl Tule\nCerro Colorado\nLadera San José\nView all 5 →\nSan José del Cabo\nClub Campestre\nPuerto Los Cabos\nSan José del Cabo Golf & Hills (Fonatur)\nSan José del Cabo North-West\nSan José del Cabo Beach\nView all 13 →\nEast Cape\nCosta Palmas\nLos Barriles & Buena Vista\nEl Cardonal & North of Los Barril"
+    },
+    {
+      "url": "https://www.idealista.com/en/inmueble/110464608/",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/42fc66a77bb9e541ccc3.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/45a3a3132775293bd87b.json",
+      "structuredTypes": [],
+      "preview": "trata otra vez busca en ClasificadosOnline\nES\nEspañol\nEnglish\nLogin\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCars\nMotoras\nMotorcycles\nBotes\nBoats\nPiezas & Accesorios Autos, Motoras y Botes\nAccesories for Cars, Motorcycles and Boats\nExplora ClasificadosOnline\nExplore ClasificadosOnline\nTodas las categorías\nAll categories\nBienes Raíces\nReal Estate\nVenta\nSale\nRenta\nRent\nVacaciones\nVacat"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4890544&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/7dc942e315b10483ea8a.json",
+      "structuredTypes": [],
+      "preview": "Producto\n×\nMe interesa\n¿Esta disponible?\n✓\n¡Mensaje enviado con éxito!\nCancelar\nEnviar Mensaje\nContinuar\nVer Inbox\nNo envíe información personal, ni tarjetas de crédito, ni seguro social - Al enviar usted acepta los términos. Más consejos y términos de servicio\nBO. LLANOS COSTA, CASA EN CABO ROJO,\nES\nEspañol\nEnglish\nLogin\nClásicaClassic\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCars\nM"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4903263&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/1c0acbaa6cc1259b58a9.json",
+      "structuredTypes": [],
+      "preview": "Producto\n×\nMe interesa\n¿Esta disponible?\n✓\n¡Mensaje enviado con éxito!\nCancelar\nEnviar Mensaje\nContinuar\nVer Inbox\nNo envíe información personal, ni tarjetas de crédito, ni seguro social - Al enviar usted acepta los términos. Más consejos y términos de servicio\nExcelente propiedad en zona turística ,\nES\nEspañol\nEnglish\nLogin\nClásicaClassic\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCar"
+    },
+    {
+      "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4895443&Sec=1",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/b664c4128c1f4ada03d7.json",
+      "structuredTypes": [],
+      "preview": "Producto\n×\nMe interesa\n¿Esta disponible?\n✓\n¡Mensaje enviado con éxito!\nCancelar\nEnviar Mensaje\nContinuar\nVer Inbox\nNo envíe información personal, ni tarjetas de crédito, ni seguro social - Al enviar usted acepta los términos. Más consejos y términos de servicio\n@j@ A PASOS DE LA CARRETERA # 2,\nES\nEspañol\nEnglish\nLogin\nClásicaClassic\nSolicita Servicio\nRequest Service\nPublicar\nPublish\nTodas\nAll\nBienes Raíces\nReal Estate\nTransportación\nTransportation\nMascotas\nPets\nArtículos\nMerchandise\nPiezas\nAuto Parts\nEmpleos\nJobs\nServicios\nServices Guide\nEventos\nEvents\nPublicidad\nAdvertising\nVenta\nSale\nRenta\nRent\nVacaciones\nVacations\nReposeídas\nComerciales\nCommercial Properties\nVendidas\nSold\nAutos\nCars\nMotor"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/50-fiddleneck-dr-craig-co-81625/5533954",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/9c5566817f40812d44eb.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/cameron-rd-tehachapi-ca-93561/5521344",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/50b9a37f96b43e3fce96.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261016/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/24dd5b418f6104fa876e.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing"
+      ],
+      "preview": "1128 Dutch Creek Rd, Yreka, 96050\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n1128 Dutch Creek Rd, Yreka, CA 96050\n$179,000\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd "
+    },
+    {
+      "url": "https://www.northwestrealtors.com/property/21-2594571-153-hammer-way-forks-WA-98331",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/854ef052f4b25c305ee7.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/veneta-or-97487/5560084",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/965d3c346b3d4da7c703.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.landsearch.com/properties/6250-mad9-rd-mad-river-ca-95552/5683385",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/832d3557f251542b1004.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.redfin.com/CA/Paradise/34-Wayland-Rd-95969/home/161387606",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/dbd50ff2539c116ad547.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://seattlehouses.com/listings/44458-quill-drive-davenport-wa-99122",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/7d7c962e95143e774a20.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.immobilier-noteo.com/annonces-immobilieres/annonces/vente-maison-t4-67m2-mostuejouls-12720-105977.htm",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/494efd482cdfb4ef669d.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Maison 67m² 4P + cave troglodyte + terrain à Mostuéjouls\nAnnonces immobilières\nRéseau des notaires\nEstimation\nActualités\nAccueilAccueilAccueil\nAnnonces immobilièresAnnonces immobilièresAnnonces immobilières\nRéseau des notairesRéseau des notairesRéseau des notaires\nEstimationEstimationEstimation\nActualitésActualitésActualités\nAcheterAcheterAcheter\nVendreVendreVendre\nTrouver un notaireTrouver un notaireTrouver un notaire\nSimulateur des frais d'acteSimulateur des frais d'acteSimulateur des frais d'acte\nNous contacterNous contacterNous contacter\nfacebook\nlinkedin\nAnnonces immobilières\nToutes les annonces\nRéseau des notaires\nDépartement\nTous les départements\n00 - AUTRE\n01 - AIN\n02 - AISNE\n03 - AL"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A40888BD24/maison-a-vendre-a-les-eyzies---france",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/10ebe23d63855afc83de.json",
+      "structuredTypes": [
+        "RealEstateAgent",
+        "WebSite",
+        "Product"
+      ],
+      "preview": "Maison à vendre en Aquitaine - Dordogne Les Eyzies Ancien moulin trois chambres, terrasse et extérieurs REF: A40888BD24 | [15274]\nInscrivez-vous à l'un de nos événements de recrutement - PLUS D'INFOS\nRecherche urgente de biens en raison d’une forte demande. CONTACTEZ-NOUS\nLa dernière édition du magazine Leggett est disponible en ligne ici\nDécouvrir Leggett\nQui sommes-nous ?\nPourquoi choisir LEGGETT\nPartenaire Hamptons International\nLa résidence secondaire\nApporteur d'affaires\nTémoignages\nLEGGETT et les médias\nLe Magazine Leggett\nLe Blog Leggett Immo\nBarêmes d'honoraires\nRGPD - confidentialité\nDevenir agent\nContacts\nFrançais\nAnglais\nAllemand\nNéerlandais\n9h/18h - 6j/7\n9h-18h - 6 jours / 7\n05 5"
+    },
+    {
+      "url": "https://www.habitaclia.com/comprar/vivienda/penamellera-baja/1f973eb4-8135-4dbf-a317-89f27fe0a766/d",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/b9cc56e3062da700fcd0.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://transaxia-ecueille.fr/immobilier-ecueille/maison-pavillon-5-piece-24560",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/acf1c985293347ad537a.json",
+      "structuredTypes": [
+        "Corporation"
+      ],
+      "preview": "Maison / Pavillon Ecueille, 5 pièces à vendre\n02.14.00.06.96\nRSAC BOURGES - N° 398 932 293\n22 place du 8 ème cuirassier 36240 ECUEILLE\nAcheter\nLouer\nVendre\nVendu\nRejoignez-nous\nContact\nMaison / Pavillon 125m²\nMaison avec beaucoup de potentiel\nRéférence: 111009\n99 000 €\nNombre de chambre : 4\nNombre de Garage : 2\nSurface de Garage :\nAnnée de construction : AV 1900\nSurface Terrain : 616 m²\nChauffage : Fioul\nAssainissement : tout à l’égout\nHonoraires charge vendeur, hors frais de notaire\nTRANSAXIA ECUEILLE, DOUGDAG Mouna (EI) 06.23.50.11.03\nCe bien atypique est une ancienne école convertie en maison d'habitation, offrant un cadre de vie unique mêlant cachet de l’ancien et beaux volumes.\nSituée à"
+    },
+    {
+      "url": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/efcd537a68da7347ef7b.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "ancienne gare - PROMPTIMMO\nSe connecter\nSe souvenir de moi\nMot de passe oublié?\nEntrer dans mon espace\nForgot Password\nObtenir un nouveau mot de passe\nRéinitialiser mot de passe\nHint: Le mot de passe doit comporter au moins sept caractères. Pour le rendre plus fort, utilisez des lettres majuscules et minuscules, des chiffres et des symboles comme ! \" ? $ % ^ & ).\nRéinitialiser mot de passe\nMes recherches\nFermer\n×Close\nUn compte Agent est nécessaire!\nSupprimer votre bien\nËtes-vous sûre?\nNon\nOui\nSupprimer le bien\nËtes-vous sûre?\nNon\nOui\nPrix immobilier au m²\nVendre avec PROMPTIMMO\nAchat immobilier\nEstimer\nTrouver un conseiller\nEspace vendeur\nDevenir conseiller\nJean Yves Charby\nAgence\nPromptimm"
+    },
+    {
+      "url": "https://monagence-immobiliere.fr/fr/propriete/vente%2Bmaison%2Bsommery%2Ba-vendre-ancien-cafe-de-la-gare-a-renover-offrant-un-tres-beau-potentiel%2B87301069",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/93295d2187bae90524b8.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "À vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel\nSelection\nFacebook\nInstagram\nAccueil\nVentes\nLocations\nImmobilier neuf\nEstimation\nBiens Vendus\nMurs commerciaux\nNos agences\nContact\nVente Maison Sommery\nRéf. 87301069\n6 pièces\n3 chambres\n121 m²\n143 000 €\nAjouter à la sélection\nAccueil\nVente maison Sommery, 6 pièces, 3 chambres, 121 m², 143 000 €\nRésumé\nRéférence 87301069\nPièces 6 pièces\nSurface 121 m²\nType de chauffage Sans chauffage\nEaux usées Tout à l'égout\nÉtat À rénover\nVue Dégagée Campagne\nInformations complémentaires\nÀ vendre, ancien Café de la Gare à rénover, offrant un très beau potentiel143 000 €\nChargée d’histoire et plein de potentiel, cet ancien café de la "
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-casas-rurales/venta-de-casas-rurales-lugo/en-venta-conjunto-rural-con-casa-de-aldea-en-la-provincia-de-lugo-con-muy-buena-comunicaciones-a-la-ciudad-horreo-pajar-almacenes-bodega-horno-de-lena-finca-de-unos-7000m2-y-mas-de-1000m2-construidos-pozo-etc-250000.html",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/60bc9112cacad0d5d5e3.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "En venta conjunto rural con casa señorial, de aldea, Lugo, con muy buena comunicaciones a la ciudad, hórreo, pajar, almacenes, bodega, horno de leña, finca de unos 7.000m2 opcional sobre 25-30 ha ,,y más de 1.000m2 construidos, pozo, etc..196.000€\ninfo@sacapartido.com\n620 810 666\nBuscar\nInicio\nQuienes somos\nVenta\nVenta de Aldeas y pueblos\nVenta de Casas Rurales\nVenta de Pazos, palacios y Casas señoriales\nVenta Bodegas y viñedos\nVenta Fincas-parcelas-terrenos\nInversiones-Negocios\nNegocios-inversiones en general\nServicios\nServicio al comprador\nServicio al vendedor\nServicios generales\nSeguros – hipotecas\nAsesoria consultoria- legal\nArquitectura, reformas\nPeritajes y valoraciones\nGestion de patr"
+    },
+    {
+      "url": "https://agent.kwpuertorico.com/jorgeberriosmarrero/property/67733/comunidad-elizabeth-puerto-real-multifamiliar-2-casas-400-mc-cabo-rojo-pr-00623",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/bcf9f84ff55a0eddc454.json",
+      "structuredTypes": [],
+      "preview": "Puerto Real (Barrio)\nHome\nProperties\nJoin Us\nContact\nBack To Search\nActive\nPrevious\nNext\n12 Photos\n12 Photos\n12 Photos\n12 Photos\nX\nPuerto Real (Barrio)\nCabo Rojo,\n5 Beds\n| 2\nBaths\n$ 149,000\nShare with:\nDescription\nSe vende esta propiedad multifamiliar de construcción mixta(cemento y madera). La casa de abajo está construida completamente el cemento y cuenta con dos habitaciones, un baño, sala, comedor, cocina, balcón, marquesina y terraza. La casa de arriba (altos), cuenta con tres habitaciones, un baño, sala y cocina. Esta propiedad tiene la capacidad de convertirse en una propiedad para una sola familia, ya que cuenta con una escalera que conecta la casa de arriba con la casa de abajo. Est"
+    },
+    {
+      "url": "https://www.aldeasabandonadas.com/venta/venta-de-aldeas/venta-de-aldeas-a-coruna/en-venta-conjunto-rural-con-edificaciones-y-molino-con-caudal-activo-debajo-y-acequia-tejados-nuevos-con-finca-de-16-ha-bien-comunicado-con-la-ciudad-de-santiago-de-compostela-y-su-aeropuerto-150000.html",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/7bd507df7ef6f89e64d9.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "En venta conjunto rural con edificaciones y molino, con caudal activo debajo y acequia, tejados nuevos, con finca de 1,6 ha, bien comunicado con la ciudad de Santiago de Compostela y su aeropuerto, 150.000€\ninfo@sacapartido.com\n620 810 666\nBuscar\nInicio\nQuienes somos\nVenta\nVenta de Aldeas y pueblos\nVenta de Casas Rurales\nVenta de Pazos, palacios y Casas señoriales\nVenta Bodegas y viñedos\nVenta Fincas-parcelas-terrenos\nInversiones-Negocios\nNegocios-inversiones en general\nServicios\nServicio al comprador\nServicio al vendedor\nServicios generales\nSeguros – hipotecas\nAsesoria consultoria- legal\nArquitectura, reformas\nPeritajes y valoraciones\nGestion de patrimonios\nPremium – personal Shopper\nVarios"
+    },
+    {
+      "url": "https://bskimmobilier.com/bien/quineville/moulin-de-46-m/343997?from=https%3A%2F%2Fbskimmobilier.com%2Fbien%2Fflottemanville%2Fmaison-ancienne-de-139-m%2F339443",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/7654bfcdc5e37f87138a.json",
+      "structuredTypes": [
+        "WebPage"
+      ],
+      "preview": "Moulin de 46 m² à Quineville | Réseau national BSK immobilier : Acheter, louer ou estimer votre bien immobilier partout en France\nVendre\nAcheter\nLouer\nEstimer\nNos conseillers\nAvis clients\nmareco by BSK\nDevenir mandataire\nAppeler\nEmail\nRetour\n1 / 12\n· Voir les 12 photos\n1 / 12\n×\nÀ saisir\nMoulin de 46 m² à Quineville\n121 000 €\n50310 Quineville\nRef. 343997\n2 pièces\n1 chambre\n46 m²\n3 100 m² de terrain\nVends cet ensemble immobilier sur la commune de Quinéville\nEnsemble immobilier – Ancien moulin\nAu cœur d'un écrin de verdure, bercé par le doux murmure de la rivière, découvrez ce véritable lieu chargé d'histoire. Cet ancien moulin séduira les amoureux de la nature et de l'authenticité en quête d'u"
+    },
+    {
+      "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/64df08b4583121e5e8de.json",
+      "structuredTypes": [
+        "RealEstateAgent",
+        "WebSite",
+        "Product",
+        "Product"
+      ],
+      "preview": "Maison à vendre en Basse-Normandie - Manche Moulines Ancienne école de charme, 4 chambres et vaste salle de classe pour atelier ou activité pro REF: A48717EMM50 | [15428]\nInscrivez-vous à l'un de nos événements de recrutement - PLUS D'INFOS\nRecherche urgente de biens en raison d’une forte demande. CONTACTEZ-NOUS\nLa dernière édition du magazine Leggett est disponible en ligne ici\nDécouvrir Leggett\nQui sommes-nous ?\nPourquoi choisir LEGGETT\nPartenaire Hamptons International\nLa résidence secondaire\nApporteur d'affaires\nTémoignages\nLEGGETT et les médias\nLe Magazine Leggett\nLe Blog Leggett Immo\nBarêmes d'honoraires\nRGPD - confidentialité\nDevenir agent\nContacts\nFrançais\nAnglais\nAllemand\nNéerlandai"
+    },
+    {
+      "url": "https://keithmccuerealty.com/Cowlitz/WA/columbia-point-rd-8-98632/406285088",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/260a722fd8ad953940d4.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.rockwellrealestate.com/property/615387373/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/5a9b89850263904931e9.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing",
+        "RealEstateAgent"
+      ],
+      "preview": "19 Two Rivers RD, Crescent Lake, 97733\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nContac"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/5078-hunters-campground-rd-c-hunters-wa-99137/iQUFVIYMVNm",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/4717ffb52562588cb891.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.finditpr.com/en/property/162-Playa-Guayanes-Yabucoa-PR-00767/66214",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/bbe68a1de1bdfbe01abf.json",
+      "structuredTypes": [
+        "Organization",
+        "WebSite",
+        "RealEstateListing",
+        "BreadcrumbList"
+      ],
+      "preview": "162, Playa Guayanes, Yabucoa - House for Sale | Findit\nHome\nProperties\nProfessionals directory\nBuying guide\nENPublish listing for free\nPublish\nFor sale\n/\nHomes\n/\nYabucoa\n/\n162, Playa Guayanes\n162, Playa Guayanes\nYabucoa, PR 00767\nSaveShareReportFeature\nFeature\n18 photos\n162, Playa Guayanes\nYabucoa, PR 00767\n$220,000\nHouse for sale\n6 bedrooms\n2 bathrooms\n1,645 ft2\nFindit ID: 66214\nPublished 34 days ago\n$220,000\nFindit ID: 66214\nPublished 34 days ago\nHouse for sale\n6 bedrooms\n2 bathrooms\n1,645 ft2\nLocationDirections on Google MapsStreet view\nGetting ready to buy a home? Check out our Guide to buying your home.\nDescription\nExcellent Investment Opportunity – Two Homes on One Lot, Just Steps from"
+    },
+    {
+      "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/e74b822b175ea8aabb66.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing",
+        "['Product', 'SingleFamilyResidence']"
+      ],
+      "preview": "4103 Munger Shaw Rd Cloquet, MN 55720 | MLS 6128085\nURL: https://www.krislindahl.com/\nText: Open market vs. Guaranteed Cash Offer — Which Is Smarter?\nButton: Get the Free Smart Seller Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash-offer/\nURL: https://www.krislindahl.com/\nTitle: Discover the Smarter Way to Sell\nSubtitle: Don’t Gamble with Your Home Sale\nText: Thinking about selling your home? Before you decide, get Kris Lindahl’s Smart Sellers Guide — a free resource that breaks down the Open Market vs. Guaranteed Cash Offer so you can choose what’s right for you.\nButton: Download the Free Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash"
+    },
+    {
+      "url": "https://www.orpi.com/annonce-vente-maison-t6-melincourt-70210-8d99fd95-a91d-45f4-8b6d-1111ad560b83/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/43c8c5229fd47033fae9.json",
+      "structuredTypes": [],
+      "preview": "Maison Melincourt (70210) 138,44 m² T6 à vendre, 199 900 € | Orpi\nmenu\n1 250 agences partout en France\nNos agences\nMes favoris\nMon compte\n1 250 agences partout en France\nAccueil\nAcheter\nRetour\nAcheter\nVous recherchez\nAppartements et maisons\nMaisons\nAppartements\nTerrains\nImmobiliers neufs\nImmeubles\nCréer une alerte mail\n🏢\nImmobiliers professionnels\n⭐\nBiens en Avant-Première\nRéclamations\nVos outils & services\nCalendrier de votre achat\nCalculer votre capacité d'emprunt\nFaire financer votre projet\nEstimer vos frais de notaire\nOutil de rénovation énergétique\nVoir tous les conseils\nVous souhaitez vendre votre bien ?\nEstimer en ligne votre bien\nVous souhaitez parrainer un proche ?\nParrainer dès mai"
+    },
+    {
+      "url": "https://www.redfin.com/CA/Junction-City/80ac-Hayfork-Summit-RD-96048/home/206239107",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/1f6b5a338ebbda706f57.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.mon-agenceimmobiliere.fr/propriete/maison-a-renover-avec-droit-deau-et-terrain-a-ferrieres-sai/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/8762479392917caff165.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Maison à rénover avec droit d'eau et terrain à Ferrières-Sai – Mon @gence Immobilière\nContactez-nous\n21 boulevard du Dr Devins 43100 BRIOUDE\n7 rue des Etats-Unis 43250 SAINTE-FLORINE\n09 78 81 14 48\n04 58 28 44 26\nb.sabatier@mon-agenceimmobiliere.fr\nFacebook-f\nInstagram\nYoutube\nVente\nNos ventes\nLa mise en vente\nLocation\nNos locations\nGestion locative\nProfessionnel\nImmobilier professionnel\nLocation professionnelle\nEstimation\nL’agence\nQui sommes-nous ?\nNotre agence\nNos actualités\nNos honoraires\nContactez-nous\n09 78 81 14 48\nVente\nNos ventes\nLa mise en vente\nLocation\nNos locations\nGestion locative\nProfessionnel\nImmobilier professionnel\nLocation professionnelle\nEstimation\nL’agence\nQui sommes-nous"
+    },
+    {
+      "url": "https://www.immo-reseau.com/achats/annonce-46404/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/cb107d46eecbe047ddaa.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Propriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370) - immo reseau\nMon compte\nMes favoris\nAcheter\nLouer\nEstimer\nVendre\nNos conseillers\nA propos\nBlog\nNous rejoindre\nContactez-nous\nAcheter\nLouer\nEstimer\nVendre\nNos conseillers\nA propos\nBlog\nNous rejoindre\nContactez-nous\nAccueil > Achats > MAUVIERES > Propriété pieds dans l’eau à SAINT HILAIRE SUR BENAIZE (36370)\nRetour aux annnonces\nPropriété pieds dans l'eau à SAINT HILAIRE SUR BENAIZE (36370)\n125 000 €\nRef : 40377\nCe bien vous intéresse ?\nContactez votre conseiller\nCeline IWANKOW\n+ d'infos\nAppelez-moi\nContactez-moi\nTous les biens de ce conseiller\nPartager\n|\nImprimer\nNombre de pièce(s) : 3\nSurface terrain : 1828 m²\nCeline IWANKOW\nTél"
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20311241-151-Lion-Lake-Trail-Trinity-Center-CA-96091",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/27e291850fe4e524cf7f.json",
+      "structuredTypes": [],
+      "preview": "Rural Real Estate Agency in Trinity County, CA\nHayfork: (530) 628-5850\nWeaverville: (530) 623-5690\nCreate An Account|Sign In\nHome\nBuy\nSearch By Map\nSearch by Criteria\nMortgage Calculator\nTips For Buyers\nWhy Use an Agent?\nSell\nFree Property Valuation\nTips For Sellers\nWhy Use an Agent?\nAbout\nAbout Us\nMeet the Team\nAbout Trinity County\nTestimonials\nContact Us\nCreate An Account|Sign In\n151 Lion Lake Trail\n151 Lion Lake Trail\nTrinity Center, CA 96091\n$85,000\n4.65\nAcres\nFavoritePrint\nClose\nStatus:\nActive\nType:\nLot/Acreage\nMLS #:\n26-6996\nSubType:\nAcres\nTax/APN #:\n004-380-006-000\nArea:\nCoffee Creek\nSubdivision:\nN/A\nListing offered by:\nBrandon W Rea - License# 01970208 with Big Valley Properties -\nDa"
+    },
+    {
+      "url": "https://www.landsearch.com/properties/259-yolla-bolly-rd-igo-ca-96047/5683403",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/14fce533abf5060f9b30.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/mi/hesperia/4595-stone-rd-parcel-b/pid_74980672/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/18264d7507afe72daed2.json",
+      "structuredTypes": [
+        "BreadcrumbList",
+        "None",
+        "WebPage"
+      ],
+      "preview": "4595 Stone Rd #Parcel B, Hesperia, MI 49421 - MLS 26062446 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying & Selling Your HomeAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Hesperia\nHomes for Rent in Hesperia\nCondos & Townhomes in Hesperia\nOpen Houses in Hesperia\nForeclosures in Hesperia\nNew Homes in Hesperia\nRecent Sales in Hesperia\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nRecent Sales\nSubdivision\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCo"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/30-Carretera-157_Orocovis_PR_00720_M94953-94535",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/ec00711ca4d90c53aff7.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/181-n-rustic-ridge-dr-lilliwaup-wa-98555/3fDzVutmFnM",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/a037134a8362ee07ef63.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/or/reedsport/carlson-rd/pid_74692093/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/2f45b958198f556a0615.json",
+      "structuredTypes": [
+        "BreadcrumbList",
+        "None",
+        "WebPage"
+      ],
+      "preview": "Carlson Rd, Reedsport, OR 97467 - MLS 550322877 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Reedsport\nHomes for Rent in Reedsport\nCondos & Townhomes in Reedsport\nOpen Houses in Reedsport\nRecent Sales in Reedsport\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal E"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/wa/port-angeles/999999-w-hwy/pid_74997511/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/f8f84b49bdc574f2a061.json",
+      "structuredTypes": [
+        "BreadcrumbList",
+        "None",
+        "WebPage"
+      ],
+      "preview": "999999 W Hwy, Port Angeles, WA 98363 - MLS 2605836 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Port Angeles\nHomes for Rent in Port Angeles\nCondos & Townhomes in Port Angeles\nOpen Houses in Port Angeles\nRecent Sales in Port Angeles\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for A"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/wa/amboy/17808-ne-cedar-creek-rd/pid_74278102/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/d1077ef1128590331022.json",
+      "structuredTypes": [
+        "BreadcrumbList",
+        "None",
+        "WebPage"
+      ],
+      "preview": "17808 NE Cedar Creek Rd, Amboy, WA 98601 - MLS 191850176 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Amboy\nHomes for Rent in Amboy\nCondos & Townhomes in Amboy\nOpen Houses in Amboy\nRecent Sales in Amboy\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate Agent"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/17751-E-Reetz-Dr-Tidewater-OR-97390/60355330_zpid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/a82a0866f6df4df7c6ec.json",
+      "structuredTypes": [
+        "['RealEstateListing', 'Product']"
+      ],
+      "preview": "17751 E Reetz Dr, Tidewater, OR 97390 | MLS #26-2833 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to search\nSave\nShareHide\nMore\nActiveSee all 45 photos\n$249,000\n17751 E Reetz Dr, Tidewater, OR 97390\n2beds\n1baths\n1,242sqft\nEst.:\n$1,627/moGet pre-qualified\nSingle Family Residence\nBuilt in 1973\n0.75 Acres Lot\n$242,200 Zestimate®\n$200/sqft\n$-- HOA\nWhat's special\nOversized bathGathering roomNestled among the treesCozy guest bedroomSpacious kit"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/370dd580f48555c4ba8a.json",
+      "structuredTypes": [
+        "['RealEstateListing', 'Product']"
+      ],
+      "preview": "49570 McKenzie Hwy, Vida, OR 97488 | MLS #355519718 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 11 photos\n$175,000\n49570 McKenzie Hwy, Vida, OR 97488\n--beds\n0baths\n1.51Acres\nUnimproved Land\nBuilt in ----\n1.51 Acres Lot\n$-- Zestimate®\n$--/sqft\n$-- HOA\nWhat's special\nStunning river views\nJust Reduced! Now just $175,000!A gorgeous slice of nature on the McKenzie River! This gated 1.51 a"
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/143-state-route-105-aberdeen-wa-98520/3YngLCgf7jn",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/84d9e6722182dd58a223.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.nwmls.com/home-details/262-stub-rd-onalaska-wa-98570/i183DAU6H0G",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/f87ad98874cda84142c5.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/22210-Tiller-Trail-Hwy-Days-Creek-OR-97429/98808754_zpid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/5f147acae2da892845ab.json",
+      "structuredTypes": [
+        "['RealEstateListing', 'Product']"
+      ],
+      "preview": "22210 Tiller Trail Hwy, Days Creek, OR 97429 | MLS #303852569 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 16 photos\n$119,900\n22210 Tiller Trail Hwy, Days Creek, OR 97429\n3beds\n1baths\n924sqft\nResidential, Manufactured Home\nBuilt in 1979\n1.03 Acres Lot\n$119,600 Zestimate®\n$130/sqft\n$-- HOA\nWhat's special\nAll on one levelSouth umpqua river frontageForced-air heatFema zone xMetal roofSha"
+    },
+    {
+      "url": "https://www.redfin.com/OR/Siletz/702-E-Logsden-Rd-97380/home/207297561",
+      "kind": "existing",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/6e4fef6ebcec15a1b1d4.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/E-Mapleton-Rd-1100-Mapleton-OR-97453/2098380095_zpid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/a4a5f70dbbf90d8a24c8.json",
+      "structuredTypes": [
+        "['RealEstateListing', 'Product']"
+      ],
+      "preview": "E Mapleton Rd #1100, Mapleton, OR 97453 | Zillow\nBack to searchZillow logo\nSave\nShare\nMore\nOff marketSee all 10 photos\nSource: RMLS (OR)\nPrice Unknown\nE Mapleton Rd #1100, Mapleton, OR 97453\n--beds\n--baths\n--sqft\nLoading\nVacantLand\nBuilt in ----\n-- sqft lot\n$-- Zestimate®\n$--/sqft\n$-- Rent Zestimate®\nHome value\nZestimate®\nNot available\nEstimated sales range\nNot available\nRent Zestimate®\nNot available\nHelp make your Zestimate® more accurateEdit home facts\nZestimate® history\nHome valuesRent ZestimateTax paid\nClaim home"
+    },
+    {
+      "url": "https://www.zillow.com/homedetails/2-N-River-Rd-Cosmopolis-WA-98537/466786673_zpid/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/349336983ef48ff3d61a.json",
+      "structuredTypes": [
+        "['RealEstateListing', 'Product']"
+      ],
+      "preview": "2 XXX North River Road, Cosmopolis, WA 98537 | MLS #2605996 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 16 photos\nListed by: Spivey Realty Group, LLC • Kaylan Forbis 360-580-3322 • kaylan@spiveyrealtygroup.com\n$115,000\n2 XXX North River Road, Cosmopolis, WA 98537\n--beds\n--baths\n5Acres\nUnimproved Land\nBuilt in ----\n5 Acres Lot\n$-- Zestimate®\n$--/sqft\n$-- HOA\nWhat's special\nLarge level"
+    },
+    {
+      "url": "https://www.rockwellrealestate.com/property/514363571/",
+      "kind": "existing",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/f15f7a7c4776edad1c03.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing",
+        "RealEstateAgent"
+      ],
+      "preview": "49790 MCKENZIE HWY, Vida, 97488\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nSearch\nLocations\nBuying\nSelling\nGet A Cash Offer\nHome Valuation\nInvest\nHome Sale Calculator\nMortgage Calculator\nAffordability Calculator\nResources\nFinancing\nMeet the Team\nJoin our Team\nJoin eXp!\nBlog\nSpanish\nConnect With Us\nContact Us\nSi"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/or/gervais/13651-ne-river-rd/pid_73333216/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/750b4fbb59a3f0ede41a.json",
+      "structuredTypes": [
+        "BreadcrumbList",
+        "None",
+        "WebPage"
+      ],
+      "preview": "13651 NE River Rd, Gervais, OR 97026 - MLS 474515134 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Gervais\nHomes for Rent in Gervais\nCondos & Townhomes in Gervais\nOpen Houses in Gervais\nRecent Sales in Gervais\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Office\nReal Estate"
+    },
+    {
+      "url": "https://casalerta.com/properties/39206",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/42bec2494b8089781bf6.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nSolar con camper Jayco — Pozo Brujo, ...\n$225,000\nSolar con camper Jayco — Pozo Brujo, ...\nDetectado hace 1 día · 16 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nSolar en venta en Isabela. $225,000.\nIsabela · Solar\nAnunciado por Amadeus Luxury Properties.\nDescripción original\nVenta - Sale Solar, Barrio-Guayabos - Bedrooms-Habitaciones 0 Ba�os-Bathrooms 0\n1 anuncio disponible\nSolar con camper Jayco — Pozo Brujo, ...\nAmadeus Luxury Properties\n$225,000\nDetectado hace 1 díaVer anuncio ↗\nPropiedades similares en Isabela\n$420,000\nBO. MORA, CASA EN ISABELA\nIsabela — 0 hab · 5 baños · multifamiliar\nDetectado hace 1 día\n$430"
+    },
+    {
+      "url": "https://www.coldwellbankerhomes.com/wa/bridgeport/1300-foster-ave/pid_72599003/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/8153dba8cc749dd6eef7.json",
+      "structuredTypes": [
+        "BreadcrumbList",
+        "None",
+        "WebPage"
+      ],
+      "preview": "1300 Foster Ave, Bridgeport, WA 98813 - MLS 2557092 - Coldwell Banker\nSkip to main content\nOpen Nav\nBuying, Selling & RentingAbout UsCareers\nEnglishEN\nSearch for Homes\nSearch by city and state, address, zip code, school district, or MLS #\nSearch\nSearch by city, neighborhood, county, address, zip code, schools, MLS #\nHomes for Sale in Bridgeport\nHomes for Rent in Bridgeport\nCondos & Townhomes in Bridgeport\nOpen Houses in Bridgeport\nRecent Sales in Bridgeport\nAll Homes for Sale\nAll Homes for Rent\nCommercial\nColdwell Banker Global Luxury\nOpen Houses\nSell Your Home\nWhat is your home currently worth?\nReady to sell your home?\nCompare Locations with Move Meter\nAgents & Offices\nSearch for Agent/Offi"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-condominio-en-desarrollo-en-ciudad-de-mexico",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/1ce02e651aa0cfde49eb.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.crexi.com/properties/2284760/california-china-grade-riverfront",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/79517b1196d391293d26.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.grupocountryhomes.com/propiedad/2514-casa-de-campo-del-siglo-xviii-con-piscinas-en-el-luberon",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/f0ab963902d0061dee49.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Casa de campo del siglo XVIII en venta en Luberon con piscinas\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea de propietarios\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea propietarios\nVer fotos (19)\nCasa de campo del siglo XVIII con piscinas en el Luberon\nID: 2514\nFrancia - | Mansión\nCountry Gold\nFrancia rural\n3.180.000 €\nInformación general\nDespertarse entre muros de piedra centenaria y contemplar el valle del Durance desde tu ventana. Esta elegante bastida provenzal del siglo XVIII se alza en el Luberon oriental con 900 m² habitables y múltiples alojamientos independientes.\nLista para habitar\nAmueblada\nPiscina\nBuenas vistas\n"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D22/achat-maison-a-vendre-cotes-d-armor.html",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/bedec4ca1c8007c6c2e9.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Achat maison à vendre Côtes-d'Armor Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n646 Annonces immobilières\nde notaires de maison à vendre dans les Côtes-d'Armor\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nCôtes-d'Armor (22)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n19 photos\n364 700 €\nAchat - maison Plourivo 22860\nMaison à vendre à Plourivo (22860) e"
+    },
+    {
+      "url": "https://circaoldhouses.com/property/the-entrepreneurial-opportunity/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/0adfcd16b801ec1eafb5.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "The Entrepreneurial Opportunity: Farmhouse & Barn on Nearly 10 Acres - CIRCA Old Houses\nLogin\nRegister\nFavorites 0\nOLD HOUSES FOR SALE\nSearch for an Old House\nListings By State\nOld Houses For Sale Map\nNational Trust for Historic Preservation Houses\nLISTINGS WE LOVE\nSearch Old Houses for Sale by State\nInns and Bed + Breakfasts for Sale\nFarmhouses for Sale\nFixer-Uppers for Sale\nHouses For Sale By Famous Architects\nLuxury Historic Houses for Sale\nConverted Houses for Sale\nMid-Century Modern Houses for Sale\nHouses for Sale on the National Register of Historic Places\nBOOK\nTHE MAGAZINE\nTRUSTED PROS\nAgent & Broker Directory\nSUBMIT YOUR BUSINESS\nAntiques\nArchitectural Photography\nArchitectural Salva"
+    },
+    {
+      "url": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/3edf1a4e002aef4635e6.json",
+      "structuredTypes": [
+        "Organization",
+        "WebSite",
+        "RealEstateListing",
+        "BreadcrumbList"
+      ],
+      "preview": "32, Com Playa, Salinas - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nSalinas\n/\n32, Com Playa\n32, Com Playa\nSalinas, PR 00622\nGuardarCompartirReportarDestacar\nDestacar\n14 fotos\n32, Com Playa\nSalinas, PR 00622\n$150,000\nCasa en venta\n4 cuartos\n4 baños\n-- ft2\nFindit ID: 59225\nPublicado hace 201 días\n$150,000\nFindit ID: 59225\nPublicado hace 201 días\nCasa en venta\n4 cuartos\n4 baños\n-- ft2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nPrime location just steps away from the best restaurants in Salinas. Ideal for living"
+    },
+    {
+      "url": "https://www.realtor.com/realestateandhomes-detail/13200-Mallard-Cove-Blvd_Orlando_FL_32837_M58374-81537",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "HTTP Error 429: Too Many Requests",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/50f10b84afeb30fcedd9.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/20261381/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/ad37cbd83a6ce4af1512.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing"
+      ],
+      "preview": "15516 Klamathon Rd, Hornbrook, 96044\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\n15516 Klamathon Rd, Hornbrook, CA 96044\n$85,000\n1\nBD\n1\nBA\n656\nSqFt\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView "
+    },
+    {
+      "url": "https://www.kyero.com/en/property/16463143-apartment-for-sale-san-pedro-de-alcantara",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/156a93126ac6cfded6af.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Apartment for sale in San Pedro de Alcantara, Malaga - € 1,995,000 | Ref: PANR-14658 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nAndalucia\nM"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D22/location-maison-a-louer-cotes-d-armor.html",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/5e2ef0ee7f6e7ce7a985.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Location maison Côtes-d'Armor Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n8 Annonces immobilières\nde notaires de location de maison dans les Côtes-d'Armor\nType de transaction\nLocation\nType de bien\nMaison\nLocalisation\nCôtes-d'Armor (22)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n1\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n19 photos\n500 €/mois cc\nLocation - maison Callac 22160\nA Callac, dans une rue calme avec toutes commodités accessibles"
+    },
+    {
+      "url": "https://www.landflip.com/land/1000415/build-homes-camp-enjoy-rv-living-for-399-mo-van-horn-culberson-county-texas",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/20e03507906f72c9ec1f.json",
+      "structuredTypes": [
+        "BreadcrumbList",
+        "RealEstateListing"
+      ],
+      "preview": "Mesa Views for Days, 11.4 Acres, No Zoning - For Sale - Culberson County, TX | LANDFLIP\nSkip to content\nCookies on this site\nEssential cookies keep the site working. Analytics and advertising follow regional defaults and your choices. Select Essential Only to turn both off, or Manage to review your settings. Details in the Cookie Policy.\nAccept AllEssential OnlyManage\nMenuSearch LandLand Pros\nAISearchSearch or describe landSearch or describe20 acres in TN20 acres with a creek20 acres with a creek in Tennessee under $200,000Hunting in TXHunting land in TexasHunting land in Texas under $500,000Land in GALand with a pond in GAWooded land in Georgia with a pond and a cabinSearchSearch or describ"
+    },
+    {
+      "url": "https://tropicalcoastproperties.com/properties/listings/details/pref3325-pref3325-penthouse-with-ocean-and-sunset-views",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/73beff8926b07453c8b5.json",
+      "structuredTypes": [],
+      "preview": "PENTHOUSE WITH OCEAN AND SUNSET VIEWS - Tropical Coast Properties\nSelect your language\n787-823-5503\n787-360-7562\nMon - Fri: 8am - 4pm\nHome\nProperties\nOur Listings\nAll Listings\nOnly For Sale\nOnly for Rent\nOver $1M\nXposure MLS\nVacation Rentals\nCompare\nOur Agency\nAbout Us\nOur Agents\nSocial Media\nFacebook\nInstagram\nYouTube Channel\nTikTok\nAgent Login\nGoogle Reviews\nInformation\nSeller's Representation\nBuyer's Representation\nForms & Docs\nContact Us\nPREF3325, PENTHOUSE WITH OCEAN AND SUNSET VIEWS Featured\nUnder Contract\nRincon by the Seas 403, Puerto Rico, 00677\n/\n2270\nCondominium\nResidential\nFeatured\n$ 674,000\nJennifer López\nPhone\nTell Me More about This Property\nRequest A Showing\nRequest Neighborh"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-condominio-en-desarrollo-en-merida-yucatan",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/9618dff4f0f39debba61.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20305456-6250-Mad9-Road-Mad-River-CA-95552",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/8c39f7e14d7d0cac1424.json",
+      "structuredTypes": [],
+      "preview": "Rural Real Estate Agency in Trinity County, CA\nHayfork: (530) 628-5850\nWeaverville: (530) 623-5690\nCreate An Account|Sign In\nHome\nBuy\nSearch By Map\nSearch by Criteria\nMortgage Calculator\nTips For Buyers\nWhy Use an Agent?\nSell\nFree Property Valuation\nTips For Sellers\nWhy Use an Agent?\nAbout\nAbout Us\nMeet the Team\nAbout Trinity County\nTestimonials\nContact Us\nCreate An Account|Sign In\n6250 Mad9 Road\n6250 Mad9 Road\nMad River, CA 95552\n$100,000\n45.10\nAcres\nFavoritePrint\nClose\nStatus:\nActive\nType:\nLot/Acreage\nMLS #:\n26-6191\nSubType:\nAcres\nTax/APN #:\n018-230-024-000\nArea:\nMad River\nSubdivision:\nN/A\nListing offered by:\nBrandon W Rea - License# 01970208 with Big Valley Properties -\nData Source:\nListi"
+    },
+    {
+      "url": "https://www.remax.com/homes-for-sale/or/bend/city/4105800",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "HTTP Error 403: Forbidden",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/b464f0371cf093f88be6.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/achat-maison-a-vendre-finistere.html",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/030bbf7184db301011a4.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Achat maison à vendre Finistère Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n1 478 Annonces immobilières\nde notaires de maison à vendre dans le Finistère\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nFinistère (29)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n17 photos\n416 000 €\nAchat - maison Moëlan-sur-Mer 29350\nA vendre maison à MOËLAN-SUR-MER - KERGOU"
+    },
+    {
+      "url": "https://www.historicproperties.com/Listing/Start",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/32db08e7de0404751bb8.json",
+      "structuredTypes": [],
+      "preview": "Historic Properties and Old Houses For Sale\nThe menu\nAbout Us\nFind a Home\nList a Home\nResources\nContact Us\nSign up / Login\nfacebook\ntwitter\nPinterest\ninstagram\nSign up / Login\nList a Home\nHow to List Your Historic Property\nHistoricProperties.com offers you immediate exposure to thousands of potential buyers interested in historic real estate – from projects to complete renovations, from Alabama to the Czech Republic, from farms to warehouses, from cottages to castles. All properties listed on the site must be fifty years or older. Once you register and/or log in, you can submit all information and photos. Your property will be live on website within 3 business days of all submitted materials"
+    },
+    {
+      "url": "https://casalerta.com/properties/39220",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/4a9ecc1d8a33fab55c1d.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nSolar a pasos del Balneario de Vega A...\n$162,000\nSolar a pasos del Balneario de Vega A...\nDetectado hace 1 día · 16 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nCasa en venta en Vega Alta. $162,000.\nVega Alta · Casa\nDescripción original\nVenta - Sale Casa, Barrio-Cerro Gordo - Bedrooms-Habitaciones 0 Ba�os-Bathrooms 0\n1 anuncio disponible\nSolar a pasos del Balneario de Vega A...\nclasificadosonline.com\n$162,000\nDetectado hace 1 díaVer anuncio ↗\nPropiedades similares en Vega Alta\n$485,000\nCasa 3 piso un lujo\nVega Alta — 4 hab · 3 baños · casa\nDetectado hace 2 días\n$185,000\nBalneario Cerro Gordo, Vega Alta\nVega Alta — "
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/70f261ccf1b376aee39f.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://realspeicher.com/properties/1239-bennett-paradise-ca-us-95969-sn26191700",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/c95a828f5ecf583bbb31.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "1239 Bennett\nProperties\nFeatured Properties\nPast Transactions\nHome Search\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nLet's Connect\n(530) 680-7659\nHome\nMeet the Team\nFeatured Properties\nPast Transactions\nProperties\nParadise\nMagalia\nChico\nOroville\nDurham\nSearch Homes\nHome Search\nHome Valuation\nTestimonials\nBlog\nLet's Connect\nMy Search Portal\nSEE ALL PHOTOS\nListed by Douglas Speicher CA DRE# 01978165 with Real Broker Technologies 530-680-7659\nPending\n1239 Bennett\n1239 Bennett, Paradise, CA 95969\n$625,000\nPhotos\nMap\nStreet View\nShare\nFacebook\nTwitter\nVia Email\nSet on over an acre in a peaceful country setting in lower Paradise, this brand-new custom home will offer approximately 2,000 s"
+    },
+    {
+      "url": "https://www.grupocountryhomes.com/propiedad/1375-pazo-del-siglo-xiii-con-22-hectareas-de-finca-con-vinas",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/833f73319f355be60f1d.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Pazo histórico en venta en Pantón con 22 hectáreas y capilla\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea de propietarios\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea propietarios\nVer fotos (30)\nPazo del siglo XIII con capilla y 22 hectáreas en Pantón\nID: 1375\nPanton - Lugo | Pazo\nGalician Rustic\nCountry Gold\nLugo\nCamino de Santiago\n1.100.000 €\nInformación general\nUn pazo del siglo XIII con 22 hectáreas de viñedos y frutales te espera en Pantón. Con capilla completamente restaurada, murallas de piedra que brindan privacidad total y una historia documentada desde 1376, este conjunto señorial representa la esencia de la noblez"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D29/location-maison-a-louer-finistere.html",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/689769f6cdde932135f1.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Location maison Finistère Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n3 Annonces immobilières\nde notaires de location de maison dans le Finistère\nType de transaction\nLocation\nType de bien\nMaison\nLocalisation\nFinistère (29)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n1\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n31 photos\n800 €/mois cc\nLocation - maison Scrignac 29640\nSCRIGNAC, à l'orée de la forêt (randos) au coeur des Monts d'Arrée dans le"
+    },
+    {
+      "url": "https://www.parkbrokerage.com/homes-for-sale/airport-village-mobile-home-park/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/6dccb533ee90445c330d.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Airport Village Mobile Home Park - Park Brokerage\nSkip to content\nMH For Sale\nRV Parks For Sale\nRecent Sales\nServices\nOur Team\nContact\nSwitch theme\nSwitch theme\nFor Sale\nMobile Home Community\nAirport Village Mobile Home Park\nBismarck, North Dakota\nSites\n192\nProperty type\nMobile Home Community\nStatus\nFor Sale\nOverview\nPark Brokerage and Commercial Real Estate, in association with ParaSell Inc., is proud to bring to market Airport Village Mobile Home Park, a well-established, income-producing manufactured housing community in Bismarck, North Dakota. Spanning 28.70 acres, the property serves as a stable, long-term housing option in the state capital, benefiting from Bismarck’s diversified and d"
+    },
+    {
+      "url": "https://www.finditpr.com/propiedad/44-Ave-Emerito-Estrada-Rivera-San-Sebastian-PR-00685/66646",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/eb5df87635da7caf710b.json",
+      "structuredTypes": [
+        "Organization",
+        "WebSite",
+        "RealEstateListing",
+        "BreadcrumbList"
+      ],
+      "preview": "44, Ave Emerito Estrada Rivera, San Sebastian - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nSan Sebastian\n/\n44, Ave Emerito Estrada Rivera\n44, Ave Emerito Estrada Rivera\nSan Sebastian, PR 00685\nGuardarCompartirReportarDestacar\nDestacar\nOpcionada\n10 fotos\n44, Ave Emerito Estrada Rivera\nSan Sebastian, PR 00685\n$248,000\nCasa en venta\n7 cuartos\n4 baños\n1,305 ft2\nFindit ID: 66646\nPublicado hace 23 días\n$248,000\nFindit ID: 66646\nPublicado hace 23 días\nCasa en venta\n7 cuartos\n4 baños\n1,305 ft2\nUbicaciónDirección en Google MapsStreet view\nDescripción\nSTRATEGICALLY LOCATED RESIDENCE WITH A SPACIOUS LAYOUT, JUS"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-alvarado-veracruz",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/aeffdf26ba0f43e74118.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.westcoastrealestateandappraisal.com/property/220231938/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/ee3050d1914affc4b22f.json",
+      "structuredTypes": [
+        "None",
+        "RealEstateListing"
+      ],
+      "preview": "Jefferson Avenue, Metolius, 97741\nHome\nAdvanced Search\nMarket Reports\nAbout\nOpen main menu\nContact us\nPhone number\nSign up or Sign in\nShare\nEdit Profile\nSaved Searches\n0\nFavorite Properties\n0\nSign Out\nPrevious\nEdit Profile\nSaved Searches\n10\nFavorite Properties\n10\nSign Out\nHome\nAdvanced Search\nMarket Reports\nAbout\nContact Us\nSign up / Sign in\nShare\n+15309254439\nShare this with your friends\nCopy\nClose\n+15309254439\nWest Coast Real Estate\nCall\nClose\nJefferson Avenue, Metolius, OR 97741\n$182,500\nAdd to Favorites\nRequest Information\nSchedule Showing\nNew Search\nShow Photos\nVerify your account to unlock exclusive photos, mortgage tools, and more.\nVerify Now\nView Gallery\nView on Map\nRequest Info\nAdd "
+    },
+    {
+      "url": "https://www.kyero.com/en/property/19160870-country-house-for-sale-tortella",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/fc81e1af936e6af24b25.json",
+      "structuredTypes": [
+        "RealEstateListing",
+        "FAQPage",
+        "BreadcrumbList"
+      ],
+      "preview": "Country house for sale in Tortella, Girona province - € 1,500,000 | Ref: 7302 | Kyero\nSpain\nSpain\nPortugal\nFrance\nItaly\nBuy\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nRent\nPopular in Spain\nAlicante\nMurcia\nTenerife\nCosta Del Sol\nCosta Blanca\nAlmeria\nIbiza\nMajorca\nMalaga\nAndalucia\nBrowse all locations in Spain\nAgents\nGuides\nGuides Home\nLocation Guides\nDiscover Spain\nBuying in Spain\nMoving to Spain\nLiving in Spain\nPodcasts\nEnglish\nSelect a language\nDansk\nDeutsch\nEnglish\nEspañol\nSuomi\nFrançais\nItaliano\nNederlands\nNorsk\nPolski\nPortuguês\nРусский\nSvenska\nLog in\nSign up\nMenu\n←\nHome\nSpain\nCatalonia\nGirona p"
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D35/achat-maison-a-vendre-ille-et-vilaine.html",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/23306988b334adf3a0cc.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Achat maison à vendre Ille-et-Vilaine Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n1 122 Annonces immobilières\nde notaires de maison à vendre en Ille-et-Vilaine\nType de transaction\nAchat\nType de bien\nMaison\nLocalisation\nIlle-et-Vilaine (35)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n12345Page suivanteDernière page\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n6 photos\n208 000 €\nAchat - maison Vitré 35500\nMaison à vendre à Vitré (35500) en Ill"
+    },
+    {
+      "url": "https://www.redfin.com/MD/Bethesda/6228-Clearwood-Rd-20817/home/10668566",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "HTTP Error 405: Not Allowed",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/ab9019d43f790a71aafd.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://tropicalcoastproperties.com/properties/listings/all-listings/11-residential",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/346c8bd2b61828e14e1c.json",
+      "structuredTypes": [],
+      "preview": "Tropical Coast Properties LLC - Category - Residential\nSelect your language\n787-823-5503\n787-360-7562\nMon - Fri: 8am - 4pm\nHome\nProperties\nOur Listings\nAll Listings\nOnly For Sale\nOnly for Rent\nOver $1M\nXposure MLS\nVacation Rentals\nCompare\nOur Agency\nAbout Us\nOur Agents\nSocial Media\nFacebook\nInstagram\nYouTube Channel\nTikTok\nAgent Login\nGoogle Reviews\nInformation\nSeller's Representation\nBuyer's Representation\nForms & Docs\nContact Us\nResidential\nCategory properties\nFor sale\nHouse\nResidential\n$ 599,000\n3100 sqft\n5\n4\nExperience Refined Living in a Peaceful Residential Setting\nDesigned for Growing Families and Memorable Gatherings\nFor sale\nHouse\nResidential\n$ 398,000\n1281 sqft\n2\n2\n3\nCharming two-s"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-chihuahua-chihuahua",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/e011744145e7a32b6b41.json",
+      "structuredTypes": [],
+      "preview": ""
+    },
+    {
+      "url": "https://www.trinitycountyproperties.com/home/detail-76_20305658-3380-Dutch-Creek-Road-Junction-City-CA-96048",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/a99455528ab0178a6b96.json",
+      "structuredTypes": [],
+      "preview": "Rural Real Estate Agency in Trinity County, CA\nHayfork: (530) 628-5850\nWeaverville: (530) 623-5690\nCreate An Account|Sign In\nHome\nBuy\nSearch By Map\nSearch by Criteria\nMortgage Calculator\nTips For Buyers\nWhy Use an Agent?\nSell\nFree Property Valuation\nTips For Sellers\nWhy Use an Agent?\nAbout\nAbout Us\nMeet the Team\nAbout Trinity County\nTestimonials\nContact Us\nCreate An Account|Sign In\n3380 Dutch Creek Road\n3380 Dutch Creek Road\nJunction City, CA 96048\n$79,000\n12.79\nAcres\nFavoritePrint\nClose\nStatus:\nActive\nType:\nLot/Acreage\nMLS #:\n26-6286\nSubType:\nAcres\nTax/APN #:\n024-030-040-000\nArea:\nJunction City\nSubdivision:\nN/A\nListing offered by:\nBrandon W Rea - License# 01970208 with Big Valley Properties"
+    },
+    {
+      "url": "https://www.grupocountryhomes.com/propiedad/2390-casa-rustica-con-gran-finca-piscina-climatizada-y-capilla-en-cospeito",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/45284c04b62b7fb43337.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Casa rústica en venta en Cospeito con finca y piscina cubierta\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea de propietarios\nInicio\nCatálogo\nOportunidades\nGalician Rustic\nCountry Gold\nServicios\nBlog\nÁrea propietarios\nVer fotos (40)\nCasa rústica con piscina cubierta, bodega y capilla en Cospeito\nID: 2390\nCospeito - Lugo | Casa rústica\nGalician Rustic\nLugo\nCountry Gold\n675.000 €\nInformación general\nEsta propiedad rústica con más de 1.000 m² construidos conforma un hogar rural de lujo en el corazón de la Terra Chá. Enmarcada en una gran finca con amplios jardines, piscina cubierta, bodega subterránea, capilla, dos merenderos y pozo propio, esta casa en Cospeito "
+    },
+    {
+      "url": "https://www.immonot.com/immobilier-notaire/annonces/D35/location-maison-a-louer-ille-et-vilaine.html",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/f78c8530985dd25dd1d8.json",
+      "structuredTypes": [
+        "None"
+      ],
+      "preview": "Location maison Ille-et-Vilaine Immonot\nL'immobilier des notaires\nEstimer mon bien\nJe suis vendeur\nMon compte\nAnnonces immobilièresImmobilier neufVentes interactivesAnnuaire des notairesTendance du marchéInfos et conseils\n44 Annonces immobilières\nde notaires de location de maison en Ille-et-Vilaine\nType de transaction\nLocation\nType de bien\nMaison\nLocalisation\nIlle-et-Vilaine (35)\nSélection de localisation. Cliquez pour ouvrir la modale de recherche.\nBudget\nTous\nRechercher\nSauvegarder la recherche\nTrier par\nDate\n1234\nÊtre alerté des nouvelles annonces disponibles\nCréer mon alerte\n16 photos\n615 €/mois cc\nLocation - maison Champeaux 35500\nPour visiter, appeler le 02.23.55.91.17 CHAMPEAUX, Situé"
+    },
+    {
+      "url": "https://parkmarketplace.com/listings/arkansas-lakefront-resort-closed/",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/a418def4f0cbe069e48c.json",
+      "structuredTypes": [
+        "RealEstateListing"
+      ],
+      "preview": "26-Acre Arkansas Lakefront Resort — Sold | Park Marketplace\nPark Marketplace\nOutdoor Hospitality\n☰\nListings\nResources\nInsights\nSell / Valuation\nAbout\nContact\nHome / Listings / 26-Acre Arkansas Lakefront Resort\nSoldGlamping & RV Resort\n26-Acre Arkansas Lakefront Resort\nArkansas\nPrice$3,100,000\nLocationArkansas\nWhat’s my park worth? Talk to a broker\nAbout this property\nGlamping & RV resort — closed.\nThis property has sold. Browse our current listings or get a free valuation if you’re thinking of selling.\nMore listings\nMoab RV Park — Moab, Utah\nWhitewater RV Park — Mountain View, Arkansas\nGolden Colorado Campground — Golden, Colorado\nPark Marketplace\nMarketplace for RV Parks, Campgrounds, Tiny "
+    },
+    {
+      "url": "https://casalerta.com/properties/39462",
+      "kind": "discovery",
+      "status": "opened; evidence review required",
+      "error": null,
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/771b5f811d282b4b014e.json",
+      "structuredTypes": [],
+      "preview": "Casa Alerta\nCrear alerta\nInicio\n/\nVENTA DE VILLA EN CAMPO MAR BEACH RES...\n$225,000\nVENTA DE VILLA EN CAMPO MAR BEACH RES...\nDetectado hoy · 17 de diciembre de 2026\nTiempo desde que Casa Alerta detectó este anuncio por primera vez.\nApartamento en venta en Arroyo — 2 habitaciones, 2 baños. $225,000.\nArroyo · 2 hab · 2 baños · Apartamento\nDescripción original\nVenta - Sale Apartamento, Condominio-Campo Mar Beach Resort - Bedrooms-Habitaciones 2 Ba�os-Bathrooms 2\n1 anuncio disponible\nVENTA DE VILLA EN CAMPO MAR BEACH RES...\nclasificadosonline.com\n$225,000\nDetectado hoyVer anuncio ↗\nPropiedades similares en Arroyo\n$250,000\nPunta Guilarte, Arroyo\nArroyo — 0 hab · 0 baños · solar\nDetectado hace 1 d"
+    },
+    {
+      "url": "https://www.pincali.com:443/inmuebles/casas-en-desarrollo-en-ciudad-de-mexico",
+      "kind": "discovery",
+      "status": "unverified",
+      "error": "insufficient property content",
+      "path": "research/pipeline/evidence/2026-12-17/50141420088-1/3098f414945e862a1971.json",
+      "structuredTypes": [],
+      "preview": ""
+    }
+  ],
+  "publicationDecisions": false
+}

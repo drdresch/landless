@@ -1,0 +1,85 @@
+{
+  "kind": "existing",
+  "id": "or-vida-mckenzie-355519718",
+  "url": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+  "checkedAt": "2026-12-17T19:45:54.532281+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+  "canonical": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+  "sha256": "acba447cf6e7d72d5d4054553fa18ffecf8a7a257a48fe0ddf2f1fe0ea94cb3c",
+  "meta": {
+    "format-detection": "telephone=no",
+    "": "https://www.zillowstatic.com/static/images/social/share_thumbnail.png",
+    "referrer": "always",
+    "viewport": "width=device-width, height=device-height, user-scalable=yes, initial-scale=1.0, minimum-scale=1.0",
+    "msapplication-TileColor": "#3366b8",
+    "msapplication-TileImage": "https://www.zillowstatic.com/static/images/logos/zillow-logo-win8-tile.png",
+    "msapplication-config": "none",
+    "apple-mobile-web-app-status-bar-style": "black-translucent",
+    "fb:app_id": "172285552816089",
+    "google-translate-customization": "691f1bfccade71b5-c065751219a379dd-g64cedb67f5ea020a-a",
+    "google-signin-clientid": "238648973530.apps.googleusercontent.com",
+    "google-signin-scope": "openid profile email",
+    "google-signin-cookiepolicy": "single_host_origin",
+    "og:site_name": "Zillow",
+    "description": "Zillow has 11 photos of this $175,000 1.51 Acres lot located at 49570 McKenzie Hwy, Vida, OR 97488 MLS #355519718.",
+    "author": "Zillow, Inc.",
+    "Copyright": "Copyright (c) 2006-2026 Zillow, Inc.",
+    "ROBOTS": "ALL",
+    "og:type": "zillow_fb:home",
+    "og:zillow_fb:address": "49570 McKenzie Hwy",
+    "zillow_fb:beds": "0",
+    "zillow_fb:baths": "0",
+    "zillow_fb:description": "This is a Vacant Land. It is located at 49570 McKenzie Hwy, Vida, OR.",
+    "og:title": "49570 McKenzie Hwy, Vida, OR 97488 | MLS #355519718 | Zillow",
+    "og:url": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+    "og:image": "https://photos.zillowstatic.com/fp/73184071ab641fe6ec182298781547b3-cc_ft_1536.jpg",
+    "og:description": "This is a Vacant Land. It is located at 49570 McKenzie Hwy, Vida, OR.",
+    "next-head-count": "57",
+    "pod-group-name": "web-platform-render-for-sale-page-sub-app"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": [
+        "RealEstateListing",
+        "Product"
+      ],
+      "@id": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+      "name": "49570 Mckenzie Hwy, Vida, OR 97488",
+      "url": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/",
+      "image": "https://photos.zillowstatic.com/fp/73184071ab641fe6ec182298781547b3-p_d.jpg",
+      "description": "Just Reduced! Now just $175,000!A gorgeous slice of nature on the McKenzie River! This gated 1.51 acre parcel boasts absolutely stunning river VIEWS! Includes a fire pit, and tiered steps to the water's edge for taking in all the breathtaking beauty that surrounds you! Have your own private fishing spot with over 370ft of river frontage. There's power to the lot, RV electrical hookups, sand septic system approval and a well producing approximately 15 GPM!! Close to the historical Goodpasture Covered Bridge, McKenzie River Golf Course and Leaburg Fish Hatchery. Get away from it all, and check this one out today!",
+      "inLanguage": "en-US",
+      "offers": {
+        "@context": "https://schema.org",
+        "@type": "Offer",
+        "itemOffered": {
+          "@context": "https://schema.org",
+          "@type": "Place",
+          "name": "49570 Mckenzie Hwy, Vida, OR 97488",
+          "address": {
+            "@context": "https://schema.org",
+            "@type": "PostalAddress",
+            "streetAddress": "49570 McKenzie Hwy",
+            "addressLocality": "Vida",
+            "addressRegion": "OR",
+            "postalCode": "97488"
+          },
+          "geo": {
+            "@context": "https://schema.org",
+            "@type": "GeoCoordinates",
+            "latitude": 44.116707,
+            "longitude": -122.420876
+          },
+          "url": "https://www.zillow.com/homedetails/49570-McKenzie-Hwy-Vida-OR-97488/464746764_zpid/"
+        },
+        "price": 175000,
+        "priceCurrency": "USD",
+        "businessFunction": "http://purl.org/goodrelations/v1#Sell",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  ],
+  "text": "49570 McKenzie Hwy, Vida, OR 97488 | MLS #355519718 | Zillow\nSkip main navigation\nSign inSign in\nJoin\nHomepage\nBuy Open Buy sub-menu\nRent Open Rent sub-menu\nSell Open Sell sub-menu\nGet a mortgage Open Get a mortgage sub-menu\nFind an agent Open Find an agent sub-menu\nManage rentals Open Manage rentals sub-menu\nAdvertise\nGet help\nSign inSign in\nJoin\nBack to searchZillow logo\nSave\nShareHide\nMore\nActiveSee all 11 photos\n$175,000\n49570 McKenzie Hwy, Vida, OR 97488\n--beds\n0baths\n1.51Acres\nUnimproved Land\nBuilt in ----\n1.51 Acres Lot\n$-- Zestimate®\n$--/sqft\n$-- HOA\nWhat's special\nStunning river views\nJust Reduced! Now just $175,000!A gorgeous slice of nature on the McKenzie River! This gated 1.51 acre parcel boasts absolutely stunning river VIEWS! Includes a fire pit, and tiered steps to the water's edge for taking in all the breathtaking beauty that surrounds you! Have your own private fishing spot with over 370ft of river frontage. There's power to the lot, RV electrical hookups, sand septic system approval and a well producing approximately 15 GPM!! Close to the historical Goodpasture Covered Bridge, McKenzie River Golf Course and Leaburg Fish Hatchery. Get away from it all, and check this one out today!Show more\n118 days\non Zillow\n445\nviews\n66\nsaves\nMonthly payment\nEstimated monthly payment$1,822\nPrincipal & interest$1,547\nMortgage insurance$0\nProperty taxes$170\nHome insurance$105\nHOA fees$0\nUtilitiesNot included\nAll calculations are estimates and provided by Zillow, Inc. for informational purposes only. Actual amounts may vary.\nHOA fees may include property taxes on listings classified as Co-Ops. Contact the listing agent and/or owner for fee details.\nSee how much you could borrow to make a competitive offer.\nGet pre-qualified\nContact agentLoading"
+}

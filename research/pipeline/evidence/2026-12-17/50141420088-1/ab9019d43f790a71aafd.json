@@ -1,0 +1,16 @@
+{
+  "lanes": [
+    "redfin.com"
+  ],
+  "region": "US",
+  "regions": [
+    "US"
+  ],
+  "source": "redfin.com",
+  "title": "6228 Clearwood Rd, Bethesda, MD 20817",
+  "url": "https://www.redfin.com/MD/Bethesda/6228-Clearwood-Rd-20817/home/10668566",
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:58.288191+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 405: Not Allowed"
+}

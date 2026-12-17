@@ -1,0 +1,16 @@
+{
+  "url": "https://www.pincali.com:443/inmuebles/casas-en-condominio-en-desarrollo-en-ciudad-de-mexico",
+  "title": "Casas en condominio en preventa",
+  "region": "MX",
+  "source": "pincali.com",
+  "lanes": [
+    "pincali.com"
+  ],
+  "regions": [
+    "MX"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:55.803739+00:00",
+  "status": "unverified",
+  "error": "insufficient property content"
+}

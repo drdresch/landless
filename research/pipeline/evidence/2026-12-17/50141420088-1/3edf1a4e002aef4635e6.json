@@ -1,0 +1,182 @@
+{
+  "url": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225",
+  "title": "32, Com Playa, Salinas",
+  "region": "PR",
+  "source": "finditpr.com",
+  "lanes": [
+    "finditpr.com"
+  ],
+  "regions": [
+    "PR"
+  ],
+  "kind": "discovery",
+  "checkedAt": "2026-12-17T19:45:56.044435+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225",
+  "canonical": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225",
+  "sha256": "5dec609b7a48c89924890c5b1da08afd6961f64673b0ccc5d8f77b1865baea03",
+  "meta": {
+    "viewport": "width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover, interactive-widget=resizes-visual",
+    "format-detection": "telephone=no",
+    "theme-color": "#ffffff",
+    "description": "Prime location just steps away from the best restaurants in Salinas. Ideal for living, investing, or both.    The first level is designated for commercial ",
+    "application-name": "Findit",
+    "author": "Findit Puerto Rico",
+    "keywords": "Casa,House,Salinas,Puerto Rico,for sale,en venta,bienes raíces,real estate,Findit",
+    "creator": "Findit Puerto Rico",
+    "publisher": "Findit Puerto Rico",
+    "robots": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "googlebot": "index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1",
+    "category": "real estate",
+    "fb:app_id": "2267378210234221",
+    "og:price:amount": "150000.00",
+    "og:price:currency": "USD",
+    "property:price:amount": "150000.00",
+    "property:price:currency": "USD",
+    "mobile-web-app-capable": "yes",
+    "apple-mobile-web-app-title": "Findit",
+    "apple-mobile-web-app-status-bar-style": "default",
+    "og:title": "32, Com Playa, Salinas - Casa en Venta | Findit",
+    "og:description": "Prime location just steps away from the best restaurants in Salinas. Ideal for living, investing, or both.    The first level is designated for commercial ",
+    "og:url": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225",
+    "og:site_name": "Findit Puerto Rico",
+    "og:locale": "es_PR",
+    "og:image": "https://images.finditpr.com/my-state-mls/11690757/4-41607112.jpg",
+    "og:image:width": "1200",
+    "og:image:height": "630",
+    "og:image:alt": "Casa en Salinas",
+    "og:type": "website",
+    "twitter:card": "summary_large_image",
+    "twitter:site": "@findit_pr",
+    "twitter:creator": "@findit_pr",
+    "twitter:title": "32, Com Playa, Salinas - Casa en Venta",
+    "twitter:description": "Prime location just steps away from the best restaurants in Salinas. Ideal for living, investing, or both.    The first level is designated for commercial ",
+    "twitter:image": "https://images.finditpr.com/my-state-mls/11690757/1-41607106.jpg",
+    "sentry-trace": "efa5e8864bd9495789fbd0f2d62d3abc-83745853bc6e118e-0",
+    "baggage": "sentry-environment=production,sentry-release=c414e0b9aa0de100401e0b4bf97935f6d98ba501,sentry-public_key=a6d6fd717203f753d0456e14ceb7b8d3,sentry-trace_id=efa5e8864bd9495789fbd0f2d62d3abc,sentry-org_id=1338593,sentry-sampled=false,sentry-sample_rand=0.09254886474644108,sentry-sample_rate=0.05"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "Findit Puerto Rico",
+      "alternateName": "Findit",
+      "url": "https://www.finditpr.com",
+      "logo": "https://www.finditpr.com/assets/navbar/findit.svg",
+      "description": "Findit is Puerto Rico's real estate marketplace. Search thousands of homes, apartments, and land for sale or rent across the island.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1608 Ave. Ponce de León, 5th Floor",
+        "addressLocality": "San Juan",
+        "addressRegion": "PR",
+        "postalCode": "00912",
+        "addressCountry": "US"
+      },
+      "sameAs": [
+        "https://www.facebook.com/finditpuertorico/",
+        "https://www.instagram.com/findit.pr/",
+        "https://twitter.com/findit_pr"
+      ],
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer service",
+        "availableLanguage": [
+          "English",
+          "Spanish"
+        ]
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Findit Puerto Rico",
+      "url": "https://www.finditpr.com",
+      "inLanguage": [
+        "es",
+        "en"
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateListing",
+      "name": "32, Com Playa, Salinas",
+      "description": "Prime location just steps away from the best restaurants in Salinas. Ideal for living, investing, or both.    The first level is designated for commercial use and features 2 bedrooms and 2 bathrooms.    The second level is residential and includes 2 bedrooms and 1 bathroom.    This property is perfect for short-term rentals such as Airbnb, establishing your own business, or as an investment with strong potential.    Located in a high-demand area near the beach, dining, and entertainment.    The property is being sold &quot;As Is&quot; (in its current condition).    Great investment opportunity.",
+      "url": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225",
+      "image": [
+        "https://images.finditpr.com/my-state-mls/11690757/1-41607106.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/2-41607109.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/3-41607110.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/4-41607112.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/5-41607114.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/6-41607116.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/7-41607117.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/8-41607119.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/9-41607121.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/10-41607123.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/11-41607124.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/12-41607127.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/13-41607128.jpg",
+        "https://images.finditpr.com/my-state-mls/11690757/14-41607129.jpg"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "32, Com Playa",
+        "addressLocality": "Salinas",
+        "addressRegion": "PR",
+        "postalCode": "00622",
+        "addressCountry": "US"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 17.964085,
+        "longitude": -66.301256
+      },
+      "offers": {
+        "@type": "Offer",
+        "price": "150000.00",
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock",
+        "businessFunction": "https://schema.org/SellAction"
+      },
+      "numberOfRooms": 4,
+      "numberOfBathroomsTotal": 4,
+      "additionalType": "https://schema.org/House",
+      "provider": {
+        "@type": "Organization",
+        "name": "My State MLS"
+      },
+      "inLanguage": "es-PR"
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Propiedades en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Casas en venta en Puerto Rico",
+          "item": "https://www.finditpr.com/puerto-rico/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Casas en venta en Salinas",
+          "item": "https://www.finditpr.com/salinas/casas-en-venta"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "32, Com Playa",
+          "item": "https://www.finditpr.com/propiedad/32-Com-Playa-Salinas-PR-00622/59225"
+        }
+      ]
+    }
+  ],
+  "text": "32, Com Playa, Salinas - Casa en Venta | Findit\nInicio\nPropiedades\nDirectorio de profesionales\nGuía de compra\nESPublicar anuncio gratis\nPublicar\nVenta\n/\nCasas\n/\nSalinas\n/\n32, Com Playa\n32, Com Playa\nSalinas, PR 00622\nGuardarCompartirReportarDestacar\nDestacar\n14 fotos\n32, Com Playa\nSalinas, PR 00622\n$150,000\nCasa en venta\n4 cuartos\n4 baños\n-- ft2\nFindit ID: 59225\nPublicado hace 201 días\n$150,000\nFindit ID: 59225\nPublicado hace 201 días\nCasa en venta\n4 cuartos\n4 baños\n-- ft2\nUbicaciónDirección en Google MapsStreet view\n¿Preparándote para comprar tu casa? Verifica nuestra Guía para comprar tu casa.\nDescripción\nPrime location just steps away from the best restaurants in Salinas. Ideal for living, investing, or both. The first level is designated for commercial use and features 2 bedrooms and 2 bathrooms. The second level is residential and includes 2 bedrooms and 1 bathroom. This property is perfect for short-term rentals such as Airbnb, establishing your own business, or as an investment with strong potential. Located in a high-demand area near the beach, dining, and entertainment. The property is being sold &quot;As Is&quot; (in its current condition). Great investment opportunity.\nDetalles a considerar\nInformación de la propiedad\nAño de construcción: --\nTipo de propiedad: Casa\nHOA: --\nCRIM: --\nCoordenadas: 17.96409, -66.30126\nInterior\nCuartos: 4\nAire Acondicionado: --\nBaños Completos: 3\nMedios Baños: 1\nEspacios de estacionamientos: --\nTipo de estacionamiento: Garage\nPiso: --\nExterior\nÁrea exterior: --\nContacto\n* Nombre Completo\n* Número de teléfono\n* Correo electrónico\n* Mensaje\nInicia sesión para contactar. Así el agente sabe quién eres y en qué etapa estás. Es rápido con Google.\nContactar\nAl oprimir el botón de contactar, usted acepta nuestros términos de uso y política de privacidad. Además, usted está de acuerdo que el profesional de bienes raíces o anunciante se comunique con usted para discutir su solicitud de información. Esta solicitud no lo obliga a usted a comprar o alquilar la propiedad.\nInformación adicional\nHistorial del listado\nListado por\nListado por Juan Rodriguez(787) •••-••••Mostrar\nNIDO REAL ESTATE(787) •••-••••Mostrar\nInformación de la fuente\nMLS: My State MLSMLS ID: 11690757\nÚltima actualización:18 abr 2026, 5:44 AM\nCopyright, My State MLS. La información se considera confiable pero no está garantizada. La información proporcionada es exclusivamente para el uso personal y no comercial de los consumidores. Se puede utilizar solo con el propósito de identificar posibles propiedades que los consumidores puedan estar interesado en comprar o alquilar.\nExplora más en Salinas\nCasas en venta en Salinas\nCasas en venta en 00622\nCasas baratas en venta en Salinas\nCasas en venta en Aguirre\nCasas en venta en Pueblo de Salinas\nCasas en venta en Lapa\nCasas en venta en Quebrada Yeguas\nPropiedades Similares\nBo playa salinas, Salinas\n$205,000\nBo playa salinas\nSalinas 00751 PR\n3 cuartos\n1 baño\nCasa en venta\nListado por agente\nPublicado hace 1 día\nA-95, Calle A, Salinas\n$392,000\nA-95, Calle A\nSalinas 00704 PR\n3 cuartos\n2 baños\n6,846 ft2\nCasa en venta\nJT REALTY SOLUTIONS\nPublicado hace 1 día\n12 A Sect Brisas De Playita Pr180 Bo Playita, Salinas\n$225,000\n12 A Sect Brisas De Playita Pr180 Bo Playita\nSalinas 00751 PR\n1 cuarto\n1 baño\n300 m2\nCasa en venta\nKW Puerto Rico\nPublicado hace 1 día\nPueblos Cercanos\nSanta Isabel\nCoamo\nGuayama\nAibonito\nLlamarEnviar mensaje\nLo más buscado\nCasas en venta en Puerto RicoApartamentos en venta en Puerto RicoTerrenos en venta en Puerto RicoCasas en alquiler en Puerto RicoApartamentos en alquiler en Puerto RicoCasas baratas en venta en Puerto RicoApartamentos baratos en venta en Puerto RicoTerrenos baratos en venta en Puerto RicoCasas en venta por dueño en Puerto RicoApartamentos en venta por dueño en Puerto RicoTerrenos en venta por dueño en Puerto Rico\nBienes raíces\nCasas en venta en AdjuntasCasas en venta en AguadaCasas en venta en AguadillaCasas en venta en AibonitoCasas en venta en AreciboVer más\nAlquiler\nApartamentos en alquiler en AdjuntasApartamentos en alquiler en AguadaApartamentos en alquiler en AguadillaApartamentos en alquiler en AibonitoApartamentos en alquiler en AreciboVer más\nCompañía\nContáctanosTérminos de UsoPolítica de PrivacidadMapa del Sitio\nExplora\nFindit BlogAcerca de Nosotros\n© 2026 FinditPR. Una compañía de Red Ventures. Todos los derechos reservados."
+}

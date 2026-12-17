@@ -1,0 +1,8 @@
+{
+  "kind": "existing",
+  "id": "scotten",
+  "url": "https://www.realtor.com/realestateandhomes-detail/1010-Scotten-Trl_Hyampom_CA_96046_M92257-40910",
+  "checkedAt": "2026-12-17T19:45:47.924290+00:00",
+  "status": "unverified",
+  "error": "HTTP Error 429: Too Many Requests"
+}

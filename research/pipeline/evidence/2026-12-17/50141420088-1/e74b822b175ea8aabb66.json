@@ -1,0 +1,109 @@
+{
+  "kind": "existing",
+  "id": "mn-cloquet-munger-shaw-schoolhouse-6128085",
+  "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+  "checkedAt": "2026-12-17T19:45:52.018485+00:00",
+  "status": "opened; evidence review required",
+  "final": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+  "canonical": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+  "sha256": "a3e0c78f126d4beb50ff3011fa20656741d52117b71a6f614ba0bf66f36cc680",
+  "meta": {
+    "": "2",
+    "viewport": "width=device-width, initial-scale=1.0, minimum-scale=1.0",
+    "format-detection": "telephone=no",
+    "ROBOTS": "index,follow",
+    "description": "Home for sale at 4103 Munger Shaw Rd Cloquet, MN 55720, with MLS 6128085.",
+    "keywords": "4103 Munger Shaw Rd Cloquet, MN 55720, Real Estate, home for sale",
+    "og:title": "4103 Munger Shaw Rd Cloquet, MN 55720 | MLS 6128085",
+    "og:url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+    "og:image": "https://cdn.listingphotos.sierrastatic.com/large/v1790213611/487/487_6128085_01.jpg",
+    "og:image:width": "1280",
+    "og:image:height": "720",
+    "og:description": "Home for sale at 4103 Munger Shaw Rd Cloquet, MN 55720, with MLS 6128085.",
+    "google-site-verification": "MnJDKW2F5hDkXMbb111Wr_ubPVuPsgdzYdt4tFiGPFs"
+  },
+  "structured": [
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://www.krislindahl.com/#organization",
+          "name": "Kris Lindahl Real Estate",
+          "url": "https://www.krislindahl.com/",
+          "logo": "https://cdn.sitephotos.sierrastatic.com/5014_logo_kris-lindahl-white-65px-20230605091758.png",
+          "telephone": "+18559677653",
+          "email": "askkris@krislindahl.com",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "5612 International Pkwy",
+            "addressLocality": "New Hope",
+            "addressRegion": "MN",
+            "postalCode": "55428",
+            "addressCountry": "US"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://www.krislindahl.com/#website",
+          "url": "https://www.krislindahl.com/",
+          "name": "Kris Lindahl Real Estate",
+          "publisher": {
+            "@id": "https://www.krislindahl.com/#organization"
+          }
+        }
+      ]
+    },
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "RealEstateListing",
+        "@id": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/#listing",
+        "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+        "about": {
+          "@id": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/#property"
+        },
+        "datePosted": "2026-09-21"
+      },
+      {
+        "@context": "https://schema.org/",
+        "@type": [
+          "Product",
+          "SingleFamilyResidence"
+        ],
+        "@id": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/#property",
+        "name": "4103 Munger Shaw Rd Cloquet,  MN 55720",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "4103 Munger Shaw Rd",
+          "addressLocality": "Cloquet",
+          "addressRegion": "MN",
+          "postalCode": "55720",
+          "addressCountry": "US"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 46.808283,
+          "longitude": -92.344317
+        },
+        "image": "https://cdn.listingphotos.sierrastatic.com/large/v1790213611/487/487_6128085_01.jpg",
+        "description": "Home for sale at 4103 Munger Shaw Rd Cloquet, MN 55720, with MLS 6128085.",
+        "numberOfBedrooms": 2,
+        "numberOfBathroomsTotal": 1,
+        "floorSize": {
+          "@type": "QuantitativeValue",
+          "value": 1302,
+          "unitCode": "FTK"
+        },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "USD",
+          "price": "70000",
+          "url": "https://www.krislindahl.com/property-search/mn/cloquet/55720/4103-munger-shaw-rd/1808914010_spid/",
+          "availability": "http://schema.org/InStock"
+        }
+      }
+    ]
+  ],
+  "text": "4103 Munger Shaw Rd Cloquet, MN 55720 | MLS 6128085\nURL: https://www.krislindahl.com/\nText: Open market vs. Guaranteed Cash Offer — Which Is Smarter?\nButton: Get the Free Smart Seller Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash-offer/\nURL: https://www.krislindahl.com/\nTitle: Discover the Smarter Way to Sell\nSubtitle: Don’t Gamble with Your Home Sale\nText: Thinking about selling your home? Before you decide, get Kris Lindahl’s Smart Sellers Guide — a free resource that breaks down the Open Market vs. Guaranteed Cash Offer so you can choose what’s right for you.\nButton: Download the Free Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash-offer/\nDelay: 8000\nURL: https://www.krislindahl.com/sell/free-home-evaluation/\nTitle: Discover the Smarter Way to Sell\nSubtitle: Don’t Gamble with Your Home Sale\nText: Thinking about selling your home? Before you decide, get Kris Lindahl’s Smart Sellers Guide — a free resource that breaks down the Open Market vs. Guaranteed Cash Offer so you can choose what’s right for you.\nButton: Download the Free Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash-offer/\nDelay: 8000\nURL: https://www.krislindahl.com/sell/guaranteed-offer/\nTitle: Discover the Smarter Way to Sell\nSubtitle: Don’t Gamble with Your Home Sale\nText: Thinking about selling your home? Before you decide, get Kris Lindahl’s Smart Sellers Guide — a free resource that breaks down the Open Market vs. Guaranteed Cash Offer so you can choose what’s right for you.\nButton: Download the Free Guide\nLink: https://www.krislindahl.com/sell/open-market-vs-guaranteed-cash-offer/\nDelay: 8000\nMENU\nSearch\nFeatured Listings\nSearch by Map\nAdvanced Search\nProperty Tracker\nBuy\nBuyers\nAccess Our Inventory\nOur Guarantee\nMortgage Calculator\nMortgage Pre-Approval\nFirst Time Home Buying\nMaking an Offer\nWhat Are Closing Costs?\nEscrow: Now What?\nFinancial Terms Glossary\nSell\nGuaranteed Offer\nSellers\nFree Home Equity Evaluation\nPricing Your Home\nSeller Resources\nHome Staging\nHomeowner Resources\nMarketing Your Home\nShowing Your Home\nAdding Value\nFree Market Analysis\nGuaranteed Offer Terms\nCommunities\nCommunities\nEternity Homes\nAbout\nNow Hiring\nNow Hiring Licensed Listing Agents\nNow Hiring Licensed Buyer Agents\nReal Estate Scholarship\nContact\nMore\nLogin/Register\nBlog\n(855) 967-7653\nENGLISH\n中文\nFRANÇAIS\n한국어\nITALIANO\n日本語\nDEUTSCH\nPORTUGUÊS\nРУССКИЙ\nESPAÑOL\nTIẾNG VIỆT\nHome\nSt. Louis County\nMLS # 6128085\nBack to Results\n4103 Munger Shaw Rd\nCloquet, MN 55720\nShow All 29 Photos\nFor more information on this listing, contact us at: (855) 967-7653\nActive\n$70,000\n-22.2%\n4103 Munger Shaw Rd\nCloquet, MN 55720\nShare\nSave\nSingle Family Detached\nProperty Type\n2\nBeds\n1\nBaths\n1,302\nSq. Ft.\n1930\nYear Built\nSt. Louis County\nCounty\nView All Property Details\nCorner on Munger Shaw! Here is a great 1/2-acre lot with an old schoolhouse that has been converted to a single-family home for years. There is potential here and once you walk inside you will know what I mean. The rooms are huge; the layout is actually fairly decent. There is tons of storage and a huge tuck under garage. The kitchen is open and has a spot for formal dining or it could become a second bedroom. There is a large back entry with tons of room to shed your jackets and boots. The lot is large and the home leaves a ton of space for you to dream about projects. The well is a pit well that has been in use for a very long time and has never run dry. The entire lower level of this home is a huge tuck-under garage. I have never seen anything like this before! Outside you will find metal siding and lots of land to play in. Located on a dirt and paved road for the best of both worlds. This property feels like you are in the country, yet you are close to everything. Get away from the action and move to this home on Munger Shaw Road. This was an old schoolhouse back in the day, so it is different. It needs work, and the Seller needs to be able to leave personal property and debris behind.\nRead More\nMLS #\n6128085\nMonthly HOA\nN/A\nOn Site\n88 Days\nLast Updated\n12/9/2026\nABOUT 4103 Munger Shaw Rd, Cloquet, MN 55720 - MLS 6128085\nIn St. Louis County County, this property is located at 4103 Munger Shaw Rd in the neighborhood of Cloquet, with a current listing price of $70,000. This 1302 square foot single family detached for sale has 2 bedrooms, 1 baths, and is situated on 0.5 acres of land.\nFor more information about 4103 Munger Shaw Rd, see more details below as entered by the listing brokerage, including property taxes, year built, assigned schools, type of construction, exterior and interior features, locations, views, and any neighborhood amenities in .\nCall Kris Lindahl Real Estate to get into your Cloquet area dream home today! Our local agents are experts in the Cloquet real estate market and are committed to providing outstanding service. To tour MLS #6128085 today, connect with an agent today!\nLocation\nMap View\nStreet View\nShow Location Map\nContact Agent\nKris Lindahl Real Estate\n(855) 967-7653\nContact Agent\nRequest Tour\nProperty Details\nCommunity Information\nAddress\n4103 Munger Shaw Rd, Cloquet, MN 55720\nArea\nLSAR\nCounty\nSt. Louis County\nCity\nCloquet\nSchools\nProctor #704\nZip Code\n55720\nArchitecture\nBedrooms\n2\nBathrooms\n1\nYear Built\n1930\nStories\n1\nStyle\nRanch\nConstruction Materials\nMetal, Wood\nConstruction Type\nFrame/Wood\nRoof\nAsphalt Shingle, Flat, Metal, Rubber\nFoundation\nPoured Concrete\nBasement\nFull\nGarage Spaces\n5\nGarage\nTuckunder\nGarage Features\nElectrical Service, Slab\nParking Features\nOff Street, Gravel\nFeatures / Amenities\nInterior Features\nDryer Hook-Ups, Washer Hookup\nAppliances\nRange, Refrigerator\nBath\nFull Main Floor\nDining Room\nBreakfast Bar, Combine with Kitchen, Formal Dining Room, Informal Dining Room\nExtra Rooms\nMud Room, Entry\nAccessibility Features\nNo Stairs Internal\nOther Structures\nLoafing Shed\nWindow\nWood Frames\nMechanicals\nWater Heater-Electric\nHeating\nForced Air, Oil\nSquare Footage\nFinished Sq. Ft.\nAbove Grade\n1302\nTotal\n1302\nProperty Features\nLot Size\n0.5 Acres\nLot Dimensions\n170x130\nLot Features\nCorner Lot, Tree Coverage - Medium, Level\nView\nPanoramic\nSewer\nPrivate Sewer, Drain Field\nWater\nDug\nRoad Frontage\nCounty Road, Township\nRoad Responsibility\nPublic Maintained Road\nZoning\nResidential\nDirections\nMunger Shaw rd, property is on the corner across from the church\nTax and Financial Info\nTax Year\n2026\nTax Annual Amount\n$946\nListing Terms\nCash, Conventional, FHA 203(K)\nFraction Ownership\nFee-Simple\nDisclosures\nDisc./Condition Report, LBP Disclosure\nPossession\nClose Escrow, Negotiable, Immediate\nLegal Description\n15-50-16 1/2 AC IN SE 1/4 OF SE 1/4 FORMERLY USED FOR SCHOOL\nRooms\nLevelSize\nLiving RoomMain9 X 13\nDining RoomMain15 X 17\nKitchenMain13 X 15\nPrimary BedroomMain12 X 18\nDining RoomMain9 X 15\nBathroomMain9 X 6\nEntry HallMain9 X 10\nMortgage Calculator\nPurchase price\nDown Payment\n%\nTerm\n30 Years\n25 Years\n20 Years\n15 Years\n10 Years\n5 Years\nRate\n%\nYour monthly payment will be\n$0,000\nLoan and interest only.\nPurchase price\nDown payment\nPrice Change History\nDate\nOld Price\nNew Price\nPercent Change\n9/29/2026\n$90,000\n$87,500\n-2.8%\n10/4/2026\n$87,500\n$82,500\n-5.7%\n10/15/2026\n$82,500\n$77,500\n-6.1%\n12/1/2026\n$77,500\n$72,500\n-6.5%\n12/4/2026\n$72,500\n$70,000\n-3.4%\nRead More\nSchools\nWalking and Transportation\n0\nWait...\nWalk Score ®\n0\nWait...\nTransit Score ®\n0\nWait...\nBike Score ®\nPlease wait while loading...\nShow Walking and Transportation Statistics\nSchedule a Tour\nASAP\nFri\n18\nDec\nSat\n19\nDec\nSun\n20\nDec\nMon\n21\nDec\nTue\n22\nDec\nWed\n23\nDec\nThu\n24\nDec\nScheduling is free, and you can cancel anytime.\nRequest Tour\nPrintable Flyer\nGet Directions\nSimilar Listings\nSimilar Recently Sold Listings\nListing Information Last Updated 12/9/2026\nListing provided courtesy of RE/MAX Results.\nThe data relating to real estate for sale on this web site comes in part from the Internet Data Exchange Program. Real estate listings held by IDX\nBrokerage firms other than Kris Lindahl Real Estate are marked with\nthe Internet Data Exchange logo or the Internet Data Exchange thumbnail logo and detailed information about them includes\nthe name of the listing IDX Brokers. This information is provided exclusively for personal, non-commercial use and may not be used for\nany purpose other than to identify prospective properties consumers may be interested in purchasing.\nThe Broker providing these data believes them to be correct, but advises interested parties to confirm them before relying\non them in a purchase decision. Information deemed reliable but is not guaranteed.\nContact Agent\nRequest Tour\nContact\nKris Lindahl Real Estate\n5612 International Pkwy\nNew Hope, MN 55428\nO: (855) 967-7653\nE: Email Us\nNavigation\nSearch\nBuy\nSell\nCommunities\nAbout\nNow Hiring\nContact\nPopular Searches\nFeatured Listings\nNewest Listings\nSingle Family Homes\nCondos & Townhomes\nAccessibility\n|Terms of Service\n|Privacy Policy\n|DMCA Notice\n|Property Listings\n|Sitemap\n© Copyright 2026 Kris Lindahl Real Estate. All Rights Reserved.\nReal Estate Websites by Sierra Interactive\nWe're Here to Help\nFeel free to reach out any time:\nKris Lindahl Real Estate\n5612 International Pkwy\nNew Hope, MN 55428\nO: (855) 967-7653\nE: Email Us\nHave a Question or Want a Free Market Report?\nContact Us\nHome\nBlog\nSearch\nFeatured Listings\nSearch by Map\nAdvanced Search\nProperty Tracker\nBuy\nBuyers\nAccess Our Inventory\nOur Guarantee\nMortgage Calculator\nMortgage Pre-Approval\nFirst Time Home Buying\nMaking an Offer\nWhat Are Closing Costs?\nEscrow: Now What?\nFinancial Terms Glossary\nSell\nGuaranteed Offer\nSellers\nFree Home Equity Evaluation\nPricing Your Home\nSeller Resources\nHome Staging\nHomeowner Resources\nMarketing Your Home\nShowing Your Home\nAdding Value\nFree Market Analysis\nGuaranteed Offer Terms\nCommunities\nCommunities\nEternity Homes\nAbout\nNow Hiring\nNow Hiring Licensed Listing Agents\nNow Hiring Licensed Buyer Agents\nReal Estate Scholarship\nContact\nQuestions? We're Here to Help\nRecently From Our Blog\nCanceled Listings Are Surging in Minnesota: What the 2026 Year in Review Tells Us About Homeowners\nBy Kris Lindahl 12/14/2026\nWill a Guaranteed Cash Offer Work For a Short Sale? Questions & Answers Revealed\nBy Kris Lindahl 12/1/2026\nWe're Here to Help\nFeel free to reach out any time:\nKris Lindahl Real Estate\n5612 International Pkwy\nNew Hope, MN 55428\nO: (855) 967-7653\nE: Email Us\nHave a Question or Want a Free Market Report?\nContact Us\n4103 Munger Shaw Rd\nCloquet, MN 55720\n$70,000\n2 beds\n1 baths\n1,302 Sq. Ft.\nShare\nSave\nRequest Tour\nCloquet, MN 55720\n$70,000\n2 beds\n1 baths\n1,302 Sq. Ft.\nShowing 1 of 29\nShare\nSave\nRequest Tour\n4103 Munger Shaw Rd\nCloquet, MN 55720\n$70,000\n2 beds\n1 baths\n1,302 Sq. Ft.\nShare\nSave\nOverview\nLocation\nProperty Details\nMortgage Calculator\nPrice Change History\nSchools\nWalking & Transportation\nSchedule a Tour"
+}
