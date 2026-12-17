@@ -143,3 +143,5 @@ other leads, including social posts and auctions, stay in the private
 `*-reach-coverage.json` receipt for follow-up. The receipt also records
 unavailable searches. If Reach is unavailable, normal collection still runs.
 Existing catalog and publication gates remain in force.
+
+The December 17 search repair passed all 43 local pipeline tests. To run it immediately, use GitHub Actions → Landless daily discovery → Run workflow on `main` with collection enabled. The public Netlify build remains an allowlisted static export, and only source-verified catalog decisions can change listings.
