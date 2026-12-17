@@ -92,6 +92,7 @@ FOCUSED = [
     "former campground or former RV park", "former church camp or scout camp",
     "closed resort or cabin court", "riverfront cabin or waterfront homestead",
     "former school or former mill", "former cannabis farm or closed nursery",
+    "former church or grange hall", "old post office or ghost town property",
     "former motel or roadside attraction", "waterfront or camp property auction",
 ]
 
@@ -185,6 +186,11 @@ def search(job):
             for title,url in rows:
                 host=(urllib.parse.urlsplit(url).hostname or "").removeprefix("www.")
                 if not url.startswith(("https://","http://")) or (domain and host!=domain and not host.endswith("."+domain)):
+                    continue
+                path=urllib.parse.urlsplit(url).path
+                if path in ("","/") and not domain:
+                    continue
+                if host in {"costco.com","support.google.com","travelandleisure.com","willamette.edu"}:
                     continue
                 row = {"title": title, "url": url, "region": area}
                 if not (is_maine_lead(row) or is_excluded_island_apartment(row)) and re.search(r"camp|sale|resort|park|lodge|acre|land|property|real estate|casa|vente|vendre|inmobili|venta|historic|closed|auction|surplus|realty|immob|molino|terrain|retreat|waterfront|condo|apartment|house|cottage",title+" "+url,re.I):
@@ -324,3 +330,4 @@ def discover(scope, region=None, category=None, workers=6, checkpoint=None,
                 if checkpoint:
                     checkpoint(path,state)
                 yield from novel
+
