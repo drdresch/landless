@@ -235,7 +235,8 @@ class Pipeline(unittest.TestCase):
             discover.save(obs,[{"id":"camp","status":"active","currentPrice":120000,"previousPrice":140000,"source":"https://example.org/price","evidence":"Test price history"}])
             args=argparse.Namespace(scope="resorts",region="OR",category="former campground",review=[obs],workers=1,cache=None,leads=leads,sync=True)
             daily.daily(args)
-            self.assertEqual(called[-1]["properties"],1)
+            self.assertEqual(called[-1]["properties"],2)
+            self.assertIn("expired",{r["id"] for r in json.loads(git(remote,"show","main:listings.json"))})
             result=json.loads(git(remote,"show","main:listings.json"))[0]
             self.assertEqual(result["notes"],"concurrent edit")
             self.assertEqual(result["price"],120000)

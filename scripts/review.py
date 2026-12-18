@@ -111,9 +111,10 @@ def original_date(node,text):
             if isinstance(prop,dict) and prop.get('name') in ('Original List Date','Original Listing Date'):
                 values.append(str(prop.get('value',''))[:10])
     values+=re.findall(r'Original List(?:ing)? Date\s*:?\s*\n?\s*(\d{4}-\d{2}-\d{2})',text,re.I)
-    if len(set(values))!=1:raise ValueError('verified original listing date missing or conflicting')
+    if not values:return None
+    if len(set(values))!=1:raise ValueError('conflicting original listing dates')
     value=dt.date.fromisoformat(values[0])
-    if not cutoff(today())<=value<=today():raise ValueError('original listing date outside four-calendar-month window')
+    if value>today():raise ValueError('future original listing date')
     return str(value)
 
 
@@ -160,7 +161,7 @@ def new_record(evidence,node,offer,price,known,photo_check=check_photo):
                 water='Water access, water temperature and swimming suitability are unverified.',
                 waterfront=False,waterType='unknown',buildings='Existing dwelling advertised.' if types(entity)&DWELLINGS else 'Condition and permitted use require verification.',
                 utilities='Utilities are unverified.',why='Source advertises a distinctive property; details require independent buyer verification.',
-                risks='Ownership is advertised, not independently title-verified. Verify access, condition, permits, flood/fire exposure and local suitability. Original listing date is explicitly identified by the source.',
+                risks='Ownership is advertised, not independently title-verified. Verify access, condition, permits, flood/fire exposure and local suitability. Original listing date is recorded when explicitly identified by the source.',
                 categories=['getaway'],features=['buildings'] if types(entity)&DWELLINGS else [],url=evidence['url'],score=7.5,image=photo,
                 source=urlsplit(evidence['url']).hostname)
     if set().union(*(keys(r) for r in known)) & keys(record):raise ValueError('catalog/archive duplicate')
@@ -235,8 +236,7 @@ def run(do_publish=False,existing_only=False):
     receipt=PRIVATE/f'{today()}-all-review-{batch}.json'
     result=dict(date=str(today()),engine='source-native-and-cross-source-v1',observations=len(observations),dispositions=dispositions,
                 sourceCoverageComplete=False,publication=None)
-    # Expiration is applied by the established publisher even if no new source
-    # observation qualifies. Unknown-age records are retained.
+    # The publisher retains active eligible listings regardless of original age.
     publication_error=None
     if do_publish:
         try:result['publication']=publish(path)

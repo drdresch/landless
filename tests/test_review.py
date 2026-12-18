@@ -72,16 +72,15 @@ class ReviewSafety(unittest.TestCase):
             review.decide(evidence(),[old],[])
 
     def test_posted_and_modified_dates_are_not_original_dates(self):
-        with self.assertRaisesRegex(ValueError,'original'):
-            review.original_date(dict(datePosted='2026-12-06',datePublished='2026-12-06',dateModified='2026-12-06'),'Added today')
+        self.assertIsNone(review.original_date(dict(datePosted='2026-12-06',datePublished='2026-12-06',dateModified='2026-12-06'),'Added today'))
 
-    def test_future_and_expired_original_dates_do_not_qualify(self):
+    def test_future_dates_rejected_but_old_active_listings_qualify(self):
         with patch.object(review,'today',return_value=dt.date(2026,12,6)):
-            for value in ('2026-12-07','2026-08-05'):
-                with self.assertRaises(ValueError):
-                    review.original_date(dict(originalListDate=value),'')
+            with self.assertRaises(ValueError):
+                review.original_date(dict(originalListDate='2026-12-07'),'')
+            self.assertEqual(review.original_date(dict(originalListDate='2026-08-05'),''),'2026-08-05')
 
-    def test_new_listing_requires_ownership_original_date_and_photo(self):
+    def test_new_listing_requires_ownership_and_photo_not_age(self):
         item=evidence()
         node=item['structured'][0]
         node.update(originalListDate='2026-11-01',identifier='6128085',description='An old schoolhouse converted into a home.',
@@ -96,8 +95,20 @@ class ReviewSafety(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'photo failed'):
                 review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='unverified'))
             del node['originalListDate']
-            with self.assertRaisesRegex(ValueError,'original'):
-                review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='photograph'))
+            unknown=review.decide(item,[],[],photo_check=lambda _:dict(status='decoded',pixels=[1200,800],photoType='photograph'))
+            self.assertIsNone(unknown['originalListed'])
+            rows,_,_=apply([],[],[unknown],dt.date(2026,12,6))
+            self.assertEqual(len(rows),1)
+            self.assertNotIn('originalListed',rows[0])
+
+    def test_verified_age_only_restore_keeps_identity_and_added_date(self):
+        old=dict(row(),archived='2026-12-01',removalReason='Original listing exceeds four calendar months.',originalListed='2025-01-01')
+        obs=dict(id='school',record=row(),source=URL,evidence='Verified active listing',identityChecked=True,photoChecked=True,status='active',restoreArchived=True,originalListed='2025-01-01')
+        rows,history,result=apply([],[old],[obs],dt.date(2026,12,18))
+        self.assertEqual(history,[])
+        self.assertEqual(result['restored'],['school'])
+        self.assertEqual(rows[0]['added'],old['added'])
+        self.assertEqual(rows[0]['restored'],'2026-12-18')
 
     def test_same_property_in_archive_cannot_be_reintroduced(self):
         item=evidence()

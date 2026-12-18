@@ -219,10 +219,10 @@ def decide(primary,catalog,archive,photo_check):
     # foreign currency remain in original verifier or manual review.
     a=one["address"]; state=a["addressRegion"]
     if state not in {"OR","WA"} or not all(f["land"] for f in verified):raise ValueError("new alternate-source property type or geography needs review")
-    if not all(f["date"] for f in verified) or len({f["date"] for f in verified})!=1:
-        raise ValueError("original listing history missing or conflicting")
-    date=one["date"]
-    if not cutoff(today())<=date<=today():raise ValueError("original listing date outside four-calendar-month window")
+    dates={f["date"] for f in verified if f["date"]}
+    if len(dates)>1:raise ValueError("conflicting original listing history")
+    date=next(iter(dates),None)
+    if date and date>today():raise ValueError("future original listing date")
     if not all(f["acres"] and f["acres"]>0 for f in verified) or max(f["acres"] for f in verified)-min(f["acres"] for f in verified)>.01:
         raise ValueError("land area not corroborated")
     # Positive evidence of an advertised sale of the physical parcel: two
@@ -252,5 +252,5 @@ def decide(primary,catalog,archive,photo_check):
             except Exception:continue
             if checked.get("status")=="decoded" and min(checked.get("pixels",[0]))>=200 and checked.get("photoType")=="photograph":
                 record["image"]=image
-                return dict(observation,id=identifier,record=record,originalListed=str(date),photoChecked=True)
+                return dict(observation,id=identifier,record=record,originalListed=str(date) if date else None,photoChecked=True)
     raise ValueError("source-bound property photographs failed verification")

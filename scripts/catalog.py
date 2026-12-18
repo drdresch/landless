@@ -5,7 +5,7 @@ import math
 import re
 from urllib.parse import urlsplit, urlunsplit
 from pathlib import Path
-from discover import ROOT, cutoff, is_maine_state, is_excluded_island_apartment, read, save, today
+from discover import ROOT, is_maine_state, is_excluded_island_apartment, read, save, today
 
 
 def canonical(url):
@@ -62,14 +62,28 @@ def apply(catalog, archive, observations, day):
                 raise ValueError("missing euro conversion evidence")
             if r["state"]=="MX" and not obs.get("advertisedUSD"):
                 raise ValueError("Mexican asking price must be advertised in USD")
-            original = dt.date.fromisoformat(obs["originalListed"])
+            original = dt.date.fromisoformat(obs["originalListed"]) if obs.get("originalListed") else None
+            if original and original > day:
+                raise ValueError("future original date")
             r.pop("keepWhileAvailable", None)
-            if (original < cutoff(day)) or original > day or occupied & keys(r):
-                result["duplicates" if occupied & keys(r) else "expired"].append(identifier)
-                continue
-            public[identifier] = dict(r,added=day.isoformat(),updated=day.isoformat())
+            # Age is descriptive, never grounds for rejecting active inventory.
+            old = next((a for a in archived if a["id"] == identifier and "four calendar months" in a.get("removalReason", "")), None) if obs.get("restoreArchived") else None
+            if old:
+                other_keys = set().union(*(keys(a) for a in [*public.values(), *[a for a in archived if a is not old]]))
+                if other_keys & keys(r):
+                    result["duplicates"].append(identifier)
+                    continue
+                archived.remove(old)
+                r["previousArchive"] = {"date":old.get("archived"), "reason":old.get("removalReason")}
+                public[identifier] = dict(r,added=old.get("added",day.isoformat()),restored=day.isoformat(),updated=day.isoformat())
+                result.setdefault("restored",[]).append(identifier)
+            else:
+                if occupied & keys(r):
+                    result["duplicates"].append(identifier)
+                    continue
+                public[identifier] = dict(r,added=day.isoformat(),updated=day.isoformat())
+                result["added"].append(identifier)
             occupied.update(keys(r))
-            result["added"].append(identifier)
         if identifier not in public:
             continue
         row = public[identifier]
@@ -105,10 +119,6 @@ def apply(catalog, archive, observations, day):
             del public[identifier]
             result.setdefault("geographyExcluded", []).append(identifier)
             continue
-        if (row.get("originalDateSource") and row.get("originalListed", "9999") < cutoff(day).isoformat()):
-            archived.append(dict(row, archived=day.isoformat(), removalReason="Original listing exceeds four calendar months.",statusSource=row["originalDateSource"]))
-            del public[identifier]
-            result["expired"].append(identifier)
     return list(public.values()),archived,result
 
 

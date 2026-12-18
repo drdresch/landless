@@ -295,11 +295,12 @@ const all=()=>[...SEED,...state.extras.filter(p=>p && p.id && !SEED.some(s=>s.id
 const west=p=>['CA','OR','WA','AZ','NM','NV','CO'].includes(p.state);
 // Older launch records are the initial catalog, not daily additions.
 const launchDate='2026-11-20';
-const isToday=p=>{const d=new Date();const localDate=[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");return p.added===localDate;};
+const surfaced=p=>p.restored&&p.restored>p.added?p.restored:p.added;
+const isToday=p=>{const d=new Date();const localDate=[d.getFullYear(),String(d.getMonth()+1).padStart(2,"0"),String(d.getDate()).padStart(2,"0")].join("-");return surfaced(p)===localDate;};
 const isNew=p=>{
  const now=new Date(), first=new Date(now.getFullYear(),now.getMonth(),now.getDate()-6);
  const local=d=>[d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-');
- return p.added>launchDate && p.added>=local(first) && p.added<=local(now);
+ const d=surfaced(p); return d>launchDate && d>=local(first) && d<=local(now);
 };
 function persist(){try{localStorage.setItem(STORAGE,JSON.stringify(state))}catch{showToast('Storage unavailable. Export your list to keep your notes.')}}
 function categoryName(x){return ({getaway:'Shared getaway',homestead:'Homestead',retirement:'Group retirement',income:'Income property',towns:'Towns & ghost towns'})[x]||x}
@@ -312,7 +313,7 @@ function chips(p){let c=[]; if(isNew(p))c.push(['New this week','water']); if(p.
 function theme(p){if((p.features||[]).includes('burned'))return 'burned';if((p.features||[]).includes('park'))return 'camp';if(p.waterfront)return 'river';return 'forest'}
 function filters(){return {region:$('stateFilter').value,max:Math.min(MAX,Number($('priceFilter').value)||MAX),acre:Number($('acresFilter').value),water:$('waterfrontFilter').checked,buildings:$('buildingsFilter').checked,utilities:$('utilitiesFilter').checked,saved:$('savedFilter').checked,feature:$('featureFilter').value,query:$('searchBox').value.trim().toLowerCase(),sort:$('sortSelect').value}}
 function eligible(p,f){if(p.price>f.max||p.acres<f.acre)return false;if(f.region==='west'&&!west(p))return false;if(f.region==='other'&&(west(p)||overseas.includes(p.state)))return false;if(!['all','west','other'].includes(f.region)&&p.state!==f.region)return false;if(activeCategory!=='all'&&!(p.categories||[]).includes(activeCategory))return false;if(f.water&&!p.waterfront)return false;if(f.buildings&&!hasBuildings(p))return false;if(f.utilities&&!anyUtility(p))return false;if(f.saved&&!isSaved(p.id))return false;if(f.feature&&!(p.features||[]).includes(f.feature))return false;if(f.query&&!([p.name,p.location,p.state,p.water,p.buildings,p.utilities,p.why,p.risks,(p.features||[]).join(' ')].join(' ').toLowerCase().includes(f.query)))return false;return true}
-function sorted(a,kind){return a.sort((x,y)=>{switch(kind){case 'newest':return String(y.added||'').localeCompare(String(x.added||''))||y.score-x.score;case 'priceUp':return x.price-y.price;case 'priceDown':return y.price-x.price;case 'acresDown':return y.acres-x.acres;case 'perAcre':return (x.acres>0?x.price/x.acres:Infinity)-(y.acres>0?y.price/y.acres:Infinity)||y.score-x.score;case 'waterFirst':return Number(y.waterfront)-Number(x.waterfront)||y.score-x.score;default:return y.score-x.score||x.price-y.price}})}
+function sorted(a,kind){return a.sort((x,y)=>{switch(kind){case 'newest':return String(surfaced(y)||'').localeCompare(String(surfaced(x)||''))||y.score-x.score;case 'priceUp':return x.price-y.price;case 'priceDown':return y.price-x.price;case 'acresDown':return y.acres-x.acres;case 'perAcre':return (x.acres>0?x.price/x.acres:Infinity)-(y.acres>0?y.price/y.acres:Infinity)||y.score-x.score;case 'waterFirst':return Number(y.waterfront)-Number(x.waterfront)||y.score-x.score;default:return y.score-x.score||x.price-y.price}})}
 function renderCats(){let region=$('stateFilter').value;let westAll=all().filter(p=>activeTab==='hidden'?isHidden(p.id):!isHidden(p.id)).filter(p=>region==='west'?west(p):region==='other'?(!west(p)&&!overseas.includes(p.state)):region==='all'?true:p.state===region);const categories=[['all','All properties'],['getaway','Shared getaway'],['homestead','Homestead'],['retirement','Retirement'],['income','Income'],['towns','Towns']];$('categories').innerHTML=categories.map(([key,label])=>`<button class="cat" data-category="${key}" data-active="${key===activeCategory}" aria-pressed="${key===activeCategory}">${label} <small>${key==='all'?westAll.length:westAll.filter(p=>p.categories.includes(key)).length}</small></button>`).join('')}
 
 function draw(){
@@ -328,7 +329,7 @@ function draw(){
  $('countSaved').textContent=everyItem.filter(p=>!isHidden(p.id)&&isSaved(p.id)).length;
  document.querySelectorAll('[data-tab]').forEach(el=>el.setAttribute('aria-pressed',String(el.dataset.tab===activeTab)));
  renderCats();
- const noun=activeTab==='hidden'?'hidden':activeTab==='saved'?'saved':activeTab==='today'?'added today':activeTab==='new'?'new this week':'';
+ const noun=activeTab==='hidden'?'hidden':activeTab==='saved'?'saved':activeTab==='today'?'added or restored today':activeTab==='new'?'added or restored this week':'';
  $('resultCount').textContent=items.length+' '+(noun?noun+' ':'')+(items.length===1?'property':'properties');
  const isMap=state.view==='map';
  $('viewButton').textContent=isMap?'▦ Cards':'⌖ Map';
@@ -351,7 +352,7 @@ function renderCard(p){
  return '<article class="card simplecard" role="listitem" tabindex="0" aria-label="Details for '+html(p.name)+'" data-id="'+html(p.id)+'">'+
  '<div class="cover '+(img?'has-photo':'no-photo')+'">'+img+
  '<div class="no-photo-message"><strong>No photo preview</strong><span>Photos are on the original listing.</span></div>'+
- (isNew(p)?'<span class="topbadge">New</span>':'')+
+ (isNew(p)?'<span class="topbadge">'+(p.restored&&p.restored===surfaced(p)?'Restored':'New')+'</span>':'')+
  '<div class="coveractions"><button class="iconbtn" data-action="favorite" data-id="'+html(p.id)+'" data-saved="'+isSaved(p.id)+'" title="'+(isSaved(p.id)?'Unsave':'Save')+' property" aria-label="'+(isSaved(p.id)?'Unsave':'Save')+' '+html(p.name)+'">'+(isSaved(p.id)?'♥':'♡')+'</button></div></div>'+
  '<div class="cardbody"><div class="cardlocation">'+html(p.location)+' · '+html(p.state)+'</div>'+
  '<h2 class="cardtitle">'+html(p.name)+'</h2>'+

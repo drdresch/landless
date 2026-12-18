@@ -52,10 +52,13 @@ class CrosscheckTests(unittest.TestCase):
     def test_pending_status(self):
         a=fixture_pair();a["alternateEvidence"][0]["text"]=a["alternateEvidence"][0]["text"].replace("\nActive\n","\nPending\n")
         with self.assertRaises(ValueError):self.run_decision(a)
-    def test_history_required_and_date_posted_not_enough(self):
+    def test_missing_history_does_not_exclude_active_listing_or_invent_date(self):
         a=fixture_pair();a["alternateEvidence"][0]["text"]=a["alternateEvidence"][0]["text"].split("Price & Sales History")[0]
         a["alternateEvidence"][0]["structured"][0]["datePosted"]="2026-12-01"
-        with self.assertRaisesRegex(ValueError,"history"):self.run_decision(a)
+        self.assertEqual(self.run_decision(a)["originalListed"],"2026-09-18")
+        a["text"]=a["text"].split("Sale and tax history")[0]+"\nAPN\n10217182\n"
+        a["structured"][0]["datePosted"]="2026-12-01"
+        self.assertIsNone(self.run_decision(a)["originalListed"])
     def test_parcel_and_photo_required(self):
         a=fixture_pair();a["alternateEvidence"][0]["text"]=a["alternateEvidence"][0]["text"].replace("APN: 10217182","APN: 10217183")
         with self.assertRaisesRegex(ValueError,"parcel"):self.run_decision(a)
