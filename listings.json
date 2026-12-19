@@ -3551,5 +3551,73 @@
     },
     "statusSource": "https://www.landsearch.com/properties/308-county-road-198a-adin-ca-96006/5662421",
     "statusChecked": "2026-12-18"
+  },
+  {
+    "id": "51257-highway-26-mount-vernon-or",
+    "name": "John Day River home with RV hookup",
+    "location": "51257 Highway 26, Mount Vernon, Grant County, Oregon",
+    "state": "OR",
+    "price": 244000,
+    "acres": 2.16,
+    "water": "Advertised direct frontage on the John Day River, with historic irrigation rights claimed.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Two-bedroom 1972 manufactured home, 16×40 shop and 12×12 shed.",
+    "utilities": "50-amp RV hookup with water; shop with 220V power; septic redone in 2024 per listing.",
+    "why": "Existing 2-bedroom home, shop, RV hookup and river frontage, usable for a small group getaway.",
+    "risks": "Home is expressly in a flood zone, with possible financing/insurance restrictions. Verify irrigation rights, legal use, foundation, septic documentation, waterfront access and summer water quality/temperature.",
+    "categories": [
+      "getaway",
+      "retirement",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "septic",
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/51257-highway-26-mount-vernon-or-97865/5039871",
+    "score": 8.6,
+    "image": "https://cdn.landsearch.com/listings/4QZJF/large/mount-vernon-or-167390712.jpg",
+    "updated": "2026-12-19",
+    "source": "LandSearch / Madden Realty / RMLS 442120468",
+    "added": "2026-11-23",
+    "originalListed": "2026-02-04",
+    "originalDateSource": "https://www.zillow.com/homedetails/51257-Highway-26-Mount-Vernon-OR-97865/109155028_zpid/",
+    "statusSource": "https://maddenrealtyeasternoregon.com/listings/249000-johnday-river-front-property-in-the-foothills-of-the-aldrich-mountaiins/",
+    "restored": "2026-12-19"
+  },
+  {
+    "id": "ca-hawkins-bar-coon-creek-272876",
+    "name": "Trinity Village cabin, pool house and private beach access",
+    "location": "167 Coon Creek Rd, Hawkins Bar, Trinity County, California",
+    "state": "CA",
+    "price": 216500,
+    "acres": 0.59,
+    "water": "Advertised gated access to a private beach and the Trinity River; no direct frontage on the offered parcel established.",
+    "waterfront": false,
+    "waterType": "river nearby",
+    "buildings": "Two-bedroom cabin, separate pool house with bath, unfinished timber-framed bonus building, swimming pool and RV parking.",
+    "utilities": "Community water and private sewer per MLS; verify system condition and pool equipment.",
+    "why": "Multiple structures and a pool, with advertised private river beach access; potential shared getaway.",
+    "risks": "Fixer. Verify recorded beach access rights, pool condition, permits and occupancy of bonus building, wildfire and insurance, river currents and water quality/temperature. Older MLS 270157 advertised in July 2025; current MLS began July 17, 2026. Price reduced December 2. Title not independently verified.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://chrisbacker.com/listing/CA/Hawkins-Bar/167-Coon-Creek-Road-95563/230697273",
+    "score": 9.1,
+    "image": "https://i14.moxi.onl/img-pr-002306/hum/d86001dd831b78bc2375df443f4c7bd63989719c/1_8_gallery.jpg",
+    "updated": "2026-12-19",
+    "source": "Corcoran Icon Properties / HAR MLS 272876",
+    "added": "2026-12-19",
+    "originalListed": "2026-07-17",
+    "originalDateSource": "https://www.redfin.com/CA/Hawkins-Bar/167-Coon-Crk-RD-95527/home/196482114",
+    "statusSource": "https://chrisbacker.com/listing/CA/Hawkins-Bar/167-Coon-Creek-Road-95563/230697273"
   }
 ]

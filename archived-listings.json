@@ -591,43 +591,6 @@
     "statusSource": "https://www.realtor.com/realestateandhomes-detail/829-Oak-Knl_Klamath-River_CA_96050_M91222-82903"
   },
   {
-    "id": "51257-highway-26-mount-vernon-or",
-    "name": "John Day River home with RV hookup",
-    "location": "51257 Highway 26, Mount Vernon, Grant County, Oregon",
-    "state": "OR",
-    "price": 249000,
-    "acres": 2.16,
-    "water": "Advertised direct frontage on the John Day River, with historic irrigation rights claimed.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "Two-bedroom 1972 manufactured home, 16×40 shop and 12×12 shed.",
-    "utilities": "50-amp RV hookup with water; shop with 220V power; septic redone in 2024 per listing.",
-    "why": "Existing 2-bedroom home, shop, RV hookup and river frontage, usable for a small group getaway.",
-    "risks": "Home is expressly in a flood zone, with possible financing/insurance restrictions. Verify irrigation rights, legal use, foundation, septic documentation, waterfront access and summer water quality/temperature.",
-    "categories": [
-      "getaway",
-      "retirement",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "buildings",
-      "septic",
-      "oddity"
-    ],
-    "url": "https://www.landsearch.com/properties/51257-highway-26-mount-vernon-or-97865/5039871",
-    "score": 8.6,
-    "image": "https://cdn.landsearch.com/listings/4QZJF/large/mount-vernon-or-167390712.jpg",
-    "updated": "2026-11-23",
-    "source": "LandSearch / Madden Realty / RMLS 442120468",
-    "added": "2026-11-23",
-    "originalListed": "2026-02-11",
-    "originalDateSource": "https://www.landsearch.com/properties/51257-highway-26-mount-vernon-or-97865/5039871",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/51257-highway-26-mount-vernon-or-97865/5039871"
-  },
-  {
     "waterfront": true,
     "waterType": "river",
     "buildings": "No buildings advertised.",
