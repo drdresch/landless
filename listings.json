@@ -1122,8 +1122,8 @@
     "name": "Four-bedroom railway station",
     "location": "Charenton-du-Cher, Cher, France",
     "state": "FR",
-    "price": 146524,
-    "originalPrice": 134500,
+    "price": 127913,
+    "originalPrice": 119500,
     "originalCurrency": "EUR",
     "acres": 0.86487,
     "water": "Canal de Berry nearby. Direct access unverified.",
@@ -1132,7 +1132,7 @@
     "buildings": "Four-bedroom station house with kitchen, living room and an original 49 m² platform area.",
     "utilities": "Electric heating and double glazing. Drainage unverified.",
     "why": "Former station with its platform and about 0.86 acre near the Canal de Berry.",
-    "risks": "Platform area needs renovation. Extra adjoining land mentioned by the broker is optional and excluded from acreage. USD estimate uses ECB rate $1.0894 per euro on Nov 30, 2026 and can change.",
+    "risks": "Platform area needs renovation. Broker's narrative specifies about 3,500 m² included; adjoining land is optional and excluded from acreage. Confirm the discrepancy with the garden field. USD estimate uses ECB €1 = $1.0704 on December 18, 2026; rate changes.",
     "categories": [
       "getaway",
       "homestead"
@@ -1146,7 +1146,11 @@
     "image": "https://img.netty.immo/productcw/promptimmo/2/VM12531/1780928881_VM12531_1_original.jpg",
     "source": "Promptimmo, ref. VM12531",
     "added": "2026-11-30",
-    "updated": "2026-11-30"
+    "updated": "2026-12-19",
+    "statusChecked": "2026-12-19",
+    "statusSource": "https://promptimmo.fr/property/VM12531-PROMPTIMMO/",
+    "fxDate": "2026-12-18",
+    "fxSource": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html"
   },
   {
     "id": "fr-sommery-87301069",
@@ -3765,6 +3769,121 @@
     "statusSource": "https://www.arquetterealtors.com/homes-for-sale/47-Burton-Drive-New-Haven-NY-13126-440738783",
     "added": "2026-12-19",
     "updated": "2026-12-19",
+    "statusChecked": "2026-12-19"
+  },
+  {
+    "image": "https://cdn.landsearch.com/listings/4VkMr/large/silverton-co-174557839.jpg",
+    "updated": "2026-12-19",
+    "added": "2026-11-21",
+    "id": "alletha-hwy-550-silverton-co",
+    "name": "High-country cabin site above Animas Canyon",
+    "location": "Alletha Hwy 550, Silverton, San Juan County",
+    "state": "CO",
+    "price": 199000,
+    "acres": 5.15,
+    "water": "Views of Animas River, no river frontage advertised.",
+    "waterfront": false,
+    "waterType": "river nearby",
+    "buildings": "Undeveloped flat cabin site.",
+    "utilities": "Well, septic and power not established.",
+    "why": "Unusual alpine cabin parcel with deeded highway access and railroad views.",
+    "risks": "Driveway not constructed; difficult year-round access at nearly 10,000 feet, utilities and permits uncertain.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/alletha-hwy-550-silverton-co-81433/5408596",
+    "score": 6.8,
+    "source": "LandSearch / Silverton Realty",
+    "originalListed": "2026-07-13",
+    "originalDateSource": "https://www.landsearch.com/properties/alletha-hwy-550-silverton-co-81433/5408596",
+    "statusSource": "https://www.landsearch.com/properties/alletha-hwy-550-silverton-co-81433/5408596",
+    "mls": "837096",
+    "restored": "2026-12-19",
+    "previousArchive": {
+      "date": "2026-12-01",
+      "reason": "Original listing exceeds four calendar months."
+    },
+    "statusChecked": "2026-12-19"
+  },
+  {
+    "id": "00-e-bartlett-florence-az",
+    "name": "Gated off-grid desert retreat",
+    "location": "00 E Bartlett Rd, Florence, Pinal County",
+    "state": "AZ",
+    "price": 130000,
+    "acres": 15.21,
+    "water": "No waterfront; Gila River is a regional attraction, not parcel frontage.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "Undeveloped desert acreage, no buildings advertised.",
+    "utilities": "Off-grid; no verified well, septic or power.",
+    "why": "15 acres of gated desert land with space for camping or future homestead subject to permits.",
+    "risks": "Verify deeded access, legal camping, water feasibility, heat exposure and development costs.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "oddity"
+    ],
+    "url": "https://www.unitedcountry.com/properties/az/1521-acre-off-grid-retreat-in-pinal-county-arizona/1148163/",
+    "score": 6.8,
+    "image": "https://ssl.cdn-redfin.com/photo/86/bigphoto/159/7025159_4.jpg",
+    "updated": "2026-12-19",
+    "source": "United Country / AZ Ranch Land & Homes",
+    "added": "2026-11-21",
+    "originalListed": "2026-05-07",
+    "originalDateSource": "https://www.compass.com/homedetails/0-E-Bartlett-Rd-Florence-AZ-85132/10FFGY_pid/",
+    "statusSource": "https://www.unitedcountry.com/properties/az/1521-acre-off-grid-retreat-in-pinal-county-arizona/1148163/",
+    "mls": "7025159",
+    "restored": "2026-12-19",
+    "previousArchive": {
+      "date": "2026-12-02",
+      "reason": "Original listing exceeds four calendar months."
+    },
+    "statusChecked": "2026-12-19"
+  },
+  {
+    "id": "tbd-buckman-chama-nm",
+    "name": "Chama mountain building pad with shared well",
+    "location": "TBD Buckman, Chama, Rio Arriba County",
+    "state": "NM",
+    "price": 139000,
+    "acres": 6.46,
+    "water": "Lakes and rivers nearby; no waterfront.",
+    "waterfront": false,
+    "waterType": "",
+    "buildings": "Vacant wooded parcel with prepared building pad.",
+    "utilities": "Shared well and power to lot advertised; septic not confirmed.",
+    "why": "High-elevation wooded getaway with some infrastructure already established.",
+    "risks": "Verify well-sharing agreement, legal access, buildability, winter conditions and septic feasibility.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "well",
+      "power-near"
+    ],
+    "url": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+    "score": 7.8,
+    "image": "https://ssl.cdn-redfin.com/photo/432/bigphoto/078/20263078_1.jpg",
+    "updated": "2026-12-19",
+    "source": "United Country / Northern New Mexico Real Estate",
+    "added": "2026-11-21",
+    "originalListed": "2026-05-24",
+    "originalDateSource": "https://www.zillow.com/homedetails/Buckman-Rd-Chama-NM-87520/462663148_zpid/",
+    "statusSource": "https://www.unitedcountry.com/properties/nm/land-for-sale-with-great-views-with-power-and-shared-well-and-pad/1148538/",
+    "statusEvidence": "Broker advertises for sale $139,000, 6.46 acres; exact MLS 20263078 cross-listing and photo verified December 19, 2026.",
+    "mls": "20263078",
+    "restored": "2026-12-19",
+    "previousArchive": {
+      "date": "2026-12-13",
+      "reason": "Original listing exceeds four calendar months."
+    },
     "statusChecked": "2026-12-19"
   }
 ]
