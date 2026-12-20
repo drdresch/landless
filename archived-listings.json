@@ -70,45 +70,6 @@
     "statusSource": "https://www.zillow.com/homedetails/3021-Hastings-Tie-Rd-Mad-River-CA-95526/334062527_zpid/"
   },
   {
-    "id": "zenia",
-    "name": "Burned homesite and 50K water bladder",
-    "location": "Zenia, Trinity County",
-    "state": "CA",
-    "price": 149000,
-    "acres": 20,
-    "water": "Spring and 50,000-gallon bladder storage system advertised.",
-    "waterfront": false,
-    "waterType": "spring",
-    "buildings": "Former house destroyed by fire; shipping containers, sheds, old orchard, RV trailer.",
-    "utilities": "Permitted PG&E service and septic advertised; prior residential development.",
-    "why": "A former homesite with water and electrical infrastructure, despite the fire.",
-    "risks": "Rebuilding rights, fire debris cleanup, usable septic and utility reconnection must be confirmed.",
-    "categories": [
-      "homestead",
-      "getaway"
-    ],
-    "features": [
-      "burned",
-      "spring",
-      "tank",
-      "septic",
-      "power-near",
-      "oddity",
-      "buildings"
-    ],
-    "url": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949",
-    "score": 8.4,
-    "image": "https://ssl.cdn-redfin.com/photo/331/bigphoto/893/272893_0.jpg",
-    "updated": "2026-11-20",
-    "source": "Public listing",
-    "added": "2026-11-20",
-    "originalListed": "2026-07-18",
-    "originalDateSource": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949"
-  },
-  {
     "id": "laytonville",
     "name": "111-acre creek and spring retreat",
     "location": "Laytonville, Mendocino County",
