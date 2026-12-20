@@ -4197,5 +4197,166 @@
     "originalListed": "2025-10-13",
     "originalDateSource": "https://www.zillow.com/homedetails/761-Lake-Forest-Dr-Trinity-Center-CA-96091/318400669_zpid/",
     "statusSource": "https://www.trinitycountyproperties.com/home/detail-12_10108227-761-Lake-Forest-Dr-Trinity-Center-CA-96091"
+  },
+  {
+    "id": "or-siletz-camp12-270012802",
+    "name": "Siletz River 1928 fixer",
+    "location": "64 Camp 12 Riverside Ln, Siletz, Lincoln County, Oregon",
+    "state": "OR",
+    "price": 239900,
+    "acres": 0.47,
+    "water": "Advertised Siletz River frontage; bank and legal swimming access require verification.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "1928 three-bedroom, one-bath house, 1,157 sq ft; sold as-is.",
+    "utilities": "Public water, standard septic, electric water heater, forced air and wood stove advertised.",
+    "why": "Existing vintage house directly beside the Siletz River.",
+    "risks": "Verify flood risk, bank stability, septic and structural condition, recorded boundaries and water access. Swimming safety and temperature unverified.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "septic"
+    ],
+    "url": "https://donnunamaker.com/or-real-estate/siletz/64-camp-12-riverside-ln-mls-270012802",
+    "score": 8,
+    "image": "https://photos.rmlsweb.com/webphotos/27000000/00000/1000/270012802-1.jpg",
+    "source": "HomeSmart Realty Group / RMLS via Don Nunamaker",
+    "originalListed": "2026-12-17",
+    "originalDateSource": "https://donnunamaker.com/or-real-estate/siletz/64-camp-12-riverside-ln-mls-270012802",
+    "added": "2026-12-20",
+    "updated": "2026-12-20"
+  },
+  {
+    "id": "wa-tahuya-capstan-rock-2551280",
+    "name": "Hood Canal two-cabin camping retreat",
+    "location": "331 NE Capstan Rock Rd, Tahuya, Mason County, Washington",
+    "state": "WA",
+    "price": 240000,
+    "acres": 5,
+    "water": "Advertised walking easement to shared Hood Canal community beach; no direct waterfront.",
+    "waterfront": false,
+    "waterType": "ocean nearby",
+    "buildings": "Two sleeping cabins, covered cooking area, outdoor shower and storage.",
+    "utilities": "Electricity and community well advertised; solar/battery equipment and composting toilet; no sewer.",
+    "why": "Five-acre group camping getaway with existing structures and community beach access.",
+    "risks": "Listed as unimproved land, not verified legal dwellings. Verify easement, occupancy, septic, mooring and utility rights, financing and swimming conditions. Price reduced previously; not a new price change.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.zillow.com/homedetails/331-NE-Capstan-Rock-Rd-Tahuya-WA-98588/338679534_zpid/",
+    "score": 8.6,
+    "image": "https://ssl.cdn-redfin.com/photo/1/bigphoto_hybrid/280/2551280_1.webp",
+    "source": "NWMLS #2551280 / Zillow / Redfin",
+    "originalListed": "2026-07-08",
+    "originalDateSource": "https://www.zillow.com/homedetails/331-NE-Capstan-Rock-Rd-Tahuya-WA-98588/338679534_zpid/",
+    "added": "2026-12-20",
+    "updated": "2026-12-20"
+  },
+  {
+    "id": "ca-wildwood-cannon-ball-2113086",
+    "name": "Wilson Creek off-grid cabin",
+    "location": "490 Cannon Ball Ln, Wildwood, Trinity County, California",
+    "state": "CA",
+    "price": 119000,
+    "acres": 4.2,
+    "water": "Small Wilson Creek advertised along property boundary; swimming access and temperature unknown.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Two-bedroom, one-bath 500 sq ft fixer cabin and 10x12 mostly finished storage building.",
+    "utilities": "Private well with estimated 15 GPM yield per broker's cited report; old solar frame needs panels; no phone service advertised.",
+    "why": "Low-priced cabin, creek and National Forest boundary.",
+    "risks": "Bank-owned fixed asking-price listing. Verify condition, well potability and yield, legal access, septic, solar restoration, occupancy and wildfire risk.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well"
+    ],
+    "url": "https://www.nsrtrinity.com/home/detail-12_10129265-490-Cannon-Ball-Ln-Wildwood-CA-96076",
+    "score": 8.5,
+    "image": "https://photos.x2.realtypromls.com/media_files/listing_photos/AK/35/2199381_lg.jpg",
+    "source": "North State Realty / Trinity MLS #2113086",
+    "statusSource": "https://www.coldwellbanker.com/ca/wildwood/490-cannonball-rd/lid-P00800000HIkaDqRi1qsqUUQhTsnd6oRgMbchQ9B",
+    "added": "2026-12-20",
+    "updated": "2026-12-20"
+  },
+  {
+    "id": "mx-chelem-006391",
+    "name": "Chelem beach-block house with pool",
+    "location": "Chelem, Progreso, Yucatán, Mexico",
+    "state": "MX",
+    "price": 250000,
+    "acres": 0.10576,
+    "water": "Broker advertises a beach one block away; not direct frontage. Swimming conditions and access rights unverified.",
+    "waterfront": false,
+    "waterType": "ocean nearby",
+    "buildings": "Furnished two-bedroom, two-bath house, pool, covered entertaining space, wet bar and outdoor shower.",
+    "utilities": "City water, electricity, air conditioning and pool filtration advertised; wastewater arrangement unconfirmed.",
+    "why": "Existing home close to beach and town with private pool.",
+    "risks": "Broker advertises clear title, not independently verified. Confirm title, boundaries, coastal restricted-zone trust requirements for foreign buyers, hurricane/flood exposure and insurance. Lot advertised as 428 m². USD asking price at budget ceiling.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://mexintl.com.mx/listing/006391/",
+    "score": 8.2,
+    "image": "https://mexintl.com.mx/wp-content/uploads/2025/03/abdffbb044ea2d1bb99e6563edac6345-1.jpg",
+    "source": "Mexico International listing 006391",
+    "originalCurrency": "USD",
+    "originalPrice": 250000,
+    "added": "2026-12-20",
+    "updated": "2026-12-20"
+  },
+  {
+    "id": "zenia",
+    "name": "Burned homesite and 50K water bladder",
+    "location": "Zenia, Trinity County",
+    "state": "CA",
+    "price": 149000,
+    "acres": 20,
+    "water": "Spring and 50,000-gallon bladder storage system advertised.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Former house destroyed by fire; shipping containers, sheds, old orchard, RV trailer.",
+    "utilities": "Permitted PG&E service and septic advertised; prior residential development.",
+    "why": "A former homesite with water and electrical infrastructure, despite the fire.",
+    "risks": "Rebuilding rights, fire debris cleanup, usable septic and utility reconnection must be confirmed.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "burned",
+      "spring",
+      "tank",
+      "septic",
+      "power-near",
+      "oddity",
+      "buildings"
+    ],
+    "url": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949",
+    "score": 8.4,
+    "image": "https://ssl.cdn-redfin.com/photo/331/bigphoto/893/272893_0.jpg",
+    "updated": "2026-12-20",
+    "source": "Public listing",
+    "added": "2026-11-20",
+    "originalListed": "2026-07-18",
+    "originalDateSource": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949",
+    "statusSource": "https://www.redfin.com/CA/Zenia/4360-Zenia-Lake-Mountain-Rd-95595/home/124396949",
+    "restored": "2026-12-20"
   }
 ]
