@@ -1416,5 +1416,37 @@
     "statusSource": "https://www.trulia.com/home/address-not-disclosed-montgomery-creek-ca-96065-466326803",
     "statusEvidence": "Exact SMLS 26-6612 history says ListingRemoved Nov 29, property labeled off market on recent Trulia page. Current LandSearch URL redirects to city inventory. Older Oct/Nov active advertisements predate removal.",
     "archived": "2026-12-13"
+  },
+  {
+    "id": "pr-yauco-almacigo-alto-4892101",
+    "name": "Five-cuerda finca with remodeled house",
+    "location": "Almácigo Alto, Yauco, Puerto Rico",
+    "state": "PR",
+    "price": 149000,
+    "acres": 4.98,
+    "water": "No stream or frontage claimed; coastal beaches require travel.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing advertised remodeled 3-bedroom, 2-bath house (903 sq ft).",
+    "utilities": "Electricity, water supply and septic not independently detailed.",
+    "why": "Approximately 4.98 acres (5.13 Puerto Rican cuerdas) with an existing house below $150K.",
+    "risks": "Advertiser calls house ready to live in; legal occupancy and condition not independently checked. Verify exact boundary and land area, deed/title, utilities, access, steep terrain, landslide and hurricane risks; not waterfront.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://dev.clasificadosonline.com/m/DetailMobile.asp?ID=4892101&Sec=1",
+    "score": 8.9,
+    "image": "https://compraymudate.com/application/cym/views/themes/v2/images/p/6f76ccbcca9cac80eef5614912ec6705.webp",
+    "updated": "2026-11-22",
+    "source": "Clasificados Online / KW Grand Homes Ponce",
+    "added": "2026-11-22",
+    "archived": "2026-12-20",
+    "removalReason": "Sold on December 14, 2026 for $140,000 (Amplia MLS PRKWD15000); original advertisement and broker both report unavailable.",
+    "statusSource": "https://www.zillow.com/homedetails/State-Highway-371-Km-2-0-Yauco-PR-00698/462405641_zpid/"
   }
 ]
