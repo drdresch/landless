@@ -215,40 +215,6 @@
     "statusSource": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526"
   },
   {
-    "id": "otis-new-bridge-creek-5301520",
-    "name": "Slick Rock creekfront former campsite",
-    "location": "Otis, Lincoln County",
-    "state": "OR",
-    "price": 99000,
-    "acres": 0.33,
-    "water": "Creekfront lot; stream depth, swimming suitability and flood hazards unconfirmed.",
-    "waterfront": true,
-    "waterType": "creek",
-    "buildings": "Former recreational site with old camper assigned no value; no legal dwelling confirmed.",
-    "utilities": "Old septic records on file, current functionality unverified. Water and power advertised at street, not installed.",
-    "why": "Tiny but unusual established creekside camping spot near Lincoln City, with old septic records and road access.",
-    "risks": "Just one-third acre, far below normal acreage preference; verify floodplain, setback, septic permit, camping rights and bridge/access maintenance.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "oddity"
-    ],
-    "url": "https://www.landsearch.com/properties/35-n-new-bridge-ct-otis-or-97368/5301520",
-    "score": 7.2,
-    "image": "https://cdn.landsearch.com/listings/4TnhG/large/otis-or-169597581.jpg",
-    "updated": "2026-11-21",
-    "source": "LandSearch / Lincoln County MLS",
-    "added": "2026-11-21",
-    "originalListed": "2026-05-30",
-    "originalDateSource": "https://www.landsearch.com/properties/35-n-new-bridge-ct-otis-or-97368/5301520",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/35-n-new-bridge-ct-otis-or-97368/5301520"
-  },
-  {
     "image": "https://cdn.landsearch.com/listings/4QmWG/large/show-low-az-158222656.jpg",
     "updated": "2026-11-21",
     "added": "2026-11-21",
@@ -451,41 +417,6 @@
     "archived": "2026-12-01",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://www.trulia.com/home/48740-f-st-shaniko-or-97057-461226486"
-  },
-  {
-    "id": "shaniko-b-st-block-or",
-    "name": "Shaniko city block and unfinished home",
-    "location": "48712 B St, Shaniko, Wasco County",
-    "state": "OR",
-    "price": 150000,
-    "acres": 1.38,
-    "water": "No waterfront confirmed.",
-    "waterfront": false,
-    "waterType": "none",
-    "buildings": "Tiny home and partially finished larger home on an advertised city block.",
-    "utilities": "Designed for off-grid use; water, septic and electricity require confirmation.",
-    "why": "A whole city block in historic Shaniko with two structures.",
-    "risks": "Confirm current asking price, build permits, occupancy, septic and exact lot boundaries. This is a city block, not ownership of the town.",
-    "categories": [
-      "getaway",
-      "homestead",
-      "towns"
-    ],
-    "features": [
-      "buildings",
-      "oddity"
-    ],
-    "url": "https://www.redfin.com/OR/Shaniko/48712-B-St-97057/home/55363339",
-    "score": 9.1,
-    "image": "https://ssl.cdn-redfin.com/photo/199/bigphoto/665/220219665_0.jpg",
-    "source": "Redfin / Oregon Data Share",
-    "updated": "2026-11-22",
-    "added": "2026-11-22",
-    "originalListed": "2026-04-20",
-    "originalDateSource": "https://www.redfin.com/OR/Shaniko/48712-B-St-97057/home/55363339",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.redfin.com/OR/Shaniko/48712-B-St-97057/home/55363339"
   },
   {
     "id": "ne-5th-washougal-wa-5149543",
@@ -752,43 +683,6 @@
     "archived": "2026-12-01",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090"
-  },
-  {
-    "id": "nevada-city-boquest-creek-cabin-225116475",
-    "name": "Spring-fed creek and fixer cabin",
-    "location": "14742 Boquest Drive, Nevada City, Nevada County",
-    "state": "CA",
-    "price": 129000,
-    "acres": 15.47,
-    "water": "Listing advertises year-round spring-fed creek and capped domestic well.",
-    "waterfront": true,
-    "waterType": "creek",
-    "buildings": "Older starter cabin, private driveway, parking pad and garden area.",
-    "utilities": "Off-grid; private capped well advertised; no sewer; septic and power unconfirmed.",
-    "why": "15+ acres with a creek, existing rustic structure and a well at $129K; advertised as reduced.",
-    "risks": "FR-40/TPZ zoning; listed as agricultural vacant land. Verify lawful dwelling use, well output, septic feasibility, legal easement, forest management restrictions and wildfire exposure. Previous asking price not verified.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "well",
-      "buildings",
-      "spring",
-      "oddity"
-    ],
-    "url": "https://grassrootsrealtyproperties.com/listing-detail/1170404170/14742-Boquest-DR-Nevada-City-CA",
-    "score": 8.7,
-    "image": "https://ssl.cdn-redfin.com/photo/77/bigphoto/475/225116475_2.jpg",
-    "updated": "2026-11-28",
-    "added": "2026-11-28",
-    "source": "Coldwell Banker Grass Roots Realty / eXp Realty / MetroList 225116475",
-    "originalListed": "2025-09-11",
-    "originalDateSource": "https://www.movoto.com/nevada-city-ca/14742-boquest-dr-nevada-city-ca-95959/pid_m3t1pb10adbb/",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.movoto.com/nevada-city-ca/14742-boquest-dr-nevada-city-ca-95959/pid_m3t1pb10adbb/"
   },
   {
     "id": "dairy-former-market-or",
@@ -1100,75 +994,6 @@
     "archived": "2026-12-02",
     "removalReason": "sold",
     "statusSource": "https://www.homes.com/property/0-carretera-p-r-759-km-7-5-bo-matuyas-bajo-mauna-maunabo-pr/138xfvq7gy5xv/"
-  },
-  {
-    "id": "11-boulder-creek-curlew-wa",
-    "name": "Kettle River cabin and camping",
-    "location": "11 Boulder Creek Road, Curlew, Ferry County",
-    "state": "WA",
-    "price": 190000,
-    "acres": 4.37,
-    "water": "Listing advertises over 1,000 feet of Kettle River frontage and gravel beach.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "One-room recreational cabin and RV hookups.",
-    "utilities": "Electric power and RV electrical hookups advertised; well and septic not specified.",
-    "why": "Riverfront camping land with a cabin and room for guests.",
-    "risks": "Verify occupancy permits, flood risk, swimming conditions and water temperature. Listing was last updated Oct 18; availability needs reconfirmation. LGBTQ+ community climate not assessed.",
-    "categories": [
-      "getaway"
-    ],
-    "features": [
-      "waterfront",
-      "buildings"
-    ],
-    "url": "https://www.landwatch.com/ferry-county-washington-recreational-property-for-sale/pid/428558433",
-    "score": 8.3,
-    "image": "https://assets.acrevalue.com/resizedimages/750/0/h/90/w/6581793291",
-    "updated": "2026-11-22",
-    "source": "LandWatch / John L Scott",
-    "added": "2026-11-22",
-    "originalListed": "2025-10-03",
-    "originalDateSource": "https://www.realty.com/land-listings/1052060941/Tbd-Hwy-21-N-Curlew-WA-99118",
-    "archived": "2026-12-02",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.realty.com/land-listings/1052060941/Tbd-Hwy-21-N-Curlew-WA-99118"
-  },
-  {
-    "id": "421-beaver-creek-klamath-river-ca",
-    "name": "104-acre cabin fixer and new well",
-    "location": "421 Beaver Creek Road, Klamath River, Siskiyou County, California",
-    "state": "CA",
-    "price": 190000,
-    "acres": 104,
-    "water": "Well drilled in 2025; Klamath River is nearby, not advertised as deeded frontage.",
-    "waterfront": false,
-    "waterType": "well",
-    "buildings": "Fixer cabin-style building and powered shed/outbuilding.",
-    "utilities": "Power at cabin and shed; 2025 well not yet plumbed to cabin; septic unconfirmed.",
-    "why": "Over 100 acres with an existing cabin, power and a new well for under $200K.",
-    "risks": "Cabin condition and legal occupancy unknown. Verify well completion/output, plumbing and septic, wildfire history, road easements, exact usable acreage and permitted uses. No proven river access.",
-    "categories": [
-      "getaway",
-      "homestead",
-      "retirement"
-    ],
-    "features": [
-      "well",
-      "buildings",
-      "oddity"
-    ],
-    "url": "https://www.westcoastrealestateandappraisal.com/property/20260999/",
-    "score": 8.7,
-    "image": "https://property-images.realgeeks.com/casiskiyou/ce27f26d252f4f7adc0d23e53837e13c.jpg",
-    "updated": "2026-11-23",
-    "source": "West Coast Real Estate / Siskiyou Realty Group / Siskiyou MLS 20260999",
-    "added": "2026-11-23",
-    "originalListed": "2026-08-01",
-    "originalDateSource": "https://www.westcoastrealestateandappraisal.com/property/20260999/",
-    "archived": "2026-12-02",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.westcoastrealestateandappraisal.com/property/20260999/"
   },
   {
     "id": "pr-guardarraya-patillas-4911891",
