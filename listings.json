@@ -3885,5 +3885,116 @@
       "reason": "Original listing exceeds four calendar months."
     },
     "statusChecked": "2026-12-19"
+  },
+  {
+    "id": "ny-naples-five-cabins-r1728694",
+    "name": "Five-cabin camp with pond and two bathhouses",
+    "location": "6449 County Road 21, Naples, Ontario County, New York",
+    "address": "6449 County Road 21",
+    "mls": "R1728694",
+    "parcel": "323889204000000102800",
+    "state": "NY",
+    "price": 198900,
+    "acres": 7.5,
+    "water": "On-property pond advertised; swimming suitability and water quality unverified.",
+    "waterfront": true,
+    "waterType": "pond",
+    "buildings": "Five 12-by-18-foot cabins with finished interiors, sleeping/storage lofts and covered porches; two portable full bathrooms.",
+    "utilities": "Well and electrical service at road pole, cabins wired. MLS states no sewer; verify lawful wastewater arrangements.",
+    "why": "An unusually strong existing group-camp candidate beside the High Tor public wildlife area.",
+    "risks": "Agricultural zoning and MLS land classification; verify cabin occupancy, permits, wastewater disposal, utility connections, commercial camping permissions, pond safety and deed. Other advertisement lists different price and equipment; rely on residential broker's MLS offer, not business advertisement.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "well",
+      "waterfront",
+      "power-near"
+    ],
+    "url": "https://www.zillow.com/homedetails/6449-County-Road-21-LOT-28-Naples-NY-14512/466699080_zpid/",
+    "score": 9.5,
+    "image": "https://ap.rdcpix.com/33b08dc33e24e336bc522189f3751de6l-m3419226586rd-w960_h720.webp",
+    "source": "Howard Hanna Lake Group / NYSAMLSs R1728694",
+    "originalListed": "2026-11-19",
+    "originalDateSource": "https://www.compass.com/homedetails/6449-County-Road-21-Naples-NY-14512/2KYRV5_pid/",
+    "statusSource": "https://www.howardhanna.com/property/6449-county-road-21-naples-ny-14512-551_r1728694?mlsname=RochesterNY&mlsnumber=R1728694",
+    "added": "2026-12-19",
+    "updated": "2026-12-19",
+    "statusChecked": "2026-12-19"
+  },
+  {
+    "id": "ny-johnson-city-twining-mobile-park-7084483",
+    "name": "Six-site mobile home park",
+    "location": "84 Twining Road, Johnson City, Broome County, New York",
+    "address": "84 Twining Road",
+    "state": "NY",
+    "price": 190000,
+    "acres": 1,
+    "water": "No waterfront advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Six occupied mobile-home sites; five tenant-owned homes, one park-owned home per broker.",
+    "utilities": "Well water and septic system advertised.",
+    "why": "Small existing manufactured-home community with infrastructure and advertised seller financing.",
+    "risks": "Operating occupied community, not vacant retreat. Respect residents and leases. Verify deed and park-owned home title, rent roll, legal lot count, well/septic condition, operating expenses, local permits, tenant protections and financing. Advertised income is not independently audited.",
+    "categories": [
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "septic",
+      "oddity"
+    ],
+    "url": "https://ireinvestment.com/property-listings/84-twining-road-johnson-city-ny/",
+    "score": 7.5,
+    "image": "https://d1vz9u29ljbvc9.cloudfront.net/f6/f6c6/f6c6097e-25e0-4d09-a26e-e9c9e6563b8e.jpg",
+    "source": "IRE Investment licensed real estate brokerage",
+    "originalListed": "2026-09-28",
+    "originalDateSource": "https://www.mobilehomeparkstore.com/mobile-home-parks/7084483-84-twining-road-for-sale-in-johnson-city-ny",
+    "statusSource": "https://ireinvestment.com/property-listings/84-twining-road-johnson-city-ny/",
+    "added": "2026-12-19",
+    "updated": "2026-12-19",
+    "statusChecked": "2026-12-19"
+  },
+  {
+    "id": "fr-lucy-sur-cure-riverside-vglucy",
+    "name": "Four-bedroom stone house and garden along the Cure",
+    "location": "Lucy-sur-Cure, Yonne, France",
+    "state": "FR",
+    "price": 90770,
+    "originalCurrency": "EUR",
+    "originalPrice": 84800,
+    "acres": 0.38252,
+    "water": "Notaire advertises a strip of land along the Cure River; confirm plot boundaries, lawful access and safe swimming conditions.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "150 m² four-bedroom house, attached outbuilding with mezzanine, vaulted cellar, garage and walled garden.",
+    "utilities": "Individual wastewater system advertised; water and electric supply condition unverified.",
+    "why": "Low-priced existing historic home with riverside land and additional structures.",
+    "risks": "Renovation required, energy class G; confirm flood risk, river parcel boundaries, access, septic condition, heating and rental restrictions. USD estimate uses ECB €1 = $1.0704 on December 18, 2026; rate changes. Exact original listing date unverified; recently advertised by notarial office.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "waterfront",
+      "septic"
+    ],
+    "url": "https://www.leboncoin.fr/ad/ventes_immobilieres/3331490245",
+    "score": 8.7,
+    "image": "https://img.leboncoin.fr/api/v1/lbcpb1/images/e6/33/62/e63362a37b692cc895324798971092e8b0470a69.jpg?rule=ad-large",
+    "source": "Me Violaine Gaudiez, notaire à Avallon, reference VGLUCY",
+    "statusSource": "https://www.avendrealouer.fr/vente/maison/yonne/lucy-sur-cure-89270/loc-4-89233/fd-3331490245",
+    "fxDate": "2026-12-18",
+    "fxSource": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+    "added": "2026-12-19",
+    "updated": "2026-12-19",
+    "statusChecked": "2026-12-19"
   }
 ]
