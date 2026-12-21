@@ -4809,5 +4809,42 @@
     "statusSource": "https://www.zillow.com/homedetails/48740-F-St-Shaniko-OR-97057/461226486_zpid/",
     "restored": "2026-12-21",
     "statusChecked": "2026-12-21"
+  },
+  {
+    "id": "mx-el-desmoronado-mls-46406",
+    "name": "El Desmoronado riverfront cabin and workshop",
+    "location": "Fracc 2 Real, El Desmoronado, Talpa de Allende, Jalisco, Mexico",
+    "state": "MX",
+    "price": 195000,
+    "originalCurrency": "USD",
+    "originalPrice": 195000,
+    "acres": 0.29614,
+    "water": "MLS advertises direct river frontage and access down a staircase from the property. Swimming safety, temperature, seasonal flow and legal water rights unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "One-bedroom concrete cabin with kitchenette, two full bathrooms advertised in MLS, barbecue area and large roadside storage building; 135 m² total construction.",
+    "utilities": "CFE power, common well and satellite internet advertised. Wastewater system not specified.",
+    "why": "An unusual existing riverfront retreat with a cabin, substantial storage building and direct advertised access to the river.",
+    "risks": "Escritura advertised but title not independently verified. MLS says construction manifest No; verify registered improvements, legal occupancy, shared well terms, river access, flood exposure, sanitation and road access. No confirmed warm or safe swimming water. Ask a Mexican notary about foreign ownership requirements.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well",
+      "oddity"
+    ],
+    "url": "https://century21oceanrealty.com/listings/Fracc-2-Real-El-Desmoronado-Sierra-Madre-Jalisco-JA-mls_46406?m=20101117190901935008000000",
+    "score": 8.8,
+    "image": "https://cdn.photos.sparkplatform.com/pvr/20261114173503174279000000-o.jpg",
+    "updated": "2026-12-21",
+    "source": "Century 21 Ocean Realty / Vallarta Nayarit MLS 46406; Nativa Real Estate (Bienvenidos Real Estate listing)",
+    "added": "2026-12-21",
+    "originalListed": "2026-11-15",
+    "originalDateSource": "https://century21oceanrealty.com/listings/Fracc-2-Real-El-Desmoronado-Sierra-Madre-Jalisco-JA-mls_46406?m=20101117190901935008000000",
+    "statusChecked": "2026-12-21",
+    "statusSource": "https://nativarealestate.com/propiedades/flex-20261113223153613919000000"
   }
 ]
