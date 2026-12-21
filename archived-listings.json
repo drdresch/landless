@@ -142,40 +142,6 @@
     "statusSource": "https://www.redfin.com/CA/Berry-Creek/8700-Oroville-Quincy-Hwy-95916/home/171560708"
   },
   {
-    "id": "port-angeles-bagley-creek-4773526",
-    "name": "Bagley Creek wooded homesite",
-    "location": "Port Angeles, Clallam County",
-    "state": "WA",
-    "price": 125000,
-    "acres": 5,
-    "water": "Advertised Bagley Creek frontage on parcel; flow and swimmability unconfirmed.",
-    "waterfront": true,
-    "waterType": "creek",
-    "buildings": "Vacant evergreen woodland; no structures advertised. Site-built or quality manufactured home proposed, subject to rules.",
-    "utilities": "PUD power transformer on property; well and septic still needed.",
-    "why": "Wooded creekfront land near Port Angeles with electrical infrastructure already on site.",
-    "risks": "Only 5 acres; well and septic costs unknown. CCRs and residential siting restrictions require review.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "power-near"
-    ],
-    "url": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526",
-    "score": 7.8,
-    "image": "https://cdn.landsearch.com/listings/4NB7P/large/port-angeles-wa-170131886.jpg",
-    "updated": "2026-11-21",
-    "source": "LandSearch / Olympic MLS",
-    "added": "2026-11-21",
-    "originalListed": "2025-09-12",
-    "originalDateSource": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526"
-  },
-  {
     "image": "https://cdn.landsearch.com/listings/4QmWG/large/show-low-az-158222656.jpg",
     "updated": "2026-11-21",
     "added": "2026-11-21",
@@ -307,77 +273,6 @@
     "archived": "2026-12-01",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://www.compass.com/homedetails/0-Old-Wenzel-Slough-Rd-Elma-WA-98541/1RG6E5_pid/"
-  },
-  {
-    "id": "montgomery-road-shingletown-ca",
-    "name": "Wooded creek acreage with RV setup",
-    "location": "Montgomery Rd, Shingletown, Shasta County",
-    "state": "CA",
-    "price": 189000,
-    "acres": 32.65,
-    "water": "Year-round creek and well advertised.",
-    "waterfront": true,
-    "waterType": "creek",
-    "buildings": "Well house; no dwelling confirmed.",
-    "utilities": "Power, water line and buried tank at RV location advertised; tank purpose and condition unverified.",
-    "why": "Nearly 33 wooded acres with a creek, well and an established RV setup.",
-    "risks": "Confirm zoning, legal RV occupancy, water rights, tank/septic approval and wildfire exposure.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "well",
-      "power-near"
-    ],
-    "url": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921",
-    "score": 8.9,
-    "image": "https://cdn.landsearch.com/listings/4RbSc/large/shingletown-ca-161024096.jpg",
-    "updated": "2026-11-22",
-    "added": "2026-11-22",
-    "source": "LandSearch",
-    "originalListed": "2026-02-20",
-    "originalDateSource": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921"
-  },
-  {
-    "id": "shaniko-f-st-cabins-or",
-    "name": "Shaniko bunkhouses · availability uncertain",
-    "location": "48740 F St, Shaniko, Wasco County",
-    "state": "OR",
-    "price": 124999,
-    "acres": 0.57,
-    "water": "City water across road per owner; not connected.",
-    "waterfront": false,
-    "waterType": "none",
-    "buildings": "Three unfinished, dry off-grid bunkhouse cabins on five lots in a historic ghost town.",
-    "utilities": "Water and power hookups described as available nearby; connections and wastewater unverified.",
-    "why": "Three little bunkhouses on five lots in Shaniko's historic district.",
-    "risks": "Availability conflicts: Zillow advertises for sale; Trulia records an October 24 removal. Confirm status, legal occupancy, utilities, permits and the five lots. The town itself is not for sale.",
-    "categories": [
-      "getaway",
-      "homestead",
-      "towns"
-    ],
-    "features": [
-      "buildings",
-      "oddity",
-      "multi-parcel"
-    ],
-    "url": "https://www.zillow.com/homedetails/48740-F-St-Shaniko-OR-97057/461226486_zpid/",
-    "score": 9.5,
-    "image": "https://photos.zillowstatic.com/fp/39b02ce72936f7ba98fecb1d5aba006f-cc_ft_960.jpg",
-    "source": "Zillow / owner listing",
-    "updated": "2026-11-22",
-    "added": "2026-11-22",
-    "originalListed": "2026-03-22",
-    "originalDateSource": "https://www.trulia.com/home/48740-f-st-shaniko-or-97057-461226486",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.trulia.com/home/48740-f-st-shaniko-or-97057-461226486"
   },
   {
     "id": "ne-5th-washougal-wa-5149543",

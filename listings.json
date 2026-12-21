@@ -4704,5 +4704,110 @@
     "added": "2026-12-21",
     "updated": "2026-12-21",
     "statusChecked": "2026-12-21"
+  },
+  {
+    "id": "port-angeles-bagley-creek-4773526",
+    "name": "Bagley Creek wooded homesite",
+    "location": "Port Angeles, Clallam County",
+    "state": "WA",
+    "price": 125000,
+    "acres": 5,
+    "water": "Advertised Bagley Creek frontage on parcel; flow and swimmability unconfirmed.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Vacant evergreen woodland; no structures advertised. Site-built or quality manufactured home proposed, subject to rules.",
+    "utilities": "PUD power transformer on property; well and septic still needed.",
+    "why": "Wooded creekfront land near Port Angeles with electrical infrastructure already on site.",
+    "risks": "Only 5 acres; well and septic costs unknown. CCRs and residential siting restrictions require review.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "power-near"
+    ],
+    "url": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526",
+    "score": 7.8,
+    "image": "https://cdn.landsearch.com/listings/4NB7P/large/port-angeles-wa-170131886.jpg",
+    "updated": "2026-12-21",
+    "source": "LandSearch / Olympic MLS",
+    "added": "2026-11-21",
+    "originalListed": "2025-09-12",
+    "originalDateSource": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526",
+    "statusSource": "https://www.landsearch.com/properties/9999-ripplebrook-drive-lot-9999-runnamuck-ln-port-angeles-wa-98362/4773526",
+    "restored": "2026-12-21",
+    "statusChecked": "2026-12-21"
+  },
+  {
+    "id": "montgomery-road-shingletown-ca",
+    "name": "Wooded creek acreage with RV setup",
+    "location": "Montgomery Rd, Shingletown, Shasta County",
+    "state": "CA",
+    "price": 189000,
+    "acres": 32.65,
+    "water": "Year-round creek and well advertised.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Well house; no dwelling confirmed.",
+    "utilities": "Power, water line and buried tank at RV location advertised; tank purpose and condition unverified.",
+    "why": "Nearly 33 wooded acres with a creek, well and an established RV setup.",
+    "risks": "Confirm zoning, legal RV occupancy, water rights, tank/septic approval and wildfire exposure.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well",
+      "power-near"
+    ],
+    "url": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921",
+    "score": 8.9,
+    "image": "https://cdn.landsearch.com/listings/4RbSc/large/shingletown-ca-161024096.jpg",
+    "updated": "2026-12-21",
+    "added": "2026-11-22",
+    "source": "LandSearch",
+    "originalListed": "2026-02-20",
+    "originalDateSource": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921",
+    "statusSource": "https://www.landsearch.com/properties/montgomery-rd-shingletown-ca-96088/5060921",
+    "restored": "2026-12-21",
+    "statusChecked": "2026-12-21"
+  },
+  {
+    "id": "shaniko-f-st-cabins-or",
+    "name": "Shaniko three dry bunkhouses on five town lots",
+    "location": "48740 F St, Shaniko, Wasco County",
+    "state": "OR",
+    "price": 125000,
+    "acres": 0.57,
+    "water": "City water across road per owner; not connected.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Three unfinished, dry off-grid bunkhouse cabins on five lots in a historic ghost town.",
+    "utilities": "Water and power hookups described as available nearby; connections and wastewater unverified.",
+    "why": "Three little bunkhouses on five lots in Shaniko's historic district.",
+    "risks": "Current owner advertisement on Zillow and current Trulia sale inventory show $125,000; older Trulia history records an October 24 removal. Confirm directly with owner before travel, title to five lots, legal occupancy, utility connections and permits. No bathroom or installed water advertised. The town itself is not for sale.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "towns"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "multi-parcel"
+    ],
+    "url": "https://www.zillow.com/homedetails/48740-F-St-Shaniko-OR-97057/461226486_zpid/",
+    "score": 9.5,
+    "image": "https://photos.zillowstatic.com/fp/db24eb78404654cef64dbdab04defb5c-cc_ft_960.jpg",
+    "source": "Zillow / owner listing",
+    "updated": "2026-12-21",
+    "added": "2026-11-22",
+    "originalListed": "2026-03-22",
+    "originalDateSource": "https://www.trulia.com/home/48740-f-st-shaniko-or-97057-461226486",
+    "statusSource": "https://www.zillow.com/homedetails/48740-F-St-Shaniko-OR-97057/461226486_zpid/",
+    "restored": "2026-12-21",
+    "statusChecked": "2026-12-21"
   }
 ]
