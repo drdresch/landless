@@ -5260,5 +5260,94 @@
     "source": "Land.com / Humboldt MLS 273869",
     "added": "2026-12-22",
     "updated": "2026-12-22"
+  },
+  {
+    "id": "es-tormaleo-sellmi-11641",
+    "name": "Tormaleo stone house and old mill compound",
+    "location": "Tormaleo, Ibias, Asturias, Spain",
+    "state": "ES",
+    "price": 127211,
+    "originalPrice": 119000,
+    "originalCurrency": "EUR",
+    "acres": 1.8893,
+    "water": "Historic mill and seasonal water mentioned; direct frontage and swimming not verified.",
+    "waterfront": false,
+    "waterType": "historic mill",
+    "buildings": "Existing three-bedroom, one-bath stone house; other stone buildings, hórreo and former mill requiring restoration. Broker advertises 500 m² built.",
+    "utilities": "Utility connections and water concession need confirmation.",
+    "why": "Several traditional buildings and 7,646 m² of land for an unusual shared retreat.",
+    "risks": "Renovation required; check deed, boundaries, residential permits, structure, water concession and seasonal flow. Broker updated December 9. USD estimate at ECB December 22, 2026 rate €1 = $1.069; conversion can change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.sellmi.es/propiedad/casa-rustica-en-venta-en-tormaleo-de-500m2-ref11641/",
+    "score": 8.7,
+    "image": "https://www.sellmi.es/wp-content/uploads/2026/12/image_600326_3.jpg",
+    "updated": "2026-12-22",
+    "source": "Sellmi, ref 11641",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "pr-utuado-calle-colegial-66828",
+    "name": "Utuado two-kitchen hillside home",
+    "location": "Calle Colegial, Utuado, Puerto Rico",
+    "state": "PR",
+    "price": 195000,
+    "acres": 0.12355,
+    "water": "No waterfront or swimming access documented.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing five-bedroom house, two full bathrooms and one half bath, two kitchens, independent exterior access, upper wood floor and carport.",
+    "utilities": "Seller reports working water and electricity, solar water heater, paved access and storm shutters.",
+    "why": "Two kitchens and separate entrances offer potential for shared living on a 500 m² parcel.",
+    "risks": "Cash, as-is; maintenance needed. Seller advertises deed and current CRIM; independently verify title, legal multiunit use, wastewater, storm and landslide exposure and insurance.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://agent.kwpuertorico.com/maritzarivera/property/66716/calle-colegial-utuado-pr-00641",
+    "score": 7.8,
+    "image": "https://kwpr.nyc3.digitaloceanspaces.com/images/mls/xposure/66828-3ndzrdk3",
+    "updated": "2026-12-22",
+    "source": "KW Puerto Rico, Xposure MLS 66828",
+    "added": "2026-12-22"
+  },
+  {
+    "id": "mx-el-pescadero-monte-vista-24-989",
+    "name": "Casa Monte Vista small home and garden compound",
+    "location": "El Pescadero, Baja California Sur, Mexico",
+    "state": "MX",
+    "price": 220000,
+    "acres": 0.38865,
+    "water": "Ocean views advertised, but beach access, frontage and swimming conditions not verified.",
+    "waterfront": false,
+    "waterType": "coast nearby",
+    "buildings": "Existing small dwelling plus prepared site for a future main house; mature tropical landscaping.",
+    "utilities": "Advertised CFE electricity, municipal water, double septic, gas and prepared plumbing; unmaintained dirt road.",
+    "why": "Existing accommodation, garden and room for future shared use on 1,572.81 m², near the Pacific coast. Older active listing, MLS date January 21, 2025.",
+    "risks": "Explicit USD asking price; broker inventory shows reduction from $250,000. Escritura advertised, not independently verified. Check title, legal occupancy, foreign buyer restricted-zone trust, future building permits, road access, water supply and coastal hazards.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "retirement"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://cabobeachrealty.com/idx/El-Pescadero-Casa-Monte-Vista-Pacific-mls_24-989?OrderBy=-ModificationTimestamp&SavedSearch=20230201151942484373000000&m=20081211185657097606000000&n=y&p=y&pg=12",
+    "score": 8.2,
+    "image": "https://cdn.photos.sparkplatform.com/cab/20250506164902634133000000-t.jpg",
+    "updated": "2026-12-22",
+    "source": "Cabo Beach Realty, MLS 24-989",
+    "added": "2026-12-22"
   }
 ]
