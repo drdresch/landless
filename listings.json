@@ -5174,5 +5174,63 @@
       "date": "2026-12-02",
       "reason": "Original listing exceeds four calendar months."
     }
+  },
+  {
+    "state": "OR",
+    "waterfront": false,
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "added": "2026-12-22",
+    "updated": "2026-12-22",
+    "id": "or-falls-city-mitchell-830636",
+    "name": "Falls City logging cook shack and house",
+    "location": "554 Mitchell St, Falls City, Polk County, OR",
+    "price": 199000,
+    "acres": 0.53,
+    "water": "Seasonal creek on property. Swimming access unconfirmed.",
+    "waterType": "creek",
+    "buildings": "Three-bedroom fixer, historic logging cook shack with original wood floors and multiple outbuildings.",
+    "utilities": "City water and sewer, wood stove.",
+    "why": "The old cook shack could make a separate studio on a half-acre homesite.",
+    "risks": "Verify repair costs, financing, subdivision and permitted uses of the shack. First listed June 25, 2025 and relisted November 24, 2026.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "url": "https://www.zillow.com/homedetails/554-Mitchell-St-Falls-City-OR-97344/48522158_zpid/",
+    "score": 8.7,
+    "image": "https://cdn.listingphotos.sierrastatic.com/pics3x/v1795547743/268/268_830636_01.jpg",
+    "source": "Zillow / WVMLS 830636"
+  },
+  {
+    "state": "OR",
+    "waterfront": false,
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "added": "2026-12-22",
+    "updated": "2026-12-22",
+    "id": "or-prairie-city-lodge-624636135",
+    "name": "Prairie City stone Masonic lodge",
+    "location": "115 SW Front, Prairie City, Grant County, OR",
+    "price": 250000,
+    "acres": 0.2,
+    "water": "No recreational water access verified.",
+    "waterType": "none",
+    "buildings": "Two-story stone lodge with large halls, kitchens on both floors, four bathrooms and two upstairs bedrooms.",
+    "utilities": "Public water and sewer advertised. Verify service and capacity.",
+    "why": "A former gathering hall in the business district with commercial and residential zoning advertised.",
+    "risks": "Check occupancy permits, structural condition and fire exits. Listings disagree on floor area and construction year. Commercial listing dated July 29, 2026.",
+    "categories": [
+      "income",
+      "towns"
+    ],
+    "url": "https://www.redfin.com/OR/Prairie-City/115-SW-Front-97869/home/204481967",
+    "score": 8.4,
+    "image": "https://ssl.cdn-redfin.com/photo/84/bigphoto_hybrid/135/624636135_1.webp",
+    "source": "Redfin / RMLS 624636135 and Pacific Rim Brokers / RMLS 482870883"
   }
 ]
