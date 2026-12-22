@@ -5232,5 +5232,33 @@
     "score": 8.4,
     "image": "https://ssl.cdn-redfin.com/photo/84/bigphoto_hybrid/135/624636135_1.webp",
     "source": "Redfin / RMLS 624636135 and Pacific Rim Brokers / RMLS 482870883"
+  },
+  {
+    "id": "ca-mad-river-frontage-273869",
+    "name": "Mad River forest frontage",
+    "location": "40 Acres Mad River Rd, Mad River, Humboldt County, CA",
+    "state": "CA",
+    "price": 125000,
+    "acres": 40,
+    "water": "Advertised 700 feet of Mad River frontage. Swimming conditions unknown.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Unimproved land.",
+    "utilities": "Seller reports no utilities.",
+    "why": "South-facing forest and grazing land along the river, bordering national forest.",
+    "risks": "Dirt road. Confirm recorded access, seasonal road conditions, wildfire exposure, water rights and camping rules. Listed December 18, 2026.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.land.com/property/40-acres-in-humboldt-county-california/29698087/",
+    "score": 8.9,
+    "image": "https://assets.land.com/resizedimages/600/0/h/80/w/1-6711330389",
+    "source": "Land.com / Humboldt MLS 273869",
+    "added": "2026-12-22",
+    "updated": "2026-12-22"
   }
 ]
