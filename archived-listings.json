@@ -275,39 +275,6 @@
     "statusSource": "https://www.compass.com/homedetails/0-Old-Wenzel-Slough-Rd-Elma-WA-98541/1RG6E5_pid/"
   },
   {
-    "id": "ne-5th-washougal-wa-5149543",
-    "name": "Gated Washougal river-access parcel",
-    "location": "NE 5th St, Washougal, Clark County",
-    "state": "WA",
-    "price": 199900,
-    "acres": 5.01,
-    "water": "Riverfront classified in MLS; HOA common-area access to river advertised for swimming and kayaking. Verify actual parcel frontage and deeded access.",
-    "waterfront": false,
-    "waterType": "river",
-    "buildings": "Vacant wooded lot; no structures advertised.",
-    "utilities": "Utilities and septic not confirmed; HOA-maintained gate and roads advertised.",
-    "why": "Five acres with shared river recreation access within reach of Portland.",
-    "risks": "MLS labels riverfront but description emphasizes shared HOA common-area access; direct frontage unverified. R-5 zoning, $140/year HOA, road easements, septic, flooding and building approvals require checking.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "oddity"
-    ],
-    "url": "https://www.landsearch.com/properties/ne-5th-st-washougal-wa-98671/5149543",
-    "score": 7.8,
-    "image": "https://cdn.landsearch.com/listings/4RZkv/large/washougal-wa-163811719.jpg",
-    "updated": "2026-11-23",
-    "source": "LandSearch / RMLS / Keller Williams Realty",
-    "added": "2026-11-23",
-    "originalListed": "2026-04-02",
-    "originalDateSource": "https://www.landsearch.com/properties/ne-5th-st-washougal-wa-98671/5149543",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/ne-5th-st-washougal-wa-98671/5149543"
-  },
-  {
     "id": "829-oak-knl-klamath-river-ca",
     "name": "Four-parcel burned homesite and two wells",
     "location": "829 Oak Knl, Klamath River, Siskiyou County, California",
@@ -508,39 +475,6 @@
     "statusSource": "https://www.landsearch.com/properties/1-swamp-rd-sekiu-wa-98381/5045920"
   },
   {
-    "id": "lincoln-city-siletz-4464090",
-    "name": "Siletz River frontage on two lots",
-    "location": "TL200 & 900 Siletz Hwy, Lincoln City, OR",
-    "state": "OR",
-    "price": 79000,
-    "acres": 2.43,
-    "water": "Approximately 2,200 feet of river frontage advertised.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "No buildings advertised.",
-    "utilities": "Utilities unconfirmed.",
-    "why": "Two inexpensive riverfront tax lots.",
-    "risks": "Agricultural Conservation zoning; not residentially buildable. Narrow roadside strip; verify camping, access, flood and tidal conditions.",
-    "categories": [
-      "getaway"
-    ],
-    "features": [
-      "waterfront",
-      "multi-parcel"
-    ],
-    "url": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090",
-    "score": 6.5,
-    "image": "https://cdn.landsearch.com/listings/4JNQd/large/lincoln-city-or-157430721.jpg",
-    "updated": "2026-11-24",
-    "source": "LandSearch",
-    "added": "2026-11-24",
-    "originalListed": "2025-05-11",
-    "originalDateSource": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090"
-  },
-  {
     "id": "dairy-former-market-or",
     "name": "Former gas station and market",
     "location": "22300 Highway 140 E, Dairy, Klamath County",
@@ -609,40 +543,6 @@
     "archived": "2026-12-02",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://homefinder.com/realestateandhomes-detail/249015-W-Kitt-Rd_Reardan_WA_99029_M91803-62233"
-  },
-  {
-    "image": "https://cdn.landsearch.com/listings/4XQ3s/large/mad-river-ca-183873850.jpg",
-    "updated": "2026-11-21",
-    "added": "2026-11-21",
-    "id": "1786-county-line-creek-mad-river-ca",
-    "name": "Burned homesite with permitted well",
-    "location": "1786 County Line Creek Rd, Mad River, Trinity County",
-    "state": "CA",
-    "price": 100000,
-    "acres": 9.9,
-    "water": "Mad River several hundred yards away, not riverfront.",
-    "waterfront": false,
-    "waterType": "river nearby",
-    "buildings": "Former dry cabin reportedly burned; garden terraces and flats remain.",
-    "utilities": "Permitted 185-foot well drilled 2013, seller-reported 8 gpm; power and septic unconfirmed.",
-    "why": "Affordable former homesite with established well, sunny flats and nearby recreation.",
-    "risks": "Rough 4WD access, wildfire exposure, debris cleanup and building rights need verification.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "burned",
-      "well"
-    ],
-    "url": "https://www.landsearch.com/properties/1786-county-line-creek-rd-mad-river-ca-95552/5683397",
-    "score": 8.3,
-    "source": "LandSearch",
-    "originalListed": "2023-04-06",
-    "originalDateSource": "https://www.trulia.com/home/1786-county-line-creek-rd-mad-river-ca-95526-2058140921",
-    "archived": "2026-12-02",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.trulia.com/home/1786-county-line-creek-rd-mad-river-ca-95526-2058140921"
   },
   {
     "id": "5743-stream-way-somerset-ca",

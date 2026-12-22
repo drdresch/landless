@@ -2290,7 +2290,7 @@
   },
   {
     "added": "2026-12-18",
-    "updated": "2026-12-18",
+    "updated": "2026-12-22",
     "statusChecked": "2026-12-18",
     "id": "ca-garberville-china-creek-273217",
     "name": "61-acre creek and two-story workshop compound",
@@ -2320,7 +2320,7 @@
     ],
     "url": "https://emeraldrealty.info/homes-for-sale/6020-China-Creek-Road-Garberville-CA-95542-438049258",
     "score": 9.4,
-    "image": "https://cdn.resize.sparkplatform.com/hum/640x480/true/20260824183640617031000000-o.jpg",
+    "image": "https://photos.prod.cirrussystem.net/1010/0fb8615695c179b1b6e8b0e0c7a0d2bb/3189939239.jpeg?d=s",
     "source": "Emerald Realty / Humboldt MLS / Hyperion Humboldt Realty",
     "originalListed": "2026-08-24",
     "originalDateSource": "https://hyperionhumboldt.com/idx/6020-China-Creek-Road-Garberville-CA-95542-mls_273217?OrderBy=-ModificationTimestamp&StandardStatus=Active&n=y&p=y&pg=17",
@@ -3149,8 +3149,8 @@
     ],
     "url": "https://www.redfin.com/CA/Douglas-City/8980-Reading-Creek-Rd-96024/home/124431305",
     "score": 9.3,
-    "image": "https://ssl.cdn-redfin.com/photo/331/bigphoto/374/272374_1.jpg",
-    "updated": "2026-12-18",
+    "image": "https://photos.zillowstatic.com/fp/832a2bb535cafb08f2edcc0fda6520e4-cc_ft_960.jpg",
+    "updated": "2026-12-22",
     "source": "Public listing",
     "added": "2026-11-20",
     "originalListed": "2026-05-23",
@@ -5018,5 +5018,161 @@
     "updated": "2026-12-21",
     "statusChecked": "2026-12-21",
     "statusSource": "https://www.zillow.com/homedetails/716-730-N-Tesota-Ln-Quartzsite-AZ-85346/461617476_zpid/"
+  },
+  {
+    "id": "or-nyssa-church-98982815",
+    "name": "Nyssa church with kitchen and two lots",
+    "location": "404 N 3rd St, Nyssa, Malheur County, Oregon",
+    "address": "404 N 3rd St",
+    "state": "OR",
+    "mls": "98982815 / 98980685",
+    "parcel": "19S4729DC7200 & 19S4729DC7900",
+    "price": 230000,
+    "acres": 0.5,
+    "water": "Private well advertised; no waterfront.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "2,501 sq ft church, open assembly space, two bathrooms, kitchen and rooms downstairs.",
+    "utilities": "Well, sewer connection, electric and gas heat, central air advertised.",
+    "why": "Two lots and a substantial existing meeting building suitable for exploring adaptive reuse.",
+    "risks": "Verify residential conversion, assembly use, permits, basement condition and title; no bedrooms or swimming access advertised.",
+    "categories": [
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "well",
+      "multi-parcel"
+    ],
+    "url": "https://www.zillow.com/homedetails/404-N-3rd-St-Nyssa-OR-97913/461812580_zpid/",
+    "image": "https://photos.zillowstatic.com/fp/7a1bb2c02f4781eb1f79336b23bbb50a-cc_ft_576.jpg",
+    "score": 7.6,
+    "source": "Homes International Oregon / IMLS via Zillow and Coldwell Banker",
+    "added": "2026-12-22",
+    "updated": "2026-12-22",
+    "statusChecked": "2026-12-22",
+    "statusSource": "https://www.coldwellbanker.com/or/nyssa/404-n-3rd-st/lid-P00800000H9hKs8vNUesGLNud3vQ10BKb1HDVYVZ",
+    "originalListed": "2026-04-20",
+    "originalDateSource": "https://www.zillow.com/homedetails/404-N-3rd-St-Nyssa-OR-97913/461812580_zpid/"
+  },
+  {
+    "id": "ne-5th-washougal-wa-5149543",
+    "name": "Gated Washougal river-access parcel",
+    "location": "NE 5th St, Washougal, Clark County",
+    "state": "WA",
+    "price": 199900,
+    "acres": 5.01,
+    "water": "Riverfront classified in MLS; HOA common-area access to river advertised for swimming and kayaking. Verify actual parcel frontage and deeded access.",
+    "waterfront": false,
+    "waterType": "river",
+    "buildings": "Vacant wooded lot; no structures advertised.",
+    "utilities": "Electricity available; well needed per NWMLS; septic unverified. HOA maintains gate and roads.",
+    "why": "Five acres with shared river recreation access within reach of Portland.",
+    "risks": "MLS labels riverfront but description emphasizes shared HOA common-area access; direct frontage unverified. R-5 zoning, $140/year HOA, road easements, septic, flooding and building approvals require checking.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "oddity"
+    ],
+    "url": "https://www.landsearch.com/properties/ne-5th-st-washougal-wa-98671/5149543",
+    "score": 7.8,
+    "image": "https://cdn.landsearch.com/listings/4RZkv/large/washougal-wa-163811719.jpg",
+    "updated": "2026-12-22",
+    "source": "LandSearch / RMLS / Keller Williams Realty",
+    "added": "2026-11-23",
+    "originalListed": "2026-04-02",
+    "originalDateSource": "https://www.landsearch.com/properties/ne-5th-st-washougal-wa-98671/5149543",
+    "statusSource": "https://www.nwmls.com/home-details/0-ne-5th-street-washougal-wa-98671/lU9OIxfydRd",
+    "mls": "RMLS 142154168 / NWMLS 2486601",
+    "parcel": "141815000",
+    "restored": "2026-12-22",
+    "statusChecked": "2026-12-22",
+    "previousArchive": {
+      "date": "2026-12-01",
+      "reason": "Original listing exceeds four calendar months."
+    }
+  },
+  {
+    "id": "lincoln-city-siletz-4464090",
+    "name": "Siletz River frontage on two lots",
+    "location": "TL200 & 900 Siletz Hwy, Lincoln City, OR",
+    "state": "OR",
+    "price": 79000,
+    "acres": 2.43,
+    "water": "Approximately 2,200 feet of river frontage advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "utilities": "Utilities unconfirmed.",
+    "why": "Two inexpensive riverfront tax lots.",
+    "risks": "Agricultural Conservation zoning; not residentially buildable. Narrow roadside strip; verify camping, access, flood and tidal conditions.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "multi-parcel"
+    ],
+    "url": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090",
+    "score": 6.5,
+    "image": "https://cdn.landsearch.com/listings/4JNQd/large/lincoln-city-or-157430721.jpg",
+    "updated": "2026-12-22",
+    "source": "LandSearch",
+    "added": "2026-11-24",
+    "originalListed": "2025-05-11",
+    "originalDateSource": "https://www.landsearch.com/properties/tl200-and-900-siletz-hwy-lincoln-city-or-97367/4464090",
+    "statusSource": "https://www.coldwellbanker.com/or/lincoln-city/200-siletz-hwy/lid-P00800000HIrOFWxC9beJo2QmCMAtMVa17zUzU7A",
+    "mls": "LC-103847",
+    "restored": "2026-12-22",
+    "statusChecked": "2026-12-22",
+    "previousArchive": {
+      "date": "2026-12-01",
+      "reason": "Original listing exceeds four calendar months."
+    }
+  },
+  {
+    "image": "https://cdn.landsearch.com/listings/4XQ3s/large/mad-river-ca-183873850.jpg",
+    "updated": "2026-12-22",
+    "added": "2026-11-21",
+    "id": "1786-county-line-creek-mad-river-ca",
+    "name": "Burned homesite with permitted well",
+    "location": "1786 County Line Creek Rd, Mad River, Trinity County",
+    "state": "CA",
+    "price": 100000,
+    "acres": 9.9,
+    "water": "Mad River several hundred yards away, not riverfront.",
+    "waterfront": false,
+    "waterType": "river nearby",
+    "buildings": "Former dry cabin reportedly burned; garden terraces and flats remain.",
+    "utilities": "Permitted 185-foot well drilled 2013, seller-reported 8 gpm; power and septic unconfirmed.",
+    "why": "Affordable former homesite with established well, sunny flats and nearby recreation.",
+    "risks": "Rough 4WD access, wildfire exposure, debris cleanup and building rights need verification.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "burned",
+      "well"
+    ],
+    "url": "https://www.landsearch.com/properties/1786-county-line-creek-rd-mad-river-ca-95552/5683397",
+    "score": 8.3,
+    "source": "LandSearch",
+    "originalListed": "2026-07-10",
+    "originalDateSource": "https://www.zillow.com/homedetails/1786-County-Line-Creek-Rd-Mad-River-CA-95526/2058140921_zpid/",
+    "statusSource": "https://www.coldwellbanker.com/ca/mad-river/1786-county-line-creek-rd/lid-P00800000HIsn7i7E8XghSgLUUQa0UH5nqw7RExj",
+    "mls": "26-6289",
+    "parcel": "018-860-005-000",
+    "previousListed": "2023-04-06",
+    "restored": "2026-12-22",
+    "statusChecked": "2026-12-22",
+    "previousArchive": {
+      "date": "2026-12-02",
+      "reason": "Original listing exceeds four calendar months."
+    }
   }
 ]
