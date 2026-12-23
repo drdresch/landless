@@ -313,72 +313,6 @@
     "statusSource": "https://www.realtor.com/realestateandhomes-detail/829-Oak-Knl_Klamath-River_CA_96050_M91222-82903"
   },
   {
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "No buildings advertised.",
-    "categories": [
-      "getaway",
-      "homestead"
-    ],
-    "features": [
-      "waterfront",
-      "well"
-    ],
-    "updated": "2026-11-24",
-    "added": "2026-11-24",
-    "id": "yreka-klamath-5112587",
-    "name": "Klamath River acreage with wells",
-    "location": "7 Miles Out Klamath River Rd, Yreka, Siskiyou County",
-    "state": "CA",
-    "price": 99500,
-    "acres": 5.47,
-    "water": "Klamath River crosses property; gravel bar advertised.",
-    "utilities": "Existing wells advertised; septic needed; power unknown.",
-    "why": "Reduced-price riverfront parcel adjoining national forest on two sides.",
-    "risks": "Verify access, well yield, flood exposure, permits, local community suitability and swimming conditions.",
-    "url": "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587",
-    "score": 8.8,
-    "image": "https://cdn.landsearch.com/listings/4RFhz/large/yreka-ca-182140956.jpg",
-    "source": "LandSearch / The River Connection Realty / SAR 20260264",
-    "originalListed": "2026-03-17",
-    "originalDateSource": "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587"
-  },
-  {
-    "id": "orondo-columbia-4981132",
-    "name": "Columbia River boat-access acreage",
-    "location": "Parcel 27231010003, Orondo, WA",
-    "state": "WA",
-    "price": 99900,
-    "acres": 20,
-    "water": "400+ feet of Columbia River frontage advertised.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "No buildings advertised.",
-    "utilities": "Off-grid; well needed.",
-    "why": "Remote river parcel with owner financing advertised.",
-    "risks": "Boat access only; verify landing rights, currents, water levels and permits. Listing photo bears 2009 MLS date; current condition unknown.",
-    "categories": [
-      "getaway"
-    ],
-    "features": [
-      "waterfront"
-    ],
-    "url": "https://www.landsearch.com/properties/orondo-wa-98843/4981132",
-    "score": 7,
-    "image": "https://cdn.landsearch.com/listings/4QtdW/large/orondo-wa-158661766.jpg",
-    "updated": "2026-11-24",
-    "source": "LandSearch",
-    "added": "2026-11-24",
-    "originalListed": "2026-01-10",
-    "originalDateSource": "https://www.landsearch.com/properties/orondo-wa-98843/4981132",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/orondo-wa-98843/4981132"
-  },
-  {
     "id": "klickitat-canyon-5090270",
     "name": "Klickitat River canyon retreat",
     "location": "Hwy 142, Klickitat, WA",
@@ -409,38 +343,6 @@
     "archived": "2026-12-01",
     "removalReason": "Original listing exceeds four calendar months.",
     "statusSource": "https://www.landsearch.com/properties/klickitat-wa-98628/5090270"
-  },
-  {
-    "id": "bend-island-loop-5427374",
-    "name": "Deschutes canal recreation lot",
-    "location": "17040 Island Loop Way, Bend, OR",
-    "state": "OR",
-    "price": 89500,
-    "acres": 0.44,
-    "water": "Direct canal frontage; connection to Deschutes advertised.",
-    "waterfront": true,
-    "waterType": "river",
-    "buildings": "No buildings advertised.",
-    "utilities": "Utilities unconfirmed; HOA boat launch.",
-    "why": "Small wooded RV or tent getaway advertised.",
-    "risks": "Verify FP zoning, camping restrictions, HOA access, canal levels and swimming safety.",
-    "categories": [
-      "getaway"
-    ],
-    "features": [
-      "waterfront"
-    ],
-    "url": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374",
-    "score": 7.5,
-    "image": "https://cdn.landsearch.com/listings/4VvVD/large/bend-or-181734256.jpg",
-    "updated": "2026-11-24",
-    "source": "LandSearch",
-    "added": "2026-11-24",
-    "originalListed": "2026-07-21",
-    "originalDateSource": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374",
-    "archived": "2026-12-01",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374"
   },
   {
     "id": "sekiu-ozette-5045920",
