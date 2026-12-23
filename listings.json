@@ -5349,5 +5349,125 @@
     "updated": "2026-12-22",
     "source": "Cabo Beach Realty, MLS 24-989",
     "added": "2026-12-22"
+  },
+  {
+    "water": "No documented recreational water access.",
+    "waterfront": false,
+    "waterType": "none",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "updated": "2026-12-22",
+    "added": "2026-12-22",
+    "id": "fr-montsenelle-station-50061-2990",
+    "name": "Former railway station with hangar",
+    "location": "Saint-Jores, Montsenelle, Manche, France",
+    "state": "FR",
+    "price": 202672,
+    "originalCurrency": "EUR",
+    "originalPrice": 189590,
+    "acres": 1.371,
+    "buildings": "Former railway station with 95 m² dwelling, three bedrooms, fitted kitchen, garage/hangar.",
+    "utilities": "Kitchen and bathroom installed; confirm water, sewer, electrical and heating condition.",
+    "why": "Unusual existing home with a large detached garage or workshop.",
+    "risks": "Confirm title, access, wastewater, energy costs and condition; notary fees additional. ECB 2026-12-22: EUR 1 = USD 1.069; USD estimate fluctuates.",
+    "score": 8.1,
+    "source": "Immonot / notarial listing",
+    "url": "https://www.immonot.com/immobilier-notaire/detail/0000012603_50061-2990/achat-maison-a-vendre-50250-montsenelle-manche.html",
+    "image": "https://cdn.notariat.services/immonot/resize-300/jpg/a9b2d3cc1b8c189ee226ad63aef6dce9cb6401e0_20261007183457/maison-en-vente-montsenelle-50250-001.webp"
+  },
+  {
+    "water": "No documented recreational water access.",
+    "waterfront": false,
+    "waterType": "none",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "updated": "2026-12-22",
+    "added": "2026-12-22",
+    "id": "nm-logan-church-11664081",
+    "name": "Former church with large kitchen and gathering hall",
+    "location": "1001 School Street, Logan, Quay County, New Mexico",
+    "state": "NM",
+    "price": 195000,
+    "acres": 0.5,
+    "buildings": "3,952 sq ft former church with 1,800 sq ft sanctuary, kitchen, multiple rooms, two half baths and storage shed.",
+    "utilities": "Forced-air heating, refrigerated cooling and kitchen appliances advertised; verify water/sewer/power service.",
+    "why": "Large existing gathering space suitable for a creative compound subject to permits.",
+    "risks": "Residential conversion, full bathrooms, accessibility, zoning and local community conditions need verification. No waterfront established.",
+    "score": 8,
+    "source": "Terry Real Estate / MyStateMLS",
+    "url": "https://www.mystatemls.com/property/11664081/",
+    "image": "https://0e7ec778196602cb7dbe-c1d777ddfad6549cf6b5aae29641d614.ssl.cf5.rackcdn.com/1166/81/LPHD2/11664081/11664081-LDMRMGRSHBHRQwx9.jpg"
+  },
+  {
+    "water": "No documented recreational water access.",
+    "waterfront": false,
+    "waterType": "none",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "updated": "2026-12-22",
+    "added": "2026-12-22",
+    "id": "co-fowler-church-242840",
+    "name": "1925 church with finished basement",
+    "location": "321 S Main Street, Fowler, Otero County, Colorado",
+    "state": "CO",
+    "price": 100000,
+    "acres": 0.161,
+    "buildings": "2,146 sq ft church building with finished walkout basement and two bedrooms advertised.",
+    "utilities": "Public water and sewer, natural gas heat, evaporative cooling advertised.",
+    "why": "Low asking price for a historic gathering space with utilities already advertised.",
+    "risks": "Fixer; verify zoning, occupancy, bathroom configuration, structural condition and local community conditions.",
+    "score": 8.5,
+    "source": "Keller Williams Performance Realty / Realtor.com",
+    "url": "https://www.realtor.com/realestateandhomes-detail/321-S-Main-St_Fowler_CO_81039_M91815-56545",
+    "image": "https://ap.rdcpix.com/8d0b7b2d9e857fcce15cbb8f0803ef71l-m4053297511rd-w960_h720.webp",
+    "originalListingDate": "2026-10-20"
+  },
+  {
+    "water": "No documented recreational water access.",
+    "waterfront": false,
+    "waterType": "none",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "updated": "2026-12-22",
+    "added": "2026-12-22",
+    "id": "mi-quincy-schoolhouse-26037790",
+    "name": "1881 brick schoolhouse",
+    "location": "801 E Chicago Road, Quincy, Branch County, Michigan",
+    "state": "MI",
+    "price": 94900,
+    "acres": 0.5,
+    "buildings": "1,236 sq ft historic schoolhouse; interior demolition completed per listing.",
+    "utilities": "Utility connections and working plumbing unconfirmed.",
+    "why": "Unusual historic building below $100,000 with space for a creative conversion.",
+    "risks": "Major renovation; confirm permitted occupancy, zoning, structure, utilities, lead/asbestos and local community conditions.",
+    "score": 8.3,
+    "source": "Five Star Real Estate / Realtor.com",
+    "url": "https://www.realtor.com/realestateandhomes-detail/801-E-Chicago-Rd_Quincy_MI_49082_M40544-16644",
+    "image": "https://ap.rdcpix.com/b23344796db4f0aa6b0151ad8d85d4cbl-m1313606935rd-w960_h720.webp",
+    "originalListingDate": "2026-07-22"
   }
 ]
