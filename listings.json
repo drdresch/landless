@@ -5501,5 +5501,188 @@
     "image": "https://cdn.notariat.services/immonot/resize-300/jpg/w17969012184036179_1796901218419/maison-en-vente-avessac-44460-001.webp",
     "updated": "2026-12-22",
     "added": "2026-12-22"
+  },
+  {
+    "id": "or-siletz-river-drive-26-507",
+    "name": "Siletz River former homesite",
+    "location": "386 SW Siletz River Dr, Siletz, Lincoln County, OR",
+    "state": "OR",
+    "price": 165000,
+    "acres": 0.66,
+    "water": "Direct Siletz River frontage advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Red-tagged manufactured home; no entry allowed; removal may be required before closing.",
+    "utilities": "City water advertised in remarks; structured fields say well and septic, with power and sewer available. Confirm actual connections.",
+    "why": "Riverfront redevelopment parcel, reduced December 16 from $175,000; originally $225,000 in March.",
+    "risks": "Verify removal costs, utility discrepancies, floodplain, rebuilding and camping permissions, currents and water quality. Not habitable.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "power-near"
+    ],
+    "url": "https://www.zillow.com/homedetails/386-SW-Siletz-River-Dr-Siletz-OR-97380/60368047_zpid/",
+    "score": 7.5,
+    "image": "https://photos.zillowstatic.com/fp/6fc6998eb89cd08ef1c6f81ab9fcf2f5-cc_ft_960.jpg",
+    "source": "Zillow / Premiere Property Group / LCMLS 26-507",
+    "originalListed": "2026-03-06",
+    "updated": "2026-12-23",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "ca-myers-flat-boy-scout-273641",
+    "name": "Eel River tiny home and outdoor living retreat",
+    "location": "577 Boy Scout Rd, Myers Flat, Humboldt County, CA",
+    "state": "CA",
+    "price": 235000,
+    "acres": 0.43,
+    "water": "Property advertised bordering Eel River; swimming conditions not verified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "400 sq ft tiny home with two sleeping lofts; separate bathroom/laundry area, deck and outdoor shower.",
+    "utilities": "Public water, private irrigation well, electricity, private sewer, backup generator and internet advertised.",
+    "why": "Existing riverside retreat with RV parking and outdoor setup. Reduced from $265,000.",
+    "risks": "Prior MLS described parcel in flood zone; verify current flood exposure, building permits, legal occupancy, river access and water quality. Local safety not independently assessed.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well"
+    ],
+    "url": "https://madronerealty.com/idx/577-Boy-Scout-Road-Myers-Flat-CA-95554-mls_273641?m=20041116171338191496000000",
+    "score": 8.5,
+    "image": "https://photos.zillowstatic.com/fp/c0ba8cbf0e0397c9fa54e54a5596e0b7-cc_ft_576.jpg",
+    "source": "Madrone Realty / Emerald Realty / HAR 273641",
+    "originalListed": "2026-11-02",
+    "updated": "2026-12-23",
+    "added": "2026-12-23"
+  },
+  {
+    "id": "ca-miranda-thomas-rd-272591",
+    "name": "Woodland cabin with spring and seasonal creek",
+    "location": "7923 Thomas Rd, Miranda, Humboldt County, CA",
+    "state": "CA",
+    "price": 175000,
+    "acres": 41,
+    "water": "Spring water and seasonal creek crossing parcel advertised.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "600 sq ft one-bedroom cabin, deck, carport and storage outbuilding; fixer.",
+    "utilities": "Spring water advertised; electricity and wastewater system unconfirmed.",
+    "why": "Large wooded homestead parcel with existing cabin and water source.",
+    "risks": "MLS structured acreage 41; remarks round to 40. Verify survey, spring rights, utility systems, road access, wildfire and building condition; local safety not independently assessed. No confirmed swimming.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "spring",
+      "seasonal"
+    ],
+    "url": "https://www.zillow.com/homedetails/7923-Thomas-Rd-Miranda-CA-95553/463243469_zpid/",
+    "score": 7.5,
+    "image": "https://photos.zillowstatic.com/fp/f00c4b04f8ce78ce1a2fdd9c6b8be6f8-cc_ft_960.jpg",
+    "source": "Zillow / Madrone Realty / HAR 272591",
+    "originalListed": "2026-06-15",
+    "updated": "2026-12-23",
+    "added": "2026-12-23"
+  },
+  {
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "well"
+    ],
+    "updated": "2026-12-23",
+    "added": "2026-11-24",
+    "id": "yreka-klamath-5112587",
+    "name": "Klamath River acreage with wells",
+    "location": "7 Miles Out Klamath River Rd, Yreka, Siskiyou County",
+    "state": "CA",
+    "price": 99500,
+    "acres": 5.47,
+    "water": "Klamath River crosses property; gravel bar advertised.",
+    "utilities": "Existing wells advertised; septic needed; power unknown.",
+    "why": "Reduced-price riverfront parcel adjoining national forest on two sides.",
+    "risks": "Verify access, well yield, flood exposure, permits, local community suitability and swimming conditions.",
+    "url": "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587",
+    "score": 8.8,
+    "image": "https://cdn.landsearch.com/listings/4RFhz/large/yreka-ca-182140956.jpg",
+    "source": "LandSearch / The River Connection Realty / SAR 20260264",
+    "originalListed": "2026-03-17",
+    "originalDateSource": "https://www.landsearch.com/properties/7-miles-out-klamath-river-rd-yreka-ca-96097/5112587"
+  },
+  {
+    "id": "orondo-columbia-4981132",
+    "name": "Columbia River boat-access acreage",
+    "location": "Parcel 27231010003, Orondo, WA",
+    "state": "WA",
+    "price": 99900,
+    "acres": 20,
+    "water": "400+ feet of Columbia River frontage advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "utilities": "Off-grid; well needed.",
+    "why": "Remote river parcel with owner financing advertised.",
+    "risks": "Boat access only; verify landing rights, currents, water levels and permits. Listing photo bears 2009 MLS date; current condition unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/orondo-wa-98843/4981132",
+    "score": 7,
+    "image": "https://cdn.landsearch.com/listings/4QtdW/large/orondo-wa-158661766.jpg",
+    "updated": "2026-12-23",
+    "source": "LandSearch",
+    "added": "2026-11-24",
+    "originalListed": "2026-01-10",
+    "originalDateSource": "https://www.landsearch.com/properties/orondo-wa-98843/4981132"
+  },
+  {
+    "id": "bend-island-loop-5427374",
+    "name": "Deschutes canal recreation lot",
+    "location": "17040 Island Loop Way, Bend, OR",
+    "state": "OR",
+    "price": 89500,
+    "acres": 0.44,
+    "water": "Direct canal frontage; connection to Deschutes advertised.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "No buildings advertised.",
+    "utilities": "Utilities unconfirmed; HOA boat launch.",
+    "why": "Small wooded RV or tent getaway advertised.",
+    "risks": "Verify FP zoning, camping restrictions, HOA access, canal levels and swimming safety.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374",
+    "score": 7.5,
+    "image": "https://cdn.landsearch.com/listings/4VvVD/large/bend-or-181734256.jpg",
+    "updated": "2026-12-23",
+    "source": "LandSearch",
+    "added": "2026-11-24",
+    "originalListed": "2026-07-21",
+    "originalDateSource": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374"
   }
 ]
