@@ -5469,5 +5469,37 @@
     "url": "https://www.realtor.com/realestateandhomes-detail/801-E-Chicago-Rd_Quincy_MI_49082_M40544-16644",
     "image": "https://ap.rdcpix.com/b23344796db4f0aa6b0151ad8d85d4cbl-m1313606935rd-w960_h720.webp",
     "originalListingDate": "2026-07-22"
+  },
+  {
+    "id": "fr-avessac-station-35066-847",
+    "name": "Former railway station and outbuildings",
+    "location": "Avessac, Loire-Atlantique, France",
+    "state": "FR",
+    "price": 169811,
+    "originalCurrency": "EUR",
+    "originalPrice": 158850,
+    "acres": 3.612,
+    "water": "Well advertised; no recreational water access documented.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Former station now residential, 133 m², advertised five bedrooms, garage and separate outbuilding.",
+    "utilities": "Well and electric heating advertised; insulation, electrical and heating work needed. Wastewater unconfirmed.",
+    "why": "Former railway station on more than 3.6 acres with extra buildings.",
+    "risks": "Renovation, fibercement roofing on garage (check asbestos), legal access, wastewater and title need checking. ECB 2026-12-22: EUR 1 = USD 1.069; USD estimate fluctuates.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "well"
+    ],
+    "score": 8.6,
+    "source": "Immonot / notarial listing",
+    "url": "https://www.immonot.com/immobilier-notaire/detail/0000011801__w17969012184036179/achat-maison-a-vendre-44460-avessac-loire-atlantique.html",
+    "image": "https://cdn.notariat.services/immonot/resize-300/jpg/w17969012184036179_1796901218419/maison-en-vente-avessac-44460-001.webp",
+    "updated": "2026-12-22",
+    "added": "2026-12-22"
   }
 ]
