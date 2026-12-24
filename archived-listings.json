@@ -549,42 +549,6 @@
     "statusSource": "https://www.realtor.com/realestateandhomes-detail/Highway-96-Lots-71-30_Horse-Creek_CA_96050_M90399-64682"
   },
   {
-    "id": "s-pike-washtucna-wa",
-    "name": "Eleven-lot mobile-home compound",
-    "location": "0 S Pike St, Washtucna, Adams County",
-    "state": "WA",
-    "price": 250000,
-    "acres": 2.13,
-    "water": "No waterfront.",
-    "waterfront": false,
-    "waterType": "none",
-    "buildings": "Eleven lots sold together, several unconnected mobile homes included.",
-    "utilities": "Listing reports public water and sewer connections, but mobile homes not connected; verify service to each lot.",
-    "why": "Eleven individual lots could suit a small group compound or RV/mobile-home project, subject to approval.",
-    "risks": "At maximum budget; existing mobile homes lack foundations and utility connections; confirm title to all lots, zoning, permits and actual infrastructure.",
-    "categories": [
-      "retirement",
-      "income"
-    ],
-    "features": [
-      "multi-parcel",
-      "buildings",
-      "park",
-      "oddity"
-    ],
-    "url": "https://beyondwa.com/property/0-s-pike-street-washtucna-wa-99371-2482568/",
-    "score": 8.4,
-    "image": "https://d1kle71b38om0c.cloudfront.net/3578742/photo_0.jpg",
-    "updated": "2026-11-22",
-    "source": "Beyond Real Estate / NWMLS #2482568",
-    "added": "2026-11-22",
-    "originalListed": "2026-02-19",
-    "originalDateSource": "https://www.nwmls.com/home-details/0-s-pike-street-washtucna-wa-99371/aNDa4I1PaO5",
-    "archived": "2026-12-02",
-    "removalReason": "Original listing exceeds four calendar months.",
-    "statusSource": "https://www.nwmls.com/home-details/0-s-pike-street-washtucna-wa-99371/aNDa4I1PaO5"
-  },
-  {
     "id": "34329-shaver-springs-auberry-ca-5584944",
     "name": "Shaver Springs swimming-hole homesite",
     "location": "34329 Shaver Springs Road, Auberry, Fresno County",

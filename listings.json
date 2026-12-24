@@ -5684,5 +5684,139 @@
     "added": "2026-11-24",
     "originalListed": "2026-07-21",
     "originalDateSource": "https://www.landsearch.com/properties/17040-island-loop-way-bend-or-97707/5427374"
+  },
+  {
+    "id": "es-cangas-de-onis-mill-ri3013",
+    "name": "Historic mill and farmhouse near Covadonga",
+    "location": "Cangas de Onís, Asturias, Spain",
+    "state": "ES",
+    "price": 74746,
+    "originalPrice": 70000,
+    "originalCurrency": "EUR",
+    "acres": 1.359,
+    "water": "Historic mill beside pictured watercourse; water rights unverified.",
+    "waterfront": false,
+    "waterType": "historic mill",
+    "buildings": "Existing 250 m² farmhouse with two bedrooms, one bathroom, and separate stone mill.",
+    "utilities": "Road access advertised; electricity, drinking water and sanitation unverified.",
+    "why": "Historic mill and farmhouse across three parcels totaling 5,500 m².",
+    "risks": "Both buildings need restoration. Verify title, occupancy, water rights and flood exposure. Swimming and temperature unverified. ECB 1.0678 USD/EUR on 2026-12-23; conversion can change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "multi-parcel"
+    ],
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/cangas-de-onis/cangas-de-onis/182529103/d",
+    "score": 8.5,
+    "image": "https://static.fotocasa.es/images/ads/3addeed0-4ec7-4c2b-9546-a597d27f3791?rule=web_482x269_ar",
+    "updated": "2026-12-24",
+    "added": "2026-12-23",
+    "source": "Veri Corral RI3013 via Fotocasa"
+  },
+  {
+    "id": "wi-rio-church-2037089",
+    "name": "1890 church with large gathering hall",
+    "location": "514 Lincoln Ave, Rio, Columbia County, Wisconsin",
+    "state": "WI",
+    "price": 200000,
+    "acres": 1.07,
+    "water": "No recreational water access advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "4,000 sq ft former church plus approximately 2,500 sq ft lower level, kitchen area, two half baths and detached garage; no bedrooms advertised.",
+    "utilities": "Municipal water and sewer, forced-air heating and central air advertised.",
+    "why": "Large historic gathering space with infrastructure on over an acre.",
+    "risks": "As-is. R-2 multifamily zoning advertised; verify occupancy permits, title, conversion costs, post-church taxes and community suitability.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.coldwellbankerhomes.com/wi/rio/514-lincoln-ave/pid_74971885/",
+    "score": 8.3,
+    "image": "https://m.cbhomes.com/p/173/2037089/3effC7bc408A4e5/pds23tp.webp",
+    "updated": "2026-12-24",
+    "added": "2026-12-23",
+    "source": "Reierson Realty / SCWMLS 2037089 via Coldwell Banker",
+    "originalListed": "2026-12-03",
+    "originalDateSource": "https://www.oldhousedreams.com/2026/12/03/c-1890-church-in-rio-wi/"
+  },
+  {
+    "id": "ca-hayfork-s-meadow-26-6866",
+    "name": "Barker Creek cabin and greenhouse compound",
+    "location": "390 S Meadow Lane, Hayfork, Trinity County, California",
+    "state": "CA",
+    "price": 125000,
+    "acres": 4.21,
+    "water": "Year-round Barker Creek borders the advertised parcel; swimming suitability and rights unverified.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "480 sq ft one-bedroom house, greenhouse, large outbuilding, storage container, two travel trailers and school bus used as storage.",
+    "utilities": "Well reportedly 5 GPM, septic, power, multiple storage tanks, mini-split.",
+    "why": "Existing compact home with creek, cultivation infrastructure and several auxiliary structures below $150K.",
+    "risks": "Verify boundaries, well yield and potability, septic, legal dwelling and outbuilding permits, trailer occupancy, creek rights, flood and wildfire exposure. No swimming or water temperature confirmation.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well",
+      "septic",
+      "tank",
+      "cultivation",
+      "oddity"
+    ],
+    "url": "https://www.nsrtrinity.com/home/detail-76_20310013-390-S-Meadow-Lane-Hayfork-CA-96041",
+    "score": 8.8,
+    "image": "https://cdn.photos.sparkplatform.com/sha/20261113234808434884000000-o.jpg",
+    "updated": "2026-12-24",
+    "added": "2026-12-24",
+    "source": "North State Realty / Shasta MLS 26-6866",
+    "originalListed": "2026-11-13",
+    "originalDateSource": "https://www.exprealty.com/hayfork-ca-real-estate/390-s-meadow-ln"
+  },
+  {
+    "id": "s-pike-washtucna-wa",
+    "name": "Eleven-lot mobile-home compound",
+    "location": "0 S Pike St, Washtucna, Adams County",
+    "state": "WA",
+    "price": 250000,
+    "acres": 2.13,
+    "water": "No waterfront.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Eleven lots sold together, several unconnected mobile homes included.",
+    "utilities": "Listing reports public water and sewer connections, but mobile homes not connected; verify service to each lot.",
+    "why": "Eleven individual lots could suit a small group compound or RV/mobile-home project, subject to approval.",
+    "risks": "At maximum budget; existing mobile homes lack foundations and utility connections; confirm title to all lots, zoning, permits and actual infrastructure.",
+    "categories": [
+      "retirement",
+      "income"
+    ],
+    "features": [
+      "multi-parcel",
+      "buildings",
+      "park",
+      "oddity"
+    ],
+    "url": "https://beyondwa.com/property/0-s-pike-street-washtucna-wa-99371-2482568/",
+    "score": 8.4,
+    "image": "https://d1kle71b38om0c.cloudfront.net/3578742/photo_0.jpg",
+    "updated": "2026-12-24",
+    "source": "Beyond Real Estate / NWMLS #2482568",
+    "added": "2026-11-22",
+    "originalListed": "2026-02-19",
+    "originalDateSource": "https://www.nwmls.com/home-details/0-s-pike-street-washtucna-wa-99371/aNDa4I1PaO5",
+    "statusSource": "https://www.nwmls.com/home-details/0-s-pike-street-washtucna-wa-99371/aNDa4I1PaO5",
+    "statusChecked": "2026-12-24"
   }
 ]
