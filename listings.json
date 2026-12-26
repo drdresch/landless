@@ -1284,7 +1284,7 @@
     "name": "Normandy village school and stone house",
     "location": "Moulines, Manche, Normandy, France",
     "state": "FR",
-    "price": 163410,
+    "price": 160425,
     "originalCurrency": "EUR",
     "originalPrice": 150000,
     "acres": 0.7398,
@@ -1294,7 +1294,7 @@
     "buildings": "110 m² stone house, two former classrooms (largest nearly 60 m²), former playground and outbuilding.",
     "utilities": "Oil central heating and double glazing advertised; water, electricity and sanitation details to verify.",
     "why": "Former village school with existing living quarters and classroom spaces for a potential studio or workshop. Broker marks listing as new.",
-    "risks": "€150,000 converted at ECB rate 1 EUR = 1.0894 USD on Nov 30, 2026. House advertised habitable but needs modernization; classrooms need renovation and change of use may require permission. Bedroom count inconsistent in advertisement; confirm layout and title.",
+    "risks": "€150,000 converted at ECB rate 1 EUR = 1.0695 USD on Dec 24, 2026. House advertised habitable but needs modernization; classrooms need renovation and change of use may require permission. Bedroom count inconsistent in advertisement; confirm layout and title.",
     "categories": [
       "getaway",
       "homestead",
@@ -1307,7 +1307,7 @@
     "url": "https://www.leggett-immo.com/acheter-vendre-une-maison/view/A48717EMM50/maison-a-vendre-a-moulines-manche-basse-normandie-france",
     "score": 9,
     "image": "https://image.hestia.immo/A4HEpHgHF43dQ0R6YEkAeny71t-JeePs58-8-9AjO8s/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0xMS9ET0NZQUZZOFAzNjYucG5n.jpg",
-    "updated": "2026-11-30",
+    "updated": "2026-12-26",
     "source": "Leggett Immobilier",
     "added": "2026-11-30"
   },
@@ -6033,5 +6033,158 @@
     "source": "Whitetail Properties / Jerrod Meyer",
     "added": "2026-12-24",
     "updated": "2026-12-25"
+  },
+  {
+    "id": "es-beariz-lebozan-village-1432",
+    "name": "Nine-house historic stone compound in Lebozán",
+    "location": "Lebozán, Beariz, Ourense, Galicia, Spain",
+    "state": "ES",
+    "price": 133688,
+    "originalPrice": 125000,
+    "originalCurrency": "EUR",
+    "acres": 0.15246,
+    "water": "Natural spring advertised; nearby stream, direct frontage unverified.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Nine existing stone houses totaling approximately 866 square meters of construction, including former pharmacy, bar, ovens and granaries.",
+    "utilities": "Municipal water, sewer and electricity advertised; operational condition unverified.",
+    "why": "Historic multi-building compound with communal living potential.",
+    "risks": "Extensive restoration required; not nine move-in-ready homes. Verify individual parcel titles, residential permissions, structural condition, utility connections and spring rights. Sale does not include entire municipality. Some marketing images elsewhere are AI edited. EUR 1 = USD 1.0695, ECB December 24 2026; conversion may change.",
+    "categories": [
+      "towns",
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.grupocountryhomes.com/propiedad/1432-aldea-en-lebozan-ourense",
+    "score": 9,
+    "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/1432/imagenes/11-1432-674f33886892b-sm.webp",
+    "source": "Grupo Country Homes 1432",
+    "added": "2026-12-25",
+    "updated": "2026-12-26"
+  },
+  {
+    "id": "az-golden-valley-macayo-043001",
+    "name": "Solar-powered off-grid RV retreat",
+    "location": "6058 Macayo Drive, Golden Valley, Mohave County, Arizona",
+    "state": "AZ",
+    "price": 116500,
+    "acres": 1.11,
+    "water": "Hauled water; no direct recreational water frontage.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Permitted carport and lean-to, storage container, fenced courtyard and outdoor kitchen.",
+    "utilities": "Advertised 10 kW solar system, RV electrical hookup, septic and water storage totes.",
+    "why": "Established off-grid desert basecamp with infrastructure and reduced price.",
+    "risks": "Verify parcel title, permits, access, hauled-water availability, heat exposure, RV occupancy regulations and local community suitability.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "septic",
+      "solar"
+    ],
+    "url": "https://www.coldwellbankerhomes.com/az/golden-valley/6058-macayo-dr/pid_74256550/",
+    "score": 8,
+    "image": "https://ap.rdcpix.com/aa60a9e50b39770100d54b975f33b093l-m838591102rd-w960_h720.webp",
+    "source": "Kingman Home Realty / Momentum MLS 043001",
+    "added": "2026-12-25",
+    "updated": "2026-12-26"
+  },
+  {
+    "id": "fr-saint-sauveur-mill-a42495fcl29",
+    "name": "Five-level watermill with attached residence",
+    "location": "Saint-Sauveur, Finistère, Brittany, France",
+    "state": "FR",
+    "price": 219461,
+    "originalPrice": 205200,
+    "originalCurrency": "EUR",
+    "acres": 1.522,
+    "water": "Mill channel and riverside setting with advertised water rights; surveyed boundaries unverified.",
+    "waterfront": false,
+    "waterType": "mill channel",
+    "buildings": "Existing 95 square meter three-bedroom residence, five-level former mill and stone garage.",
+    "utilities": "Water, electricity and septic advertised.",
+    "why": "Historic mill with existing accommodation, meadow and potential for small-scale hydroelectric generation.",
+    "risks": "Roof infiltration and substantial restoration required. Verify title, water rights, hydroelectric permissions, flood exposure and sanitation. ECB exchange rate 1.0695 USD/EUR on 2026-12-24; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "septic"
+    ],
+    "url": "https://www.frenchestateagents.com/french-property-for-sale/view/A42495FCL29/mill-for-sale-saint-sauveur-finistere",
+    "score": 9,
+    "image": "https://image.hestia.immo/ha2YgOhITgEsT-4I58wmA_nOCS4u9unvwJZhxk2Y7nQ/w:800/h:600/rt:fit/dpr:1/el:false/ex:false/mb:0/aHR0cHM6Ly9jZG4uaGVzdGlhLmltbW8vaW1hZ2UvVEVOM1hQTkMvMjAyNi0wMS9ET0M0OVJYMjgxRjUud2VicA.jpg",
+    "source": "Leggett Immobilier A42495FCL29",
+    "added": "2026-12-24",
+    "updated": "2026-12-26"
+  },
+  {
+    "id": "mi-marenisco-stateline-lake-50214518",
+    "name": "Stateline Lake rustic cabin and dock",
+    "location": "13797 Stateline Lake Road, Marenisco, Gogebic County, Michigan",
+    "state": "MI",
+    "price": 210000,
+    "acres": 1.6,
+    "water": "202 feet of advertised Stateline Lake frontage; full recreation lake and dock.",
+    "waterfront": true,
+    "waterType": "lake",
+    "buildings": "444 square foot rustic studio cabin built in 1959.",
+    "utilities": "Electricity and propane advertised; no water or sewer service advertised.",
+    "why": "Existing waterfront cabin with substantial lake frontage and multiple price reductions.",
+    "risks": "Verify surveyed frontage, dock permissions, sanitation, seasonal access, winter conditions and local community suitability. Water temperature and swimming safety unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.realtor.com/realestateandhomes-detail/13797-Stateline-Lake-Rd_Marenisco_MI_49947_M94262-95951",
+    "score": 8.2,
+    "image": "https://ap.rdcpix.com/0bff241137d6c7e539f0f9a197ec9ceel-m1727189497rd-w960_h720.webp",
+    "source": "First Weber / Upper Peninsula MLS 50214518",
+    "added": "2026-12-25",
+    "updated": "2026-12-26"
+  },
+  {
+    "id": "ca-weaverville-union-ridge-26-6071",
+    "name": "20-acre mountain retreat with star dome",
+    "location": "3590 Union Ridge Road, Weaverville, Trinity County, California",
+    "state": "CA",
+    "price": 140000,
+    "acres": 20,
+    "water": "No recreational waterfront advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Three-bedroom, two-bath home with tree damage and no certificate of occupancy; separate star dome structure.",
+    "utilities": "Permitted well and septic, water storage tank, off-grid generator and propane heat advertised.",
+    "why": "Unusual dome and substantial improved acreage with mountain views; asking price reduced.",
+    "risks": "Cash sale. No certificate of occupancy; verify repair costs, permits, title, road access, wildfire risk and water supply. Swimming access not established.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "well",
+      "septic"
+    ],
+    "url": "https://www.zillow.com/homedetails/3590-Union-Ridge-Rd-Weaverville-CA-96093/449020868_zpid/",
+    "score": 8.4,
+    "image": "https://photos.zillowstatic.com/fp/74f9aa5c174eea41d198d08258297705-cc_ft_960.jpg",
+    "source": "Shasta MLS 26-6071",
+    "added": "2026-12-26",
+    "updated": "2026-12-26"
   }
 ]
