@@ -6186,5 +6186,318 @@
     "source": "Shasta MLS 26-6071",
     "added": "2026-12-26",
     "updated": "2026-12-26"
+  },
+  {
+    "id": "es-guitiriz-sinde-farmstead-2883",
+    "name": "Stone farmstead with barns and watermill",
+    "location": "Guitiriz, Lugo, Galicia, Spain",
+    "state": "ES",
+    "price": 80213,
+    "acres": 2.0537,
+    "water": "One advertised parcel extends to a stream with an old mill.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Existing three-bedroom stone house, barns, livestock buildings, granary, bread oven, cellar and small mill; 725 m² total construction.",
+    "utilities": "Existing kitchen and bathroom; operational water, electricity and sanitation unverified.",
+    "why": "Extensive historic multi-building compound at a low asking price.",
+    "risks": "Full restoration required. Verify parcel titles, surveyed frontage, water rights, flooding, residential permissions and utilities. Swimming suitability unknown. ECB 2026-12-24 rate 1.0695 USD/EUR; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity",
+      "multi-parcel"
+    ],
+    "url": "https://www.grupocountryhomes.com/propiedad/2883-casa-de-aldea-a-restaurar-con-terreno-alpendres-y-molino-en-guitiriz",
+    "score": 9,
+    "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2883/imagenes/DJI-20260227172534-0151-D-69ba7fe623d0d-sm.webp",
+    "source": "Grupo Country Homes 2883",
+    "added": "2026-12-26",
+    "updated": "2026-12-27",
+    "originalPrice": 75000,
+    "originalCurrency": "EUR"
+  },
+  {
+    "id": "es-silleda-two-houses-mill-2475",
+    "name": "Two stone houses, watermill and private woodland",
+    "location": "Silleda, Pontevedra, Galicia, Spain",
+    "state": "ES",
+    "price": 212831,
+    "acres": 1.865,
+    "water": "Advertised stream forming property boundary with stone mill.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Two existing stone houses, three adjoining outbuildings, granary and watermill; 538 m² total construction.",
+    "utilities": "Existing kitchen and bathroom; operational connections unverified.",
+    "why": "Distinctive compound with woodland and stream frontage near Santiago.",
+    "risks": "Restoration required. Verify surveyed frontage, title, water and mill rights, structural condition, sanitation and residential permissions. Swimming unknown. ECB 2026-12-24 rate 1.0695 USD/EUR; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.grupocountryhomes.com/propiedad/2475-dos-casas-de-piedra-con-molino-horreo-y-bosque-en-silleda",
+    "score": 8.6,
+    "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2475/imagenes/8-2475-crop-2-68dbcb26c6a9b-sm.webp",
+    "source": "Grupo Country Homes 2475",
+    "added": "2026-12-26",
+    "updated": "2026-12-27",
+    "originalPrice": 199000,
+    "originalCurrency": "EUR"
+  },
+  {
+    "id": "pr-utuado-caniaco-pr9123555",
+    "name": "Lago Dos Bocas lake-view mountain house",
+    "location": "KM 66.2 PR-123, Caniaco, Utuado, Puerto Rico",
+    "state": "PR",
+    "price": 119000,
+    "acres": 0.1819,
+    "water": "Lake views; pier reportedly 1.4 miles away. No direct frontage.",
+    "waterfront": false,
+    "waterType": "nearby lake",
+    "buildings": "Two-bedroom one-bathroom concrete residence built in 1980 with covered parking and balcony.",
+    "utilities": "Municipal water and electricity, cistern and septic advertised; verify operation.",
+    "why": "Affordable mountain residence with lake views, reduced from $130000.",
+    "risks": "Sold as-is. Verify advertised fee-simple ownership, roof, wastewater, landslide and hurricane exposure, access and pier reopening. Swimming unverified.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings",
+      "tank",
+      "septic"
+    ],
+    "url": "https://www.trulia.com/home/km-66-2-prairie-rd-123-utuado-pr-00641-464706602",
+    "score": 7.8,
+    "image": "https://www.trulia.com/pictures/thumbs_5/zillowstatic/fp/9bf4191bbf0afdd28a21934637611514-full.webp",
+    "source": "Valhalla Real Estate / Stellar MLS PR9123555",
+    "added": "2026-12-26",
+    "updated": "2026-12-27",
+    "originalCurrency": "USD",
+    "originalListed": "2026-08-20",
+    "originalDateSource": "https://www.trulia.com/home/km-66-2-prairie-rd-123-utuado-pr-00641-464706602"
+  },
+  {
+    "id": "pr-yabucoa-guayabota-68249",
+    "name": "Riverside mountain retreat with wooden terrace",
+    "location": "182 Guayabota, Yabucoa, Puerto Rico",
+    "state": "PR",
+    "price": 145000,
+    "acres": 2.5,
+    "water": "River access and views advertised; beaches reportedly 15 minutes away.",
+    "waterfront": false,
+    "waterType": "river access",
+    "buildings": "Existing 900 sq ft one-bedroom two-bathroom home built in 2013, terrace and carport.",
+    "utilities": "Water connection advertised; electricity and wastewater require verification.",
+    "why": "Tropical retreat with substantial acreage and advertised river access.",
+    "risks": "Cash sale. Verify title, river boundaries and legal access, flooding, landslide and hurricane exposure, utilities, permits and swimming suitability. No confirmed direct deeded frontage.",
+    "categories": [
+      "getaway",
+      "retirement",
+      "homestead"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://www.homes.com/property/182-guayabota-yabucoa-pr/4yq9h6m4d32hb/",
+    "score": 9,
+    "image": "https://images.homes.com/listings/214/3432363425-625821242/182-guayabota-yabucoa-pr-buildingphoto-6.jpg",
+    "source": "Universal Realty / Xposure MLS 68249",
+    "added": "2026-12-25",
+    "updated": "2026-12-27",
+    "originalCurrency": "USD",
+    "originalListed": "2026-12-19",
+    "originalDateSource": "https://www.homes.com/property/182-guayabota-yabucoa-pr/4yq9h6m4d32hb/"
+  },
+  {
+    "id": "or-eagle-creek-melody-island-263223979",
+    "name": "Clackamas River Melody Island acreage",
+    "location": "Melody Island, Eagle Creek, Clackamas County, Oregon",
+    "state": "OR",
+    "price": 95000,
+    "acres": 4.4,
+    "water": "Advertised direct Clackamas River access from northern portion of Melody Island.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "None advertised.",
+    "utilities": "No utilities verified.",
+    "why": "Unusual wooded river island recreational acreage near Portland under $100000.",
+    "risks": "Verify parcel boundaries, legal access, boat landing, flooding, camping and building permissions, currents and seasonal swimming conditions. Not the entire island.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "oddity"
+    ],
+    "url": "https://www.rockwellrealestate.com/property/263223979/",
+    "score": 9.5,
+    "image": "https://property-images.realgeeks.com/orreg/d355778173b5b093cfb21e61f3168aa7.jpg",
+    "source": "John L. Scott / RMLS 263223979",
+    "added": "2026-12-26",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "fr-moulins-la-marche-station-52975449",
+    "name": "Former railway station with residential accommodation",
+    "location": "Moulins-la-Marche, Orne, Normandy, France",
+    "state": "FR",
+    "price": 131549,
+    "acres": 1.317,
+    "water": "No recreational water frontage advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Converted 71 m² railway station with two bedrooms, separate room and several outbuildings.",
+    "utilities": "Electric heating, fireplace and septic advertised. Verify water connection.",
+    "why": "Unusual historic railway property with existing accommodation and over an acre.",
+    "risks": "Energy class G; estimated annual energy costs EUR3160–4290. Verify structural condition, title, residential permissions and sanitation. ECB 2026-12-24 rate 1.0695 USD/EUR; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "septic"
+    ],
+    "url": "https://www.laforet.com/agence-immobiliere/l-aigle/acheter/moulins-la-marche/maison-3-pieces-52975449",
+    "score": 8.5,
+    "image": "https://www.laforet.com/glide/office9/laforet_laigle_kna/catalog/images/pr_p/5/2/9/7/5/4/4/9/52975449a.jpg?fit=crop&fm=webp&h=600&q=75&s=72f4e6764255fc8d5f100265e5d83a64&v=1795772802&w=700",
+    "source": "Laforêt L'Aigle 52975449",
+    "added": "2026-12-26",
+    "updated": "2026-12-27",
+    "originalPrice": 123000,
+    "originalCurrency": "EUR"
+  },
+  {
+    "id": "co-craig-sycamore-193997",
+    "name": "Ten-acre mountain cabin with seasonal creek",
+    "location": "276 Sycamore Road Lot 288, Craig, Moffat County, Colorado",
+    "state": "CO",
+    "price": 150000,
+    "acres": 10,
+    "water": "Seasonal creek advertised crossing property.",
+    "waterfront": true,
+    "waterType": "seasonal creek",
+    "buildings": "Furnished 1536 sq ft three-bedroom cabin built in 2001; no bathroom advertised.",
+    "utilities": "Off-grid; propane appliances. Water, electricity and wastewater unverified.",
+    "why": "Mountain retreat with acreage, reduced from $179900.",
+    "risks": "Winter access may require snowmobile. Verify sanitation, water rights, occupancy, wildfire and community suitability. No confirmed swimming access.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "waterfront",
+      "seasonal"
+    ],
+    "url": "https://www.zillow.com/homedetails/276-Sycamore-Rd-LOT-288-Craig-CO-81625/455305103_zpid/",
+    "score": 8,
+    "image": "https://photos.zillowstatic.com/fp/af9730ff741bfa027b97956e4f4c8e81-cc_ft_576.jpg",
+    "source": "MLS 193997 / Zillow",
+    "added": "2026-12-26",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "ny-northumberland-leonard-church-12019405",
+    "name": "1860 former church and assembly hall",
+    "location": "13 Leonard Street, Gansevoort, Saratoga County, New York",
+    "state": "NY",
+    "price": 150000,
+    "acres": 0.4,
+    "water": "Private well; no recreational frontage.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "2998 sq ft former church, assembly hall, full basement, porch and parking.",
+    "utilities": "Drilled well, septic, natural gas heat and 200-plus amp service advertised.",
+    "why": "Historic assembly building with potential communal or mixed-use redevelopment.",
+    "risks": "Confirm legal residential conversion, zoning, accessibility, fire code, title, structure and utility capacity. Residential and commercial descriptions differ.",
+    "categories": [
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "well",
+      "septic"
+    ],
+    "url": "https://www.redfin.com/NY/Gansevoort/13-Leonard-St-12831/home/73326616",
+    "score": 8.1,
+    "image": "https://ssl.cdn-redfin.com/photo/175/bigphoto/418/202628418_10_0.jpg",
+    "source": "Howard Hanna Capital / MLS 12019405, 202628379 and 202628418",
+    "added": "2026-12-26",
+    "updated": "2026-12-27"
+  },
+  {
+    "id": "ny-falconer-everett-church-r1719767",
+    "name": "Stone church with stained glass and slate roof",
+    "location": "309 W Everett Street, Falconer, Chautauqua County, New York",
+    "state": "NY",
+    "price": 150000,
+    "acres": 0.46,
+    "water": "Municipal water; no recreational frontage.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "1951 stone church of 5477 sq ft with sanctuary, choir loft, kitchenette, two half bathrooms and parking.",
+    "utilities": "Public water and sewer, natural gas hot water baseboard heating.",
+    "why": "Large distinctive building with infrastructure.",
+    "risks": "Advertised restrictive covenants must be reviewed. Verify permitted uses, residential conversion, title, structure and code compliance.",
+    "categories": [
+      "getaway",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://exitrealty.com/listing/97ABHFooNAPj46WS3j34i/309-w-everett-street-ellicott-ny-14733",
+    "score": 7.8,
+    "image": "https://photos.prod.cirrussystem.net/790/074315427e5a175847712f03dff7089c/4264331757.jpeg?d=1024",
+    "source": "Century 21 Turner Brokers / MLS R1719767",
+    "added": "2026-12-26",
+    "updated": "2026-12-27",
+    "originalListed": "2026-10-10",
+    "originalDateSource": "https://exitrealty.com/listing/97ABHFooNAPj46WS3j34i/309-w-everett-street-ellicott-ny-14733"
+  },
+  {
+    "id": "wa-cougar-phyllis-ann-2397082",
+    "name": "Lewis River solar cabin with well",
+    "location": "2 Phyllis Ann Block Court, Cougar, Skamania County, Washington",
+    "state": "WA",
+    "price": 185000,
+    "acres": 2.15,
+    "water": "Over 200 ft high-bank Lewis River frontage advertised; deeded access listed, practical river descent unverified.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "16 x 12 ft dry cabin.",
+    "utilities": "Solar, individual drilled well; no grid electricity or sewer advertised.",
+    "why": "Older active off-grid river cabin with Mount St. Helens views; reduced from $195000.",
+    "risks": "High bank and cliffs; confirm safe access, water rights, septic and building permits, road access, winter conditions and HOA ($25/month). Swimming unverified. Neighboring lot separately offered.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well",
+      "solar"
+    ],
+    "url": "https://www.redfin.com/WA/Cougar/2-Phyllis-Ann-Block-CT-98616/home/196168614",
+    "score": 8.8,
+    "image": "https://ssl.cdn-redfin.com/photo/1/mbphotov3/082/genMid.2397082_8_1.jpg",
+    "source": "Woodland Real Estate LLC / NWMLS 2397082",
+    "added": "2026-12-27",
+    "updated": "2026-12-27",
+    "originalListed": "2025-06-23",
+    "originalDateSource": "https://www.windermeremidtowncollective.com/listing/nwmls-2397082/2-Phyllis-Ann-Block-Ct-Cougar-WA-98616"
   }
 ]
