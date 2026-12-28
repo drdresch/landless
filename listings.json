@@ -6499,5 +6499,253 @@
     "updated": "2026-12-27",
     "originalListed": "2025-06-23",
     "originalDateSource": "https://www.windermeremidtowncollective.com/listing/nwmls-2397082/2-Phyllis-Ann-Block-Ct-Cougar-WA-98616"
+  },
+  {
+    "id": "es-o-corgo-creek-farmstead-2787",
+    "name": "Six-bedroom stone farmstead with creek and barns",
+    "location": "O Corgo, Lugo, Galicia, Spain",
+    "state": "ES",
+    "price": 122993,
+    "originalPrice": 115000,
+    "originalCurrency": "EUR",
+    "acres": 3.7914,
+    "water": "Advertised creek crossing property. River bathing beach reportedly 15 minutes away.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Existing six-bedroom two-bathroom stone residence, barns, garage, bread oven and ancillary buildings. Approximately 861 square meters total construction.",
+    "utilities": "Operational utility connections unverified.",
+    "why": "Large historic multi-building compound with acreage and creek under $125000.",
+    "risks": "Interior renovation required. Roof described as sound by broker, independently unverified. Verify title, water rights, boundaries, structural condition, utilities, flood risk and swimming conditions. ECB reference rate 1.0695 USD/EUR on 2026-12-24; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.grupocountryhomes.com/propiedad/2787-casa-de-piedra-a-restaurar-con-alpendres-y-riachuelo-en-o-corgo",
+    "score": 9,
+    "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2787/imagenes/22-2787-699ee40c416fd-sm.webp",
+    "source": "Grupo Country Homes 2787",
+    "added": "2026-12-27",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "es-vilar-de-barrio-river-house-2902",
+    "name": "Stone village house with barn near Arnoia River",
+    "location": "Vilar de Barrio, near Maceda, Ourense, Galicia, Spain",
+    "state": "ES",
+    "price": 80213,
+    "originalPrice": 75000,
+    "originalCurrency": "EUR",
+    "acres": 0.3237,
+    "water": "Arnoia River nearby; no verified direct frontage or swimming access.",
+    "waterfront": false,
+    "waterType": "nearby river",
+    "buildings": "Existing 170 square meter three-bedroom one-bathroom house, approximately 60 square meter barn, granary and chicken coop.",
+    "utilities": "Operational utility connections unverified.",
+    "why": "Affordable historic home and additional buildings near river.",
+    "risks": "Renovation required. Two separate parcels approximately 40 meters apart. Confirm municipality and surveyed area; older syndicated listing differs from current broker's 1310 square meters. Verify title, access, structural condition and utilities. ECB reference rate 1.0695 USD/EUR on 2026-12-24; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity",
+      "multi-parcel"
+    ],
+    "url": "https://www.grupocountryhomes.com/propiedad/2902-casa-a-reformar-junto-al-rio-con-terreno-galpon-y-horreo-en-vilar-de-barrio",
+    "score": 8,
+    "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2902/imagenes/1-2902-69adad4b8db00-sm.webp",
+    "source": "Grupo Country Homes 2902",
+    "added": "2026-12-27",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "pr-utuado-caguanas-67964",
+    "name": "Two-unit tropical homestead with creek",
+    "location": "Barrio Caguanas, Utuado, Puerto Rico",
+    "state": "PR",
+    "price": 247000,
+    "originalCurrency": "USD",
+    "acres": 1.9601,
+    "water": "Small creek advertised; exact frontage and legal water access unverified.",
+    "waterfront": false,
+    "waterType": "creek",
+    "buildings": "1980 two-level residence, approximately 1600 sq ft. Two-bedroom upstairs residence and separate downstairs studio with bathroom and laundry.",
+    "utilities": "Water cistern advertised. Verify electrical, household water and wastewater systems.",
+    "why": "Existing separate living accommodations and fruit trees on nearly two acres.",
+    "risks": "Price increased from earlier $224999 advertisement. Verify title, separate-unit permits, hurricane, landslide and flood exposure, utilities and swimming suitability.",
+    "categories": [
+      "getaway",
+      "homestead",
+      "income"
+    ],
+    "features": [
+      "buildings",
+      "tank"
+    ],
+    "url": "https://compraymudate.com/items/view/35830",
+    "score": 8,
+    "image": "https://compraymudate.com/application/cym/views/themes/v2/images/p/mls_67964_1.webp",
+    "source": "AD Cruz Realty / Xposure MLS 67964",
+    "added": "2026-12-27",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "pr-adjuntas-juan-gonzalez-65363",
+    "name": "Solar mountain homestead with unfinished second residence",
+    "location": "Barrio Juan Gonzalez, Adjuntas, Puerto Rico",
+    "state": "PR",
+    "price": 250000,
+    "originalCurrency": "USD",
+    "acres": 1.7871,
+    "water": "No recreational water frontage advertised.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing four-bedroom 1.5-bathroom home approximately 1200 sq ft, unfinished two-bedroom second structure, chicken coops and cultivated fruit trees.",
+    "utilities": "Solar system and water cistern advertised. Verify wastewater and other connections.",
+    "why": "Established cultivated homestead with additional residential structure and solar infrastructure.",
+    "risks": "Verify title, completion permits for second structure, legal occupancy, solar capacity, roof and utility condition, hurricane and landslide risks. Portal bathroom count differs from broker description.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "solar",
+      "tank",
+      "cultivation"
+    ],
+    "url": "https://compraymudate.com/items/view/33796",
+    "score": 8.3,
+    "image": "https://compraymudate.com/application/cym/views/themes/v2/images/p/mls_65363_1.webp",
+    "source": "Keller Williams Grand Homes / Xposure MLS 65363",
+    "added": "2026-12-27",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "fr-mornay-arconce-mill-208445",
+    "name": "Riverside mill with guest studio and outbuildings",
+    "location": "Mornay, Saône-et-Loire, Bourgogne-Franche-Comté, France",
+    "state": "FR",
+    "price": 81282,
+    "originalPrice": 76000,
+    "originalCurrency": "EUR",
+    "acres": 2.0742,
+    "water": "Advertised frontage on the Arconce River.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Existing 140 square meter four-bedroom mill residence, two attached outbuildings, independent studio and cellar.",
+    "utilities": "Electrical installation requiring renovation. Operational water and wastewater systems unverified.",
+    "why": "Distinctive riverside residential compound reduced from EUR100000 to EUR76000.",
+    "risks": "Extensive renovation required. Surrounding land advertised as non-buildable. Current broker says energy assessment in progress. Verify title, surveyed frontage, water rights, flood exposure and sanitation. Swimming unknown. ECB reference rate 1.0695 USD/EUR on 2026-12-24; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.megagence.com/annonces/achat/maison/mornay-71220/208445",
+    "score": 9.2,
+    "image": "https://cdn.megagence.com/bien-photo/2/08/208445/7029a61e161ad8f27a619b7c3b03716c766e8266/g.jpg",
+    "source": "megAgence 208445",
+    "added": "2026-12-27",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "mi-republic-mahogany-cabin-50224716",
+    "name": "Historic riverfront log cabin with guest chalet and sauna",
+    "location": "7186 Mahogany Lane, Republic, Marquette County, Michigan",
+    "state": "MI",
+    "price": 200000,
+    "acres": 4.55,
+    "water": "Approximately 260 feet of advertised Michigamme River frontage with kayak access.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "1930 Scandinavian log cabin, separate guest chalet, sauna and storage buildings.",
+    "utilities": "Drilled well, electricity, propane heating and sewer advertised; verify wastewater system.",
+    "why": "Established multi-building riverfront retreat with recreational water access and existing utilities.",
+    "risks": "Sold for $99000 in September 2023. Verify current value, surveyed frontage, title, sanitation, winter access, flood exposure and swimming conditions. Outside preferred Western region.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "well"
+    ],
+    "url": "https://www.zillow.com/homedetails/7186-Mahogany-Ln-Republic-MI-49879/106464481_zpid/",
+    "score": 9,
+    "image": "https://photos.zillowstatic.com/fp/675706a8878a26fe9490045fd037e590-cc_ft_576.jpg",
+    "source": "Select Realty / MLS 50224716",
+    "added": "2026-12-27",
+    "updated": "2026-12-28",
+    "originalListed": "2026-10-13",
+    "originalDateSource": "https://www.zillow.com/homedetails/7186-Mahogany-Ln-Republic-MI-49879/106464481_zpid/"
+  },
+  {
+    "id": "nm-quemado-starfire-26001795",
+    "name": "Solar cabin on nearly seventeen wooded acres",
+    "location": "498 Starfire Loop, Quemado, Catron County, New Mexico",
+    "state": "NM",
+    "price": 95000,
+    "acres": 16.93,
+    "water": "Hauled water from community well; no recreational frontage.",
+    "waterfront": false,
+    "waterType": "none",
+    "buildings": "Existing small cabin with bedroom, loft, kitchenette, shower, composting toilet and deck.",
+    "utilities": "Solar power and community well access advertised; no conventional septic verified.",
+    "why": "Affordable established off-grid retreat on substantial wooded acreage with owner financing advertised.",
+    "risks": "MLS classifies property as unimproved land. Verify cabin permits, legal occupancy, title, HOA restrictions, well access, sanitation, wildfire and community suitability.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "solar"
+    ],
+    "url": "https://www.zillow.com/homedetails/498-Starfire-Loop-Quemado-NM-87829/194890056_zpid/",
+    "score": 8.4,
+    "image": "https://photos.zillowstatic.com/fp/768e24dce683f0ceb7eea62e89dd8ae8-cc_ft_960.jpg",
+    "source": "Catron County Realty / MLS 26001795",
+    "added": "2026-12-27",
+    "updated": "2026-12-28"
+  },
+  {
+    "id": "mi-bangor-black-river-115313",
+    "name": "Wooded Black River recreational acreage",
+    "location": "VL M-43, Bangor, Van Buren County, Michigan",
+    "state": "MI",
+    "price": 150000,
+    "acres": 15,
+    "water": "Advertised direct frontage on South Branch Black River.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "None advertised; established trail network.",
+    "utilities": "Paved road frontage; other utilities unverified.",
+    "why": "Wooded riverfront acreage near Lake Michigan with established trails.",
+    "risks": "Acreage approximate. Verify survey, title, legal river access, floodplain, buildable area, utilities and swimming suitability. Outside preferred Western region.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront"
+    ],
+    "url": "https://www.whitetailproperties.com/hunting-land/michigan/van-buren/rolling-timbered-acreage-with-ample-frontage-on-south-branch-black-river-outside-bangor",
+    "score": 8,
+    "image": "https://wpsite-stage.s3.us-east-2.amazonaws.com/listings/115313/9629e110c9ea67eafcfbbfa757921fbcd9905ba2.jpg",
+    "source": "Whitetail Properties 115313",
+    "added": "2026-12-27",
+    "updated": "2026-12-28"
   }
 ]
