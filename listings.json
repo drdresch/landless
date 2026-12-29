@@ -152,8 +152,8 @@
     ],
     "url": "https://www.realtor.com/realestateandhomes-detail/15147-CA-3_Hayfork_CA_96041_M92646-00221",
     "score": 7.7,
-    "image": "https://ap.rdcpix.com/9e98905d7947476716ae7b2721ae92fdl-m423043520rd-w960_h720.webp",
-    "updated": "2026-12-20",
+    "image": "https://cdn.photos.sparkplatform.com/sha/20261118212058641762000000-o.jpg",
+    "updated": "2026-12-29",
     "source": "Public listing",
     "added": "2026-11-20",
     "originalListed": "2026-11-16",
@@ -6747,5 +6747,129 @@
     "source": "Whitetail Properties 115313",
     "added": "2026-12-27",
     "updated": "2026-12-28"
+  },
+  {
+    "id": "es-rabade-two-house-compound-2236",
+    "name": "Two-house Galician farm compound with barns",
+    "location": "Rábade, Lugo, Galicia, Spain",
+    "state": "ES",
+    "price": 149478,
+    "originalCurrency": "EUR",
+    "originalPrice": 140000,
+    "acres": 0.7569,
+    "water": "Existing well. No direct recreational waterfront advertised.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Four-bedroom main dwelling, attached older stone dwelling requiring renovation, livestock barn, traditional granary, auxiliary barns and bread oven. Combined construction 477 square meters.",
+    "utilities": "Well and equipped kitchen advertised. Verify operational household connections and wastewater.",
+    "why": "Multiple existing buildings and an advertised habitable main residence with space for shared living.",
+    "risks": "Confirm title, boundaries, separate residential permits, renovation costs and utilities. Broker inventory advertises EUR140000. ECB exchange rate 1.0677 USD/EUR dated 2026-12-28; conversion may change.",
+    "categories": [
+      "homestead",
+      "getaway"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "oddity"
+    ],
+    "url": "https://www.grupocountryhomes.com/propiedad/2236-conjunto-rural-con-casa-nave-y-terreno-en-rabade",
+    "score": 8.6,
+    "image": "https://backend.grupocountryhomes.com/public/img/cmsPropiedades/2236/imagenes/29-2236-683767e51d4b0-sm.webp",
+    "source": "Grupo Country Homes 2236",
+    "added": "2026-12-28",
+    "updated": "2026-12-29"
+  },
+  {
+    "id": "ny-canadice-county36-four-cabins-r1711075",
+    "name": "Four-cabin woodland camp with spring waterfall",
+    "location": "6340 County Road 36, Canadice, Honeoye mailing address, Ontario County, New York",
+    "state": "NY",
+    "price": 229900,
+    "acres": 28.4,
+    "water": "Spring waterfall and stream advertised. Public boat launch approximately 10-15 minutes away. No verified direct recreational waterfront.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Four furnished cabins including communal gathering cabin with kitchenette, showers and composting toilet.",
+    "utilities": "Electricity to all four cabins, potable well water, electric water heater and wastewater holding tank advertised.",
+    "why": "Established multi-building recreational compound with substantial woodland and shared camping potential.",
+    "risks": "Reduced from $259900 on September 7. MLS advertises 28.4 acres but separately records 1463000 square feet, approximately 33.59 acres. Verify both parcel boundaries and survey. Recreational classification; verify residential occupancy, rental permits, sanitation, water access and swimming conditions.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "well"
+    ],
+    "url": "https://www.compass.com/homedetails/6340-County-Road-36-Honeoye-NY-14471/6A1CG_pid/",
+    "score": 9,
+    "image": "https://www.compass.com/m/dd85051fed9546d7e46080afcd31858f088e792b167a1ed491381d54d616d7d3/origin.webp",
+    "source": "Romeo Realty Group / MLS R1711075",
+    "added": "2026-12-28",
+    "updated": "2026-12-29",
+    "originalListed": "2026-09-01",
+    "originalDateSource": "https://www.compass.com/homedetails/6340-County-Road-36-Honeoye-NY-14471/6A1CG_pid/"
+  },
+  {
+    "id": "co-pagosa-springs-crooked-3496915",
+    "name": "Two-cabin solar mountain compound",
+    "location": "87 Crooked Road, Pagosa Springs, Archuleta County, Colorado",
+    "state": "CO",
+    "price": 150000,
+    "acres": 1.23,
+    "water": "Household water cistern. MLS mentions spring without details. No verified recreational or geothermal water.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "Main cabin with kitchen and bathroom, separate 320 sq ft bunkhouse, workshop and three storage sheds.",
+    "utilities": "Solar power and generator, cistern, wastewater holding tank, propane and wood heating advertised.",
+    "why": "Existing independent cabins and workshop infrastructure at preferred price threshold.",
+    "risks": "Verify legal occupancy and permits for second cabin, advertised combined building area discrepancy, wastewater system, cistern supply, wildfire exposure and winter access. No verified geothermal rights or swimming access.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "solar",
+      "tank"
+    ],
+    "url": "https://www.zillow.com/homedetails/87-Crooked-Rd-Pagosa-Springs-CO-81147/235411251_zpid/",
+    "score": 8.3,
+    "image": "https://www.compass.com/m/1ae51589eaf7fa0430517f3823fe756802b3255c94ab07075df05c8a91202801/origin.webp",
+    "source": "eXp Realty / REColorado MLS 3496915",
+    "added": "2026-12-28",
+    "updated": "2026-12-29",
+    "originalListed": "2026-09-04",
+    "originalDateSource": "https://www.redfin.com/CO/Pagosa-Springs/87-Crooked-Rd-81147/home/61740999"
+  },
+  {
+    "id": "ca-montgomery-creek-mud-springs-26-6834",
+    "name": "Spring-fed woodland cabin with ponds and workshop",
+    "location": "30439 Mud Springs Road, Montgomery Creek, Shasta County, California",
+    "state": "CA",
+    "price": 110000,
+    "acres": 2,
+    "water": "Advertised year-round spring feeding a small stream and ponds. Swimming conditions unverified.",
+    "waterfront": false,
+    "waterType": "spring",
+    "buildings": "1960 cabin with bedroom and loft, bathroom, two storage sheds, utility workshop and RV carport.",
+    "utilities": "PG&E electricity, generator, propane tank, spring water and septic advertised.",
+    "why": "Existing affordable cabin with water infrastructure and workshop.",
+    "risks": "Verify spring rights and water quality, septic, recorded access, legal occupancy, wildfire risk and pond safety. MLS reports two bedrooms; description says one plus loft. No confirmed recreational swimming access.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "septic"
+    ],
+    "url": "https://www.zillow.com/homedetails/30439-Mud-Springs-Rd-Montgomery-Creek-CA-96065/15204285_zpid/",
+    "score": 8.6,
+    "image": "https://photos.zillowstatic.com/fp/1db180e5d9ede47290e5fc4466da8733-cc_ft_960.jpg",
+    "source": "Shasta MLS 26-6834 / Zillow",
+    "added": "2026-12-29",
+    "updated": "2026-12-29"
   }
 ]
