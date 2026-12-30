@@ -336,8 +336,8 @@
     ],
     "url": "https://www.landsearch.com/properties/5733-county-road-32-norwich-ny-13815/5586750",
     "score": 7.6,
-    "image": "https://cdn.landsearch.com/listings/4WX5Y/large/norwich-ny-180666769.jpg",
-    "updated": "2026-11-20",
+    "image": "https://photos.zillowstatic.com/fp/1ae4408a500e071aff0701a185831ea0-cc_ft_960.jpg",
+    "updated": "2026-12-30",
     "source": "Public listing",
     "added": "2026-11-20",
     "originalListed": "2026-09-26",
@@ -6871,5 +6871,166 @@
     "source": "Shasta MLS 26-6834 / Zillow",
     "added": "2026-12-29",
     "updated": "2026-12-29"
+  },
+  {
+    "id": "es-castropol-vega-molinos-2280",
+    "name": "Stone riverside house with historic mill and three outbuildings",
+    "location": "Veiga dos Molios, Presno, Castropol, Asturias, Spain",
+    "state": "ES",
+    "price": 74179,
+    "originalPrice": 70000,
+    "originalCurrency": "EUR",
+    "acres": 0.6178,
+    "water": "Advertised river boundary behind the mill and creek alongside the house.",
+    "waterfront": true,
+    "waterType": "river",
+    "buildings": "Existing stone residence of approximately 317 square meters, separate 40 square meter historic mill and three traditional outbuildings.",
+    "utilities": "Operational connections unverified.",
+    "why": "Distinctive historic multi-building riverside compound under $75000.",
+    "risks": "Extensive restoration required. Broker description states approximately 2500 square meters of land; portal summary conflicts. Verify survey, title, structural condition, bridge access, flood exposure, water rights, residential permits and utilities. Swimming suitability unknown. ECB rate 1.0597 USD/EUR dated 2026-12-30; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.fotocasa.es/es/comprar/vivienda/castropol/no-amueblado/189102388/d",
+    "score": 9,
+    "image": "https://static.fotocasa.es/images/ads/19652a08-6dbf-4355-9963-df4154f24c90?rule=web_948x542_ar",
+    "source": "Baro Inmobiliaria 2280 / Fotocasa 189102388",
+    "added": "2026-12-29",
+    "updated": "2026-12-30"
+  },
+  {
+    "id": "ny-dunkirk-urban-camp-r1705460",
+    "name": "Private creekside campground with cabin and campers",
+    "location": "11149 Urban Road Lot 3, Dunkirk, Chautauqua County, New York",
+    "state": "NY",
+    "price": 129900,
+    "acres": 12.9,
+    "water": "Creek advertised running through property. Lake Erie beaches nearby; no verified swimming conditions.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Small log cabin, several camper trailers and multiple outbuildings advertised as included.",
+    "utilities": "Water and electricity available at street. Existing gas well with potential household use subject to regulations. Septic needed.",
+    "why": "Established private camping compound with substantial acreage below $150000.",
+    "risks": "Sold as-is. Verify title, parcel boundaries, campground permissions, legal occupancy, sanitation, gas and mineral rights, well safety, flooding and swimming suitability.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "park",
+      "power-near"
+    ],
+    "url": "https://www.zillow.com/homedetails/11149-Urban-Rd-LOT-3-Dunkirk-NY-14048/464426983_zpid/",
+    "score": 9,
+    "image": "https://photos.zillowstatic.com/fp/c3fea0dbbb49fa20cb016c184c0e2e16-cc_ft_576.jpg",
+    "source": "Howard Hanna Holt / NYSAMLS R1705460",
+    "added": "2026-12-29",
+    "updated": "2026-12-30",
+    "originalListed": "2026-08-09",
+    "originalDateSource": "https://www.zillow.com/homedetails/11149-Urban-Rd-LOT-3-Dunkirk-NY-14048/464426983_zpid/"
+  },
+  {
+    "id": "fr-betete-schoolhouse-967844",
+    "name": "Three-bedroom house and former village school",
+    "location": "Bétête, Creuse, Nouvelle-Aquitaine, France",
+    "state": "FR",
+    "price": 127164,
+    "originalPrice": 120000,
+    "originalCurrency": "EUR",
+    "acres": 0.36695,
+    "water": "Existing well advertised. Rivers and streams nearby; no verified direct frontage.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "Existing 120 square meter three-bedroom residence, approximately 250 square meter former school, covered playground and enclosed garden.",
+    "utilities": "Existing household facilities and well advertised. Operational connections and sanitation require verification.",
+    "why": "Distinctive residential compound with large historic school building and restoration potential under $150000.",
+    "risks": "Former school requires restoration. Main house energy class F. Broker technical field states 1485 square meters of land versus rounded 1500 in description. Verify title, survey, school conversion permissions, utility capacity and renovation costs. ECB rate 1.0597 USD/EUR dated 2026-12-30; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "oddity"
+    ],
+    "url": "https://www.capifrance.fr/fr/immobilier/vente/maison/betete/propriete-a-vendre-maison-120-m2-ancienne-ecole-250-m2-terrain-1500-m2-betete-creuse-23/636759",
+    "score": 8.8,
+    "image": "https://media.studio-net.fr/biens/33739891/x6ae16ebc19bb9?h=1024&q=85&w=1504",
+    "source": "Capifrance 967844",
+    "added": "2026-12-29",
+    "updated": "2026-12-30",
+    "originalListed": "2026-08-29",
+    "originalDateSource": "https://www.lesiteimmo.com/acheter/maison-6pieces/betete-23270/33739891"
+  },
+  {
+    "id": "co-aguilar-mount-elbert-241544",
+    "name": "Four-bedroom mountain cabin beside Hurlick Creek",
+    "location": "22954 Mount Elbert Drive, Aguilar, Las Animas County, Colorado",
+    "state": "CO",
+    "price": 189000,
+    "acres": 0.59,
+    "water": "Cabin advertised beside Hurlick Creek. Community stocked fishing ponds. Direct surveyed frontage unverified.",
+    "waterfront": false,
+    "waterType": "creek",
+    "buildings": "1974 four-bedroom one-bathroom cabin, approximately 1512 square feet, deck and shed.",
+    "utilities": "HOA water reported in $500 annual dues; verify inclusion. Wood and coal heating advertised. Wastewater system unverified.",
+    "why": "Existing family retreat beside creek with community recreational amenities and national forest access.",
+    "risks": "Verify creek boundaries and access rights, legal bedroom count, wastewater system, HOA restrictions, winter access, wildfire exposure and swimming suitability.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "buildings"
+    ],
+    "url": "https://www.redfin.com/CO/Aguilar/22954-Mount-Elbert-Dr-81020/home/131152666",
+    "score": 8.3,
+    "image": "https://ssl.cdn-redfin.com/photo/412/bigphoto/544/241544_0.jpg",
+    "source": "Code of the West Real Estate / PARMLS 241544",
+    "added": "2026-12-29",
+    "updated": "2026-12-30",
+    "originalListed": "2026-08-03",
+    "originalDateSource": "https://www.redfin.com/CO/Aguilar/22954-Mount-Elbert-Dr-81020/home/131152666"
+  },
+  {
+    "id": "ca-douglas-city-reading-creek-272075",
+    "name": "95-acre creekside two-cabin compound",
+    "location": "1500 and 1551 Reading Creek Road, Douglas City, Trinity County, California",
+    "state": "CA",
+    "price": 142500,
+    "acres": 95,
+    "water": "Broker advertises 172 feet of year-round creek crossing the parcel; water photograph shows a pool. Swimming suitability and water rights unverified.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Two insulated cabins, communal kitchen, indoor and outdoor workshops, multiple outbuildings and garden areas.",
+    "utilities": "Off-grid; three 5000-gallon tanks advertised. No installed well or electricity; septic or permitted alternative needed.",
+    "why": "Substantial woodland and existing shared-use infrastructure below $150000.",
+    "risks": "Two parcels, roughly 8 acres improved and 86 acres steep. Verify title, surveyed creek access, legal occupancy, sanitation, water rights, potable supply, road access, wildfire and flood risks. Do not assume swimming safety or temperature.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "tank",
+      "multi-parcel"
+    ],
+    "url": "https://www.landsearch.com/properties/douglas-city-ca-96024/5197017",
+    "score": 9.3,
+    "image": "https://cdn.landsearch.com/listings/4SqWx/large/douglas-city-ca-182566697.jpg",
+    "source": "eXp Realty / HAR 272075, Shasta MLS 26-1787",
+    "added": "2026-12-30",
+    "updated": "2026-12-30",
+    "originalListed": "2026-04-19",
+    "originalDateSource": "https://www.landsearch.com/properties/douglas-city-ca-96024/5197017"
   }
 ]
