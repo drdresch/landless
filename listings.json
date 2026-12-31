@@ -6899,10 +6899,10 @@
     ],
     "url": "https://www.fotocasa.es/es/comprar/vivienda/castropol/no-amueblado/189102388/d",
     "score": 9,
-    "image": "https://static.fotocasa.es/images/ads/19652a08-6dbf-4355-9963-df4154f24c90?rule=web_948x542_ar",
+    "image": "https://static.fotocasa.es/images/ads/0c8f4305-d187-4a73-8d3f-456cebeeec38?rule=web_482x269_ar",
     "source": "Baro Inmobiliaria 2280 / Fotocasa 189102388",
     "added": "2026-12-29",
-    "updated": "2026-12-30"
+    "updated": "2026-12-31"
   },
   {
     "id": "ny-dunkirk-urban-camp-r1705460",
@@ -7032,5 +7032,126 @@
     "updated": "2026-12-30",
     "originalListed": "2026-04-19",
     "originalDateSource": "https://www.landsearch.com/properties/douglas-city-ca-96024/5197017"
+  },
+  {
+    "id": "fr-murlin-two-house-mill-7325",
+    "name": "Historic watermill with separate guesthouse and workshop",
+    "location": "Murlin, Nièvre, Bourgogne-Franche-Comté, France",
+    "state": "FR",
+    "price": 125962,
+    "originalPrice": 119000,
+    "originalCurrency": "EUR",
+    "acres": 0.4396,
+    "water": "Millrace and waterfall advertised. Surveyed direct waterfront boundaries unverified.",
+    "waterfront": false,
+    "waterType": "creek",
+    "buildings": "120 square meter four-bedroom main residence, 70 square meter two-bedroom guesthouse renovated in 2017, mill machinery, workshop, barn and double garage.",
+    "utilities": "Wood and electric heating advertised. Verify operational water and wastewater systems.",
+    "why": "Two existing residences and substantial historic mill infrastructure under $150000.",
+    "risks": "Verify title, surveyed boundaries, water rights, flood exposure, building permits, utilities and swimming suitability. Original listing date unverified. USD estimate uses ECB 1.0585 USD/EUR dated 2026-12-31; conversion may change.",
+    "categories": [
+      "getaway",
+      "homestead"
+    ],
+    "features": [
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://snpi.immo/fr/propriete/vente%2Bmaison%2Bmurlin%2Bancien-moulin-renove-avec-maison-d-amis-grange-et-bief-pro%2B85618035",
+    "score": 9,
+    "image": "https://d36vnx92dgl2c5.cloudfront.net/prod/Snpi/1921/media/15f3485f7ec075e928e309b8576437c6.webp",
+    "source": "ACTIMMO58 / SNPI mandate 7325",
+    "added": "2026-12-30",
+    "updated": "2026-12-31"
+  },
+  {
+    "id": "nm-truth-or-consequences-clancy-26002849",
+    "name": "Existing cottage with advertised shared geothermal well access",
+    "location": "715 Clancy Street, Truth or Consequences, Sierra County, New Mexico",
+    "state": "NM",
+    "price": 225000,
+    "acres": 0.14,
+    "water": "Advertised shared hot springs well access. No verified geothermal source on offered parcel and no existing soaking area confirmed.",
+    "waterfront": false,
+    "waterType": "well",
+    "buildings": "1940 two-bedroom one-bathroom residence, approximately 900 square feet, attached garage.",
+    "utilities": "Municipal water, gas, updated electricity and two mini-split systems advertised.",
+    "why": "Existing dwelling with advertised geothermal access and potential for private soaking facilities.",
+    "risks": "Verify deeded well access, well location, temperature, water quality, water rights, plumbing, construction permissions and geothermal wastewater disposal. Not a verified on-parcel hot spring.",
+    "categories": [
+      "getaway",
+      "retirement"
+    ],
+    "features": [
+      "buildings",
+      "well",
+      "oddity"
+    ],
+    "url": "https://www.newmexico.properties/property-search/detail/215/26002849/715-clancy-st-truth-or-consequences-nm-87901/",
+    "score": 8.7,
+    "image": "https://www.exprealty.com/_next/image?q=75&url=https%3A%2F%2Fimages.expcloud.com%2FJk6SRJrA1ioFdUYraz1VVw%3D%3D%21RV7giTAfgxGUBXUXTMJ3Ljy%2FdcF2lbyW9tFEnU%2F1%2FF3YiSemgGVLTFfv8p4FuhyE83EE%2FeJVmzS4p9tFLHCwSB7DCc2wi1J0tF%2FGz0kZsDRvG%2B%2F8mzuIGDBUURmIb%2Ffw&w=3840",
+    "source": "New Mexico Properties / eXp Realty matching MLS 26002849",
+    "added": "2026-12-30",
+    "updated": "2026-12-31",
+    "originalListed": "2026-12-21"
+  },
+  {
+    "id": "ny-hadley-mountain-camp-202619987",
+    "name": "Creekside cabin fixer with potential beach club access",
+    "location": "978 West Mountain Road / County Route 10, Hadley, New York",
+    "state": "NY",
+    "price": 145000,
+    "acres": 0.58,
+    "water": "Creek advertised in listing waterfront features. Potential eligibility to apply for beach club access in 2027; not guaranteed.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "1957 two-bedroom cabin, approximately 1000 square feet, fireplace and storage shed. Interior substantially gutted.",
+    "utilities": "Former creek water supply disconnected; working water, electricity and wastewater systems unverified. Fireplace only heat advertised.",
+    "why": "Existing recreational cabin with creek and reduced asking price below $150000.",
+    "risks": "Reduced from $179500. Major renovation. Verify surveyed creek frontage, flood exposure, utilities, residential occupancy and beach club membership requirements. Swimming suitability unknown.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings"
+    ],
+    "url": "https://www.zillow.com/homedetails/978-Mountain-Rd-10-Hadley-NY-12835/463332290_zpid/",
+    "score": 7.8,
+    "image": "https://photos.zillowstatic.com/fp/f14f3911a9163060ed64040de81dcea0-uncropped_scaled_within_1344_1008.jpg",
+    "source": "Howard Hanna Capital / Global MLS 202619987",
+    "added": "2026-12-30",
+    "updated": "2026-12-31",
+    "originalListed": "2026-06-18"
+  },
+  {
+    "id": "co-allenspark-little-brother-1061203",
+    "name": "Historic Little Brother dry cabin on Willow Creek",
+    "location": "412 Highway 7, Allenspark, Colorado",
+    "state": "CO",
+    "price": 135000,
+    "acres": 0.48,
+    "water": "Willow Creek advertised crossing property. Swimming suitability unknown.",
+    "waterfront": true,
+    "waterType": "creek",
+    "buildings": "Existing 1919 dry cabin, approximately 168 square feet, advertised as legal nonconforming accessory dwelling.",
+    "utilities": "No running water or sewer. MLS lists Estes Park electric and propane; verify working connections and heat.",
+    "why": "Unusual inexpensive historic creekside retreat.",
+    "risks": "Cash purchase advertised. No bathroom. Verify exact parcel R0057874, legal occupancy, permitted improvements, flood and wildfire exposure and sanitation options. Another smaller parcel associated with the address has sold; offered parcel and MLS match current advertisement.",
+    "categories": [
+      "getaway"
+    ],
+    "features": [
+      "waterfront",
+      "buildings",
+      "oddity"
+    ],
+    "url": "https://www.zillow.com/homedetails/412-Highway-7-Allenspark-CO-80510/463011742_zpid/",
+    "score": 7.4,
+    "image": "https://photos.zillowstatic.com/fp/dfed070ef0519b97d4a9a101a31d30db-cc_ft_960.jpg",
+    "source": "RE/MAX Nexus / IRES MLS 1061203",
+    "added": "2026-12-30",
+    "updated": "2026-12-31",
+    "originalListed": "2026-06-07"
   }
 ]
